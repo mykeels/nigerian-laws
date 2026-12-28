@@ -116,7 +116,7 @@ This Act may be cited as the Venture Capital (Incentives) Act.
 
 VENTURE CAPITAL (INCENTIVES) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

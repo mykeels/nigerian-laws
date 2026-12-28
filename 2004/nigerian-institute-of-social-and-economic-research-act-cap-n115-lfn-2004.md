@@ -4,7 +4,7 @@ CAP. N115 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Nigerian Institute of Social and Economic Research.
 
@@ -36,11 +36,11 @@ ARRANGEMENT OF SECTIONS
 
 15. Short title.
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council, etc.
 
-SECOND SCHEDULE
+### Second Schedule
 
 Transitional provisions relating to the employees, assets and liabilities of the Nigerian Institute of Social and Economic Research, Ibadan
 
@@ -50,7 +50,7 @@ An Act to establish the Nigerian Institute of Social and Economic Research as an
 
 [14th December, 1997] [Commencement.]
 
-1. Establishment of the Nigerian Institute of Social and Economic Research
+## 1. Establishment of the Nigerian Institute of Social and Economic Research
 
 (1) There is hereby established an institute to be known as the Nigerian Institute of Social and Economic Research (in this Act referred to as "the Institute").
 
@@ -60,7 +60,7 @@ An Act to establish the Nigerian Institute of Social and Economic Research as an
 
 (4) The provisions of the First Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters therein mentioned.
 
-2. Membership of the Council
+## 2. Membership of the Council
 
 The Council shall consist of the following members-
 
@@ -80,7 +80,7 @@ The Council shall consist of the following members-
 
 (h) two persons to represent interests not otherwise represented in this section, to be appointed by the Minister.
 
-3. Functions of the Council
+## 3. Functions of the Council
 
 Without prejudice to the generality of section 1 (3) of this Act, it shall be the duty of the Council-
 
@@ -92,7 +92,7 @@ Without prejudice to the generality of section 1 (3) of this Act, it shall be th
 
 (d) to carry out such other activities as are necessary and expedient for the full discharge of any of the functions conferred on it under or pursuant to this Act.
 
-4. Functions of the Institute
+## 4. Functions of the Institute
 
 Subject to section 3 of this Act, the Institute shall have the following functions, that is-
 
@@ -104,7 +104,7 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 (d) to co-operate with Nigerian universities, research institutes and other institutions in the mobilisation of the country's research potential for the task of national development and dissemination of research findings for the use of policy makers at all levels.
 
-5. The Director of the Institute and other staff
+## 5. The Director of the Institute and other staff
 
 (1) There shall be a Director of the Institute who shall be appointed by the President on the recommendation of the Minister.
 
@@ -114,13 +114,13 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 (4) The remuneration and the tenure of office of the employees of the Institute (other than the Director) shall be determined by the Council after consultation with the Federal Civil Service Commission.
 
-6. Power to accept gifts
+## 6. Power to accept gifts
 
 (1) Subject to subsection (2) of this section, the Council may accept gifts of land, money or other property upon such trusts and conditions, if any, as may be specified by the person making the gift.
 
 (2) The Council shall not accept any gift if the conditions attached by the person making the gift are inconsistent with the functions of the Council under this Act.
 
-7. Offices and premises
+## 7. Offices and premises
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions, the Council may-
 
@@ -130,7 +130,7 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 (2) The Council may, with the approval of the Minister, sell or lease any land, offices or premises held by it and no longer required for the performance of its functions.
 
-8. Application of Pensions Act, etc.
+## 8. Application of Pensions Act, etc.
 
 (1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the Director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
@@ -140,7 +140,7 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 (4) Nothing in the foregoing provisions of this section shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of service in that office.
 
-9. Financial provisions
+## 9. Financial provisions
 
 (1) The Council shall submit to the Minister not later than the 31st of October in each financial year an estimate of its revenue and expenditure.
 
@@ -154,27 +154,27 @@ Subject to section 3 of this Act, the Institute shall have the following functio
 
 (c) all subscriptions, fees and charges for services rendered by the Institute and all other sums that may accrue to the Institute from any source.
 
-10. Accounts and audit
+## 10. Accounts and audit
 
 (1) The Council shall keep proper accounts and proper records in relation thereto and shall prepare in respect of each financial year a statement of accounts in such form as the Minister may direct.
 
 (2) The Council shall as soon as may be after the end of the financial year to which the accounts relate cause its accounts to be audited by qualified auditors approved by the Minister from the list and in accordance with guidelines supplied by the Auditor-General for the Federation.
 
-11. Annual reports
+## 11. Annual reports
 
 (1) The Institute shall prepare and submit to the Minister not later than the 30th of June in each financial year a report in such form as the Minister may direct on the activities of the Institute during the immediately preceding financial year, and shall include in the report a copy of the audited accounts of the Institute for that year and of the auditors' report on the accounts.
 
 (2) The Minister shall submit the report and any recommendations made by him thereto to the President.
 
-12. Power of the Minister to give directions to the Council
+## 12. Power of the Minister to give directions to the Council
 
 The Minister may give to the Council directions of a general character or relating generally to particular matters (but not to any individual or case) with regard to any of the functions of the Council or the Institute under this Act, and it shall be the duty of the Council to comply with such directions or cause them to be complied with.
 
-13. Transitional provisions
+## 13. Transitional provisions
 
 The transitional provisions in the Second Schedule to this Act shall have effect notwithstanding any other provisions of this Act or any provisions of the University of Ibadan Act or statutes made thereunder.
 
-14. Interpretation
+## 14. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -186,11 +186,13 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister responsible for economic development.
 
-15. Short title
+## 15. Short title
 
 This Act may be cited as the Nigerian Institute of Social and Economic Research Act.
 
-FIRST SCHEDULE [Section 1 (4).]
+## First Schedule
+
+[Section 1 (4).]
 
 Supplementary provisions relating to the Council, etc.
 
@@ -260,7 +262,9 @@ Miscellaneous
 
 (3) Any document purporting to be a document duly executed under the seal of the Council shall be received in evidence and shall, unless the contrary is proved, be presumed to be so executed.
 
-SECOND SCHEDULE [Section 13.]
+## Second Schedule
+
+[Section 13.]
 
 Transitional provisions relating to the employees, assets and liabilities of the
 
@@ -284,7 +288,7 @@ Nigerian Institute of Social and Economic Research, Ibadan
 
 NIGERIAN INSTITUTE OF SOCIAL AND ECONOMIC RESEARCH ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

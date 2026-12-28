@@ -4,15 +4,13 @@ CAP. L5 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### Part I
 
 General
 
-1.
-
-Vesting of land in the state.
+1. Vesting of land in the state.
 
 2
 
@@ -22,57 +20,33 @@ Control and management of land advisory bodies.
 
 Designation of urban areas.
 
-4.
-
-Applicable law for the interim management of land.
+4. Applicable law for the interim management of land.
 
 ### Part II
 
 Principles of Land tenure
 
-5.
+5. Powers of the Governors in relation to land.
 
-Powers of the Governors in relation to land.
+6. Powers of Local Government in relation to land not in urban areas.
 
-6.
+7. Restriction on right of person under age of 21.
 
-Powers of Local Government in relation to land not in urban areas.
+8. Special contracts.
 
-7.
+9. Certificate of occupancy.
 
-Restriction on right of person under age of 21.
+10. Conditions and provisions implied in certificate of occupancy.
 
-8.
+11. Power of Governor or public officer to enter and inspect land and improvement.
 
-Special contracts.
+12. Power of Governor to grant licences to take building materials.
 
-9.
+13. Duty of occupier of statutory right of occupancy to maintain beacons.
 
-Certificate of occupancy.
+14. Exclusive rights of occupiers.
 
-10.
-
-Conditions and provisions implied in certificate of occupancy.
-
-11.
-
-Power of Governor or public officer to enter and inspect land and improvement.
-
-12.
-
-Power of Governor to grant licences to take building materials.
-
-13.
-
-Duty of occupier of statutory right of occupancy to maintain beacons.
-
-14.
-
-Exclusive rights of occupiers.
-
-15.
-
-The right to improvements.
+15. The right to improvements.
 
 ### Part III
 
@@ -102,49 +76,29 @@ Additional Penal rent for unlawful alienation.
 
 Revocation of Right of Occupancy and compensation thereof
 
-21.
+21. Prohibition of alienation of customary right of occupancy except with requisite consent or approval..
 
-Prohibition of alienation of customary right of occupancy except with requisite consent or approval..
+22. Prohibition of alienation of statutory right of occupancy without consent of Governor.
 
-22.
+23. Sub-underleases.
 
-Prohibition of alienation of statutory right of occupancy without consent of Governor.
+24. Devolution of rights of occupancy on death.
 
-23.
+25. Effect of deed or will where non- customary law applies.
 
-Sub-underleases.
+26. Null and void transactions and instruments.
 
-24.
-
-Devolution of rights of occupancy on death.
-
-25.
-
-Effect of deed or will where non- customary law applies.
-
-26.
-
-Null and void transactions and instruments.
-
-27.
-
-Surrender of statutory rights of occupancy.
+27. Surrender of statutory rights of occupancy.
 
 ### Part VI
 
 Revocation of Rights of Occupancy and Compensation therefore
 
-28.
+28. Power of Governor to revoke rights of occupancy.
 
-Power of Governor to revoke rights of occupancy.
+29. Compensation payable on revocation of right of occupancy by Governor in certain cases.
 
-29.
-
-Compensation payable on revocation of right of occupancy by Governor in certain cases.
-
-30.
-
-Reference of dispute as to compensation.
+30. Reference of dispute as to compensation.
 
 31
 
@@ -158,37 +112,25 @@ Debt due to Government not extinguished by revocation.
 
 Option to accept re-settlement in case of revocation of right of occupancy.
 
-### Part VI
+## Part VI
 
 Transitional and other relative provisions
 
-34.
+34. Transitional provisions on land in urban areas.
 
-Transitional provisions on land in urban areas.
+35. Compensation for improvements in certain cases.
 
-35.
+36. Transitional provisions on land not in urban areas.
 
-Compensation for improvements in certain cases.
+37. Penalty for false claims etc. in respect of land.
 
-36.
+38. Preservation of power of Governor to revoke rights of occupancy.
 
-Transitional provisions on land not in urban areas.
-
-37.
-
-Penalty for false claims etc. in respect of land.
-
-38.
-
-Preservation of power of Governor to revoke rights of occupancy.
-
-### Part VII
+## Part VII
 
 Jurisdiction of High Courts and other Courts
 
-39.
-
-Jurisdiction of High Courts.
+39. Jurisdiction of High Courts.
 
 40
 
@@ -198,17 +140,13 @@ Special provisions in respect of pending proceedings.
 
 Jurisdiction of area Courts or customary courts, etc.
 
-42.
+42. Proceedings for recovery of rent in respect of certificate of occupancy, etc.
 
-Proceedings for recovery of rent in respect of certificate of occupancy, etc.
-
-### Part VIII
+## Part VIII
 
 Supplemental
 
-43.
-
-Prohibition and penalties for unauthorised use of land.
+43. Prohibition and penalties for unauthorised use of land.
 
 44
 
@@ -250,7 +188,7 @@ An Act to Vest all Land compromised in the territory of each State (except land 
 
 [29th March 1978] [Commencement]
 
-### Part I
+## Part I
 
 General
 
@@ -288,7 +226,7 @@ General
 
 (b) in every other case, in accordance with the provisions of the State Land Law applicable in respect of State Land in the State, and the provisions of the Land Tenure Law or the State Land Law, as the case may be, shall have effect with such modification as would bring those laws into conformity with this Act or its general intendment.
 
-### Part II
+## Part II
 
 Principles of Land Tenure, Powers of Governor and Local Governments, and Rights of Occupiers
 
@@ -394,7 +332,7 @@ Principles of Land Tenure, Powers of Governor and Local Governments, and Rights 
 
 (b) may, subject to the prior consent of the Governor, transferor, assign or mortgage any improvements on the land which have been effected pursuant to the terms and conditions of the certificate of occupancy relating to the land.
 
-### Part III
+## Part III
 
 Rents
 
@@ -430,7 +368,7 @@ Provided that the first penal rent fixed shall not exceed the rent so reserved a
 
 (2) The acceptance by or on behalf of the Governor of any such additional and penal rent shall not operate as a waiver by the Governor of any breach of section 22 or 23 which may continue after the date up to and in respect of which such additional and penal rent has been paid or is due and owing and the Military Governor shall accordingly be entitled to exercise in respect of any such continuing breach all or any of the powers conferred upon him by this Act.
 
-### Part IV
+## Part IV
 
 Alienation and surrender of Rights of Occupancy
 
@@ -474,7 +412,7 @@ Provided that -
 
 27. The Governor may accept on such terms and conditions as he may think proper the surrender of any statutory right of occupancy granted under this Act.
 
-### Part V
+## Part V
 
 Revocation of Rights of Occupancy and compensation therefore
 
@@ -554,7 +492,7 @@ Revocation of Rights of Occupancy and compensation therefore
 
 (3) Where a person accepts a resettlement pursuant to subsection (1) of this section his right to compensation shall be deemed to have been duly satisfied and no further compensation shall be payable to such person.
 
-### Part VI
+## Part VI
 
 Transitional and other related provisions
 
@@ -604,7 +542,7 @@ Transitional and other related provisions
 
 38. Nothing in this Part shall be construed as precluding the exercise by the Governor or as the case may be the Local Government concerned of the powers to revoke, in accordance with the applicable provisions of this Act, rights of occupancy, whether statutory or customary, in respect of any land to which this Part relates.
 
-### Part VII
+## Part VII
 
 Jurisdiction of High Courts and other Courts
 
@@ -624,7 +562,7 @@ Jurisdiction of High Courts and other Courts
 
 (2) Proceedings for the recovery of rent payable in respect of any customary right of occupancy may be taken by and in the name of the Local Government concerned in the area court or customary court or any court of equivalent jurisdiction.
 
-### Part VIII
+## Part VIII
 
 Supplemental
 

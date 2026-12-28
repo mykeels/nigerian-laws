@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to provide for the establishment of the Nigerian Council of Registered Insurance Brokers and for the transfer of all assets in custody of the Incorporated Association to the Council; and for related matters.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Establishment of the Council
 
@@ -98,7 +98,7 @@ ARRANGEMENT OF SECTIONS
 
 35. Citation.
 
-SCHEDULES
+### Schedules
 
 FIRST SCHEDULE - Supplementary Provisions relating to the Governing Board
 
@@ -112,9 +112,9 @@ An Act to provide for the establishment of the Nigerian Council of Registered In
 
 [14th July, 2003] [Commencement. ]
 
-### PART I - Establishment of the Council
+## PART I - Establishment of the Council
 
-1. Establishment of the Council
+### 1. Establishment of the Council
 
 (1) There is established a body to be known as the Nigerian Council of Registered Insurance Brokers (in this Act referred to as "the Council").
 
@@ -126,7 +126,7 @@ An Act to provide for the establishment of the Nigerian Council of Registered In
 
 (c) may sue and be sued in its corporate name.
 
-2. Duties of the Council
+### 2. Duties of the Council
 
 The duties of the Council shall be to-
 
@@ -146,9 +146,9 @@ The duties of the Council shall be to-
 
 (h) perform through the Governing Board established by section 3 (1) of this Act the functions conferred on it.
 
-### PART II - Governing Board of the Council, etc.
+## PART II - Governing Board of the Council, etc.
 
-3. Governing Board
+### 3. Governing Board
 
 (1) There is established for the Council a Governing Board (in this Act referred to as "the Board") which shall be charged with the administration and general management of the Council.
 
@@ -182,9 +182,9 @@ The duties of the Council shall be to-
 
 (5) Regulations made by the Council with the approval of the Minister may provide for an increase or reduction in members of the Board and may make such amendments to subsection (2) of this section and the Schedules to this Act as the Minister considers expedient for the purposes of or in consequence of the increase or reduction.
 
-### PART III - Election of President, Deputy and Vice-Presidents of the Council
+## PART III - Election of President, Deputy and Vice-Presidents of the Council
 
-4. Election of President, Deputy and Vice-Presidents
+### 4. Election of President, Deputy and Vice-Presidents
 
 There shall be for the Council-
 
@@ -196,9 +196,9 @@ There shall be for the Council-
 
 who shall be elected for a term of one year and may be re-elected for another term only.
 
-### PART IV - Registration of Insurance Brokers
+## PART IV - Registration of Insurance Brokers
 
-5. Registration of Insurance Brokers
+### 5. Registration of Insurance Brokers
 
 (1) The Council shall establish and maintain a register of Insurance Brokers in this Act referred to as "the Register").
 
@@ -206,7 +206,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (3) No person shall be registered by the Council as a registered Insurance Broker unless he satisfies the provision of section 6 of this Act.
 
-6. Qualifications for Registration
+### 6. Qualifications for Registration
 
 (1) Subject to subsection (2) of this section, a person for registration shall be entitled to be registered as a broker if he satisfies the Council-
 
@@ -236,7 +236,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (5) Persons awarded any of the titles stipulated in this section shall be entitled to use the initials "FCIB" (Fellow, Council of Registered Insurance Brokers) "ACIB" (Associate Council of the Registered Insurance Brokers) as the case may be.
 
-7. List of Bodies corporate carrying on business as Insurance Brokers
+### 7. List of Bodies corporate carrying on business as Insurance Brokers
 
 (1) The Council shall establish and maintain a list of bodies corporate carrying on business as Insurance Brokers (in this Act referred to as "the List") containing the names, principal places of business and such other particulars as may be prescribed by the Council.
 
@@ -250,7 +250,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (4) Enrolment in the List shall be a condition precedent to the licensing of a body corporate by the National Insurance Commission.
 
-8. Refusal of Insurance Brokers application by the Council
+### 8. Refusal of Insurance Brokers application by the Council
 
 (1) An application for registration under section 5 of this Act or an application for enrolment under section 6 of this Act shall not be refused unless the Council gives the person by whom or the body corporate by which the application was made an opportunity to appear before it, and be heard by a Committee of the Council.
 
@@ -260,7 +260,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (4) On hearing such appeal the Court may make such order or orders as it thinks fit and the order shall be final.
 
-9. Supplementary provisions to the Register and List
+### 9. Supplementary provisions to the Register and List
 
 (1) The Register and List shall be kept by the Executive Secretary of the Council who shall be appointed by the Council.
 
@@ -286,7 +286,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (4) Rules under this section prescribing fees may provide for charges of different fees in different classes of cases and for the making of arrangements for the collection of fees with such body or bodies as may be prescribed.
 
-10. Publication of Register and List
+### 10. Publication of Register and List
 
 (1) The Council shall cause the Register and List to be printed and published within one year of the establishment of the Council and as often as it thinks fit.
 
@@ -296,17 +296,17 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (4) In the case of an individual whose name or a body corporate the name of which does not appear in any such copy of the Register or List as altered, a certified copy, under the hand of the Executive Secretary of the entry relating to that individual or body corporate in the Register or List shall be evidence of the entry.
 
-### PART V - Election of Honorary Fellows and Associates
+## PART V - Election of Honorary Fellows and Associates
 
-11. Election of Honorary Fellows and Associates
+### 11. Election of Honorary Fellows and Associates
 
 (1) The Council may elect as an Honorary Fellow or Honorary Associate, a person who in its opinion, has rendered exceptional service and contribution to the insurance broking profession.
 
 (2) A person awarded any title stated in subsection (1) of this section shall be entitled to use the initials "FClB" (Fellow, Council or ACIB Associate, Corporation of Registered Insurance Brokers) as the case may be.
 
-### PART VI - Executive Secretary and Other Staff
+## PART VI - Executive Secretary and Other Staff
 
-12. Executive Secretary and other staff
+### 12. Executive Secretary and other staff
 
 (1) There shall be for the Council a fit and proper person who shall be the Executive Secretary of the Corporation and such other staff as the Corporation may, from time to time deem necessary.
 
@@ -316,15 +316,15 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (4) The Executive Secretary and other staff of the Corporation shall hold office on such conditions as the Council may determine.
 
-13. Regulation of Professional Conduct
+### 13. Regulation of Professional Conduct
 
 (1) The Council shall provide guidelines to regulate the conduct of members and may from time to time remove such guidelines.
 
 (2) Subject to the provisions of subsection (1) of this section, any code of ethics and practice applicable in the Nigerian Insurance Industry the formulation of which the Council is a party, shall be required to be adhered to or complied with by registered Insurance Brokers and bodies corporate registered or as the case may be, listed under this Act.
 
-### PART VII - Fund of the Council
+## PART VII - Fund of the Council
 
-14. Fund of the Council
+### 14. Fund of the Council
 
 (1) There shall be established for the Council a fund which shall be managed and controlled by the Council.
 
@@ -350,9 +350,9 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (7) The auditor, appointed for the purposes of this section, shall not be a member of the Council.
 
-### PART VIII - Mode of Operation of Practising Insurance Broker and Enrolled Body Corporate
+## PART VIII - Mode of Operation of Practising Insurance Broker and Enrolled Body Corporate
 
-15. Requirement for carrying on business
+### 15. Requirement for carrying on business
 
 (1) The Council may make rules requiring registered Insurance Brokers (in this Act referred to as "Practising Insurance Brokers") and enrolled bodies corporate to ensure that-
 
@@ -388,7 +388,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (4) A practising Insurance Broker or enrolled body corporate who contravenes the provisions of this section commits an offence and is liable on conviction to a fine of N50,000.00.
 
-16. Preliminary investigation of disciplinary cases
+### 16. Preliminary investigation of disciplinary cases
 
 (1) The Council shall set up a panel to be known as the Investigating Panel, for the preliminary investigation of cases in which-
 
@@ -404,7 +404,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (3) The Council shall make rules as to the constitution of the Investigation Panel.
 
-17. Disciplinary Committee
+### 17. Disciplinary Committee
 
 (1) The Council shall set up a committee to be known as the Disciplinary Committee for the consideration and determination of disciplinary cases referred to it under section 12 and of any other cases of which it has cognisance under the provisions of this Act.
 
@@ -412,7 +412,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (3) Rules under this section shall ensure that a person other than the Chairman of the Council who has acted on any disciplinary case does not act in relation to that case as a member of the Disciplinary Committee.
 
-18. Erasure from the Register and List for crime, unprofessional conduct, etc.
+### 18. Erasure from the Register and List for crime, unprofessional conduct, etc.
 
 (1) Where a registered Insurance Broker or enrolled body corporate is-
 
@@ -440,7 +440,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (8) A body corporate who, through disciplinary action or otherwise has the number of its partners reduced to one shall immediately appoint an additional partner provided that if the body corporate remains for 12 months with one partner the name of the body corporate shall be erased and its certificate of registration revoked by the National Insurance Commission.
 
-19. Restoration of names erased as a result of disciplinary cases, etc.
+### 19. Restoration of names erased as a result of disciplinary cases, etc.
 
 (1) Where the name of an individual or body corporate has been erased from the Register or List in pursuance of a direction under section 18, the name of that individual or body corporate shall not again be entered in the Register or List unless the Disciplinary Committee on application made to it in that behalf otherwise directs.
 
@@ -450,7 +450,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (b) within ten months of a previous application.
 
-20. Erasure from Register and List on ground of fraud or error
+### 20. Erasure from Register and List on ground of fraud or error
 
 (1) Where it is proved to the satisfaction of the Disciplinary Committee that any entry in the Register or List has been fraudulently or incorrectly made, the Disciplinary Committee may, if it thinks fit, direct that the entry be erased from such Register or List.
 
@@ -460,7 +460,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (4) Where the Disciplinary Committee directs that the name of an individual or body corporate shall be erased from the Register or List under this section, the Executive Secretary shall serve on that individual or body a notification of the direction and a statement of the Committee's decision.
 
-21. Appeals in disciplinary and other cases
+### 21. Appeals in disciplinary and other cases
 
 (1) Where the Secretary of the Committee serves a notice on an individual or a body corporate of the decision that his or its name be erased from the List or Register, such individual or body corporate may appeal such decision before a court.
 
@@ -470,7 +470,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (4) Where an appeal is brought against a direction under either of those sections, the direction shall take effect when the appeal is dismissed and not otherwise.
 
-22. Procedure of Disciplinary Committee
+### 22. Procedure of Disciplinary Committee
 
 (1) For the purpose of any proceedings before the Disciplinary Committee, the Committee may administer oaths, on any party to the proceedings may issue out writs of subpoena ad testificandum ad tecum, but no person shall be compelled under any such writs to produce any document which he could not be compelled to produce on the trial of an action.
 
@@ -488,7 +488,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (f) require in cases where it is alleged that a registered Insurance Broker or enrolled body corporate is liable to have his or its name erased from the Register or List under section 19 (2) of this Act and where the Disciplinary Committee judges that the allegation has not been proved, it shall record a finding that the registered Insurance Broker or body corporate is not guilty of the matter alleged.
 
-23. Assessors to Disciplinary Committee
+### 23. Assessors to Disciplinary Committee
 
 (1) For the purpose of advising the Disciplinary Committee on question of law arising in proceedings before it, there shall in all such proceedings be an assessor to the Disciplinary Committee who shall be a legal practitioner of not less than ten years standing.
 
@@ -498,7 +498,7 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (4) Any remuneration paid by the Council to persons appointed to act as an assessor shall be at such rate as the Council may determine.
 
-24. General power to appoint Committee
+### 24. General power to appoint Committee
 
 (1) The Council may set up a Committee for any purpose (other than a purpose for which the Council is required to set up a Committee under this Act) and may delegate to any such Committee-
 
@@ -512,9 +512,9 @@ who shall be elected for a term of one year and may be re-elected for another te
 
 (4) Every member of a Committee set up under this Act who at the time of appointment was a member of the Council, also ceases to be a member of the Committee.
 
-### PART IX - Restriction on Use of Titles and Descriptions
+## PART IX - Restriction on Use of Titles and Descriptions
 
-25. Penalty for pretending to be registered, etc.
+### 25. Penalty for pretending to be registered, etc.
 
 (1) Any person who wilfully-
 
@@ -532,17 +532,17 @@ shall be liable on summary conviction to a fine not exceeding N100,000.00.
 
 (3) Reference in this section to the expression "Insurance Broker" includes references to the following related expressions that is to say "Assurance Broker", "Reinsurance Broker" and "Reassurance Broker".
 
-26. Exceptions
+### 26. Exceptions
 
 (1) Where a practising Insurance Broker dies, the Council may, during the period of three months beginning from his death or such period direct that section 25 shall not operate to prevent his personal representatives, his surviving spouse or any of his children from taking or using in relation to his business, but in conjunction with the name in which he carried on, any title which he was entitled to take or use immediately before his death.
 
 (2) Where a practising Insurance Broker becomes bankrupt, the Council may during the period of three months beginning from the time of bankruptcy or such other period direct, that section 25 shall not operate to prevent his trustee or assignee in bankruptcy from taking or using in relation to his business, but in conjunction with the name in which he carried on, any title which he was entitled to take or use immediately before the bankruptcy.
 
-27. Offences by bodies corporate
+### 27. Offences by bodies corporate
 
 Where an offence under this Act is committed by a body corporate and is proved to have been committed with the consent of, or connivance of or is attributable to any negligence on the part of, any partner, director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he as well as the body corporate shall be deemed to be guilty of the offence and may be proceeded against and punished.
 
-28. False statement
+### 28. False statement
 
 Any person who, for the purpose of procuring the registration of any name, qualification or other matters
 
@@ -550,9 +550,9 @@ Any person who, for the purpose of procuring the registration of any name, quali
 
 (b) recklessly makes a statement which is false,commits an offence and is liable on conviction to a fine not exceeding N 20,000.00 or imprisonment for three months or both.
 
-### PART X - Miscellaneous and General
+## PART X - Miscellaneous and General
 
-29. Transfer of assets and liabilities
+### 29. Transfer of assets and liabilities
 
 (1) From the commencement of this Act-
 
@@ -564,17 +564,17 @@ Any person who, for the purpose of procuring the registration of any name, quali
 
 [Second Schedule.)
 
-30. Power of the Minister to give directives to the Council
+### 30. Power of the Minister to give directives to the Council
 
 The Minister may give to the Council, directives of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions and the Council shall comply with the directives.
 
-31. Regulations
+### 31. Regulations
 
 (1) The Council may, with the approval of the Minister, make regulations generally for the purpose of this Act and any regulations so made shall be published in the Gazette as soon as practicable and a copy of any such regulations shall be sent to the Minister not later than seven days before they are so published.
 
 (2) Rules made for the purposes of this Act shall be subject to confirmation by the Council at its next general meeting or at any special meeting of the Council convened for the purpose, and if the general meeting refuses to confirm such rules shall cease to have effect on the day after the date of refusal, but without prejudice to anything done in pursuance of any such rules.
 
-32. Fees and practising certificate
+### 32. Fees and practising certificate
 
 The Council may make rules for-
 
@@ -584,7 +584,7 @@ The Council may make rules for-
 
 (c) prescribing the form and use of the Council's logo.
 
-33. Amendment of Act No. 22 of 1993
+### 33. Amendment of Act No. 22 of 1993
 
 (1) The word "broking" appearing in section 2 (5) of Chartered Insurance Institute of Nigeria Act of 1993 is hereby deleted.
 
@@ -592,7 +592,7 @@ The Council may make rules for-
 
 "(3) If the Commission is satisfied that the applicant is a listed body corporate within the meaning of the Nigerian Council of Registered Insurance Brokers Act, 2003".
 
-34. Interpretation
+### 34. Interpretation
 
 In this Act-
 
@@ -638,11 +638,11 @@ In this Act-
 
 "Register" means the register of Insurance Brokers and "registered" and "registration" shallbe construed accordingly.
 
-35. Citation
+### 35. Citation
 
 This Act may be cited as the Nigerian Council of Registered Insurance Brokers Act, 2003.
 
-SCHEDULES
+## Schedules
 
 FIRST SCHEDULE - [Section 3 (4).]
 
@@ -702,7 +702,9 @@ The Governing Board shall have power to do anything which in its opinion is calc
 
 (4) Any member of the Council or of the Governing Board, and any person holding office on a committee of the Governing Board, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Governing Board on behalf of the Council, or on behalf of the Governing Board or a Committee thereof shall forthwith disclose his interest to the President or to the Governing Board, as the case may be, and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE [Section 29 (2).]
+## Second Schedule
+
+[Section 29 (2).]
 
 Transitional Provisions as to Assets and Liabilities
 
@@ -728,7 +730,7 @@ Transitional Provisions as to Assets and Liabilities
 
 4. All regulations, rules and similar instruments made for the purposes of the Incorporated Association and in force immediately before the coming into force of this Act shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect with any necessary modification as if duly made for the corresponding purpose of the Council.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

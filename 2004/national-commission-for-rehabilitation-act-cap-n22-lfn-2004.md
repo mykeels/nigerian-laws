@@ -4,7 +4,7 @@ CAP. N22 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. The Commission.
 
@@ -36,13 +36,13 @@ An Act to establish the National Commission for Rehabilitation and to provide fo
 
 [8th October, 1969] [Commencement.]
 
-1. The Commission
+## 1. The Commission
 
 (1) There is hereby established a body to be known as the National Commission for Rehabilitation.
 
 (2) The Commission shall be a body corporate with perpetual succession and a common seal.
 
-2. Functions
+## 2. Functions
 
 (1) The functions of the Commission shall be-
 
@@ -64,7 +64,7 @@ An Act to establish the National Commission for Rehabilitation and to provide fo
 
 (4) The Commission may in the exercise of its functions give general directives to any relief agency if it is satisfied that it is in the national interest to do so; and the agency and its servants or agents shall comply with any such directives.
 
-3. Composition
+## 3. Composition
 
 The Commission shall consist of the Minister with responsibility for rehabilitation who shall be the chairman and-
 
@@ -80,7 +80,7 @@ The Commission shall consist of the Minister with responsibility for rehabilitat
 
 (c) not more than six other members.
 
-4. Appointment of members
+## 4. Appointment of members
 
 (1) Subject to this section, members of the Commission other than the chairman shall be appointed by the appropriate authority.
 
@@ -88,7 +88,7 @@ The Commission shall consist of the Minister with responsibility for rehabilitat
 
 (3) Any person may be appointed a member of the Commission pursuant to section 3 (c) of this Act, so long as he is not a public officer and is in the opinion of the appropriate authority suitable for membership.
 
-5. Proceedings
+## 5. Proceedings
 
 (1) Subject to this Act and any regulations made thereunder, the Commission may regulate its own proceedings.
 
@@ -100,7 +100,7 @@ The Commission shall consist of the Minister with responsibility for rehabilitat
 
 (c) by reason of the fact that a person not entitled to do so took part in the proceedings.
 
-6. Financial Administration
+## 6. Financial Administration
 
 1. The Commission shall establish and maintain a fund from which shall be defrayed all the expenses of the Commission.
 
@@ -120,7 +120,7 @@ The Commission shall consist of the Minister with responsibility for rehabilitat
 
 (d) requiring copies of the accounts and of the report of the said Auditor-General for the Federation on the accounts to be furnished to the appropriate authority as soon as may be after the end of the period to which the accounts relate.
 
-7. Common Seal
+## 7. Common Seal
 
 (1) The fixing of the seal of the Commission shall be authenticated by the signature of the chairman or any other member of the Commission authorised in that behalf.
 
@@ -128,11 +128,11 @@ The Commission shall consist of the Minister with responsibility for rehabilitat
 
 (3) The seal of the Commission shall be judicially noticed and any document purporting to be a document duly executed under the seal of the Commission shall be received in evidence and, unless the contrary is proved, be presumed to have been so executed.
 
-8. Annual report, etc.
+## 8. Annual report, etc.
 
 The Commission shall furnish to the appropriate authority as soon as may be after the end of each financial year a report on the activities of the Commission during that year, and shall furnish such interim or other reports as the appropriate authority may call for.
 
-9. Additional powers
+## 9. Additional powers
 
 Subject to any regulations made under section 2 (2) of this Act, the Commission may in connection with the exercise of its functions-
 
@@ -140,7 +140,7 @@ Subject to any regulations made under section 2 (2) of this Act, the Commission 
 
 (b) sell or lease any land, offices or premises held by it pursuant to paragraph (a) of this section.
 
-10. Offences
+## 10. Offences
 
 Any person who-
 
@@ -150,7 +150,7 @@ Any person who-
 
 shall be guilty of an offence and on conviction shall be liable to a fine not exceeding NI ,000 or to imprisonment for a period not exceeding five years or to both.
 
-11. Interpretation
+## 11. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -162,11 +162,11 @@ In this Act, unless the context otherwise requires-
 
 "State" means a State of the Federation.
 
-12. Short title
+## 12. Short title
 
 This Act may be cited as the National Commission for Rehabilitation Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

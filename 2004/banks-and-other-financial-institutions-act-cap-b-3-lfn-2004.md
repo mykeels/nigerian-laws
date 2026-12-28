@@ -4,13 +4,13 @@ CAP. B3 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act which has been amended by the (Banks and Other Financial Institutions (Amendment) Act 2002] seeks to regulate the operations of bank and other financial institutions in Nigeria.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### Part 1: Banks - Establishmentof Banks Etc.
+### Part 1 : Banks - Establishmentof Banks Etc.
 
 1. Functions, powers and duties of the Central Bank of Nigeria
 
@@ -152,9 +152,9 @@ BANKS AND OTHER FINANCIAL INSTITUTIONS ACT, 1991, LAWS OF THE FEDERATION OF NIGE
 
 The Federal Military Government hereby Acts as follows: -
 
-### Part 1: Banks - Establishment of Banks, Etc.
+## Part 1 : Banks - Establishment of Banks, Etc.
 
-Functions, powers and duties of the Central Bank of Nigeria
+### Functions, powers and duties of the Central Bank of Nigeria
 
 1. (1) The Central Bank of Nigeria (hereafter in this Act referred to as "the Bank") shall have all the functions and powers conferred and the duties imposed on it by this Act.
 
@@ -172,13 +172,13 @@ Functions, powers and duties of the Central Bank of Nigeria
 
 (6) Notwithstanding anything contained in this section to the contrary, the receiving of moneys against any issue of shares and debentures offered to the public in accordance with any enactment in force within the Federation shall not be deemed to constitute receiving moneys as deposits for the purposes of this Act.
 
-Banking business
+### Banking business
 
 2. (1) No person shall carry on any banking business in Nigeria except it is a company duly incorporated in Nigeria and holds a valid banking licence issued under this Act.
 
 (2) Any person who transacts banking business without a valid licence under this Act is guilty of an offence and liable on conviction to a term of imprisonment not exceeding 10 years or a fine exceeding N500,000 or to both such imprisonment and fine.
 
-Application for grant of licence
+### Application for grant of licence
 
 3. (1) Any person desiring to undertake banking business in Nigeria shall apply in writing to the Governor for the grant of a licence and shall accompany the application with the following-
 
@@ -198,11 +198,11 @@ Application for grant of licence
 
 (4) Where an application for a licence is granted, the Bank shall give written notice of that fact to the applicant and the licence fee shall be paid.
 
-Investment and release of prescribed minimum paid-up share capital
+### Investment and release of prescribed minimum paid-up share capital
 
 4. The Bank may invest any amount deposited with it pursuant to section 3(2) of this Act in treasury bills or such other securities until such a time as the Governor shall decide whether or not to grant a licence, and where the licence is not granted the Bank shall repay the sum deposited to the applicant, together with the investment income after deducting administrative expenses and tax on the income.
 
-Power to revoke or vary conditions of licence
+### Power to revoke or vary conditions of licence
 
 5. (1) Except as provided in section 9(2) of this Act, the Governor may vary or revoke any condition subject to which a licence was granted or may impose fresh or additional conditions to the grant of a licence.
 
@@ -214,11 +214,11 @@ Power to revoke or vary conditions of licence
 
 (5) Any bank which fails to comply with any fresh or additional condition imposed in relation to its licence is guilty of an offence and liable on conviction to a fine of N100,000 and where the offence continues, to an additional fine of N1,000 for each day during which the offence continues.
 
-Opening and closing of branches.
+### Opening and closing of branches.
 
 6. No bank may open or close any branch office anywhere within or outside Nigeria except with the prior consenting writing of the Bank.
 
-Reconstructing, re-organisation, merger and disposal, etc. of bank.
+### Reconstructing, re-organisation, merger and disposal, etc. of bank.
 
 7. Except with the prior consent of the Governor, no bank shall enter into an agreement or arrangement-
 
@@ -232,13 +232,13 @@ Reconstructing, re-organisation, merger and disposal, etc. of bank.
 
 (e) to employ a management agent or to transfer its business to any such agent.
 
-Operation of foreign banks in Nigeria
+### Operation of foreign banks in Nigeria
 
 8. (1) Except with the approval of the Bank, no foreign bank shall operate a representative office in Nigeria.
 
 (2) Any person who contravenes subsection (1) of this section or section 7 of this Act is guilty of an offences and liable on conviction to a fine of N100,000and in the case of a continuing offence to an additional fine of N10,000 for each day during which the offence continues.
 
-Minimum paid-up share capital of banks and compliance with minimum paid-up share capital requirement.
+### Minimum paid-up share capital of banks and compliance with minimum paid-up share capital requirement.
 
 9. (1) The President on the recommendation of the Bank shall, from time to time, determine, as he may deem appropriate, the minimum paid-up share capital of each category of banks.
 
@@ -254,17 +254,17 @@ Minimum paid-up share capital of banks and compliance with minimum paid-up share
 
 (3) Any failure to comply with the provisions of this section within 12 months from the date of this Act shall be a ground for the revocation of any licence issued pursuant to the provisions of this Act or any other Act repealed by it.
 
-Shareholder's voting right to be proportional to shareholding
+### Shareholder's voting right to be proportional to shareholding
 
 10. Notwithstanding the provisions of the Companies and Allied Matters Act 1990 or any agreement or contract, the voting rights of every shareholder in a bank shall be proportional to his contribution to the paid-up share capital of the bank.
 
-Restriction of legal proceedings in respect of shares held in the name of another.
+### Restriction of legal proceedings in respect of shares held in the name of another.
 
 11. Notwithstanding anything contained in any law or in any contract or instrument, no suit or other proceeding shall be maintained against any person registered as the holder of a share in a bank on the ground that the title to the said share vests in any person other than the registered holder:
 
 Provided that nothing in this section shall bar a suit or other proceeding on behalf of a minor or person suffering from any mental illness on the ground that the registered holder holds the share on behalf of the minor or person suffering from the mental illness.
 
-Revocation of licence.
+### Revocation of licence.
 
 12. The Governor may, with the approval of the President by notice published in the Gazette, revoke any licence granted under this Act if a bank-
 
@@ -292,7 +292,7 @@ Minimum capital ratio
 
 (3) In addition, the bank may be required to draw up within a specified time a capital reconstitution plan acceptable to the Bank.
 
-Non-compliance with capital ration requirement.
+### Non-compliance with capital ration requirement.
 
 14. (1) Failure to comply with the provisions of section 13 of this Act may constitute a ground for the revocation of the licence of the bank under this Act.
 
@@ -302,7 +302,7 @@ Non-compliance with capital ration requirement.
 
 (4) The President may reject or approve the recommendation of the Bank with such modification as he may deem fit.
 
-Minimum holding of cash reserves, specified liquid assets, special deposits and stabilisation securities.
+### Minimum holding of cash reserves, specified liquid assets, special deposits and stabilisation securities.
 
 15. (1) Every bank shall maintain with the Bank cash reserves, and special deposits and hold specified liquid assets or stabilisation securities, as the case may be, not less in amount than as may, from time to time, be prescribed by the Bank by virtue of section 39 of the Central Bank of Nigeria Act 1991.
 
@@ -348,7 +348,7 @@ and the Bank may also, during the period when the bank fails to comply with any 
 
 Duties of Banks
 
-Maintenance of reserve fund
+### Maintenance of reserve fund
 
 16. (1) Every bank shall maintain a reserve fund and shall, out of its net profits for each year (after due provision made for taxation) and before any dividend is declared, where the amount of the reserve fund is-
 
@@ -362,7 +362,7 @@ Provided that no transfer under this subsection shall be made until all identifi
 
 (3) Notwithstanding paragraphs (a) and (b) of subsection (10 of this section, the Bank may, from time to time, specify a different proportion of the net profits of each year, being either lesser or greater than the proportion specified in paragraphs (a) and (b) to be transferred to the reserve fund of a bank for the purpose of ensuring that the amount of the reserve fund of such bank is sufficient for the purpose of its business and adequate in relation to its liabilities.
 
-Restriction on dividend
+### Restriction on dividend
 
 17. No bank shall pay dividend on its shares until-
 
@@ -372,7 +372,7 @@ Restriction on dividend
 
 (c) it has complied with any capital ration requirement as specified by the Bank pursuant to section 13(1) of this Act.
 
-Disclosure of interest by directors, managers and officers.
+### Disclosure of interest by directors, managers and officers.
 
 18. (1) No manager or any other officer of a bank shall-
 
@@ -418,7 +418,7 @@ shall be deemed to be a sufficient declaration of interest in relation to any su
 
 (9) Any director who contravenes subsection (3) or (6) of this section is guilty of an offence under this section and liable on conviction to a fine of N100,000or to imprisonment for 3 years or to both such fine and imprisonment.
 
-Prohibition of employment of certain persons and inter-locking directorship, etc.
+### Prohibition of employment of certain persons and inter-locking directorship, etc.
 
 19. (1) No bank shall-
 
@@ -442,7 +442,7 @@ Prohibition of employment of certain persons and inter-locking directorship, etc
 
 (5) The chief executive of a bank shall cause all the officers of the bank to sign a code of conduct as may be approved by the board of directors.
 
-Restriction on certain banking activities.
+### Restriction on certain banking activities.
 
 20. (1) A bank shall not, without the prior approval in writing of the Bank, grant-
 
@@ -492,7 +492,7 @@ Provided that the aggregate value of such acquisition does not at any time excee
 
 (7) Any bank which, after the commencement of this Act , enters into any transaction inconsistent with any of the provisions of subsection (1) and (2) of this section is guilty of an offence and liable on conviction to a fine of N1,000 for each day during which any such transaction continues.
 
-Acquisition of shares in small and medium-scale industries, agricultural enterprises and venture capital companies.
+### Acquisition of shares in small and medium-scale industries, agricultural enterprises and venture capital companies.
 
 21. (1) A bank may acquire or 'hold part of the share capital of any agricultural, industrial or venture capital company subject to the following conditions, that is-
 
@@ -512,7 +512,7 @@ Provided that a bank may hold shares acquired in the course of the satisfaction 
 
 (4) Any bank which fails to comply with the provisions of subsection (3) of this section is guilty of an offence and liable on conviction to a fine of N1,000for each day during which the offence continues.
 
-Restriction on operations of merchant banks.
+### Restriction on operations of merchant banks.
 
 22. (1) A merchant bank shall not -
 
@@ -524,7 +524,7 @@ Restriction on operations of merchant banks.
 
 (2) Any merchant bank which acts in contravention of or fails to comply with any of the provisions of this section is guilty of an offence and liable on conviction to a fine of N10,000 for each day during which the offence continues.
 
-Display of interest rates
+### Display of interest rates
 
 23. (1) Every bank shall display at its offices its lending and deposit interest rates and shall render to the Bank information on such rates as may be specified, from time to time, by the Bank;
 
@@ -534,7 +534,7 @@ Provided that the provisions of this subsection shall not apply to profit and lo
 
 Books of account
 
-Proper books of account.
+### Proper books of account.
 
 24. (1) Every bank shall cause to be kept proper books of account with respect to all the transactions of the bank.
 
@@ -550,7 +550,7 @@ Proper books of account.
 
 (b) has by his willful act been the cause of any default thereof by the bank, he is guilty of an offence and liable on conviction, in respect of paragraph (a) of this subsection, to a fine of N10,000 or to imprisonment for 5 years or to both such fine and imprisonment; and, in respect of paragraph (b) of this section, to a fine of N50,000 or to imprisonment for a term not exceeding 10 years or to both such fine and imprisonment.
 
-Returns by banks
+### Returns by banks
 
 25. (1) Every bank shall submit to the Bank not later than 28 days after the last day of each month or such other interval as the Bank may specify, a statement showing-
 
@@ -562,7 +562,7 @@ Returns by banks
 
 (3) Any bank which fails to comply with any of the requirements of subsection (1) or (2) of this section is, in respect of each such failure, guilty of an offence under this Act and liable on conviction to a fine of N5,000 for each day during which the offence continues.
 
-Publication of consolidated statements.
+### Publication of consolidated statements.
 
 26. (1) The statements and information submitted by each bank under section 25 of this Act shall be regarded a confidential:
 
@@ -570,7 +570,7 @@ Provided that the Bank shall furnish any such statement or information to any ag
 
 (2) Notwithstanding anything in this section, the Bank may prepare and publish consolidated statements aggregating the statements furnished under section 25 of this Act for each category of banks.
 
-Publication of annual accounts of banks
+### Publication of annual accounts of banks
 
 27. (1) Subjectto the prior approval in writing of the Bank, a bank shall not later than 4 months after the end of its financial year-
 
@@ -590,7 +590,7 @@ copies of the bank's balance sheet and profit and loss account duly signed and c
 
 (5) Any bank which fails to comply with any of the requirements of this section is in respect of each such failure guilty of an offence and liable on conviction to a fine of N100,000.
 
-Contents and forms of accounts.
+### Contents and forms of accounts.
 
 28. (1) Everybalance sheet and every profit and loss account of a bank shall give a true and fair view of the state of affairs of the bank as at the end of the reporting period.
 
@@ -598,7 +598,7 @@ Contents and forms of accounts.
 
 (3) Any person being a director of any bank who fails to take all reasonable steps to secure compliance with any of the provisions of this section in respect of any accounts is guilty of an offence and liable on conviction to a fine of any account is guilty of an offence and liable on conviction to a fine of N10,000or to imprisonment for 5 years or to both such fine and imprisonment.
 
-Appointment, power and report of approved auditor
+### Appointment, power and report of approved auditor
 
 29. (1) Every bank shall appoint annually a person approved by the Bank, in this section referred to as "the approved auditor" whose duties shall be to make to the shareholders a report upon the annual balance sheet and profit and loss account of the bank and every such report shall contain statement as to the matters and such other information as may be prescribed, from time to time, by the Bank.
 
@@ -664,7 +664,7 @@ he shall immediately report the matter to the Bank.
 
 Supervision
 
-Appointment and power of Director of Banking Supervision and other examiners.
+### Appointment and power of Director of Banking Supervision and other examiners.
 
 30. (1) Thereshall be an officer of the Bank who shall be appointed by the Governor to be known as the Director of Banking Supervision or by such other title as the Governor may specify.
 
@@ -688,7 +688,7 @@ Appointment and power of Director of Banking Supervision and other examiners.
 
 (8) If any book, document or information is not produced in accordance with the requirement of an examiner under this section or what is produced or furnished to an examiner is false in any material particular, the bank is guilty of an offence and liable on conviction to a fine of N50,000 and in addition, to a fine of N1,000 for each day during which the offence continues.
 
-Routine examination and report thereon.
+### Routine examination and report thereon.
 
 31. (1) TheGovernor shall, in the case of routine examination, forward a copy of the report arising from the examination together with the recommendations of the Bank, to the bank concerned with instruction that it be placed before the meeting of the board of directors of the bank specially convened for the purpose of considering the report and the recommendations thereon.
 
@@ -696,7 +696,7 @@ Routine examination and report thereon.
 
 (3) Any bank which fails to comply with the provisions of subsection (1) or (2) of this section is guilty of an offence and liable on conviction to a fine of N500 for each day during which the offence continues and if the offence continues for more than 60 days, the Bank may in addition to the fine, withdraw any privilege or facility granted to that bank by the Bank.
 
-Special examination.
+### Special examination.
 
 32. (1) TheGovernor shall have power to order a special examination or investigation of the books and affairs of a bank where he is satisfied that -
 
@@ -722,7 +722,7 @@ Provided that in the case of paragraph (e) of this subsection, the Governor may 
 
 (4) The Governor shall have power to order that all expenses of or incidental to an examination or investigation be paid by the bank examined or investigated.
 
-Special examination
+### Special examination
 
 33. (1) Where a bank informs the Bank that -
 
@@ -752,7 +752,7 @@ the Governor may by order in writing exercise any one or more of the power speci
 
 (e) appoint any person to advise the bank in relation to the proper conduct of its business, and provide in the order for the person so appointed to be paid by the bank such remuneration as may be set out in the order.
 
-Control of failing bank
+### Control of failing bank
 
 34. (1) If, after taking such of the steps stipulated in section 33 of this Act as in the opinion of the Governor may be appropriate in the circumstance, the state of affairs of the bank concerned does not improve significantly, the Bank may, with the approval of the President, assume control of the whole of the property and affairs of the bank, carry on the whole of its business and affairs or assume control of such part of its property, business and affairs as the Bank considers necessary or appoint persons to do so on behalf of the Bank.
 
@@ -760,7 +760,7 @@ Control of failing bank
 
 (3) Any bank which fails to comply with the provisions of subsection (2) of this section or with any requirements of the Bank or an appointed person under subsection (1) of this section, is guilty of an offence and liable on conviction to a fine of N50,000 and, in addition, to a fine not exceeding N500 for each day during which the default continues.
 
-Management of failing bank
+### Management of failing bank
 
 35. (1) Wherethe Bank or an appointed person has assumed control of the business of a bank in pursuance of section 34 of this Act, the Bank or an appointed person shall remain in control of and continue to carry on the business of the bank in the name and on behalf of the bank until such time as-
 
@@ -770,7 +770,7 @@ Management of failing bank
 
 (2) The cost and expenses of the Bank or the remuneration of an appointed person, as the case may be, shall be payable from the funds and properties of the bank as a first charge on the funds of the bank.
 
-Power of the Bank to revoke licence or apply to the Court.
+### Power of the Bank to revoke licence or apply to the Court.
 
 36. Notwithstanding anything contained in any law or memorandum and articles of association of a bank, where the Bank or an appointed person has, pursuant to an order under section 34 of this Act assumed control of a bank whose paid-up capital is lost or unrepresented by available assets, the Bank may, with the approval of the President-
 
@@ -778,7 +778,7 @@ Power of the Bank to revoke licence or apply to the Court.
 
 (b) make an order revoking the bank's licence and requiring its business to be wound-up.
 
-Duty to notify bank or person to be affected.
+### Duty to notify bank or person to be affected.
 
 37. (1) No order under sections 33 and 36 of this Act shall be made unless the bank in respect of which the order is to be made, and in the case of an order under paragraph (c) or (d) of subsection (2) of section 33 of this Act, the director, manager or officer who is to be removed from office, has been given a reasonable opportunity of making representations against or otherwise in respect of the proposed order.
 
@@ -788,7 +788,7 @@ Duty to notify bank or person to be affected.
 
 General and Supplemental
 
-38. Application to the Federal High Court for winding-up
+### 38. Application to the Federal High Court for winding-up
 
 38. (1) Where the Governor makes an order revoking the licence of a bank and requiring the business of that bank to be wound up, the bank shall, within 14 days of the date of the order, apply to the Federal High Court for an order winding-up the affairs of that bank and the Federal High Court shall hear the application in priority to all other matters.
 
@@ -802,7 +802,7 @@ General and Supplemental
 
 General and Supplemental
 
-Restrictions on the use of certain names.
+### Restrictions on the use of certain names.
 
 39. (1) Except with the written consent of the Governor-
 
@@ -818,7 +818,7 @@ Provided that paragraph (b) of this subsection shall not apply to banking instit
 
 (4) Any person who acts in contravention of this section is guilty of an offence and liable on conviction to a fine of N1,000 for each day during which the offence continues.
 
-General restriction on advertisement for deposits.
+### General restriction on advertisement for deposits.
 
 40. (1) No person other than a bank or any other person authorised to take deposits shall issue any advertisement inviting the public to deposit money with it.
 
@@ -834,7 +834,7 @@ General restriction on advertisement for deposits.
 
 (7) An advertisement issued by any person on behalf of or to the order of another person shall be treated as an advertisement issued by that other person and for the purpose of any proceedings under this Act, an advertisement inviting the public to deposit money with a person specified in the advertisement shall be presumed, unless the contrary is proved, to have been issued by the person.
 
-Power of the President to proscribe trade union.
+### Power of the President to proscribe trade union.
 
 41. (1) If the President is satisfied that any trade union, the members of which are employed in a bank, has been engaged in acts calculated to disrupt the economy of Nigeria, he may by order, published in the Gazette, proscribe that union (hereafter in this section referred to as " a proscribed union") which shall, as from the date of the order, cases to exist.
 
@@ -852,13 +852,13 @@ Power of the President to proscribe trade union.
 
 "Registrar" means the Registrar of Trade Unions appointed under section 45 of the Trade Unions Act.
 
-Closure of bank during a strike
+### Closure of bank during a strike
 
 42. (1) No bank shall incur any liability to any of its customers by reason only of failure on the part of the bank to open for business during a strike.
 
 (2) If as a result of a strike, a bank fails to open for business, this bank shall within 24 hours of the beginning of the closure, obtain the approval of the Bank for any continued closure of the bank.
 
-Prohibition of the receipt of commissions, etc. by staff of banks.
+### Prohibition of the receipt of commissions, etc. by staff of banks.
 
 43. (1) Anydirector, manager, officer or employee of a bank or any other person receiving remuneration from the bank, who asks for, receives, consents or agrees to receive any gift, commission, employment, service, gratuity, money, property or thing of value for his own personal benefit or advantage or for that of any of his relations, from any person-
 
@@ -870,7 +870,7 @@ is guilty of an offence and liable on conviction to a fine of N10,000 or to impr
 
 (2) The provisions of subsection (1) of this section shall not in any manner derogate from, and shall be without prejudice to any other written law relating to corruption or illegal gratification.
 
-Disqualification and exclusion of certain individuals from management of banks.
+### Disqualification and exclusion of certain individuals from management of banks.
 
 44. (1) Everybank shall, before appointing any director or chief executive, seek and obtain the Bank's written approval for the proposed appointment.
 
@@ -898,7 +898,7 @@ Disqualification and exclusion of certain individuals from management of banks.
 
 Miscellaneous Matters
 
-Offences by companies, etc. and by servants and agents.
+### Offences by companies, etc. and by servants and agents.
 
 45. (1) Where any offence against any provision of this Act has been committed by a body corporate or firm, any person who was a director, manager, secretary or other similar officer of the body corporate or firm purporting to act in such capacity shall, in addition to the body corporate or firm, be deemed to be guilty of that offence unless he proves that the offence was committed without his consent or connivance and that he exercised all such diligence to prevent the commission of the offence as he ought to have exercised having regard to the nature of his functions in that capacity and to all the circumstances.
 
@@ -906,7 +906,7 @@ Offences by companies, etc. and by servants and agents.
 
 Provided that such act, omission, neglect or default was committed by the clerk or servant in the course of his employment or by the agent when acting in the course of his employment in such circumstances that had the act, omission, neglect or default been committed by the agent, his principal would have been liable under this section.
 
-Offences by directors and manager of banks
+### Offences by directors and manager of banks
 
 46. Any person being a director or manager of a bank, who fails to-
 
@@ -916,25 +916,25 @@ Offences by directors and manager of banks
 
 is guilty of an offence and liable on conviction to a fine of N5, 000 or to imprisonment for 5 years or to both such fine and imprisonment for 5 years or to both such fine and imprisonment.
 
-Penalties for offence not otherwise provided for.
+### Penalties for offence not otherwise provided for.
 
 47. Any bank which contravenes or fails to comply with any of the provisions of this Act or any regulations made thereunder for which an offence or penalty is not expressly provided is guilty of an offence and liable on conviction to a fine of N2,000.
 
-Jurisdiction of the Federal High Court.
+### Jurisdiction of the Federal High Court.
 
 48. Notwithstanding the provisions of this Act or of any law, the Federal High Court or tribunal constituted under any enactment shall have jurisdiction to try any offence under this Act and to impose the full penalty prescribed therefore.
 
-Protection against adverse claims.
+### Protection against adverse claims.
 
 49. (1) Neitherthe Federal Government nor the Bank nor any officer demand by or liability to any person in respect of anything done or omitted to be done in good faith in pursuance or in execution of, or in connection with the execution or intended execution of any power conferred upon that Government, the Bank or such officer, by this Act.
 
 (2) For the purpose of this section, the Minister or any officer duly acting on his behalf shall be deemed to be an officer of the Federal Government and the Governor, any Deputy Governor of the Bank or other employee thereof or any person holding any office therein or appointed by the Bank under subsection (2) of section 32 of this Act shall be deemed to be an officer of the Bank.
 
-Priority of local deposit liabilities.
+### Priority of local deposit liabilities.
 
 50. Where a bank is unable to meet its obligations or suspends payment, the assets of the bank in the Federation shall be available to meet all the deposit liabilities of the bank and such deposit liabilities shall have priority over all other liabilities of the bank.
 
-Exemptions.
+### Exemptions.
 
 51. (1) Exceptas provided in section 28 of the Central Bank of Nigeria Act 1991, the provisions of this Act shall not apply to-
 
@@ -952,29 +952,29 @@ Provided that the Governor may in the interest of the economy of Nigeria by orde
 
 (2) The list of exemptions in subsection (1) of this section may be amended by such addition or deletion as may be deemed necessary by the Governor by order published in the Gazette.
 
-Exemption of community banks, etc.
+### Exemption of community banks, etc.
 
 52. The Governor may exempt community banks or profit and loss sharing banks from the provisions of this Act.
 
-Application of Companies and Allied Matters Act 1990
+### Application of Companies and Allied Matters Act 1990
 
 53. (1) Theprovisions of this Act shall apply without prejudice to the provisions of the Companies and Allied Matters Act 1990 in so far as they relate to banks and to winding-up by the Federal High Court.
 
 (2) Where of any of the provisions of the Companies and Allied Matters Act 1990 are inconsistent with the provisions of this Act, the provisions of this Act shall prevail.
 
-Application of Nigeria Deposit Insurance Corporation Act 1988.
+### Application of Nigeria Deposit Insurance Corporation Act 1988.
 
 54. The provisions of this Act shall apply without prejudice to the provisions of the Nigeria Deposit Insurance Corporation Act 1988 and where any of the provisions of this Act are inconsistent with any provisions of that Act, the provisions of this Act shall prevail.
 
-Power to make regulations.
+### Power to make regulations.
 
 55. (1) TheGovernor may make regulations, published in the Gazette, to give full effect to the objects and objectives of this Act.
 
 (2) Without prejudice to the generality of the provisions of subsection (1) of this section, the Governor may make rules and regulations for the operation and control of the institutions exempted by section 51 of this Act.
 
-### Part II - Other Financial Institution
+## Part II - Other Financial Institution
 
-Prohibition of unlicensed financial institutions.
+### Prohibition of unlicensed financial institutions.
 
 56. (1) Withoutprejudice to the provisions of Part 1 of this Act, no person shall carry on other financial business in Nigeria other than insurance and stock broking except it is a company duly incorporated in Nigeria and holds a valid licence granted under section 57 of this Act.
 
@@ -982,7 +982,7 @@ Prohibition of unlicensed financial institutions.
 
 (3) Any person or institution which fails to apply as provided in subsection (2) of this section shall cease to carry on such financial business.
 
-Application for licence
+### Application for licence
 
 57. (1) Anyperson wishing to carry on other financial business other than insurance and stock broking in Nigeria shall apply in writing to the Bank for the grant of a licence and shall accompany the application with the following-
 
@@ -1002,7 +1002,7 @@ Application for licence
 
 (6) Any person who transacts business without a valid licence under section 56 of this Act or subsection (2) of this section is guilty of an offence and liable on conviction to imprisonment, in the case of an individual, for a term not exceeding 10 years a fine not exceeding N500,000 or to both such imprisonment and fine and, in the case of a body corporate, to a fine of N500,000.
 
-Failure to comply with conditions of licences.
+### Failure to comply with conditions of licences.
 
 58. (1) Anyperson who fails to comply with any of the conditions of its licences guilty of an offence and liable on conviction to a fine not exceeding N500 for each day during which the condition is not complied with.
 
@@ -1016,7 +1016,7 @@ Failure to comply with conditions of licences.
 
 (4) Persistent failure to comply with the guidelines or other directives of the Bank or persistent refusal to supply returns in the prescribed form may be a ground for the revocation of a licence.
 
-Supervisory power of the Bank
+### Supervisory power of the Bank
 
 59. (1) The Bank shall have power to supervise and regulate the activities of other financial institutions.
 
@@ -1026,15 +1026,15 @@ Supervisory power of the Bank
 
 (4) The cost and expenses of the Bank or the remuneration of the person so appoint, as the case may be, shall be payable from the fund and property of the financial institution.
 
-### Part III - Miscellaneous and Supplement
+## Part III - Miscellaneous and Supplement
 
-Failure to comply with rules, etc.
+### Failure to comply with rules, etc.
 
 60. (1) Notwithstandingany of the provisions of this Act. the Governor may impose a penalty not exceeding N100,000 on a bank or any other financial institution for the bank's or other financial institution's failure to comply with any rules, regulations, guidelines or administrative directives made, given or issued by the Bank under this Act.
 
 (2) The Governor may suspend any licence issued or given to any bank or any other financial institutions which fails to comply with any rules, regulations, guidelines or administrative directives made, given or issued to it by the Bank under this Act.
 
-Interpretation.
+### Interpretation.
 
 61. In this Act, unless the context otherwise requires-
 
@@ -1084,7 +1084,7 @@ Interpretation.
 
 "State" means any of the State of the Federation.
 
-Citation and repeal.
+### Citation and repeal.
 
 62. (1) This At may be cited as the Banks and Other Financial Institutions Act 1991.
 

@@ -4,7 +4,7 @@ CAP. P30 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Licensing of Private Guard Companies
 
@@ -88,7 +88,7 @@ PAR T III - Prohibited activities, offences, penalties, etc.
 
 37. Short title.
 
-SCHEDULE
+### Schedule
 
 Forms
 
@@ -98,9 +98,9 @@ An Act to regulate and provide for the licensing of private guard companies whic
 
 [15th December, 1986] [Commencement.]
 
-### PART I: Licensing of Private Guard Companies
+## PART I : Licensing of Private Guard Companies
 
-1. Private guard companies to be licensed
+### 1. Private guard companies to be licensed
 
 (1) As from the commencement of this Act, no organisation shall perform the service of watching, guarding, patrolling or carrying of money for the purpose of providing protection against crime unless the organisation concerned -
 
@@ -110,7 +110,7 @@ An Act to regulate and provide for the licensing of private guard companies whic
 
 (2) Notwithstanding subsection (1) of this section, where on the coming into operation of this Act any company is carrying on private guard business in Nigeria, such company may apply within six months thereafter to be licensed but shall cease to carry on private guard business of any description in Nigeria after the expiration of twelve months from the coming into operation of this Act unless, prior to the expiration of the said period such company, being a registered company, is licensed to continue the particular class or classes of private guard business in respect of which application had been made by the company concerned.
 
-2. Application for licence
+### 2. Application for licence
 
 (1) An application for a licence shall be made in writing through the licensing authority to the Minister in the manner and giving such particulars as specified in Form A in the Schedule to this Act.
 
@@ -126,11 +126,11 @@ An Act to regulate and provide for the licensing of private guard companies whic
 
 (4) An application for a licence shall be accompanied by a statement setting out the conditions of service (including salaries) of the employees or prospective employees of the company making the application.
 
-3. Granting of licence to operate
+### 3. Granting of licence to operate
 
 The Minister may grant a licence as specified in Form B in the Schedule to this Act to the applicant if he is satisfied that the grant is justified having regard to national security and the public interest.
 
-4. Nature and e ffec t of licence to oper ate
+### 4. Nature and e ffec t of licence to oper ate
 
 (1) A licence granted by the Minister under the provisions of section 3 shall be valid and operative for two years from the date of issue.
 
@@ -140,7 +140,7 @@ The Minister may grant a licence as specified in Form B in the Schedule to this 
 
 (4) A licence may be suspended or revoked by the Minister at any time where in his opinion the ownership or control of, or any controlling interest in the company to which the licence relates has passed to any other company or organisation which is generally unsuitable to be considered for the grant of such licence.
 
-5. Registered address
+### 5. Registered address
 
 (1) Every company licensed under this Act shall on the day it is registered notify the licensing authority in writing of the addresses of all its branches in Nigeria, so however that a postal box address or a private mail bag address shall not by itself satisfy the obligation imposed on the company under this subsection.
 
@@ -148,15 +148,15 @@ The Minister may grant a licence as specified in Form B in the Schedule to this 
 
 (3) If a company carries on business without complying with the requirements of this section, it and every officer thereof shall be liable to a fine of N500.
 
-6. Licence to be displayed
+### 6. Licence to be displayed
 
 Immediately upon the receipt of a licence under section 3 of this Act, the company shall cause it to be displayed in a conspicuous place in its office, and for this purpose duplicate licences may be issued where the company carries on business in more than one place.
 
-7. Employees to be approved
+### 7. Employees to be approved
 
 Subject to section 36 (3), no company licensed to operate under this Act shall employ any person unless an approval has been granted as specified in Form C in the Schedule to this Act for the person to be employed in such company.
 
-8. Application for employee's approval
+### 8. Application for employee's approval
 
 (1) Application for an approval to which section 7 relates shall be made through the licensing authority to the Minister in writing accompanied by such fee as may be prescribed and by the particulars specified in Form D in the Schedule to this Act.
 
@@ -166,7 +166,7 @@ Subject to section 36 (3), no company licensed to operate under this Act shall e
 
 (b) such further information as the Minister may specify.
 
-9. Nature and effect of employee's approval
+### 9. Nature and effect of employee's approval
 
 (1) An approval to which section 7 relates shall authorise the applicant to be employed by the company specified in such approval.
 
@@ -178,7 +178,7 @@ Subject to section 36 (3), no company licensed to operate under this Act shall e
 
 the Minister.
 
-10. Issue of identity card
+### 10. Issue of identity card
 
 (1) Upon the grant of an approval under section 7, the Minister shall authorise the company to issue or cause to be issued an identity card to the employee containing the photograph and personal description and details of the employee in such form as the Minister may determine.
 
@@ -186,13 +186,13 @@ the Minister.
 
 (3) The employee shall produce the identity card for inspection at any time upon request being made there for by any police officer or to any person with whom he has dealings when carrying out his duties as aforesaid.
 
-11. Re ne wal of licence and r e voc ati on
+### 11. Re ne wal of licence and r e voc ati on
 
 (1) The holder of a licence to which section 3 relates may, not more than three months before the expiry thereof, apply in accordance with the provisions of this Act for a new licence to take effect from the expiry of the current licence.
 
 (2) Where the holder of a licence aforesaid fails to renew such licence within the specified period, then the licence shall stand revoked upon its expiry and such holder shall thereupon cease to operate as a private guard company.
 
-12. Replacement of lost licences
+### 12. Replacement of lost licences
 
 (1) Where a licence issued under this Act is lost or defaced or is otherwise not in a fit state to be used as a licence, the licensee may apply to the licensing authority for a duplicate licence.
 
@@ -204,7 +204,7 @@ the Minister.
 
 "licensee " shall be construed accordingly.
 
-13. Restric ti on on g rant of lic enc e or appr oval
+### 13. Restric ti on on g rant of lic enc e or appr oval
 
 (1) The licensing authority shall not grant any licence or approval under the provisions of this Act if any director of the company or the person applying for approval-
 
@@ -220,9 +220,9 @@ the Minister.
 
 (2) Where any person approved under the provisions of this Act is convicted of any offence referred to in subsection (1) of this section or is sentenced to a period of imprisonment, it shall be the duty of the registrar of the court concerned to notify the licensing authority thereof and the licensing authority shall withdraw the approval granted to the person.
 
-### PART II: Control and administration
+## PART II : Control and administration
 
-14. Records and annual re turns
+### 14. Records and annual re turns
 
 (1) Every company shall-
 
@@ -238,11 +238,11 @@ the Minister.
 
 (2) Every company shall, whenever requested to do so by the licensing authority make all records required to be kept under this Act available to the licensing authority for inspection.
 
-15. Company not entitled to fees, etc ., unless license d
+### 15. Company not entitled to fees, etc ., unless license d
 
 No company shall be entitled to sue for or recover or retain any commission, fee, gain or reward for any service performed by the company unless at the time of performing that service the company was the holder of the relevant licence under this Act.
 
-16. Uniforms to be approved
+### 16. Uniforms to be approved
 
 (1) No employee of any company holding a licence to which section 1 relates, shall wear, carry or bear any uniform, cap, badge, accoutrement or other identification mark unless such uniform, cap, badge, accoutrement or other identification mark has first been approved for use by the Minister in writing.
 
@@ -250,41 +250,41 @@ No company shall be entitled to sue for or recover or retain any commission, fee
 
 (1) of this section if in his opinion that article has any resemblance to a similar article used by the Nigeria Police Force, the Nigerian Prisons Service, the Armed Forces of the Federation, Customs Preventive Service or any other uniformed service in Nigeria.
 
-17. Prohibition of firearms, etc.
+### 17. Prohibition of firearms, etc.
 
 No person approved under the provisions of this Act shall bear or possess any firearm or ammunition in the course of his duties.
 
-18. Training syllabus to be approved
+### 18. Training syllabus to be approved
 
 No company licensed under the provisions of this Act shall train or order persons to be trained except the training syllabus and instruction notes have first been approved for use by the Minister.
 
-19. Licensing authority for private guard companies
+### 19. Licensing authority for private guard companies
 
 (1) There shall, for the purposes of this Act, be a licensing authority for private guard companies, who shall be an officer in the Ministry for which the Minister has responsibility or such other public officer as may be designated in that behalf by the Minister.
 
 (2) The powers conferred on the Minister under this Act (including the power to grant a licence to a private guard company under section 3 of this Act) may, without prejudice to the exercise of any such power by the Minister, be exercisable by the licensing authority if so authorised either generally or specially in that behalf by the Minister and the expression "licensing authority" wherever used in this Act shall be construed accordingly.
 
-### PART III
+## PART III
 
 Prohibited activities, offences, penalties, etc.
 
-20. Licensees not to act as debt collectors
+### 20. Licensees not to act as debt collectors
 
 No company licensed under this Act shall act as a collector of debts or advertise itself or hold itself out as undertaking to collect debts for any other person, either with or without remuneration.
 
-21. Acting as police officer prohibited
+### 21. Acting as police officer prohibited
 
 No company licensed under this Act shall at any time, whether by agreement with any police authority or otherwise, act as a member of the Nigeria Police Force or perform the duties of a constable or other police officer or any other law enforcement agents.
 
-22. Expression "private detective" prohibited
+### 22. Expression "private detective" prohibited
 
 No person engaged in any business or employment in a private guard company shall use the expression "private detective" in connection with such business or employment or hold himself out in any manner as a private detective.
 
-23. Information confidential
+### 23. Information confidential
 
 No company or employee thereof who is or has been licensed or approved under this Act shall divulge to anyone, except as is legally authorised or required, any information acquired in the course of his duties under this Act.
 
-24. Offences
+### 24. Offences
 
 (1) Any person who-
 
@@ -304,31 +304,31 @@ No company or employee thereof who is or has been licensed or approved under thi
 
 (b) collects or offers or attempts to collect, or directly or indirectly engages in the business of collecting debts or claims of any kind, shall be guilty of an offence.
 
-25. Advertise me nt as to name and address
+### 25. Advertise me nt as to name and address
 
 Any company which publishes or causes to be published (whether in a newspaper or by radio or television or otherwise) any advertisement relating to or in connection with its business (other than an advertisement relating solely to the recruiting of staff) without specifying therein the name as appearing in the licence and the registered address of such company shall be guilty of an offence.
 
-26. Private guard company not to sell or dispose of its licence
+### 26. Private guard company not to sell or dispose of its licence
 
 Any company which or any approved employee who sells, disposes of or delivers, lets out, hires or rents its licence, approval or identity card shall be guilty of an offence.
 
-27. Unlawful entry
+### 27. Unlawful entry
 
 Any employee who, when exercising or carrying on the functions ofhis employment, enters without lawful authority upon any premises shall be guilty of an offence.
 
-28. Misrepresentations
+### 28. Misrepresentations
 
 Any company which by any false, misleading or deceptive statement, representation or promise or by any wilful concealment of a material fact, induces or attempts to induce any person to enter into an arrangement or contract in connection with its business as such shall be guilty of an offence.
 
-29. Company not to direct any person to carry out any function for which the company is not licensed
+### 29. Company not to direct any person to carry out any function for which the company is not licensed
 
 Any company which or any employee who directs, authorises or permits any person to exercise any of the functions of a company or approved employee when the person is not an approved person under this Act shall be guilty of an offence.
 
-30. Company not to employ persons in respect of whom approval is refused or cancelled
+### 30. Company not to employ persons in respect of whom approval is refused or cancelled
 
 Any company which knowingly employs in any capacity whatsoever in its business a person who has been refused approval under this Act or whose approval has been cancelled unless the approval has subsequently been restored shall be guilty of an offence.
 
-31. Approval not to confer special powers
+### 31. Approval not to confer special powers
 
 (1) No person shall by virtue of being approved have any power or authority which he would not have if this Act had not been made.
 
@@ -338,7 +338,7 @@ Any company which knowingly employs in any capacity whatsoever in its business a
 
 (b) uses or attempts to use his approval and employment to exercise or as entitling him to exercise any such power or authority, shall be guilty of an offence.
 
-32. Penalty for offences
+### 32. Penalty for offences
 
 (1) Where a person commits an offence under this Act he shall, subject to subsection (2) of this section, be liable on conviction there for -
 
@@ -348,7 +348,7 @@ Any company which knowingly employs in any capacity whatsoever in its business a
 
 (2) Where any person commits an offence under this Act relating to firearms, he shall be punished as prescribed under the Firearms Act or any other relevant enactment.
 
-33. Offences by bodies corporate and unincorporate
+### 33. Offences by bodies corporate and unincorporate
 
 Where an offence under this Act is committed by a body corporate or firm or other association of individuals -
 
@@ -360,17 +360,17 @@ Where an offence under this Act is committed by a body corporate or firm or othe
 
 (d) every person purporting to act in any such capacity as aforesaid, shall severally be guilty of that offence and liable to be prosecuted and punished for the offence in like manner as if he had himself committed the offence in an individual capacity unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-34. General power to revoke licences
+### 34. General power to revoke licences
 
 The Minister may revoke the licence of any company or any approval given in respect of an employee of a company under the provisions of this Act where such company or person contravenes any of the provisions of this Act.
 
-### PART IV: Supplementary
+## PART IV : Supplementary
 
-35. Regulations
+### 35. Regulations
 
 The Minister may make regulations generally for the purpose of giving effect to the provisions of this Act.
 
-36. Interpretation, exemption, etc .
+### 36. Interpretation, exemption, etc .
 
 (1) In this Act, unless the context otherwise requires -
 
@@ -404,7 +404,7 @@ The Minister may make regulations generally for the purpose of giving effect to 
 
 37. This Act may be cited as the Private Guard Companies Act.
 
-SCHEDULE
+## Schedule
 
 FORMS
 

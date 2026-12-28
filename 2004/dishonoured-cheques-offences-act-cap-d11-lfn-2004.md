@@ -4,7 +4,7 @@ CAP. D11 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Offencesin relation to dishonoured cheques, etc.
 
@@ -20,7 +20,7 @@ An Act to make it an offence for any person anywhere in Nigeria to induce the de
 
 [20th May, 1977] [Commencement. ]
 
-1. Offences in relation to dishonoured cheques, etc.
+## 1. Offences in relation to dishonoured cheques, etc.
 
 (1) Any person who-
 
@@ -40,17 +40,17 @@ An Act to make it an offence for any person anywhere in Nigeria to induce the de
 
 (3) A person shall not be guilty of an offence under this section if he proves to the satisfaction of the court that when he issued that cheque he had reasonable grounds for believing, and did believe in fact, that it would be honoured if presented for payment within the period specified in subsection (1) of this section.
 
-2. Offencesby body corporate
+## 2. Offencesby body corporate
 
 Whereany offence under this Act by a body corporate is proved to have been committed with the consent of or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer, servant or agent of the body corporate (or any person purporting to act in any such capacity), he, as well as the body corporate, shall be deemed to be guilty of the offence and may be proceeded against and punished in the same manner as an individual.
 
-3. Procedure for trial of offences
+## 3. Procedure for trial of offences
 
 (1) Offences under this Act shall be triable summarily by the High Court of the State where the offence was committed and the procedure applicable in the case of summary trial of offences before such court shall apply to the same extent for the purposes of trials for offences under this Act.
 
 (2) Authority to exercise the powers of the Attorney-General of the Federation under section 160 of the Constitution of the Federal Republic of Nigeria, 1999 (which relates to the initiation and conduct of criminal proceedings for offences under an enactment) is hereby, in respect of any offence under this Act committed in a State, conferred on the Attorney-General of that State, but nothing in this subsection shall be construed as precluding the Attorney-General of the Federation from exercising any of the powers to which this subsection relates.
 
-4. Short title, etc.
+## 4. Short title, etc.
 
 (1) This Act may be cited as the Dishonoured Cheques (Offences) Act.
 
@@ -58,7 +58,7 @@ Whereany offence under this Act by a body corporate is proved to have been commi
 
 DISHONOURED CHEQUES (OFFENCES) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

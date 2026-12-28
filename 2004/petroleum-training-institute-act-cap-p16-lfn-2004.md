@@ -4,7 +4,7 @@ CAP. P16 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -56,7 +56,7 @@ Miscellaneous
 
 16. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Council
 
@@ -64,13 +64,13 @@ An Act to establish the Petroleum Training Institute to provide courses of instr
 
 [19th September, 1972] [Commencement.]
 
-### PART I
+## PART I
 
 General
 
 Establishmentof the Petroleum Training Institute
 
-1. Establishment and functions of the Petroleum Training Institute
+### 1. Establishment and functions of the Petroleum Training Institute
 
 (1) There shall be established an institute to be known as the Petroleum Training Institute (in this Act referred to as "the Institute") which shall be a body corporate with perpetual succession and a common seal.
 
@@ -112,11 +112,11 @@ Establishment and constitution of the Council, etc.
 
 Functions and powers of the Council
 
-3. General functions of the Council
+### 3. General functions of the Council
 
 Subject to the provisions of this Act, the Council shall be the governing body of the Institute and shall have the general management of the affairs of the Institute, and in particular, the control of the property and the finances of the Institute; and shall also have power to do anything which in its opinion is calculated to facilitate the carrying out of the functions of the Institute under this Act.
 
-4. Power of the Institute to enter into contracts, to hold property and to invest
+### 4. Power of the Institute to enter into contracts, to hold property and to invest
 
 (1) The Institute may enter into such contracts as may be necessary or expedient for carrying into effect the provisions of this Act.
 
@@ -126,7 +126,7 @@ Subject to the provisions of this Act, the Council shall be the governing body o
 
 Supplementary provisions
 
-5. Secretary to the Council
+### 5. Secretary to the Council
 
 (1) The Registrar of the Institute shall be the secretary to the Council and shall attend all meetings of the Council and its committees.
 
@@ -134,7 +134,7 @@ Supplementary provisions
 
 (3) The secretary to the Council or a person appointed under subsection (2) of this section, shall not be entitled to vote on any question before the Council unless he is so entitled as a member of the Council.
 
-6. Appointment of the principal and other staff
+### 6. Appointment of the principal and other staff
 
 (1) The principal of the Institute, who shall be the chief academic and administrative officer, shall be appointed by the Council on such terms and conditions as it may think fit, and he shall have power to exercise general authority over the staff, and shall be responsible for the discipline of the Institute.
 
@@ -142,7 +142,7 @@ Supplementary provisions
 
 (3) The power to appoint other categories of staff shall be exercised by the Principal with the assistance of such committee as may be constituted by him for such purpose.
 
-7. Removal from office of members of the Council, etc.
+### 7. Removal from office of members of the Council, etc.
 
 (1) If it appears to the Council that a member of the Council who is a member by virtue of section 2 (2) (j) or (g) of this Act should be removed from office on the grounds of misconduct or inability to perform the functions of his office, the Council shall, after consultation with the interest represented by such member, make a recommendation to that effect to the Minister; and if the Minister approves the recommendation, he shall remove the member from the membership of the Council.
 
@@ -152,17 +152,17 @@ Supplementary provisions
 
 (4) Other categories of staff shall for the purposes of discipline be subject to the authority of the principal, so however that no member of such staff (except members who are daily paid) shall be removed from office without the approval of the Council; and in exercise of his authority under this section, the principal shall have power to appoint, in any case where he considers it appropriate so to do, a disciplinary panel of such number of members of the staff of the Institute as he may in his discretion determine for the purpose of advising him on any particular matter relating to discipline.
 
-8. Discipline of students
+### 8. Discipline of students
 
 (l) Subject to the provisions of any bye-law made under the provisions of section 13 of this Act, the principal shall have power to exclude or suspend for such period as he may in his discretion determine any student from attending the Institute for any course which the principal considers adequate to warrant such action; and any such exclusion or suspension shall be reported to the Council so soon thereafter as may be convenient.
 
 (2) A student may, with the approval of the Council, be expelled by the principal for misconduct.
 
-### PART II
+## PART II
 
 Financial provisions
 
-9. Annual budget and estimates, etc.
+### 9. Annual budget and estimates, etc.
 
 (1) As soon as may be after the end of March in any year after the commencement of this Act, the Council shall cause to be prepared a statement of its income and expenditure during the previous financial year together with a statement of the assets and the liabilities of the Institute as at the last day of that financial year.
 
@@ -170,7 +170,7 @@ Financial provisions
 
 (3) The Council shall cause to be prepared not later than I December in any year estimates of revenue and expenditure for the ensuing financial year and when prepared they shall be submitted to the Council for approval.
 
-10. Revenueof the Institute
+### 10. Revenueof the Institute
 
 The revenue of the Institute shall include-
 
@@ -184,7 +184,7 @@ The revenue of the Institute shall include-
 
 (e) donations and legacies accruing to the Institute from any source for the general or special purposes of the Institute.
 
-11. Donations for particular purposes
+### 11. Donations for particular purposes
 
 (1) Donations of money to be applied for any particular purpose shall be placed to the credit of a special reserve account and may be invested in such securities or other investments as may be approved by the Minister until such time as they may be expended in fulfilment of such purposes:
 
@@ -192,17 +192,17 @@ Provided that the Institute shall not be obliged to accept a donation for a part
 
 (2) The interests derived from the investments referred to in subsection (1) of this section, unless the terms of the donation otherwise require, shall be deemed to be revenue of the Institute.
 
-12. Paymentinto bank
+### 12. Paymentinto bank
 
 All sums of money received on account of the Institute shall be paid into such bank as may be approved by the Council for the credit of the Institute's general, current or deposit account:
 
 Provided that the Council may invest, as it deems fit, any money not required for immediate use other than donations of money referred to in subsection (1) of section I1 of this Act.
 
-### PART III
+## PART III
 
 Miscellaneous
 
-13. Power to make bye-laws
+### 13. Power to make bye-laws
 
 (1) The Council may, within the scope of its authority under this Act, make bye-laws relating to any internal and domestic matters placed by this Act under its control and superintendence other than matters for which provision is to be made by standing orders under paragraph 7 of the Schedule or in pursuance of paragraph 8 of the said Schedule.
 
@@ -210,11 +210,11 @@ Miscellaneous
 
 (3) Nothing in subsection (2) of this section shall make it obligatory for the Council to publish any of the said bye-laws in the Federal Gazette.
 
-14. Quorumand procedure of bodies established by this Act
+### 14. Quorumand procedure of bodies established by this Act
 
 Subject to the provisions of this Act and any standing orders or bye-laws made thereunder the quorum and procedure of any body of persons established by this Act shall be such as may be determined by that body.
 
-15. Interpretation
+### 15. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -234,11 +234,13 @@ In this Act, unless the context otherwise requires-
 
 "staff' means all persons employed by the Council to serve at the Institute.
 
-16. Short title
+### 16. Short title
 
 This Act may be cited as the Petroleum Training Institute Act.
 
-SCHEDULE [Section 2 (3).]
+## Schedule
+
+[Section 2 (3).]
 
 Supplementary provisions relating to the Council
 
@@ -304,7 +306,7 @@ Seal of the Institute
 
 (3) Any document purporting to be a document duly executed under the seal of the In- stitute, shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

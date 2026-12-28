@@ -4,7 +4,7 @@ CAP. N13 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -46,7 +46,7 @@ Financial provisions
 
 Miscellaneous
 
-SCHEDULE
+### Schedule
 
 Proceedings of the Board, etc.
 
@@ -54,15 +54,15 @@ An Act to establish the National Centre for Agricultural Mechanisation, amongst 
 
 [10th October, 1990] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the National Centre for Agricultural Mechanisation
+### Establishment of the National Centre for Agricultural Mechanisation
 
-1. Establishment of the National Centre for Agricultural Mechanisation
+### 1. Establishment of the National Centre for Agricultural Mechanisation
 
 There is hereby established a body to be known as the National Centre for Agricultural Mechanisation (in this Act referred to as "the Centre").
 
-2. Objectives of the Centre
+### 2. Objectives of the Centre
 
 (1) The Centre shall have the general objective of accelerating mechanisation in the agricultural sector of the economy in order to increase the quantity and quality of agricultural products in Nigeria.
 
@@ -86,7 +86,7 @@ There is hereby established a body to be known as the National Centre for Agricu
 
 (3) The Centre may carry out such other activities as are necessary or expedient for the full discharge of any of the functions of the Centre under this Act.
 
-3. Establishment of the National Centre for Agricultural Mechanisation Management Board
+### 3. Establishment of the National Centre for Agricultural Mechanisation Management Board
 
 (1) There is hereby established a Board to be known as the National Centre for Agricultural Mechanisation Management Board (in this Act referred to as "the Board") which, subject to the provisions of this Act, shall be charged with the general management and control of the Centre.
 
@@ -112,7 +112,7 @@ There is hereby established a body to be known as the National Centre for Agricu
 
 (e) the director of the Centre.
 
-5. Tenure of office of members
+### 5. Tenure of office of members
 
 (1) Subject to the provisions of this section, a member of the Board shall hold office for four years and shall be eligible for re-appointment for a further period of four years.
 
@@ -134,17 +134,17 @@ There is hereby established a body to be known as the National Centre for Agricu
 
 (6) Members of the Board, other than ex-officio members, shall be paid, out of the moneys at the disposal of the Board, such remunerations and allowances as the Minister may, with the approval of the President, determine.
 
-6. Proceedings of the Board
+### 6. Proceedings of the Board
 
 The provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
 [Schedule.]
 
-### PART II
+## PART II
 
-Powers of the Board
+### Powers of the Board
 
-7. Powers of the Board
+### 7. Powers of the Board
 
 The Board shall have power to--
 
@@ -196,7 +196,7 @@ The Board may appoint committees from among its members to—
 
 (2) Any person co-opted under subsection (l) of this section may take part in the deliberations of the Board but shall not be deemed a member of the Board for the purpose of voting at a meeting or forming a quorum.
 
-### PART III
+## PART III
 
 Director and other staff of the Centre
 
@@ -254,7 +254,7 @@ Director and other staff of the Centre
 
 (3) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation (not being the power to make regulations under section 23 thereof) shall be vested in the Board and shall not be exercisable by any other person or authority.
 
-### PART IV
+## PART IV
 
 Financial provisions
 
@@ -296,7 +296,7 @@ The Board shall cause to be prepared not later than I June in each year an estim
 
 (2) The Minister shall cause a copy of each report made to him under this section to be submitted to the President.
 
-### PART V
+## PART V
 
 Miscellaneous
 
@@ -332,7 +332,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Centre for Agricultural Mechanisation Act.
 
-SCHEDULE [Section 6.]
+## Schedule
+
+[Section 6.]
 
 Proceedings of the Board, etc.
 
@@ -366,7 +368,7 @@ Proceedings of the Board, etc.
 
 8. Any member of the Board or a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or a committee thereof shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to such contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

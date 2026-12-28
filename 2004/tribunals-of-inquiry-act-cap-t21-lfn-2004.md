@@ -4,95 +4,51 @@ CAP. T21 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-1.
+1. Power to constitute tribunal of inquiry
 
-Power to constitute tribunal of inquiry
+2. New members, and alterations, etc. of instrument constituting a tribunal
 
-2.
+3. Oath of members.
 
-New members, and alterations, etc. of instrument constituting a tribunal
+4. Tribunal may regulate its own proceedings.
 
-3.
+5. Powers of tribunal with regard to conduct of proceedings.
 
-Oath of members.
+6. Powers of Chairman to issue summons, etc.
 
-4.
+7. Interpreters.
 
-Tribunal may regulate its own proceedings.
+8. Use of evidence taken under this Act in judicial proceedings.
 
-5.
+9. Penalty for threats to witnesses.
 
-Powers of tribunal with regard to conduct of proceedings.
+10. Penalty for failing to give evidence, etc.
 
-6.
+11. Contempt of tribunal.
 
-Powers of Chairman to issue summons, etc.
+12. Contempt defined.
 
-7.
+13. Witnesses' fees and interpreters' remunerations.
 
-Interpreters.
+14. Report.
 
-8.
+15. Order in relation to any property or matter dealt with in report.
 
-Use of evidence taken under this Act in judicial proceedings.
+16. Indemnity of members of tribunal.
 
-9.
+17. Restriction of power to review, etc.
 
-Penalty for threats to witnesses.
+18. Appearance of counsel.
 
-10.
+19. Proper authority may restrict powers of tribunals.
 
-Penalty for failing to give evidence, etc.
+20. Vacating of office by tribunal.
 
-11.
+21. Preservation of power of Governor of a State to constitute tribunal of enquiry.
 
-Contempt of tribunal.
-
-12.
-
-Contempt defined.
-
-13.
-
-Witnesses' fees and interpreters' remunerations.
-
-14.
-
-Report.
-
-15.
-
-Order in relation to any property or matter dealt with in report.
-
-16.
-
-Indemnity of members of tribunal.
-
-17.
-
-Restriction of power to review, etc.
-
-18.
-
-Appearance of counsel.
-
-19.
-
-Proper authority may restrict powers of tribunals.
-
-20.
-
-Vacating of office by tribunal.
-
-21.
-
-Preservation of power of Governor of a State to constitute tribunal of enquiry.
-
-22.
-
-Short title.
+22. Short title.
 
 Schedule: Forms A, B, C And D
 

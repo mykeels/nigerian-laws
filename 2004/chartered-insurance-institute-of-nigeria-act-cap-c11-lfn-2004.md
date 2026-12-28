@@ -4,7 +4,7 @@ CAP. C11 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -74,13 +74,13 @@ Professional discipline
 
 23. Short title.
 
-SCHEDULE
+### Schedule
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary provisions relating to the Disciplinary Committee and Investigating Panel
 
@@ -92,11 +92,11 @@ An Act to establish the Chartered Insurance Institute of Nigeria charged with th
 
 [Commencement.] [26th February, 1993]
 
-### PART I
+## PART I
 
-Establishment, etc., of the Chartered Insurance Institute of Nigeria
+### Establishment, etc., of the Chartered Insurance Institute of Nigeria
 
-1. Establishment of the Chartered Insurance Institute of Nigeria
+### 1. Establishment of the Chartered Insurance Institute of Nigeria
 
 (1) There is hereby established a body to be known as the Chartered Insurance Institute of Nigeria (in this Act referred to as "the Institute") which shall be a body corporate under that name and be charged with the general duty of-
 
@@ -108,7 +108,7 @@ Establishment, etc., of the Chartered Insurance Institute of Nigeria
 
 (2) The Institute shall have perpetual succession and a common seal, which shall be kept in such custody as the Council, may, from time to time, authorise.
 
-2. Membership of the Institute
+### 2. Membership of the Institute
 
 (1) Subject to the provisions of this Act, persons admitted to membership of the Institute shall be enrolled as insurance practitioners in the category of-
 
@@ -136,7 +136,7 @@ shall have status in the Institute accordingly.
 
 (6) Fellows and associates of the Institute shall be entitled to use after their names the words "Fellow of the Chartered Insurance Institute of Nigeria" and "Associate of the Chartered Insurance Institute of Nigeria" respectively or the initials "FIIN" or "AIIN".
 
-3. Council of the Institute
+### 3. Council of the Institute
 
 (1) There shall be, as the governing body of the Institute, a Council which shall be charged with the administration and general management of the Institute.
 
@@ -158,7 +158,7 @@ shall have status in the Institute accordingly.
 
 (h) twelve other persons elected by the Institute at its annual general meeting.
 
-4. Election of President and Vice-President of the Institute
+### 4. Election of President and Vice-President of the Institute
 
 (1) The President or Deputy President of the Institute shall each hold office for a term of one year from the date of his election, and shall be eligible for election for a further term of one year and no more.
 
@@ -170,15 +170,15 @@ shall have status in the Institute accordingly.
 
 [First Schedule.]
 
-5. Power of Council
+### 5. Power of Council
 
 The Council shall have power to do anything which in its opinion is calculated to facilitate the carrying on of the activities of the Institute.
 
-### PART II
+## PART II
 
 Financial provisions
 
-6. Fund of the Institute
+### 6. Fund of the Institute
 
 (1) There shall be established for the Institute a fund which shall be managed and controlled by the Council.
 
@@ -200,15 +200,15 @@ Financial provisions
 
 (5) The Council may, from time to time, borrow money for the purposes of the Institute and any interest payable on moneys so borrowed shall be paid out of the fund.
 
-7. Accounts, etc.
+### 7. Accounts, etc.
 
 The Council shall keep proper accounts on behalf of the Institute in respect of each year and proper records in relation to those accounts and the Council shall cause the accounts to be audited within six months after the end of the year to which the accounts relate by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation; and the accounts shall be submitted to the members of the Institute, for approval by them at the annual general meeting of the Institute.
 
-### PART III
+## PART III
 
 The Registrar and the register
 
-8. Appointment of Registrar, etc, and preparation of the register
+### 8. Appointment of Registrar, etc, and preparation of the register
 
 (1) The Council shall appoint a fit and proper person to be the Registrar for the purposes of this Act.
 
@@ -260,7 +260,7 @@ the Registrar may remove the particulars relating to the person in question from
 
 Provided that the Council may direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
-9. Publication of register and lists of correction
+### 9. Publication of register and lists of correction
 
 (1) Itshall be the duty of the Registrar-
 
@@ -276,11 +276,11 @@ Provided that the Council may direct the Registrar to restore to the appropriate
 
 (3) Where, in accordance with subsection (2) of this section, a person is in any proceedings, shown to have been or not to have been registered or enrolled at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all materials times thereafter continued to be or not to be so enrolled or registered.
 
-### PART IV
+## PART IV
 
 Registration
 
-10. Registration of insurance practitioner
+### 10. Registration of insurance practitioner
 
 Subject to the provisions of this Act, a person shall be entitled to be registered as an insurance practitioner, if-
 
@@ -288,7 +288,7 @@ Subject to the provisions of this Act, a person shall be entitled to be register
 
 (b) he holds a qualification granted outside Nigeria and for the time being accepted by the Institute and, is by law entitled to practise for all purposes as a professional insurer in the country in which the qualification was granted and, if the Council so requires, he satisfies the Council that he has had sufficient experience as an insurance practitioner.
 
-11. Persons entitled to be registered
+### 11. Persons entitled to be registered
 
 (1) A person shall be entitled to be registered as a member of the insurance profession if-
 
@@ -304,7 +304,7 @@ Subject to the provisions of this Act, a person shall be entitled to be register
 
 (4) The Council shall from time to time publish in the Gazette particulars for the qualifications for the time being accepted for registration.
 
-12. Approval of qualifications, etc.
+### 12. Approval of qualifications, etc.
 
 (1) The Council may approve any qualification for the purposes of this Act and may for the purposes approve-
 
@@ -330,7 +330,7 @@ Subject to the provisions of this Act, a person shall be entitled to be register
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-13. Supervision of instruction, etc.
+### 13. Supervision of instruction, etc.
 
 (1) It shall be the duty of the members of the Council to keep themselves informed of the nature of-
 
@@ -352,11 +352,11 @@ but no committee member shall interfere with the giving of any instruction or th
 
 (3) On receiving a report made in pursuance of this section, the Council may, if it thinks fit and shall, if so required by the Institute, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-### PART V
+## PART V
 
 Professional discipline
 
-14. Establishment of the Disciplinary Committee and Investigating Panel
+### 14. Establishment of the Disciplinary Committee and Investigating Panel
 
 (1) There shall be a committee to be known as the Chartered Insurance Institute Disciplinary Committee (in this Act referred to as the "the Disciplinary Committee") which shall be charged with the duty of considering and determining any case referred to it by the Investigating Panel established by the following provisions of this section and any other case of which the Disciplinary Committee has cognisance under the following provisions of this Act.
 
@@ -374,7 +374,7 @@ Professional discipline
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-15. Penalties for unprofessional conduct
+### 15. Penalties for unprofessional conduct
 
 (1) Where-
 
@@ -410,17 +410,17 @@ the Disciplinary Committee may, if it thinks fit, give a direction reprimanding 
 
 (8) A direction under this section for the striking off of a person's name from the register may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction.
 
-### PART VI
+## PART VI
 
 Miscellaneous and general
 
-16. Application of this Act to enrolled persons
+### 16. Application of this Act to enrolled persons
 
 (1) Any person who is not a member of the Insurance Institute of Nigeria (in this Act referred to as "the former Institute") who, but for this Act, would have been qualified to apply for and obtain membership of the former Institute, may, within the period of three months from the commencement of this Act, apply for membership of the Institute in such manner as may be prescribed by rules made by the Council.
 
 (2) Where an application under subsection (1) of this section is approved by the Council, the application shall be enrolled or registered, as the case may be, according to his qualification.
 
-17. When persons are deemed to be insurance practitioners
+### 17. When persons are deemed to be insurance practitioners
 
 (1) Subject to subsection (2) of this section, a person shall be deemed to be an insurance practitioner if, in consideration of remuneration received or to be received, or whether by himself or in partnership with any other person, he-
 
@@ -432,7 +432,7 @@ Miscellaneous and general
 
 (2) Nothing in this section shall be construed so as to apply to persons who, while in the employment of any government, are required under the terms or in the course of such employment, to perform the duties or any of the duties of an insurance practitioner.
 
-18. Rules as to training, etc.
+### 18. Rules as to training, etc.
 
 (1) TheCouncil may make rules for-
 
@@ -450,7 +450,7 @@ Miscellaneous and general
 
 (3) Rules, when made under this section, shall, if the chairman of the Council so directs, be published in the Gazette.
 
-19. Provision of library facilities
+### 19. Provision of library facilities
 
 The Institute shall-
 
@@ -458,7 +458,7 @@ The Institute shall-
 
 (b) encourage research into insurance methods and allied subjects to the extent that the Council may, from time to time, consider necessary.
 
-20. Offences
+### 20. Offences
 
 (1) If any person, for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -488,13 +488,13 @@ Provided that, in the case of a person falling within section 16 of this Act-
 
 (6) In this section, "the relevant date" means the third anniversary of the coming into force of this Act.
 
-21. Publication of regulations and rules
+### 21. Publication of regulations and rules
 
 (1) Any regulations made under this Act shall be published in the Gazette as soon as may be after they are made, and a copy of any such regulations shall be sent to the Minister not later than seven days before they are so published.
 
 (2) Rules made for the purposes of this Act, shall be subject to confirmation by the Institute at its general meeting or at any special meeting of the Institute convened for that purpose, and if then annulled shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rules.
 
-22. Interpretation
+### 22. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -524,15 +524,15 @@ In this Act, unless the context otherwise requires-
 
 "register" means the register maintained in pursuance of section 8 of this Act.
 
-23. Short title
+### 23. Short title
 
 This Act may be cited as the Chartered Institute of Nigeria Act.
 
 ____________________
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 4 (4).]
 
@@ -618,7 +618,7 @@ Miscellaneous
 
 _________________________
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 14 (5).]
 
@@ -682,7 +682,7 @@ Miscellaneous
 
 10. Any expenses of the Disciplinary Committee or the Investigating Panel shall be defrayed by the Institute.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 _____________________________
 

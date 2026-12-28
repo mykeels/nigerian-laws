@@ -4,7 +4,7 @@
 
 Central Bank of Nigeria Decree Decree No 24 of 1991 Laws of the Federation of Nigeria
 
-- [Central Bank of Nigeria Decree Decree No 24 of 1991 Laws of the Federation of Nigeria](#central-bank-of-nigeria-decree-decree-no-24-of-1991-laws-of-the-federation-of-nigeria)
+- [Central Bank of Nigeria Decree Decree No 24 of 1991 Laws of the Federation of Nigeria](#central-bank-of-nigeria-decree-1991)
   - [Part 1](#part-1)
     - [Establishment and general provision relating to the Central Bank of Nigeria](#establishment-and-general-provision-relating-to-the-central-bank-of-nigeria)
   - [Part II](#part-ii)
@@ -96,17 +96,17 @@ The Federal Military government hereby decrees as follows: -
 10. The Governor and the Deputy Governors shall devote the whole of their time to the service of the Bank and while holding office shall not occupy any other office or employment whether remunerated or not:
 Provided that the Governor or any of the Deputy Governors may by virtue of his office be appointed with the approval of the Board to -
 
-   1. act as member of any commission established by the Federal Government to enquire into any matter affecting currency or banking in Nigeria;
+1. act as member of any commission established by the Federal Government to enquire into any matter affecting currency or banking in Nigeria;
 
-   2. become Governor, Director or member of the Board or by whatever name called, of any international bank r international monetary institution to which the Federal Government shall have interest or given support or approval;
+2. become Governor, Director or member of the Board or by whatever name called, of any international bank r international monetary institution to which the Federal Government shall have interest or given support or approval;
 
-   3. become Director of any corporation in Nigeria in which the Bank may participate under paragraph (i) of subsection (1) of section 27 of this Decree.
+3. become Director of any corporation in Nigeria in which the Bank may participate under paragraph (i) of subsection (1) of section 27 of this Decree.
 
 11. 1. The five Directors of the Bank shall be appointed by the President.
 
-   2. A Director appointed pursuant to this section shall be a person of recognised standing and experience in financial or banking affairs, but whilst a Director of the Bank, he shall not be regarded or act as a delegate on the board of any Federal, State or Local Government or of any commercial, financial, agricultural, industrial, or other interest with which he may have been connected before his appointment as a Director of the Bank.
+2. A Director appointed pursuant to this section shall be a person of recognised standing and experience in financial or banking affairs, but whilst a Director of the Bank, he shall not be regarded or act as a delegate on the board of any Federal, State or Local Government or of any commercial, financial, agricultural, industrial, or other interest with which he may have been connected before his appointment as a Director of the Bank.
 
-   3. A Director appointed pursuant to this section shall -
+3. A Director appointed pursuant to this section shall -
 
        (a) hold office for three years and shall be eligible for re-appointment for another term of three years only;
 
@@ -118,7 +118,7 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
         (b) a Director, officer or employee of any bank licensed under the Banks and Other Financial Institutions Decree 1991.
 
-   2. The Governor, any Deputy Governor or any Director shall cease to hold office in the Bank if he -
+2. The Governor, any Deputy Governor or any Director shall cease to hold office in the Bank if he -
 
         (a) becomes of unsound mind or, owing to ill health, is incapable of carrying out his duties;
 
@@ -130,27 +130,27 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
         (e) becomes bankrupt or suspends payments or compounds with his creditors.
 
-   3. The Governor or any Deputy Governor may resign his office by giving at least three months notice in writing to the President of his intention to do so; and any Director may similarly resign by giving at least one month's notice in writing to the President of his intention to do so.
+3. The Governor or any Deputy Governor may resign his office by giving at least three months notice in writing to the President of his intention to do so; and any Director may similarly resign by giving at least one month's notice in writing to the President of his intention to do so.
 
-   4. If the Governor, any Deputy Governor or any Director of the Bank dies, resigns or otherwise vacates his office before the expiry of the term for which he has been appointed, there shall be appointed a fit and proper person to take his place on the Board for the unexpired period of the term of appointment in the first instance -
+4. If the Governor, any Deputy Governor or any Director of the Bank dies, resigns or otherwise vacates his office before the expiry of the term for which he has been appointed, there shall be appointed a fit and proper person to take his place on the Board for the unexpired period of the term of appointment in the first instance -
 
         (a) if the vacancy is that of the Governor or a Deputy Governor, the appointment shall be made in the manner prescribed by section 9(1) of this Decree; and
 
         (b) if the vacancy is that of any Director, the appointment shall be made in the manner prescribed by section 11(1) of this Decree.
 
-   5. 1. Meetings of the Board shall take place as often as may be required, but not less than six times in every financial year of the Bank.
+5. 1. Meetings of the Board shall take place as often as may be required, but not less than six times in every financial year of the Bank.
 
-       2. The Governor shall preside at every meeting of the Board and in his absence, a Deputy Governor designated by him shall preside at such meeting.
+      2. The Governor shall preside at every meeting of the Board and in his absence, a Deputy Governor designated by him shall preside at such meeting.
 
-       3. Five members of the Board, two of whom shall be Directors other than the Governor or the Deputy Governors, shall form a quorum at any meeting.
+      3. Five members of the Board, two of whom shall be Directors other than the Governor or the Deputy Governors, shall form a quorum at any meeting.
 
-       4. Unless otherwise provided in this Decree, decisions shall be a simple majority of the votes of the members present, but in case of any equality of votes, the person presiding shall have a casting vote.
+      4. Unless otherwise provided in this Decree, decisions shall be a simple majority of the votes of the members present, but in case of any equality of votes, the person presiding shall have a casting vote.
 
-   6. Appointment of employees of the Bank shall only be to positions created by decisions of the Board and on such terms and conditions as may be laid down by the Board.
+6. Appointment of employees of the Bank shall only be to positions created by decisions of the Board and on such terms and conditions as may be laid down by the Board.
 
-   7. No salary, fee, wage, allowance or other remuneration paid by the Bank shall be computed by reference to the operating surplus of the Bank.
+7. No salary, fee, wage, allowance or other remuneration paid by the Bank shall be computed by reference to the operating surplus of the Bank.
 
-   8. The salaries, fees, wages or other remuneration or allowances (including pensions and other retirement benefits) payable to or in respect of employees of the Bank, other than the Governor or Deputy Governors, shall be as stipulated, from time to time, by the Board.
+8. The salaries, fees, wages or other remuneration or allowances (including pensions and other retirement benefits) payable to or in respect of employees of the Bank, other than the Governor or Deputy Governors, shall be as stipulated, from time to time, by the Board.
 
 ## Part IV
 
@@ -178,11 +178,11 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
             (b) of such forms and designs and bear such devices as shall be approved by the President on the recommendation of the Board.
 
-   2. The standard weights and composition of coins issued by the Bank and the amount of remedy and variation shall be determined by the President on the recommendation of the Board.
+2. The standard weights and composition of coins issued by the Bank and the amount of remedy and variation shall be determined by the President on the recommendation of the Board.
 
 20. 1. Currency notes issued by the Bank shall be legal tender in Nigeria at their face value for the payment of any amount.
 
-   2. Coins issued by the Bank shall, if such coins have not been tampered with, be legal tender in Nigeria at their face value up to -
+2. Coins issued by the Bank shall, if such coins have not been tampered with, be legal tender in Nigeria at their face value up to -
 
         (a) an amount not exceeding forty naira in the case of coins of denomination of 10k or less;
 
@@ -190,15 +190,15 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
         (c) an amount not exceeding two hundred naira in the case of coins of denomination above 50k but not more than N1.
 
-   3. Notwithstanding subsections (1) and (2) of this section, the Bank shall have power, if directed to do so by the President and after giving reasonable notice in that behalf, to call in any of its notes or coins on payment of the face value thereof and any notes of coins with respect to which a notice has been given under this subsection, shall, on the expiration of the notice, cease to be legal tender, but, subject to section 22 of this Decree, shall be redeemed by the Bank upon demand.
+3. Notwithstanding subsections (1) and (2) of this section, the Bank shall have power, if directed to do so by the President and after giving reasonable notice in that behalf, to call in any of its notes or coins on payment of the face value thereof and any notes of coins with respect to which a notice has been given under this subsection, shall, on the expiration of the notice, cease to be legal tender, but, subject to section 22 of this Decree, shall be redeemed by the Bank upon demand.
 
-   4. It shall be an offence punishable under the provisions of subsection (1) and (2) of section 1 of the Counterfeit (Special Provisions) Decree 1984 for any person to falsify, make or counterfeit any bank note or coin issued by the Bank which is legal tender in Nigeria.
+4. It shall be an offence punishable under the provisions of subsection (1) and (2) of section 1 of the Counterfeit (Special Provisions) Decree 1984 for any person to falsify, make or counterfeit any bank note or coin issued by the Bank which is legal tender in Nigeria.
 
 21. A coin shall be deemed to have been tampered with if the coin has been impaired, diminished or lightened otherwise than by fair wear and tear or has been defaced by stamping, engraving, mutilating or piercing whether the coin has or has not been thereby diminished or lightened.
 
 22. 1. No person shall be entitled to recover from the Bank the value of any lost, stolen, mutilated or imperfect note or coin.
 
-   2. The circumstances in which and the conditions and limitations subject to which the value of the lost, stolen, mutilated or imperfect note or coins may be refunded ex gratia shall be within the absolute discretion of the Bank.
+2. The circumstances in which and the conditions and limitations subject to which the value of the lost, stolen, mutilated or imperfect note or coins may be refunded ex gratia shall be within the absolute discretion of the Bank.
 
 23. The Bank shall not be liable for the payment of any stamp duty under the Stamp Duties Act in respect of its notes issued as currency.
 
@@ -300,33 +300,33 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
         (x) subject as is expressly provided in this Decree, generally conduct Business as a bank, and do all such things as are incidental to or consequential upon the exercise of its power or the discharge of its duties under this Decree.
 
-   2. The Governor may, at any time in his discretion and by previous notice in writing lodged with the Board, decide that the powers conferred by subsection (1) of this section in accordance with the provisions of paragraph (f), (g), (h), (j) or sub-paragraph (ii) of paragraph (k) of that subsection be extended to the treasury bills and treasury certificates or the securities, as the case may be, of any State Government with which the Bank appears, as substantially to have established relationship or of banker, or to any specified treasury bills and treasury bills and treasury certificates or securities of such a State Government subject to limitation specified in paragraph (g) of subsection (l) of this section which limitations shall then apply to the aggregate value of the Federal and State Government security so dealt with.
+2. The Governor may, at any time in his discretion and by previous notice in writing lodged with the Board, decide that the powers conferred by subsection (1) of this section in accordance with the provisions of paragraph (f), (g), (h), (j) or sub-paragraph (ii) of paragraph (k) of that subsection be extended to the treasury bills and treasury certificates or the securities, as the case may be, of any State Government with which the Bank appears, as substantially to have established relationship or of banker, or to any specified treasury bills and treasury bills and treasury certificates or securities of such a State Government subject to limitation specified in paragraph (g) of subsection (l) of this section which limitations shall then apply to the aggregate value of the Federal and State Government security so dealt with.
 
-   3. The bank shall have power-
+3. The bank shall have power-
 
         (a) to carry out open market operations for the purpose of maintaining monetary stability in the economy of the country, and without prejudice to the generality of the foregoing, the Bank may also for the purpose issue, place, sell, repurchase, amortise or redeem securities to be known as '' stabilisation securities'' (which shall constitute is obligations) and the securities shall be issued at such rate of interest and under such conditions of maturity, amortisation, negotiability and redemption as the Bank may deem appropriate;
 
         (b) to issue other forms of securities as it deems necessary for open market operations.
 
-   4. The Bank shall have power-
+4. The Bank shall have power-
 
         (a) to sell or place by allocation to each bank any stabilisation securities issued under subsections (3) of this section;
 
         (b) to repurchase, amortise or redeem in such manner as the Bank may deem appropriate, any such stabilisation securities, and any stabilisation securities repurchased by the Bank shall be extinguished and shall not constitute the assets of the Bank.
 
-   5. Without prejudice to subsections (1) to (4) of this section as relates to the powers of the Bank to grant advances and make provisions for securities, the Bank may, without the exclusion of other banks, grant advances to any authority-
+5. Without prejudice to subsections (1) to (4) of this section as relates to the powers of the Bank to grant advances and make provisions for securities, the Bank may, without the exclusion of other banks, grant advances to any authority-
 
         (a) for fixed periods not exceeding one year at a rate of interest which shall be at least one per-cent above the Bank's minimum rediscount rate; and
 
         (b) except as prescribed in subsection (6) of this section, upon such conditions as the Bank may specify or as prescribed to ensure payment thereof with interest.
 
-   6. The advances referred to in subsection (5) of this section may be granted in any particular case where a guarantee in writing is given by the Federal Government to the Bank on behalf of any such authority so however that-
+6. The advances referred to in subsection (5) of this section may be granted in any particular case where a guarantee in writing is given by the Federal Government to the Bank on behalf of any such authority so however that-
 
         (a) the total advances which may, subject to the provisions of this section, be granted shall not exceed an amount considered by the Bank to be adequate for the authority to commence its operations at the beginning of the crop or produce season;
 
         (b) any such advances shall be secured so soon after the advances have been granted as may be agreed by the Bank (either in part or in whole) as prescribed in paragraph (j) or (k) of this subsection and the said provisions shall be so construed.
 
-   7. Any advances which may be granted by virtue of the provisions of subsections (5) and (6) of this section shall be issued solely for the purpose of financing
+7. Any advances which may be granted by virtue of the provisions of subsections (5) and (6) of this section shall be issued solely for the purpose of financing
 
         (a) the purchasing and marketing operations authorised to be undertaken by any such authority by law under which the authority was established or as may be approved by the Bank; and
 
@@ -334,9 +334,9 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
         Provided that any such authority may, if it so wishes, make advances to any licensed buying agent (within the meaning of any law under which the authority was established) for the purchase of produce for sale to the said authority, and provided also that the quantity of produce to be so purchased is included in the estimated tonnage of crop against which total advances are to be made by the Bank.
 
-   8. Subsections (5) to (8) of this section relate to at any authority of the Federal Government or State Government or two or more State Governments including an interim authority for such purpose by any law in operation in Nigeria.
+8. Subsections (5) to (8) of this section relate to at any authority of the Federal Government or State Government or two or more State Governments including an interim authority for such purpose by any law in operation in Nigeria.
 
-   9. The reference in subsections (5) to (8) of this section to the granting of advances includes a reference to the provision of credit facilities.
+9. The reference in subsections (5) to (8) of this section to the granting of advances includes a reference to the provision of credit facilities.
 
 28. 1. In addition to any its powers under this Decree, the Bank may -
 
@@ -344,9 +344,9 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
         (b) issue guidelines to any person and any institution that engages in the provision of financial services, including operators of bureaux de change, development banks, community banks, discount houses and insurance companies.
 
-   2. The Bank shall take account of matters of confidential nature supplied to the Bank under this section, but where the Bank is satisfied that it is in the national interest and that the person supplying the information does not object to a proposal to publish it within a reasonable time of becoming aware of it, the Bank may, from any information in its possession, compile and publish statistical data, and anything relevant thereto, on the national economy.
+2. The Bank shall take account of matters of confidential nature supplied to the Bank under this section, but where the Bank is satisfied that it is in the national interest and that the person supplying the information does not object to a proposal to publish it within a reasonable time of becoming aware of it, the Bank may, from any information in its possession, compile and publish statistical data, and anything relevant thereto, on the national economy.
 
-   3. Where any person lawfully required to supply information for the purposes of this section -
+3. Where any person lawfully required to supply information for the purposes of this section -
 
         (a) supplies information which he knows to be false or supplies the information recklessly as to its truth or falsity; or
 
@@ -354,13 +354,13 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
         the supply or failure to supply, as the case may be, as therein provided, shall be an offence under this section.
 
-   4. An offence under this section is punishable on conviction by -
+4. An offence under this section is punishable on conviction by -
 
         (a) imprisonment not exceeding three years or with a fine not less than N100,000 or more than N1,000,000 for every false information or with both such imprisonment and line;
 
         (b) a fine of not less than N5,000 or more than N20,000 for every day during which the failure to comply with any requirement of the Bank continues.
 
-   5. A person or institution that fails to comply with any guideline issued under paragraph (b) of subsection (1) of this section shall be liable on conviction -
+5. A person or institution that fails to comply with any guideline issued under paragraph (b) of subsection (1) of this section shall be liable on conviction -
 
         (a) in the case of an institution, to a fine of not less than N100,000 or more than N1,000,000; and
 
@@ -396,9 +396,9 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
 31. 1. The Bank shall be entrusted with Federal Government banking and foreign exchange transactions.
 
-   2. The Bank shall receive and disburse Federal Government moneys and keep account thereof without remuneration for such services.
+2. The Bank shall receive and disburse Federal Government moneys and keep account thereof without remuneration for such services.
 
-   3. In any place where the Bank has no branch, it may appoint another bank to act as its agent for the collection and payment of Federal Government moneys.
+3. In any place where the Bank has no branch, it may appoint another bank to act as its agent for the collection and payment of Federal Government moneys.
 
 32. Notwithstanding the provisions of section 31 of this Decree, the Federal Government may -
 
@@ -408,17 +408,17 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
 33. 1. Notwithstanding the provisions of paragraph (d) of section 29 of this Decree, the Bank may grant temporary advances to the Federal Government in respect of temporary deficiency of budget revenue at such rate of interest as the Bank may determine.
 
-   2. The total amount of such advances outstanding shall not at any time exceed twelve and a half per cent of the estimated recurrent budget revenue of the Federal Government for the year in which the advances are granted.
+2. The total amount of such advances outstanding shall not at any time exceed twelve and a half per cent of the estimated recurrent budget revenue of the Federal Government for the year in which the advances are granted.
 
-   3. All advances made pursuant to this section shall be repaid as soon Government financial year in which they are granted and if such advances remain unpaid at the end of the year, the power of the Bank to grant such further advances in any subsequent year shall not be exercisable, unless and until the outstanding advances have been repaid.
+3. All advances made pursuant to this section shall be repaid as soon Government financial year in which they are granted and if such advances remain unpaid at the end of the year, the power of the Bank to grant such further advances in any subsequent year shall not be exercisable, unless and until the outstanding advances have been repaid.
 
 34. 1. The Bank shall be entrusted with the issue and management of Federal Government loans publicly issued in Nigeria, upon such terms and conditions as may be agreed between the Federal Government and the Bank,
 
-   2. Notwithstanding the provisions of this section, the Bank may appoint agents for the issue and management of Federal Government loans publicly issued in Nigeria.
+2. Notwithstanding the provisions of this section, the Bank may appoint agents for the issue and management of Federal Government loans publicly issued in Nigeria.
 
-   3. The Bank shall have power to perform functions relating to the management for the external debts of the Federal Government as may be directed by the President.
+3. The Bank shall have power to perform functions relating to the management for the external debts of the Federal Government as may be directed by the President.
 
-   4. For the purpose of this section, the Bank shall have power to issue, from time to time, guidelines for the smooth of the Debt conversion Programme of the Federal Government.
+4. For the purpose of this section, the Bank shall have power to issue, from time to time, guidelines for the smooth of the Debt conversion Programme of the Federal Government.
 
 35. The Bank may act as banker to States and Local Government and to funds, institutions or corporations established by Federal, State and Local Governments
 
@@ -450,13 +450,13 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
         (c) maintain as special deposit with the Bank at its head office a percentage of the bank's deposit liabilities or a percentage of an increase or the absolute increase in such deposit liabilities over an amount outstanding on a date an for a period as shall be specified be the Bank,
 
-   2. For the purpose of paragraph (a) of subsection (1) of this section, the Bank shall specify-
+2. For the purpose of paragraph (a) of subsection (1) of this section, the Bank shall specify-
 
         (a) the class of deposit liabilities against which the cash reserves mentioned in that paragraph shall be held;
 
         (b) the ratio of cash reserve which a bank shall so maintain and the banks may be classified into such categories as the Bank may, from time to time, specify in the circular to every bank.
 
-   3. For the purpose of paragraph (a) of subsection (1) of this section, the cash reserves of a bank shall be determined within such period as the Bank may, from time to time, specify, on the basis of the periodic balances of the bank's deposit liabilities and the Bank shall have power-
+3. For the purpose of paragraph (a) of subsection (1) of this section, the cash reserves of a bank shall be determined within such period as the Bank may, from time to time, specify, on the basis of the periodic balances of the bank's deposit liabilities and the Bank shall have power-
 
         (a) to prescribe different cash reserve rations to be maintained by each category of banks;
 
@@ -464,9 +464,9 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
         (c) to require any bank to furnish to it such information and statistics in such form and as often as the Bank may seen necessary for the purpose of satisfying itself that the bank concerned has complied or is complying with the provision s of subsection (1) of this section.
 
-   4. For the purpose of paragraph (b) of subsection (1) of this section, the Bank shall have power, in respect of the specified liquid assets which may, from time to time, be held by a bank, to vary the composition and proportion of each category thereof.
+4. For the purpose of paragraph (b) of subsection (1) of this section, the Bank shall have power, in respect of the specified liquid assets which may, from time to time, be held by a bank, to vary the composition and proportion of each category thereof.
 
-   5. The Bank shall have power -
+5. The Bank shall have power -
 
         (a) to require that all applications to any bank for loans exceeding such amount as the Bank may specify shall be submitted by the bank to the Bank for approval and no such loans shall be made without such approval;
 
@@ -474,11 +474,11 @@ Provided that the Governor or any of the Deputy Governors may by virtue of his o
 
         (c) to fix ceilings on the aggregate amount of loans, advances and discounts granted by any bank and outstanding at any time and the Bank may place limits on the rate of increase in the aggregate amount of such loans, advances and discounts within a specified future period of time.
 
-   6. For the purpose of paragraph (c) of subsection (1) of this section, the Bank shall have power to specify the class of deposits to which the provisions of that subsection shall apply and any special deposits held in accordance with that subsection shall not count as specified liquid assets for the purposes of paragraph (b) of subsection (1) of this section; and subject to the provisions of this subsection, the Bank may, at its discretion, pay interest on such special deposits held by it.
+6. For the purpose of paragraph (c) of subsection (1) of this section, the Bank shall have power to specify the class of deposits to which the provisions of that subsection shall apply and any special deposits held in accordance with that subsection shall not count as specified liquid assets for the purposes of paragraph (b) of subsection (1) of this section; and subject to the provisions of this subsection, the Bank may, at its discretion, pay interest on such special deposits held by it.
 
-   7. The Bank shall have power to prohibit any bank which fails to comply with any directive issued under this section, from extending new loans and advances and from undertaking new investments, until the bank complies with the directive to the satisfaction of the Bank; and may, in addition, levy fines as appropriate under the provisions of section 15 (5) of the Banks and Other Financial Institutions Decree 1991.
+7. The Bank shall have power to prohibit any bank which fails to comply with any directive issued under this section, from extending new loans and advances and from undertaking new investments, until the bank complies with the directive to the satisfaction of the Bank; and may, in addition, levy fines as appropriate under the provisions of section 15 (5) of the Banks and Other Financial Institutions Decree 1991.
 
-   8. Any bank which furnishes false information to the Bank for any purpose under this section shall be guilty of an offence and liable on conviction to a fine of not less than N500,000 for the first offence and to a fine of N1,000,000 for a second or each subsequent offence.
+8. Any bank which furnishes false information to the Bank for any purpose under this section shall be guilty of an offence and liable on conviction to a fine of not less than N500,000 for the first offence and to a fine of N1,000,000 for a second or each subsequent offence.
 
 40. The Bank may appoint as its agent any bank in Nigeria on such terms as may be agreed between the Bank and the bank concerned for the issues, re-issue, exchange and withdrawal of currency notes and coins, or for any other purpose pertaining to the Bank's functions under this Decree.
 
@@ -494,21 +494,21 @@ Provided that, a bank may be barred from participating in clearing for such peri
 
 43. 1. The accounts of the Bank shall be audited by an auditor or auditors appointed by the Board.
 
-   2. Without prejudice to the provisions of subsection (1) of this section, the President may direct the Auditor-General of the Federation to conduct an examination of the accounts of the Bank, and submit a report thereon relating to the issue, re-issue, exchange and withdrawal of currency notes and coins by the Bank and the Bank shall provide all necessary facilitates for the purpose of the examination.
+2. Without prejudice to the provisions of subsection (1) of this section, the President may direct the Auditor-General of the Federation to conduct an examination of the accounts of the Bank, and submit a report thereon relating to the issue, re-issue, exchange and withdrawal of currency notes and coins by the Bank and the Bank shall provide all necessary facilitates for the purpose of the examination.
 
 44. 1. The Bank shall, within two months after the close of each financial year, transmit to the President, a copy of its annual accounts certified by the auditor.
 
-   2. The Bank shall, within four months from the close of each financial year, submit to the President a report on its operations during the year.
+2. The Bank shall, within four months from the close of each financial year, submit to the President a report on its operations during the year.
 
-   3. Any report required to be submitted to the President shall be published by the Bank in such manner as the Governor may direct.
+3. Any report required to be submitted to the President shall be published by the Bank in such manner as the Governor may direct.
 
-   4. The Board shall ensure that accounts submitted pursuant to this section shall as soon as possible be published in the Gazette.
+4. The Board shall ensure that accounts submitted pursuant to this section shall as soon as possible be published in the Gazette.
 
-   5. The Bank shall as soon as may be practicable after the last day of each month, make up and publish a return of its assets and liabilities as at the close of business on that day, or if that day is a holiday, as at the close of business on the last preceding business day.
+5. The Bank shall as soon as may be practicable after the last day of each month, make up and publish a return of its assets and liabilities as at the close of business on that day, or if that day is a holiday, as at the close of business on the last preceding business day.
 
-   6. A copy of the return referred to in subsection (5) of this section shall be forwarded to the President and shall be published in the Gazette.
+6. A copy of the return referred to in subsection (5) of this section shall be forwarded to the President and shall be published in the Gazette.
 
-   7. In the application of this section, the gold tranche position at the International Monetary Fund shall form part of the external reserve assets of the Bank.
+7. In the application of this section, the gold tranche position at the International Monetary Fund shall form part of the external reserve assets of the Bank.
 
 ## Part IX
 
@@ -518,27 +518,27 @@ Provided that, a bank may be barred from participating in clearing for such peri
 
 46. 1. The Bank may, with the approval of the President, make regulations for the better carrying out of the objects and purposes of this Decree.
 
-   2. The Board shall have power to make and alter rules and regulations for the good order and management of the Bank.
+2. The Board shall have power to make and alter rules and regulations for the good order and management of the Bank.
 
    46A.- 1. Neither the Federal Government nor the Bank nor any officer of that Government or Bank, shall be subject to any action, claim or demand by or liability to any person in respect of anything done or omitted to be done in good faith in pursuance or in execution of, or a connection with the execution or intended execution of any power conferred upon that Government, the Bank or such officer, by this Decree.
 
    2. For the purpose of this section, the Minister or any officer duly acting on his behalf shall be deemed to be an officer of the Federal Government and the Governor, any Deputy Governor of the Bank or other employee thereof shall be deemed to be an officer of the Bank.
 
-47. The Bank shall be exempted from the payment of tax under the Companies Income Tax Act 1979.
+   47. The Bank shall be exempted from the payment of tax under the Companies Income Tax Act 1979.
 
-48. The provisions contained in the Schedule to this Decree shall have effect with respect to the proceedings of the Board and the other matter contained therein and the Board shall have the power to amend the provisions of the Schedule as it may deem necessary.
+   48. The provisions contained in the Schedule to this Decree shall have effect with respect to the proceedings of the Board and the other matter contained therein and the Board shall have the power to amend the provisions of the Schedule as it may deem necessary.
 
-49. The provisions of the Companies and Allied Matters Decree 1990 shall not apply to the Bank.
+   49. The provisions of the Companies and Allied Matters Decree 1990 shall not apply to the Bank.
 
-50. Except with the written consent of the Governor, no bank shall hereafter be registered under the provisions of any Federal legislation by a name which includes any of the words "Central", "Federal", "Federation", "National", "Nigerian", "Reserve", "State", "Christian", "Islamic", "Moslem", "Quranic", or "Biblical".
+   50. Except with the written consent of the Governor, no bank shall hereafter be registered under the provisions of any Federal legislation by a name which includes any of the words "Central", "Federal", "Federation", "National", "Nigerian", "Reserve", "State", "Christian", "Islamic", "Moslem", "Quranic", or "Biblical".
 
-51. The Bank shall not be placed in liquidation except pursuant to legislation enacted in that behalf and then only in the manner directed by that legislation.
+   51. The Bank shall not be placed in liquidation except pursuant to legislation enacted in that behalf and then only in the manner directed by that legislation.
 
-52. In furtherance of the provisions of paragraph (c) of section 2 of this Decree, the Bank shall have power to establish a Credit Bureau to collect, in such manner as the Bank may think fit, credit information on the customers of banks and other financial institutions and the Bank may disclose the information so collected in such manner as may be deemed appropriate by the Bank:
+   52. In furtherance of the provisions of paragraph (c) of section 2 of this Decree, the Bank shall have power to establish a Credit Bureau to collect, in such manner as the Bank may think fit, credit information on the customers of banks and other financial institutions and the Bank may disclose the information so collected in such manner as may be deemed appropriate by the Bank:
 
     Provided that the credit information so collected shall be used solely for the purpose of operating the Credit Bureau and that any information disclosed by the Bank to any person or institution shall be confidential between the Bank and the person or institution to whom the information is disclosed.
 
-53. In this Decree, unless the context otherwise requires -
+   53. In this Decree, unless the context otherwise requires -
 
     "Bank" means the Central Bank of Nigeria continued in being by this Decree;
 
@@ -556,7 +556,7 @@ Provided that, a bank may be barred from participating in clearing for such peri
 
     "States" means State within the Federal Republic of Nigeria.
 
-54. 1. This Decree may be cited as the Central Bank of Nigeria Decree 1991.
+   54. 1. This Decree may be cited as the Central Bank of Nigeria Decree 1991.
 
    2. The Central Bank of Nigeria Act 1958, the Central Bank of Nigeria (Currency Conversion) Act 1967 and the Finance Act 1969 are hereby repealed.
 
@@ -683,11 +683,11 @@ Provided that, a bank may be barred from participating in clearing for such peri
 
 11. 1. The Board shall, from time to time, as it deems fit delegates some of its responsibilities to the Committee of Governors.
 
-   2. Formal meetings of the Committee of Governors shall take place a often as may be required but not less than once a month.
+2. Formal meetings of the Committee of Governors shall take place a often as may be required but not less than once a month.
 
-   3. The Committee of Governors shall cause minutes to be duly entered in books provided for that purpose during each of its formal meetings.
+3. The Committee of Governors shall cause minutes to be duly entered in books provided for that purpose during each of its formal meetings.
 
-   4. The Governor shall preside over every meeting but in his absence a Deputy Governor designated by him shall act in his place, and in the absence of both the Governor and any such designated Deputy Governor, one of that other Deputy Governors present shall act as Chairman.
+4. The Governor shall preside over every meeting but in his absence a Deputy Governor designated by him shall act in his place, and in the absence of both the Governor and any such designated Deputy Governor, one of that other Deputy Governors present shall act as Chairman.
 
 12. The Board by resolution shall, for such purposes as it may, from time to time, decide, authorise the Governor, the Deputy Governors or any officer of the Bank to sign documents relating to all aspects of the Bank's business:
 
@@ -703,15 +703,15 @@ Provided that, a bank may be barred from participating in clearing for such peri
 
         (d) member of other agency of the Federal, State and Local Government.
 
-   2. Any remuneration to which any officer or other employee of the Bank is entitled in respect of any appointment made by virtue of the provisions of this Schedule shall be paid direct to the Bank.
+2. Any remuneration to which any officer or other employee of the Bank is entitled in respect of any appointment made by virtue of the provisions of this Schedule shall be paid direct to the Bank.
 
-   3. This Schedule shall not prevent the Bank from employing, at the Board's direction and subject to such terms and conditions as shall be laid down by the Board, part-time advisers for particular purposes and for specific periods of time.
+3. This Schedule shall not prevent the Bank from employing, at the Board's direction and subject to such terms and conditions as shall be laid down by the Board, part-time advisers for particular purposes and for specific periods of time.
 
 14. All officers and employees of the Bank shall be required to sign declarations as in Form 2 in the Annex to this Schedule affirming their allegiance and service to the Bank and pledging themselves to observe strict secrecy respecting all transactions of the Bank.
 
 15. 1. The appointment of a legal practitioner to the Bank and changes in that appointment shall be made by the Bank on the recommendation of the Governor.
 
-   2. Plaints; written statement, affidavits and other documents connected with legal proceedings may be signed and verified on behalf of the Bank by any officer empowered by or under paragraph 12 of this schedule.
+2. Plaints; written statement, affidavits and other documents connected with legal proceedings may be signed and verified on behalf of the Bank by any officer empowered by or under paragraph 12 of this schedule.
 
 16. The board may require any officer or other employee to give the Bank, in such manner as it may require, such security as it may regard reasonable for the faithful discharge of his duty.
 
@@ -724,6 +724,7 @@ Provided that, a bank may be barred from participating in clearing for such peri
 ## Editors' Comment
 
 (_This comment does not form part of the above enactment but it is intended as an explanatory guide_)
+
 1. This decree was amended by Decree No. 79 of 1993, cited as the Central Bank of Nigeria (Amendment) Decree 1993 and made at Abuja on the 25th day of August 1993.
 
 2. It was further amended by decree No 37 of 1998.

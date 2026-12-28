@@ -4,11 +4,11 @@ CAP. L9 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act repeals the Legal Aid Act Cap. L9, Laws of the Federation of Nigeria, 2004, enact the Legal Aid Act, 2011 in line with international standards, provide for the establishment of legal aid and access to justice fund into which financial assistance would be made available to the Council on behalf of the indigent citizens to prosecute their claims in accordance with the Constitution and further to empower the existing Legal Aid Council to be responsible for the operation of a scheme for the grant of legal aid and access to justice in certain matters or proceedings to persons with inadequate resources in accordance with the provision of this Act.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART 1 – ESTABLISHMENT OF THE LEGAL AID COUNCIL
 
@@ -80,9 +80,9 @@ An Act to repeal the Legal aid Act Cap. L9 Laws of the Federation of Nigeria, 20
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria –
 
-### PART 1 – ESTABLISHMENT OF THE LEGAL AID COUNCIL
+## PART 1 – ESTABLISHMENT OF THE LEGAL AID COUNCIL
 
-Establishment of Legal Aid Council.
+### Establishment of Legal Aid Council.
 
 1. (1) There is established the Legal Aid Council (in this Act referred to as “the Council”).
 
@@ -96,7 +96,7 @@ Establishment of Legal Aid Council.
 
 (c) such supporting legal and other staff engaged for the purposes of the efficient performance of the duties and obligations of the Council under or pursuant to this Act.
 
-Qualification and Membership of the Governing Board, etc.
+### Qualification and Membership of the Governing Board, etc.
 
 2. (1) The Governing Board shall comprise of a Chairman, who shall be a retired judge or a legal practitioner of repute of not less than 15 years standing-
 
@@ -128,11 +128,11 @@ Qualification and Membership of the Governing Board, etc.
 
 (4) The First Schedule to this Act shall have effect with respect to the qualifications and tenure of the office of members of the council and other matters contained therein.
 
-Functions of the Governing Board.
+### Functions of the Governing Board.
 
 3. The functions of the Governing Board shall include the establishment of broad policies and strategic plans of the Council in accordance with the provisions of this Act.
 
-Appointment of Director-General of the Council.
+### Appointment of Director-General of the Council.
 
 4. (1) There shall, on the recommendation of the Attorney-General of the Federation, be appointed by the President a Director-General of Legal Aid Council, who shall be the Chief Executive Officer of the Council, who shall be responsible for the day-to-day management of the human, financial and material resources in accordance with this Act.
 
@@ -144,13 +144,13 @@ Appointment of Director-General of the Council.
 
 (5) Subject to subsection (3) of this section, the remuneration of the staff of the Council shall be determined by the Council after consultation with the Salaries and Wages Commission.
 
-Service to the Commission to be pensionable.
+### Service to the Commission to be pensionable.
 
 5. (1) The provisions of the Pension Reform Act shall apply to the Director-General and other members of staff of the Council in the same manner as it applies to persons holding equivalent grades in the public service of the Federation.
 
 (2) Nothing in this section shall be construed as preventing the appointment of a person to any office in the Council on terms, which preclude the grant of a pension and gratuity in respect of that office.
 
-State offices of the Council.
+### State offices of the Council.
 
 6. (1) The following shall form the major Departments as the Councils head office-
 
@@ -174,13 +174,13 @@ State offices of the Council.
 
 (c) Community Legal Service Unit.
 
-Power of the President to give directives to the Council.
+### Power of the President to give directives to the Council.
 
 7. The President may give the Board directives of a general character or relating generally to particular matters with regard to the exercise by the Council of its functions under or pursuant to this Act.
 
-### PART II –LEGAL AID ADVICE
+## PART II –LEGAL AID ADVICE
 
-Scope of legal aid and access to justice
+### Scope of legal aid and access to justice
 
 8. (1) The grant of legal aid, advice and access to justice shall be provided by the Council in 3 broad areas, namely, Criminal Defence Service, Advice and Assistance in Civil matters including legal representation in court and Community Legal Services subject to merits and indigence tests for the parties.
 
@@ -220,9 +220,9 @@ Scope of legal aid and access to justice
 
 (c) achieve a swift and fair resolution of disputes in order to avoid the necessity of a protracted court proceeding.
 
-### PART III – FINANCIAL ASPECTS OF LEGAL AID
+## PART III – FINANCIAL ASPECTS OF LEGAL AID
 
-General Fund and Legal aid and Access to justice Fund
+### General Fund and Legal aid and Access to justice Fund
 
 9. There is established the Legal Aid General Fund for the day-to-day administration of the Council into which shall be paid-
 
@@ -230,7 +230,7 @@ General Fund and Legal aid and Access to justice Fund
 
 (b) such sums as shall be appropriated annually or otherwise provided from time to time by the Government of each State of the Federation and the Federal Capital Territory.
 
-Persons entitled to Legal aid
+### Persons entitled to Legal aid
 
 10. (1) Legal aid shall only be granted to a person whose income does not exceed the national minimum wage.
 
@@ -250,11 +250,11 @@ Provided that –
 
 (6) The rules of any court relating to payment of fees shall not apply to a person granted legal aid.
 
-Ascertainment of means
+### Ascertainment of means
 
 11. (1) In ascertaining the means of any person for the purposes of this Act, that person’s income and his personal and real property shall be taken into account. (2) In assessing a person’s means such of his commitments as may be prescribed, shall be deducted from the resources, which would otherwise be his means.
 
-Power to accept gifts.
+### Power to accept gifts.
 
 12. (1) The Council may accept gifts of land, money or other property upon such terms and conditions, if any as may be specified by the person or organization making the gift. (2) The Council shall not accept any gift if the conditions attached by the person or organization making the gift to the acceptance thereof are inconsistent with the functions of the Council.
 
@@ -262,9 +262,9 @@ Audit
 
 The accounts of the Council shall be audited in accordance with the relevant laws after the end of each financial year by auditors appointed by the Board and the fees of the auditors and the expenses for the audit generally shall be paid from the Legal Aid General Fund.
 
-### PART IV – LEGAL PRACTITIONERS
+## PART IV – LEGAL PRACTITIONERS
 
-Legal Practitioners
+### Legal Practitioners
 
 14. (1) Panels of Legal Practitioners willing to act for persons receiving legal aid (whether gratuitously or otherwise) shall prepare and be maintained by staff of the Council and there may be separate Panels for different purposes and, for different courts and different districts.
 
@@ -272,7 +272,7 @@ Legal Practitioners
 
 (3) Where a legal practitioner is aggrieved by any decision excluding him (whether permanently or temporarily) from any panel he may refer the matter to the Director-General and if he is not satisfied with the decision of the Director-General he may appeal to the Governing Board.
 
-Demand for or receipt of certain payments prohibited
+### Demand for or receipt of certain payments prohibited
 
 15. (1) Subject to the provisions of this Act a legal practitioner or other legal service providers who has acted for a person receiving legal aid shall be paid for so acting b the receipt of certain legal aid Fund and the legal practitioner or legal service provider shall not be entitled to payments charge or recover from a legally assisted person any amount-
 
@@ -290,11 +290,11 @@ Demand for or receipt of certain payments prohibited
 
 (4) In this Part, references to acting for a person receiving legal aid, shall in relation to a legal practitioner, include acting indirectly for such a person, as agent for his legal practitioner so however that any selection from any panel of a legal practitioner to act as agent shall be made by the legal practitioner for whom he is to act: Provided always that the Council shall review the panels of legal practitioners annually and only legal practitioners who have paid their annual subscription or practicing fee to the Nigeria Bar Association can be appointed by the Council to act for persons receiving legal aid.
 
-Lawyer serving Youth Corps to Give free legal aid
+### Lawyer serving Youth Corps to Give free legal aid
 
 16. Notwithstanding the provisions of any other enactment including rules of court, legal practitioners for the time being serving in the National Youth Service Corps shall, if the Council so directs, act for a person receiving legal aid, in which case no professional fees shall be made by the Council except stipend and travelling allowance.
 
-Non-governmental organization law clinic and paralegal.
+### Non-governmental organization law clinic and paralegal.
 
 17. (1) The Council shall maintain a register of non-governmental organizations and law clinics that are engaged in the provision of legal aid or assistance to persons who are entitled to legal aid under this Act.
 
@@ -310,7 +310,7 @@ Pro bono cases and enjoyment of privileges.
 
 (3) It shall be a professional misconduct for any legal practitioner to abandon or otherwise neglect such cases.
 
-Prison monitoring and review cases of awaiting trial inmates.
+### Prison monitoring and review cases of awaiting trial inmates.
 
 19. (1) The Council shall, from time to time, conduct inspection of prisons, police cells and other places where suspected persons are held in order to assess the circumstances under which such persons are detained.
 
@@ -322,9 +322,9 @@ Prison monitoring and review cases of awaiting trial inmates.
 
 (5) The Council may file an application in any appropriate court for the review of the case of any person who has been held in any place of custody without trial for a period exceeding the maximum provided by the Constitution.
 
-### PART V – MISCELLANEOUS AND SUPPLEMENTARY
+## PART V – MISCELLANEOUS AND SUPPLEMENTARY
 
-How information disclosed are to be treated
+### How information disclosed are to be treated
 
 20. (1) All information collected publicly or received by the Council in the discharge of its functions and exercise of its powers under this Act shall be publicly accessible unless the disclosure of such information would be
 
@@ -338,15 +338,15 @@ How information disclosed are to be treated
 
 (3) Any person who otherwise than in compliance with the provisions of this Act or of regulations made thereunder discloses information obtained by him commits an offence and shall be liable on summary conviction to a fine of N50,000.00 or imprisonment for a term not exceeding six months or to both such fine and imprisonment.
 
-Penalty for False Information
+### Penalty for False Information
 
 21. If a person seeking or receiving legal aid or advice in furnishing any information required under or pursuant to this Act, knowingly or recklessly makes any statement which is false in a material particular he commits an offence and shall be liable on summary conviction to a fine of N50, 000.00 or imprisonment for a term not exceeding six months or to both such fine and imprisonment.
 
-Annual reports
+### Annual reports
 
 22. The Council shall in each year make a report to the Attorney-General of its proceed under this Act during the preceding year containing – (a) an account of its operation and transactions, throughout the preceding year; and (b) a statement of its account audited in accordance with section 13 of this Act.
 
-Regulations
+### Regulations
 
 23. (1) The Governing Board may make regulations generally for the better carrying on the purpose of this Act and without prejudice to the generality of the foregoing, such regulations may make provision for –
 
@@ -368,7 +368,7 @@ Regulations
 
 (5) Standard to be observed in assigning a legal practitioner to Community Legal services or other services including fees payable and any other which appear to the Council necessary or desirable for giving effect to the provision of this Act or for preventing abuses.
 
-Interpretation
+### Interpretation
 
 24. (1) In this Act –
 
@@ -392,7 +392,7 @@ Interpretation
 
 (2) In this Act, references to persons seeking or receiving legal aid do not include references to corporate bodies.
 
-Citation
+### Citation
 
 25. This Act may be cited as Legal Aid, 2011.
 

@@ -4,7 +4,7 @@ CAP. E12 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -142,7 +142,7 @@ Miscellaneous
 
 62. Short title.
 
-SCHEDULE
+### Schedule
 
 Mandatorystudy activities
 
@@ -152,7 +152,7 @@ ENVIRONEMNTAL IMPACT ASSESSMENT ACT 1992
 
 The Federal Military Government hereby decrees as follow: -
 
-### Part I
+## Part I
 
 General Principles of Environmental Impact Assessment
 
@@ -234,7 +234,7 @@ General Principles of Environmental Impact Assessment
 
 (2) Wherethe Agency has given certain conditions before the carrying out of the project, the conditions shall be fulfilled before any person or authority shall embark on the project.
 
-### Part II: Environmental Assessment of Projects
+## Part II : Environmental Assessment of Projects
 
 14. (1) Notwithstanding the provisions of Part I of this Decree, an environmental impact assessment shall be required where a Federal, State or Local Government Agency Authority established by the Federal, State or Local Government Council -
 
@@ -664,7 +664,7 @@ Access to Information
 
 59. An application for judicial review in connection with any matter under this Decree shall be refused when. the sole ground for relief established in the application is a is a defect in form or a technical irregularity.
 
-### Part III
+## Part III
 
 Miscellaneous
 
@@ -792,7 +792,7 @@ Miscellaneous
 
 64. This Decree may be cited as the Environmental Impact Assessment Decree 1992
 
-Schedule
+## Schedule
 
 Mandatory Study Activities
 

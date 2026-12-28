@@ -4,7 +4,7 @@ CAP. N133 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Nigerian Shippers' Council.
 
@@ -28,7 +28,7 @@ ARRANGEMENT OF SECTIONS
 
 11. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Council
 
@@ -40,13 +40,13 @@ An Act to establish the Nigerian Shippers' Council to provide a forum for the pr
 
 [1st January, 1977] [Commencement.]
 
-1. Establishment of the Nigerian Shippers' Council
+## 1. Establishment of the Nigerian Shippers' Council
 
 (1) There is hereby established a body to be known as the Nigerian Shippers' Council (in this Act referred to as "the Council") which shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
 (2) The provisions of the Schedule to this Act shall have effect with respect to the procedure of the Council and the other matters therein mentioned.
 
-2. Membership
+## 2. Membership
 
 The Council shall consist of a chairman who shall be appointed by the President and the following other members, that is-
 
@@ -66,7 +66,7 @@ The Council shall consist of a chairman who shall be appointed by the President 
 
 (iii) the Manufacturers' Association of Nigeria.
 
-3. Functions of the Council
+## 3. Functions of the Council
 
 The functions of the Council shall be to-
 
@@ -90,11 +90,11 @@ The functions of the Council shall be to-
 
 (j) carry out such other activities as are conducive to the discharge of its functions under this Act.
 
-4. Power of the Minister to give directions to the Council
+## 4. Power of the Minister to give directions to the Council
 
 Subject to this Act, the Minister may give the Council directions of a general character or relating to particular matters (but not to any individual person or case) with regards to the exercise by the Council of its functions, and it shall be the duty of the Council to comply with the directions.
 
-5. Executive secretary and other members of the staff of the Council
+## 5. Executive secretary and other members of the staff of the Council
 
 (1) There shall be appointed by the Minister, on the nomination of the Council, an executive secretary of the Council.
 
@@ -104,7 +104,7 @@ Subject to this Act, the Minister may give the Council directions of a general c
 
 (4) The Council may, subject to such conditions as it may think fit, delegate any of its powers relating to the appointment of or the exercise of disciplinary control (including dismissal) over its employees to the executive secretary or to any other employee of the Council.
 
-6. Application of the Pensions Act, etc.
+## 6. Application of the Pensions Act, etc.
 
 (1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the executive secretary or that of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
@@ -114,7 +114,7 @@ Subject to this Act, the Minister may give the Council directions of a general c
 
 (4) Nothing in the foregoing provisions shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of service in that office.
 
-7. Financial provisions
+## 7. Financial provisions
 
 (1) The Council shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Council.
 
@@ -130,15 +130,15 @@ Subject to this Act, the Minister may give the Council directions of a general c
 
 (3) The accounts of the Council for each year shall be audited as soon as possible after the end of the year to which they relate by auditors appointed by the Council, with the approval of the Minister of Finance, from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation and the fees of the auditors and the expenses of the audit generally shall be paid by the Council.
 
-8. Annual reports
+## 8. Annual reports
 
 The Council shall prepare and submit to the Minister not later than 30 June in each financial year a report in such form as the Minister may direct on the activities of the Council during the immediately preceding financial year, and shall include in such report a copy of the audited accounts of the Council for that year and the auditor's report thereon.
 
-9. Regulations
+## 9. Regulations
 
 The Minister may make regulations generally for carrying into effect the provisions of this Act.
 
-10. Interpretation
+## 10. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -154,11 +154,13 @@ In this Act, unless the context otherwise requires-
 
 "ship-owner" means the owner, lessee or chatterer of a ship or vessel engaged in the carriage of goods
 
-11. Short title
+## 11. Short title
 
 This Act may be cited as the Nigerian Shippers' Council Act.
 
-SCHEDULE [Section 1 (2).]
+## Schedule
+
+[Section 1 (2).]
 
 Supplementary provisions relating to the Council
 
@@ -212,7 +214,7 @@ Miscellaneous
 
 13. Any member of the Council or any committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council or any committee thereof shall forthwith disclose his interest to the Council and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

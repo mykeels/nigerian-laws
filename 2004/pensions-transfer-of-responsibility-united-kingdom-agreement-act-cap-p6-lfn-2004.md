@@ -4,13 +4,13 @@ CAP. P6 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Transfer of responsibility concerning pensions of certain expatriate officers, etc.
 
 2. Short title.
 
-SCHEDULE
+### Schedule
 
 Agreement between the Governmentof the Federal Republic of Nigeria and the Government of the United Kingdom of Great Britain and Northern Ireland concerning public officers' pensions
 
@@ -56,17 +56,19 @@ An Act to implement the agreement concluded between the Government of the Federa
 
 [1st July, 1979] [Commencement]
 
-1. Transfer of responsibility concerning pensions of certain expatriate officers, etc.
+## 1. Transfer of responsibility concerning pensions of certain expatriate officers, etc.
 
 (1) As from the commencement of this Act, the payment of pensions to certain British subjects who had retired or hereafter retired from any office in any public service in the Federation specified in the Agreement contained in the Schedule to this Act shall no longer be the responsibility of the Government of the Federation or, as the case may require, the Government of a State but shall devolve upon and shall be the responsibility of the Government of the United Kingdom of Great Britain and Northern Ireland in accordance with the terms of the said Agreement.
 
 (2) As from the coming into force of this Act, the provisions of any enactment or law relating to pensions shall not apply to pensions covered by the Agreement and accordingly, the provisions of any such enactment or law shall be read subject to the provisions of this Act.
 
-2. Short title
+## 2. Short title
 
 This Act may be cited as the Pensions (Transfer of Responsibility) (United Kingdom Agreement) Act.
 
-SCHEDULE [Section 1 (1).]
+## Schedule
+
+[Section 1 (1).]
 
 Agreement between the Government of the Federal Republic of Nigeria and the Government of theUnited Kingdom of Great Britain and Northern Ireland concerning public officers' pensions
 
@@ -260,7 +262,7 @@ Citation
 
 This Agreement may be cited as the Public Officers' Pensions (Nigeria) Agreement 1979.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

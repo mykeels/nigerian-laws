@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act prohibits a marriage contract or civil union entered into between persons of same sex, and provides penalties for the solemnization and witnessing of same thereof.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Prohibition of marriage or civil union by persons of same sex.
 
@@ -32,7 +32,7 @@ An Act to prohibit a marriage contract or civil union entered into between perso
 
 Enacted by the National Assembly of the Federal Republic of Nigeria:
 
-Prohibitionof marriage or civil union by persons of same sex
+## Prohibitionof marriage or civil union by persons of same sex
 
 1. (1) A marriage contract or civil union entered into between persons of same sex:
 
@@ -42,7 +42,7 @@ Prohibitionof marriage or civil union by persons of same sex
 
 (2) A marriage contract or civil union entered into between persons of same sex by virtue of a certificate issued by a foreign country is void in Nigeria, and any benefit accruing therefrom by virtue of the certificate shall not be enforced by any court of law.
 
-Solemnizationof same sex marriage in places of worship
+## Solemnizationof same sex marriage in places of worship
 
 2. (1) A marriage contract or civil union entered into between persons of same sex shall not be solemnized in a church, mosque or any other place of worship in Nigeria.
 
@@ -52,13 +52,13 @@ RecognizedMarriage in Nigeria
 
 3 Only a marriage contracted between a man and a woman shall be recognized as valid in Nigeria.
 
-Registrationof homosexual clubs and societies
+## Registrationof homosexual clubs and societies
 
 4. (1) The Registration of gay clubs, societies and organisations, their sustenance, processions and meetings is prohibited.
 
 (2) The public show of same sex amorous relationship directly or indirectly is prohibited.
 
-Offences and Penalties
+## Offences and Penalties
 
 5. (1) A person who enters into a same sex marriage contract or civil union commits an offence and is liable on conviction to a term of 14 years imprisonment.
 
@@ -66,11 +66,11 @@ Offences and Penalties
 
 (3) A person or group of persons who administers, witnesses, abets, or aids the solemnization of a same sex marriage or civil union, or supports the registration, operation and sustenance of gay clubs, societies, organizations, processions or meetings in Nigeria commits an offence and is liable on conviction to a term of 10 years imprisonment.
 
-Jurisdiction
+## Jurisdiction
 
 6. The High Court of a State or of the Federal capital Territory shall have jurisdiction to entertain matters arising from the breach of the provisions of this Act.
 
-Interpretation
+## Interpretation
 
 7. In this Act:
 
@@ -102,7 +102,7 @@ Interpretation
 
 (i) stable unions.
 
-Citation
+## Citation
 
 8. This Act may be cited as the Same Sex Marriage (Prohibition) Act, 2014.
 

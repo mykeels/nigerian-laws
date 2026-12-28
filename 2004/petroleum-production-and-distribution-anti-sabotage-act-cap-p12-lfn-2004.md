@@ -4,7 +4,7 @@ CAP. P12 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Offence of sabotage.
 
@@ -22,7 +22,7 @@ An Act to create offence of sabotage in respect of production and distribution o
 
 [7th November, 1975] [Commencement.]
 
-1. Offence of sabotage
+## 1. Offence of sabotage
 
 (1) Any person who does any of the following things, that is to say-
 
@@ -40,7 +40,7 @@ shall, if by doing that thing he, to any significant extent, causes or contribut
 
 (b) incites, counsels or procures any other person, to do any of the things specified in subsection (1) of this section shall, whether or not that other person actually does the thing in question, be guilty of the offence of sabotage under this Act.
 
-2. Penalty for offence of sabotage
+## 2. Penalty for offence of sabotage
 
 Any person who commits an offence of sabotage under section 1 of this Act, shall be liable on conviction to be sentenced either to death or to imprisonment for a term not exceeding 21 years.
 
@@ -62,7 +62,7 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the Petroleum Production and Distribution (Anti-Sabotage) Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

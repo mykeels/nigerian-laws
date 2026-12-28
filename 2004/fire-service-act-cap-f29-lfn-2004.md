@@ -4,7 +4,7 @@ CAP. F29 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -114,7 +114,7 @@ Interpretation
 
 37. Interpretation.
 
-### PART V III
+## PART V III
 
 Application, etc.
 
@@ -126,31 +126,31 @@ An Act to make provision for the organisation, discipline, powers and duties of 
 
 [1st April, 1964] [Commencement.]
 
-### PART I
+## PART I
 
 Organisation and administration
 
-1. Establishment of the Fire Service
+### 1. Establishment of the Fire Service
 
 There shall be established a fire-fighting service to be known as the Federal Fire Service hereinafter to be known as the "Fire Service").
 
-2. General duties of the Fire Service
+### 2. General duties of the Fire Service
 
 The Fire Service shall be employed for the extinguishment, control and prevention of tire, the saving and protection of life and property and for such other humanitarian and other works as may be required of them under the authority of the Minister.
 
-3. Constitution of the Fire Service
+### 3. Constitution of the Fire Service
 
 The Fire Service shall consist of a Federal Fire Commissioner (in this Act hereinafter referred to as the "Fire Commissioner"), and such other officers and firemen of such ranks as may, from time to time, be appointed by the Federal Civil Service Commission.
 
 The Federal Fire Commissioner
 
-4. Responsibility of the Fire Commissioner and delegation of powers
+### 4. Responsibility of the Fire Commissioner and delegation of powers
 
 (1) The Fire Service shall be under the command of the Fire Commissioner, who subject to the general orders and directions of the Minister, shall be responsible to the Minister for the efficient administration and government of the Fire Service.
 
 (2) Any power conferred and any duty imposed upon the Fire Commissioner may, in the absence of the Fire Commissioner at any time, be exercised or performed by any member of the Fire Service authorised generally or specifically in that behalf by the Fire Commissioner or the Minister.
 
-5. Provision of equipment, training and inspection of buildings etc.
+### 5. Provision of equipment, training and inspection of buildings etc.
 
 The Minister may make provision for fire-fighting, tire prevention and the alleviation of distress, and in particular may secure-
 
@@ -170,7 +170,7 @@ The Minister may make provision for fire-fighting, tire prevention and the allev
 
 (e) efficient arrangements for the giving, when requested, of advice in respect of buildings and other property as to fire prevention or the restriction of the spread of fires, and as to means of escape in case of fire.
 
-6. Powers included in Ministerial powers
+### 6. Powers included in Ministerial powers
 
 The Minister's powers shall include power-
 
@@ -188,11 +188,11 @@ The Minister's powers shall include power-
 
 Enlistment and service
 
-7. Enlistment
+### 7. Enlistment
 
 Every fireman shall, on appointment, be enlisted to serve in the Fire Service for three years, or for such other period as may be fixed by the Federal Civil Service Commission to be reckoned in all cases from the day on which he has been approved for service and taken on to the strength.
 
-8. Re-engagement
+### 8. Re-engagement
 
 (1) Any fireman of good character may within six months before completion of his first period of enlistment and with the prescribed approval, re-engage to serve for a further period of six years and may similarly re-engage for a second period of six years, and may thereafter similarly re-engage either to serve until the expiration of a third period of six years or until he reaches the age of forty-five years (whichever is earlier).
 
@@ -220,7 +220,7 @@ Every fireman shall, on appointment, be enlisted to serve in the Fire Service fo
 
 [Cap. C23.]
 
-9. Transfer of police officers to the Fire Service
+### 9. Transfer of police officers to the Fire Service
 
 (1) Not later than three months after the commencement of this Act, any police officer who is a member of a Police Fire Brigade established under the provisions of the Police Act must declare in writing whether or not he elects to transfer to the Fire Service, and if he so elects to transfer, may with the approval of the Fire Commissioner, and with the consent of the Inspector General, the Police Service Commission and the Federal Civil Service Commission be transferred from the Nigeria Police Force to the Fire Service.
 
@@ -244,11 +244,11 @@ Every fireman shall, on appointment, be enlisted to serve in the Fire Service fo
 
 (8) For the purpose of this section the words "transferred police officer" mean a member of the Nigeria Police Force who has transferred to the Fire Service under the provisions of subsection (1) of this section.
 
-### PART II
+## PART II
 
 Gratuities, annual allowances and pensions
 
-10. Pensions, gratuities and annual allowances
+### 10. Pensions, gratuities and annual allowances
 
 (1) Members of the Fire Service of or above the rank of Leading Fireman who are pensionable under the provisions of the Pensions Act if promoted or re-appointed to such pensionable rank after the expiration of their initial period of enlistment, shall be deemed to be confirmed with effect from the date of such promotion or re-appointment.
 
@@ -274,7 +274,7 @@ Gratuities, annual allowances and pensions
 
 (7) Where a fireman dies while serving in the Fire Service before he has completed three years continuous service, the Minister may, on the recommendation of the Fire Commissioner, award gratuities calculated on the rate of pay pertaining at the date of the death of such fireman bearing such proportion to the gratuities for which he would otherwise have been eligible had he completed six years service at the said rate of pay as the number of years of actual service bears to six years and where any such gratuities are awarded the provisions for the payment of gratuities under subsection (6) of this section shall apply to the payment of such gratuities.
 
-11. Loss of annual allowance of pension on conviction
+### 11. Loss of annual allowance of pension on conviction
 
 If any person to whom an annual allowance or pension has been granted under this Act is convicted before any court in the Federation of Nigeria and sentenced to death, penal servitude, or to any form of imprisonment with hard labour for a period of not less than three months such annual allowance of pension shall cease from the date of conviction:
 
@@ -288,7 +288,7 @@ Provided that-
 
 (d) if after conviction a person whose annual allowance or pension has ceased under this section is granted a free pardon, such annual allowance or pension shall be restored with effect from the date of conviction; but in determining whether arrears of such allowance of pension are payable to such person and in computing the amount thereof, account shall be taken of all moneys paid or applied under the provisions of paragraph (b) or (c) of this subsection.
 
-12. Pension in case of incapacity
+### 12. Pension in case of incapacity
 
 Where a fireman has been permanently incapacitated by an injury sustained or sickness contracted-
 
@@ -310,7 +310,7 @@ Provided that the amount of such pension may be reduced to such an extent as the
 
 Provided further that the annual value of his combined annual allowance and pension shall not exceed fifty-sixtieths of his annual rate of pay at the date he sustained the injury or contracted the sickness.
 
-13. Pensions and gratuities on death
+### 13. Pensions and gratuities on death
 
 (1) Where a fireman who has completed more than three years continuous service dies while serving in the Fire Service, the Minister, on the recommendation of the Fire Commissioner may grant to his estate or to any person being a relative or dependant of such fireman, in addition to any other gratuities payable under the provisions of section 10 of this Act, a sum not exceeding one year's pay.
 
@@ -348,11 +348,11 @@ Provided that-
 
 (b) a step-child or illegitimate child born before the date of the injury or death and wholly or mainly dependent upon the deceased fireman for support.
 
-### PART III
+## PART III
 
 Fire fighting, fire prevention and other services
 
-14. Provision of water supply and regulations thereon
+### 14. Provision of water supply and regulations thereon
 
 The Minister may take all reasonable measures for ensuring the provision of an adequate supply of water, and for securing that it will be available for use, in case of rue may, from time to time, make regulations-
 
@@ -370,7 +370,7 @@ The Minister may take all reasonable measures for ensuring the provision of an a
 
 (g) for the provision of prior notice from the Water Supply Authority to the Fire Service of any proposed installation of new main water pipes, or of the carrying out of major alterations to any existing main pipes; together with details, plans and other information of such proposed works.
 
-15. Regulations, etc.
+### 15. Regulations, etc.
 
 (1) Save as provided by section 14 of this Act, the Minister may, from time to time, make regulations-
 
@@ -404,7 +404,7 @@ and for this purpose the Minister may classify such buildings, structures or pla
 
 (2) If any owner of a building, structure or place feels aggrieved by any regulation, requirement or classification made under paragraph (e) or (f) of subsection (1) of this section, he may apply to the High Court by summons against the Minister for an order of the said Court declaring that the said regulation requirement or classification is unreasonable and should not be made applicable to the said building, structure or place and the High Court shall have jurisdiction to hear and determine such application.
 
-16. Standing orders
+### 16. Standing orders
 
 (1) The Minister may make standing orders-
 
@@ -424,7 +424,7 @@ and for this purpose the Minister may classify such buildings, structures or pla
 
 (2) Such standing orders shall be binding upon all members of the Fire Service and on all persons under training but need not be published in the Federal Gazette.
 
-17. Affixing of fire alarms, etc.
+### 17. Affixing of fire alarms, etc.
 
 (1) Any fire alarm, or any mark indicating the location of any fire hydrant or other water supply as required or prescribed by this Act may be affixed or placed upon any land, or other property for the purposes of this Act without the consent of the owner of such land or other property and without compensation therefore.
 
@@ -436,13 +436,13 @@ and for this purpose the Minister may classify such buildings, structures or pla
 
 "Owner" includes any lessee, tenant, licensee, or occupier.
 
-18. Arrangements with persons within Lagos
+### 18. Arrangements with persons within Lagos
 
 (1) The Minister, on the recommendation of the Fire Commissioner, may enter into arrangements with persons who maintain fire-fighting units within Lagos to secure, on such terms as to payment or otherwise as may be agreed, the provision by those persons of assistance for the purpose of dealing with fires or other emergencies occurring in Lagos.
 
 (2) Members of such fire-fighting units while engaged upon operations under any such arrangements may exercise all of the power and duties, and shall possess all of the immunities exercisable and possessed by members of the Fire Service under this Act.
 
-19. Arrangements with State Governments fire authorities and persons outside Lagos
+### 19. Arrangements with State Governments fire authorities and persons outside Lagos
 
 (1) The Minister, on the recommendation of the Fire Commissioner, and on such terms as to payment or otherwise as may be agreed, may enter into arrangements with-
 
@@ -456,7 +456,7 @@ and for this purpose the Minister may classify such buildings, structures or pla
 
 (2) No arrangement under paragraph (b) of subsection (1) of this section may be entered into by the Minister unless the Government of the State where the fire-fighting service or fire-fighting unit is maintained approves of such arrangement and agrees to indemnify the Fire Service and every member thereof against damages for injury to persons or property caused by any act or omission on their part during the course of such operations within that State, which said act or omission would, if done or omitted to be done within Lagos, be lawful under this or any other Act.
 
-20. Major disaster and relief of distress in States
+### 20. Major disaster and relief of distress in States
 
 (1) If any major disaster occurs anywhere within the Federation outside of Lagos and if either the fire authority or the Commissioner of Police for the State in which said major disaster has occurred so requests, the Fire Commissioner may, in his discretion, provide assistance-
 
@@ -468,11 +468,11 @@ and for this purpose the Minister may classify such buildings, structures or pla
 
 (3) For the purposes of this section, "major disaster" means any flood, fire, hurricane, earthquake, storm or other catastrophe in any part of the Federation which in the determination of the local fire authority or of the Commissioner of Police for the State is, or threatens to be, of sufficient severity and magnitude to warrant assistance by the Fire Service to supplement the efforts and available resources of the fire authority and local fire-fighting services in alleviating the damage, hardship and suffering caused thereby.
 
-### PART IV
+## PART IV
 
 Powers of members of Fire Service
 
-21. Power of firemen and police in extinguishing fires and regulation of traffic
+### 21. Power of firemen and police in extinguishing fires and regulation of traffic
 
 (1) The most senior member of the Fire Service present at any fire shall have the sole charge and control of all operations for extinguishing the tire, including the fixing of the positions of fire engines and apparatus, the attaching of hose to any water pipes, or the use of any water supply, and of the selection of the parts of the building, object, or place, where the fire is or of adjoining buildings, objects or places, against which the water is to be directed; and all other measures deemed by him to be necessary towards the extinguishing of the fire or the assistance of person or animals in distress by reason thereof, or by reason of such fire-fighting or fire prevention measures.
 
@@ -482,7 +482,7 @@ Powers of members of Fire Service
 
 (4) All persons and vehicles using any street or thoroughfare shall yield right of way to fire engines and other mobile fire-fighting equipment proceeding to a fire and operating any prescribed signal audible or visual; and police officers, if present, shall give such assistance as may be necessary for the purpose.
 
-22. Right of members of Fire Service to enter upon lands and injuries and damage when deemed injuries or damage by fire
+### 22. Right of members of Fire Service to enter upon lands and injuries and damage when deemed injuries or damage by fire
 
 (1) Any member of the Fire Service who is on duty or any member of a State or other fire authority or of a fire-fighting unit who is acting within Lagos in pursuance of any arrangement entered into under sections 18 and 19 of this Act, or any police officer, may, without the consent of the owner-
 
@@ -500,15 +500,15 @@ Powers of members of Fire Service
 
 (2) Any injury to person or damage to property caused by any member of the Fire Service or any police officer while acting in the execution of his duties in the extinguishing of fires or in aid or assistance to persons or animals under the provisions of this Act shall be deemed to be injuries or damage by fire.
 
-### PART V
+## PART V
 
 Miscellaneous provisions
 
-23. Establishment of Fire Service Reward Fund
+### 23. Establishment of Fire Service Reward Fund
 
 There shall be established a fund to be called the "Fire Service Reward Fund", into which there shall be paid all pay forfeited by members of the Fire Service for offences against discipline, and all fines levied for assaults on members of the Fire Service. Such fund shall be applied and administered by the Fire Commissioner in accordance with regulations made under section 15 of this Act.
 
-24. Charges for services for Fire Service
+### 24. Charges for services for Fire Service
 
 (1) No charge shall be made for any service rendered by the Fire Service in extinguishing fires.
 
@@ -516,41 +516,41 @@ There shall be established a fund to be called the "Fire Service Reward Fund", i
 
 (3) Any such prescribed charge may be sued for and recovered in a court of competent jurisdiction in the Federation by the Fire Commissioner in his official name with full costs of action from the person charged therewith as a debt to the Government of the Federation.
 
-25. Fire Service not to be used for suppressing civil disturbances
+### 25. Fire Service not to be used for suppressing civil disturbances
 
 Save when expressly so authorised by the Minister or the Fire Commissioner, the Fire Service shall not be employed for the purpose of the prevention, control or suppression of civil commotion, riot, or other civil disturbance.
 
-26. Fire Services' training facilities available to non-members
+### 26. Fire Services' training facilities available to non-members
 
 Any person who is not a member of the Fire Service may, with the approval of the Minister and on such terms as to payment or otherwise as may be prescribed, be admitted to all or part of such training in fire-fighting and fire prevention as is established under this Act for the training of members of the Fire Service.
 
-27. Fire-fighting and fire prevention deemed public purposes
+### 27. Fire-fighting and fire prevention deemed public purposes
 
 For the purposes of the Land Use Act, fire-fighting and fire prevention shall be deemed to be public purposes.
 
-### PART VI
+## PART VI
 
 Offences
 
-28. Contravention of this Act or of Regulations
+### 28. Contravention of this Act or of Regulations
 
 Any person who contravenes or fails to comply with any of the provisions of this Act, or with any regulation or requirement made thereunder, for which no other penalty is specifically provided shall be guilty of an offence and on summary conviction thereof shall be liable to a fine not exceeding forty naira or to imprisonment for a term not exceeding two months or to both such fine and imprisonment.
 
-29. Impersonation of members of the Fire Service
+### 29. Impersonation of members of the Fire Service
 
 Any person not being a member of the Fire Service who puts on or assumes, either in whole or in part, the dress, name, designation or description of any member of the Fire Service, or in any way pretends to be a member of the Fire Service or to possess authority from or on behalf of the Fire Service, for the purpose of obtaining admission into any building or other place, or of doing any act which such person would not by law be entitled to do of his own authority, shall be guilty of an offence, and on summary conviction thereof shall be liable to a fine of two hundred naira or to imprisonment for a term not exceeding one year or to both such fine and imprisonment.
 
-30. Obtaining admission into the Fire Service by fraud
+### 30. Obtaining admission into the Fire Service by fraud
 
 Any person who knowingly uses or attempts to pass off any forged or false certificate, character, letter, or other document for the purpose of obtaining admission into the Fire Service, or who, on applying for admission shall make any false statement whether orally or in writing, shall be guilty of an offence and on summary conviction thereof shall be liable to a fine not exceeding one hundred naira or to a term of imprisonment not exceeding three months or to both such fine and imprisonment; and, if having been admitted to the Fire Service, shall further be liable to dismissal therefrom.
 
-31. Communication of confidential or secret information
+### 31. Communication of confidential or secret information
 
 (1) Any member of the Fire Service who at any time communicates or attempts to communicate any confidential or secret information obtained by him in the course of his duties as a member of the Fire Service to any unauthorised person shall be guilty of an offence and on summary conviction thereof shall be liable to a fine not exceeding one hundred naira or to a term of imprisonment not exceeding three months or to both such fine and imprisonment, and shall further be liable to dismissal from the Fire Service.
 
 (2) For the purposes of this section, an "unauthorised person" means any person other than a person to whom a member of the Fire Service is authorised by the Minister to communicate such information.
 
-32. Obstruction of and assault on members of the Fire Service and obstruction of fire engines
+### 32. Obstruction of and assault on members of the Fire Service and obstruction of fire engines
 
 Any person who-
 
@@ -558,21 +558,21 @@ Any person who-
 
 (b) wilfully obstructs or delays the passage of any fire engine or other mobile fire-fighting equipment proceeding to a fire, shall be guilty of an offence under this Act and on summary conviction thereof shall be liable to a fine not exceeding four hundred naira or to both such fine and imprisonment.
 
-33. Failure to yield right of way to fire engines
+### 33. Failure to yield right of way to fire engines
 
 Any person who fails to yield right of way to a fire engine or other mobile fire-fighting equipment as required by this Act, shall be guilty of an offence and on summary conviction thereof shall be liable to a fine not exceeding twenty naira or to imprisonment for a term not exceeding one month, or to both such fine and imprisonment.
 
-34. False alarm
+### 34. False alarm
 
 Any person who wilfully gives or causes to be given a false alarm of a fire to the Fire Service maintained in pursuance of this Act or to any member of such Fire Service shall be guilty of an offence and upon summary conviction thereof shall be liable to a fine not exceeding one hundred naira or to imprisonment for a term not exceeding three months or to both such fine and imprisonment.
 
-35. Interference with fire-fighting equipment
+### 35. Interference with fire-fighting equipment
 
 (1) Any person who unlawfully interferes with, damages, or removes any fire fighting equipment maintained by the Fire Service shall be guilty of an offence, and upon summary conviction thereof shall be liable to a fine not exceeding one hundred naira or to imprisonment for a term not exceeding three months, or to both such fine and imprisonment.
 
 (2) For the purposes of this section "fire-fighting equipment" includes any fire engine, mobile fire-fighting equipment, fire extinguisher, fire escape, fire alarm, fire hydrant, fire hydrant cover, or any post, pillar, plate, tablet or other mark used to indicate the position of a fire hydrant or other source of water; or any other equipment so prescribed.
 
-36. Contravention or failure to comply with regulations in respect of buildings
+### 36. Contravention or failure to comply with regulations in respect of buildings
 
 (1) Any person who-
 
@@ -590,11 +590,11 @@ Any person who wilfully gives or causes to be given a false alarm of a fire to t
 
 (4) For the purposes of this section, "building" includes any building, structure or place or any multiple dwelling.
 
-### PART VII
+## PART VII
 
-Interpretation
+### Interpretation
 
-37. Interpretation
+### 37. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -622,7 +622,7 @@ In this Act, unless the context otherwise requires-
 
 "Prescribed" means prescribed by this Act or by regulations made under this Act.
 
-### PART VIII
+## PART VIII
 
 Application, etc.
 
@@ -632,7 +632,7 @@ This Act may be cited as the Fire Service Act.
 
 FIRE SERVICE ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. E11 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 Establishmentof the Council for the Regulation of Engineering in Nigeria, etc.
 
@@ -60,9 +60,9 @@ Professional discipline
 
 23. Short title.
 
-SCHEDULE
+### Schedule
 
-First Schedule
+### First Schedule
 
 Supplementaryprovisions relating to the Council
 
@@ -124,13 +124,13 @@ Establishmentof the Council for the Regulation of Engineering in Nigeria, etc.
 
 [First Schedule.]
 
-2. Financial provisions
+## 2. Financial provisions
 
 (1) The Council shall prepare and submit to the Minister not later than the 31st day of December of the year in which this subsection comes into force (so however that for that year the Minister may, if he considers it necessary, extend the period) and of each subsequent year, an estimate of its expenditure and income during the next succeeding financial year.
 
 (2) The Council shall keep proper records in respect of each financial year and proper records in relation to those accounts and shall cause its accounts to be audited as soon as may be after the end of the financial year to which the accounts relate, by a firm of auditors approved as respects that year by the Minister.
 
-3. Control of Council by Minister
+## 3. Control of Council by Minister
 
 (1) The Minister may give to the Council directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions and it shall be the duty of the Council to comply with the directions.
 
@@ -142,7 +142,7 @@ Establishmentof the Council for the Regulation of Engineering in Nigeria, etc.
 
 The register
 
-4. Preparation and maintenance of the register
+## 4. Preparation and maintenance of the register
 
 (1) It shall be the duty of the Council to appoint a fit person to be Registrar for the purposes of this Act.
 
@@ -188,7 +188,7 @@ The register
 
 (b) upon the expiration of that period sends in like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the relevant part of the register; and the Council may direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
-5. Publication of register and lists of corrections
+## 5. Publication of register and lists of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -202,7 +202,7 @@ The register
 
 Registration
 
-6. Registration as engineers
+## 6. Registration as engineers
 
 (1) Subject to section 16 and to rules made under section 4 (4) of this Act, a person shall be entitled to be fully registered under this Act if-
 
@@ -232,7 +232,7 @@ Registration
 
 (3) Subject as aforesaid, a person shall be entitled to be provisionally registered under this Act in the cases specified in section 12 of this Act.
 
-7. Titles to be used by registered persons
+## 7. Titles to be used by registered persons
 
 (1) A registered engineer shall use the abbreviation "Engr" before his name.
 
@@ -242,7 +242,7 @@ Registration
 
 (4) A registered engineering craftsman shall use his full title with his trade in bracket under his name.
 
-8. Transfer from one register to the other
+## 8. Transfer from one register to the other
 
 (1) An engineering craftsman may apply to transfer to the register of engineering technicians if he obtains the Ordinary National Diploma Certificate or an approved equivalent educational qualification and the required working experience.
 
@@ -256,7 +256,7 @@ Registration
 
 (c) passes a university degree programme or any examination conducted by any other body authorised by the Council.
 
-9. Approval of courses, qualifications and institutions
+## 9. Approval of courses, qualifications and institutions
 
 (1) Subject to subsection (2) of this section, the Council may approve for the purposes of section 6 of this Act-
 
@@ -292,7 +292,7 @@ Registration
 
 (8) The National Universities Commission, the National Board for Technical Education or any other engineering body shall impose any necessary sanction on any institution failing to provide facilities under subsection (7) of this section.
 
-10. Power to compile list of establishments, etc.
+## 10. Power to compile list of establishments, etc.
 
 (1) The Council shall have power to compile the list of establishments which maintain adequate facilities for the training of engineering personnel.
 
@@ -304,7 +304,7 @@ Registration
 
 (4) The Council shall promote and update practitioners of the engineering profession through continuing education.
 
-11. Registration of consultants
+## 11. Registration of consultants
 
 (1) The Council shall register annually all organisations performing engineering consultancy services,
 
@@ -314,7 +314,7 @@ Registration
 
 Providedthat the Council shall not be involved in the registration of contractors.
 
-12. Supervision of instructions and examinations leading to approved qualifications
+## 12. Supervision of instructions and examinations leading to approved qualifications
 
 (1) It shall be the duty of the Council to keep itself informed of the nature of-
 
@@ -334,7 +334,7 @@ and for the purposes of performing that duty the Council may appoint, either fro
 
 (3) On receiving a report made in pursuance of this section, the Council shall as soon as may be, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month, beginning with the date of the request.
 
-13.Certificate of experience
+## 13. Certificate of experience
 
 (1) A person who, after obtaining an approved qualification, satisfies the conditions mentioned in subsection (2) of this section, shall be entitled to receive free of charge a certificate of experience in the prescribed form from the person in charge of the institution mentioned in that subsection.
 
@@ -358,11 +358,11 @@ and for the purposes of performing that duty the Council may appoint, either fro
 
 Professional discipline
 
-14. The Directorate of the National Youth Service Corps to communicate location of engineers
+## 14. The Directorate of the National Youth Service Corps to communicate location of engineers
 
 The Directorate of the National Youth Service Corps shall communicate the location of graduate engineers and engineering technologists to the Council.
 
-15. Establishment of Disciplinary Tribunal and Investigating Panel
+## 15. Establishment of Disciplinary Tribunal and Investigating Panel
 
 (1) There shall be a tribunal, to be known as the Registered Engineers Disciplinary Tribunal (hereafter in this Act referred to as "the Tribunal"), which shall be charged with the duty of considering and determining any case referred to it by the Panel established by the following provisions of this section and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
@@ -378,7 +378,7 @@ The Directorate of the National Youth Service Corps shall communicate the locati
 
 (5) The provisions of the Second Schedule to this Act shall, so far as applicable to the Tribunal and the Panel respectively, have effect with respect to those bodies.
 
-16. Penalties for unprofessional conduct
+## 16. Penalties for unprofessional conduct
 
 (1) Where-
 
@@ -416,7 +416,7 @@ the Tribunal may, if it thinks fit, give a direction reprimanding that person if
 
 Miscellaneousand general
 
-17.Provisional registration of persons not citizens of Nigeria
+## 17. Provisional registration of persons not citizens of Nigeria
 
 (1) Where a person satisfies the Council-
 
@@ -440,7 +440,7 @@ Providedthat nothing in this subsection shall preclude the Council from giving a
 
 (6) The Registrar, as directed from time to time by the Council, shall remove from the register the name of any person ceasing to be entitled to the benefit of this section.
 
-18.Offences
+## 18. Offences
 
 (1) Any person not a registered engineer who-
 
@@ -480,11 +480,11 @@ Providedthat nothing in this subsection shall preclude the Council from giving a
 
 (4) In this section "public service" includes service as a registered engineer in or with any institution or corporation (Federal or State) or State-owned company.
 
-20.Recovery of fees, etc.
+## 20. Recovery of fees, etc.
 
 Withoutprejudice to any rule of law whereby a contract may be avoided for inconsistency with an enactment, a person other than a fully registered engineer shall not be entitled to recover by process of law, fees or other valuable consideration whatsoever in respect of any act, matter or thing done or omitted to be done by him in intended pursuance of any contract while purporting to act as a registered engineer.
 
-21.Regulations, rules and orders
+## 21. Regulations, rules and orders
 
 Any power to make regulations, rules or orders conferred by this Act shall include power-
 
@@ -498,7 +498,7 @@ Provided that the Council shall not be involved in the registration of contracto
 
 [1992 No. 27.]
 
-22.Interpretation, etc.
+## 22. Interpretation, etc.
 
 (1) In this Act, unless the context otherwise requires-
 
@@ -544,13 +544,13 @@ Provided that the Council shall not be involved in the registration of contracto
 
 (3) Any approval, consent, direction, notice, observation, report, representation or request authorised or required to be given or made by or under this Act shall be in writing and may, without prejudice to any other method of service, but subject to the provisions of rules made under the Second Schedule to this Act, be served by post.
 
-23. Short title
+## 23. Short title
 
 This Act may be cited as the Engineers (Registration, etc.) Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 Supplementaryprovisions relating to the Council
 
@@ -614,7 +614,7 @@ Miscellaneous
 
 (2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal, may be made or executed on behalf of the Council by any person generally or specially authorised to act for that purpose by the Council.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Supplementaryprovisions relating to the Disciplinary Tribunal and Investigating Panel
 

@@ -4,7 +4,7 @@ CAP. S17 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Duty to furnish information and power to require works in connection with certain surveys.
 
@@ -20,7 +20,7 @@ An Act to provide for the furnishing to the Director of Federal Surveys of infor
 
 [13th September, 1962] [Commencement.]
 
-1. Duty to furnish information and power to require works in connection with certain surveys
+## 1. Duty to furnish information and power to require works in connection with certain surveys
 
 (1) No survey work within the meaning of this Act shall be carried out unless the person responsible for carrying out the work has given to the Director of Federal Surveys (in this Act referred to as “the Director”), not less than three months then next preceding the day on which the work commences, or such shorter period as the Director may allow, notice of the work in accordance with the provisions of this section.
 
@@ -84,7 +84,7 @@ An Act to provide for the furnishing to the Director of Federal Surveys of infor
 
 (iii) solely for the purpose of determining boundaries of any property.
 
-2. Offences
+## 2. Offences
 
 (1) A person (other than the Director) who fails to comply with any requirement made by or in pursuance of the foregoing section shall be guilty of an offence and liable—
 
@@ -94,7 +94,7 @@ An Act to provide for the furnishing to the Director of Federal Surveys of infor
 
 (2) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-3. Compensation
+## 3. Compensation
 
 (1) Any person whose property is transferred to the Minister by section 1 of this Act, or who incurs expense or suffers loss by reason of the provisions of subsection (3) or (5) of that section, shall—
 
@@ -104,13 +104,13 @@ An Act to provide for the furnishing to the Director of Federal Surveys of infor
 
 (2) Any expenses incurred by the Minister by virtue of the foregoing subsection shall be defrayed out of moneys provided by the National Assembly.
 
-4. Short title
+## 4. Short title
 
 This Act may be cited as the Survey Co-ordination Act.
 
 SURVEY CO-ORDINATION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

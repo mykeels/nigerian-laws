@@ -4,7 +4,7 @@ CAP. A20 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Establishment and Composition of the Armed Forces
 
@@ -470,7 +470,7 @@ Rules of Procedure, etc.
 
 182. Interpretationof this Part of this Act.
 
-### PART XVI
+## PART XVI
 
 Appeals from Courts-Martial
 
@@ -514,7 +514,7 @@ Appeals from Courts-Martial
 
 202. Right of further appeal to the Supreme Court.
 
-### PART XVII
+## PART XVII
 
 Forfeitures and Deductions
 
@@ -532,7 +532,7 @@ Forfeitures and Deductions
 
 209. Remission of forfeitures and deductions.
 
-### PART XVIII
+## PART XVIII
 
 Enforcement of Maintenance and Affiliation Orders by Deduction from pay
 
@@ -546,7 +546,7 @@ Enforcement of Maintenance and Affiliation Orders by Deduction from pay
 
 214. Service of process in maintenance proceedings.
 
-### PART XIX - Billeting and Requisitioning of Vehicles
+## PART XIX - Billeting and Requisitioning of Vehicles
 
 Billeting
 
@@ -594,7 +594,7 @@ General
 
 234. Bringinginto operation of sections 215 and sections 225 of this Act.
 
-### PART XX - General Provisions
+## PART XX - General Provisions
 
 Privileges and Exemptions for Members of the Forces
 
@@ -662,7 +662,7 @@ Miscellaneous Provisions
 
 261. Powers of certain officers to take statutory declarations.
 
-### PART XXI
+## PART XXI
 
 Reservists and Pensioners
 
@@ -682,7 +682,7 @@ Reservists and Pensioners
 
 269. Regulations as to reservists and pensioners.
 
-### PART XXII
+## PART XXII
 
 Supplementary and Miscellaneous Provisions
 
@@ -738,21 +738,21 @@ Miscellaneous
 
 292. Short title.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 Alternative Offences of which Accused may be convicted by Court-Martial
 
-SECOND SCHEDULE
+## Second Schedule
 
 Supplementary Provisions as to Payment for Requisitioned Vehicles
 
-THIRD SCHEDULE
+## Third Schedule
 
 Armed Forces Services' Corresponding Rank Structure (officer)
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 Armed Forces Services' Corresponding Rank Structure (Soldiers, Ratings and Aircraftmen)
 
@@ -4744,9 +4744,9 @@ This Act may be cited as the Armed Forces Act and shall come into force on 6 Jul
 
 ________________________
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 142 (6).]
 
@@ -4756,103 +4756,73 @@ Offences charged
 
 Alternative Offences Charged
 
-1.
-
-An offence under subsection (1) of section 45
+1. An offence under subsection (1) of section 45
 
 An offence under subsection (2) of section 45
 
-2.
-
-An offence under subsection (1) of section 46
+2. An offence under subsection (1) of section 46
 
 An offence under subsection (2) of section 46
 
-3.
-
-Communicating with or giving intelligence to the enemy either with intent to assist the enemy or without authority
+3. Communicating with or giving intelligence to the enemy either with intent to assist the enemy or without authority
 
 Disclosing information without authority.
 
-4.
-
-An offence under subsection (1) of section 52.
+4. An offence under subsection (1) of section 52.
 
 An offence under subsection (2) of section 52.
 
-5.
-
-Striking his superior officer.
+5. Striking his superior officer.
 
 5. (a) Using violence to his superior officer other than by striking him.
 
 (b) Offering violence to his superior officer.
 
-6.
-
-Using violence to his superior officer otherwise than by strikinghim.
+6. Using violence to his superior officer otherwise than by strikinghim.
 
 Offering violence to his superior officer.
 
-7.
-
-Using threatening language to his superior officer
+7. Using threatening language to his superior officer
 
 Using insubordinate language to his superior officer.
 
-8.
-
-Disobeying in such a manner as to show wilful defiance of authority, a lawful command given or sent to him personally.
+8. Disobeying in such a manner as to show wilful defiance of authority, a lawful command given or sent to him personally.
 
 Disobeying a lawful command.
 
-9.
-
-Desertion.
+9. Desertion.
 
 Absence without leave.
 
-10.
-
-Attempting to desert.
+10. Attempting to desert.
 
 Absence without leave.
 
-11.
-
-Stealing any property.
+11. Stealing any property.
 
 Fraudulently misapplying the property.
 
-12.
-
-An offence under section 66 involving wilfulness.
+12. An offence under section 66 involving wilfulness.
 
 The corresponding offence involving negligence.
 
-13.
-
-An offence under subsection (1) of section 85.
+13. An offence under subsection (1) of section 85.
 
 An offence under subsection (2) of section 85.
 
-14.
-
-An offence under section 86 involving striking.
+14. An offence under section 86 involving striking.
 
 (a) The corresponding offence involving the use of violence other than striking.
 
 (b) The corresponding offence involving the offering of violence.
 
-15.
-
-An offence under section 86 involving the use of violence other than striking.
+15. An offence under section 86 involving the use of violence other than striking.
 
 The corresponding offence involving the offering of violence.
 
 _________________________
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Sections 228 (1), (6) and 232.]
 
@@ -4896,7 +4866,7 @@ Supplementary Provisions as to Payment for Requisitioned Vehicles
 
 _____________________
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 289.]
 
@@ -4908,97 +4878,73 @@ Navy
 
 Air Force
 
-1.
-
-Field Marshal
+1. Field Marshal
 
 Admiral of the Fleet
 
 Marshal of the Nigerian Air Force
 
-2.
-
-General
+2. General
 
 Admiral
 
 Air Chief Marshal
 
-3.
-
-Lieutenant General
+3. Lieutenant General
 
 Vice-Admiral
 
 Air Marshal
 
-4.
-
-Major General
+4. Major General
 
 Rear Admiral
 
 Air Vice-Marshal
 
-5.
-
-Brigadier
+5. Brigadier
 
 Commodore
 
 Air Commodore
 
-6.
-
-Colonel
+6. Colonel
 
 Captain
 
 Group Captain
 
-7.
-
-Lieutenant Colonel
+7. Lieutenant Colonel
 
 Commander
 
 Wing Commander
 
-8.
-
-Major
+8. Major
 
 Lieutenant Commander
 
 Squadron Leader
 
-9.
-
-Captain
+9. Captain
 
 Lieutenant
 
 Flight Lieutenant
 
-10.
-
-Lieutenant
+10. Lieutenant
 
 Sub- Lieutenant
 
 Flying Officer
 
-11.
-
-Second Lieutenant
+11. Second Lieutenant
 
 Acting Sub-Lieutenant
 
 Pilot Officer
 
-12.
-
-No equivalent
+12. No equivalent
 
 Mid-Shipman
 
@@ -5006,7 +4952,7 @@ No equivalent
 
 _______________________
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 [Section 289.]
 
@@ -5018,73 +4964,55 @@ Navy
 
 Air Force
 
-1.
-
-No equivalent
+1. No equivalent
 
 Warrant Chief Petty Officer
 
 Air Warrant officer
 
-2.
-
-Warrant officer Class I
+2. Warrant officer Class I
 
 Chief Petty Officer
 
 Master Warrant officer
 
-3.
-
-Warrant officer Class II
+3. Warrant officer Class II
 
 Petty Officer
 
 Warrant officer
 
-4.
-
-Staff Sergeant
+4. Staff Sergeant
 
 Leading Rating
 
 Flight Sergeant
 
-5.
-
-Sergeant
+5. Sergeant
 
 As above
 
 Sergeant
 
-6.
-
-Corporal
+6. Corporal
 
 No Equivalent
 
 Corporal
 
-7.
-
-Lance-corporal
+7. Lance-corporal
 
 Able Rating
 
 Lance-corporal
 
-8.
-
-Private
+8. Private
 
 Ordinary Rating
 
 Aircraftman
 
-9.
-
-Recruit
+9. Recruit
 
 Trainee
 
@@ -5092,7 +5020,7 @@ Recruit
 
 _____________________________
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

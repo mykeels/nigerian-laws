@@ -4,7 +4,7 @@ CAP. N12 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -78,7 +78,7 @@ Transitional provisions, etc.
 
 24. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Board
 
@@ -88,15 +88,15 @@ An Act to establish the National Business and Technical Examinations Board to ha
 
 [23rd August, 1993] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the National Business and Technical Examinations Board, etc.
+### Establishment of the National Business and Technical Examinations Board, etc.
 
-1. Establishment of the National Business and Technical Examinations Board
+### 1. Establishment of the National Business and Technical Examinations Board
 
 There is hereby established a body to be known as the National Business and Technical Examinations Board (in this Act referred to as "the Board") which shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Membership of the Board
+### 2. Membership of the Board
 
 (1) The Board shall consist of a chairman and the following other members, that is-
 
@@ -128,7 +128,7 @@ There is hereby established a body to be known as the National Business and Tech
 
 (2) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
 
-3. Functions of the Board
+### 3. Functions of the Board
 
 Notwithstanding the provisions of any other enactment the Board shall have responsibility to-
 
@@ -158,7 +158,7 @@ Notwithstanding the provisions of any other enactment the Board shall have respo
 
 (i) carry out such other activities as are necessary or expedient for the full discharge of all or any of the functions conferred on it under or pursuant to this Act.
 
-4. Tenure of office of members of the Board
+### 4. Tenure of office of members of the Board
 
 (1) The chairman of the Board shall hold office for a period of three years from the date of his appointment and shall be eligible for re-appointment for a further period of three years and no more.
 
@@ -170,17 +170,17 @@ Notwithstanding the provisions of any other enactment the Board shall have respo
 
 (3) The members of the Board shall be paid such remuneration and allowances as the Minister may, from time to time, determine.
 
-5. Removal from office of member of the Board
+### 5. Removal from office of member of the Board
 
 (1) The Minister may, with the approval of the President, at any time remove any member from office, if he is of the opinion that it is not in the interest of the Board for the member to continue in office and shall notify the member in writing to that effect.
 
 (2) Where the Board is satisfied that the continued presence on the Board of any member is not in the national interest or the interest of the Board, the Board may recommend to the Minister that the member concerned be removed from his office; and if the Minister, after making such inquiries as he considers necessary, approves of the recommendations, he may in writing declare the office of the member vacant.
 
-### PART II
+## PART II
 
 Registrar and other staff
 
-6. Registrar to the Board
+### 6. Registrar to the Board
 
 (1) The President shall, on the recommendation of the Minister, appoint for the Board a Registrar who shall have appropriate qualifications.
 
@@ -190,7 +190,7 @@ Registrar and other staff
 
 (4) Subject to this section, the Registrar shall hold office on such terms as to emoluments and otherwise as may be specified in his letter of appointment, and as may, from time to time, be approved by the President.
 
-7. Other staff of the Board
+### 7. Other staff of the Board
 
 (1) The Board may, from time to time, appoint such other persons to assist the Registrar in the performance of his functions under this Act.
 
@@ -198,7 +198,7 @@ Registrar and other staff
 
 (3) The remuneration and tenure of office of the other staff of the Board shall be determined by the Board.
 
-8. Application of Pensions Act
+### 8. Application of Pensions Act
 
 (1) It is hereby declared that service in the Board shall be approved service for the purpose of the Pensions Act, and accordingly, employees of the Board shall, in respect of their service in the Board, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
@@ -206,7 +206,7 @@ Registrar and other staff
 
 (3) For the purpose of the application of the Pensions Act, any power exercisable thereunder by a Minister or authority of the Federal Government (not being the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Board and not by any other person or authority.
 
-9. Office and premises
+### 9. Office and premises
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions under this Act, the Board may-
 
@@ -216,7 +216,7 @@ Registrar and other staff
 
 (2) The Board may, subject to the Land Use Act, sell or lease any land, offices or premises held by it and no longer required for the performance of its functions under this Act.
 
-10. Acquisition of land
+### 10. Acquisition of land
 
 (1) Wherever there is any hindrance to the acquisition by the Board of any land required for any purpose of the Board under this Act (including any failure by the Board to reach an agreement as to the amount to be paid in respect of the acquisition), the Minister may, on the application of the Board and after such enquiry as he may think fit, declare that the land is required for the service of the Board.
 
@@ -236,7 +236,7 @@ Registrar and other staff
 
 shall be a sufficient description of the land for the purposes of an application under that subsection.
 
-11. Staff regulations
+### 11. Staff regulations
 
 (1) The Board may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the staff of the Board and without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -246,11 +246,11 @@ shall be a sufficient description of the land for the purposes of an application
 
 (2) Staff regulations made under subsection (1) of this section, shall not have effect until approved by the Minister and when so approved the same shall not be published in the Gazette but the Board shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-### PART III
+## PART III
 
 Financial provisions
 
-12. Fund of the Board
+### 12. Fund of the Board
 
 (1) The Board shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Board.
 
@@ -274,27 +274,27 @@ Financial provisions
 
 (e) such other expenses incurred by the Board in the discharge of its functions under this Act.
 
-13. Power to accept gifts, etc.
+### 13. Power to accept gifts, etc.
 
 (1) The Board may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person making the gift.
 
 (2) The Council shall not accept, any gift if the conditions attached by the person making the gift to the acceptance thereof are inconsistent with the functions of the Board under this Act.
 
-14. Power to borrow
+### 14. Power to borrow
 
 The Board may, with the consent of or in accordance with the authority of the Minister, borrow on such terms and conditions, such sums of money as the Board may require in the exercise of the functions conferred on it under this Act.
 
-15. Annual estimates, accounts and audit
+### 15. Annual estimates, accounts and audit
 
 (1) The Board shall prepare and submit to the Minister not later than 30 September of each year or such other time as may be directed by the Minister, an estimate of its expenditure and income during the next succeeding year.
 
 (2) The Board shall keep proper accounts and proper records in relation thereto and when certified by the Board such accounts shall be audited by an auditor to be appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-### PART IV
+## PART IV
 
-Establishment and functions of the Post-Examinations Investigation Committee, etc.
+### Establishment and functions of the Post-Examinations Investigation Committee, etc.
 
-16. Establishment and functions of the Post-Examination Investigation Committee
+### 16. Establishment and functions of the Post-Examination Investigation Committee
 
 (1) There is hereby established a committee to be known as the Post-Examination Investigation Committee (in this Act referred to as "the Committee") which shall be charged with the duty of-
 
@@ -306,7 +306,7 @@ Establishment and functions of the Post-Examinations Investigation Committee, et
 
 (3) The chairman and members of the Committee shall be appointed by the Board on the approval of the Minister.
 
-17. Offences and penalties
+### 17. Offences and penalties
 
 (1.) The Committee established under section 16 of this Act shall have power to investigate any person for any of the offences specified in this section.
 
@@ -348,11 +348,11 @@ who, before or during the period of the conduct of an examination, knowingly or 
 
 is guilty of an offence and liable on conviction to a fine of N5, 000 or to imprisonment for a term offive years or to both such tine and imprisonment.
 
-### PART V
+## PART V
 
 Miscellaneous and supplementary
 
-18. Power to obtain information
+### 18. Power to obtain information
 
 (1) For the purposes of carrying out the functions conferred on the Board under this Act, the Registrar or any other employee of the Board authorised in that behalf-
 
@@ -362,17 +362,17 @@ Miscellaneous and supplementary
 
 (2) It shall be the duty of any person required to furnish information pursuant to sub-section (1) of this section to comply with the notice within a reasonable period of time.
 
-19. Annual reports
+### 19. Annual reports
 
 (1) The Board shall, not later than 30 July in each year prepare and submit to the Minister a report of its activities during the immediately preceding year and shall include in such report a copy of the audited accounts of the Board and the auditors' report thereon.
 
 (2) The Minister shall, as soon as may be after the receipt of the report, present the report to the President together with any comments thereon as may be made by him.
 
-### PART VI
+## PART VI
 
-Transitional provisions, etc.
+### Transitional provisions, etc.
 
-20. Transitional provisions
+### 20. Transitional provisions
 
 (1) At the commencement of this Act, the power of the West African Examinations Council over the conduct of the examinations, tests or issuance of certificates referred to in section 3 (a) of this Act, shall by virtue of this Act and without further assurance, be vested in the Board.
 
@@ -380,11 +380,11 @@ Transitional provisions, etc.
 
 (3) The determination of a court of law, tribunal or other authority or person made in a proceeding or cause of action referred to in subsection (2) of this section, may be enforced by or against the Board, to the same extent that the proceeding, cause of action or determination could have been continued, commenced or enforced by or against the West African Examinations Council as if this Act had not been made.
 
-21. Power of the Minister to give directives
+### 21. Power of the Minister to give directives
 
 The Minister may give to the Board directives of a general nature with respect to any of the functions of the Board and it shall be the duty of the Board to comply with such directives or cause them to be complied with.
 
-22. Regulations
+### 22. Regulations
 
 The Board may, with the approval of the Minister, make regulations generally for the carrying into effect of the provisions of this Act and without prejudice to the generality of the foregoing, regulations may provide for-
 
@@ -394,7 +394,7 @@ The Board may, with the approval of the Minister, make regulations generally for
 
 (c) the obligations of institutions involved in presenting candidates for the examinations conducted by the Board.
 
-23. Interpretation
+### 23. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -408,11 +408,13 @@ In this Act, unless the context otherwise requires-
 
 "Registrar" means the Registrar of the Board appointed pursuant to section 6 of this Act.
 
-24. Short title
+### 24. Short title
 
 This Act may be cited as the National Business and Technical Examinations Board Act.
 
-SCHEDULE [Section 2 (2).]
+## Schedule
+
+[Section 2 (2).]
 
 Supplementary provisions relating to the Board
 
@@ -452,7 +454,7 @@ Miscellaneous
 
 (3) Any document purporting to be a document duly executed under the seal of the Board shall be received in evidence and shall, unless and until the contrary is proved, be presumed to be so executed.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

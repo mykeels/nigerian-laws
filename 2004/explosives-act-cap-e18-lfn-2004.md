@@ -4,7 +4,7 @@ CAP. E18 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Power to make regulations with respect to explosives.
 
@@ -16,7 +16,7 @@ An Act to make provisions for the control of explosives for the purpose of maint
 
 [1st January, 1967] [Commencement. ]
 
-1. Power to make regulations with respect to explosives
+## 1. Power to make regulations with respect to explosives
 
 (1) The Minister responsible for explosives may by regulations make such provision with respect to explosives as he considers expedient for the purpose of maintaining and securing public safety.
 
@@ -34,13 +34,13 @@ An Act to make provisions for the control of explosives for the purpose of maint
 
 (f) the seizure of explosives in respect of which an offence is alleged to have been or has been committed and the forfeiture of explosives in respect of which such offence has been committed.
 
-2. Short title
+## 2. Short title
 
 This Act may be cited as the Explosives Act.
 
 EXPLOSIVES ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

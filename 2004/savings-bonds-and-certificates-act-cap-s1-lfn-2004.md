@@ -4,7 +4,7 @@ CAP. S1 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Power to raise loans in Nigeria by the issue of securities through the Post Office.
 
@@ -16,7 +16,7 @@ An Act to authorise the raising of loans in Nigeria by the issue of certain secu
 
 [5th June, 1962] [Commencement.]
 
-1. Power to raise loans in Nigeria by the issue of securities through the Post Office
+## 1. Power to raise loans in Nigeria by the issue of securities through the Post Office
 
 (1) With a view to providing further facilities for the investment of small savings, the Minister of the government of the Federation responsible for finance may, subject to the provisions of this Act, raise loans in Nigeria for the purposes of the development programme, not exceeding in the aggregate the sum of N20,000,00 or such larger sum as the Minister may by order specify.
 
@@ -46,11 +46,11 @@ An Act to authorise the raising of loans in Nigeria by the issue of certain secu
 
 "securities", unless the context otherwise requires, means securities issued by virtue of this Act.
 
-2. Short title
+## 2. Short title
 
 This Act may be cited as the Saving Bonds and Certificates Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

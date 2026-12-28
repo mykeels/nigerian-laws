@@ -6,333 +6,183 @@ CAP. B2 L.F.N. 2004
 
 [This Act incorporates the Bankruptcy (Amendment) Act No 109 of 1992]
 
-Arrangement of Rules
+## Arrangement of Rules
 
-### Part I: Proceedingsfrom Act of Bankruptcy to discharge
+### Part I : Proceedingsfrom Act of Bankruptcy to discharge
 
 Acts of Bankruptcy
 
-1.
+1. Acts of bankruptcy.
 
-Acts of bankruptcy.
+2. Bankruptcy notices.
 
-2.
+3. Jurisdiction to make receiving order.
 
-Bankruptcy notices.
+4. Conditions on which creditor may petition.
 
-3.
+5. Liability of firm to have receiving order made against it.
 
-Jurisdiction to make receiving order.
+6. Powers of Official Receiver and duties of debtor on petition being filed.
 
-4.
+7. Creditor's petition and order thereon.
 
-Conditions on which creditor may petition.
+8. Debtor's petition and order thereon.
 
-5.
+9. Appearance of Official Receiver on petition.
 
-Liability of firm to have receiving order made against it.
+10. Effect of receiving order.
 
-6.
+11. Power to appoint interim receiver.
 
-Powers of Official Receiver and duties of debtor on petition being filed.
+12. Power to stay pending proceedings.
 
-7.
+13. Power to appoint special manager.
 
-Creditor's petition and order thereon.
+14. Advertisement of receiving order.
 
-8.
+15. First and other meetings of creditors.
 
-Debtor's petition and order thereon.
-
-9.
-
-Appearance of Official Receiver on petition.
-
-10.
-
-Effect of receiving order.
-
-11.
-
-Power to appoint interim receiver.
-
-12.
-
-Power to stay pending proceedings.
-
-13.
-
-Power to appoint special manager.
-
-14.
-
-Advertisement of receiving order.
-
-15.
-
-First and other meetings of creditors.
-
-16.
-
-Debtor's statement of affairs.
+16. Debtor's statement of affairs.
 
 Public examination of debtor
 
-17.
+17. Public examination of debtor.
 
-Public examination of debtor.
+18. Compositions and schemes of arrangement.
 
-18.
+19. Adjudication of bankruptcy
 
-Compositions and schemes of arrangement.
+20. Adjudication of bankruptcy where composition not accepted or not approved.
 
-19.
+21. Appointment of trustee.
 
-Adjudication of bankruptcy
+22. Committee of inspection.
 
-20.
-
-Adjudication of bankruptcy where composition not accepted or not approved.
-
-21.
-
-Appointment of trustee.
-
-22.
-
-Committee of inspection.
-
-23.
-
-Power to accept composition or scheme after adjudication.
+23. Power to accept composition or scheme after adjudication.
 
 Control over person and property of debtor
 
-24.
+24. Duties of debtor as to discovery and realization of property.
 
-Duties of debtor as to discovery and realization of property.
+25. Arrest of debtor under certain circumstances.
 
-25.
+26. Re-direction of debtor's telegrams and letters.
 
-Arrest of debtor under certain circumstances.
+27. Inquiry as to debtor's conduct, dealings and property.
 
-26.
+28. Discharge of bankrupt.
 
-Re-direction of debtor's telegrams and letters.
+29. Effect of discharge.
 
-27.
+30. Power of court to annul adjudication in certain cases.
 
-Inquiry as to debtor's conduct, dealings and property.
+31. Automatic discharge of a bankrupt.
 
-28.
-
-Discharge of bankrupt.
-
-29.
-
-Effect of discharge.
-
-30.
-
-Power of court to annul adjudication in certain cases.
-
-31.
-
-Automatic discharge of a bankrupt.
-
-### Part II: Administration of property
+### Part II : Administration of property
 
 Proof of debts
 
-32.
+32. Description of debts provable in bankruptcy.
 
-Description of debts provable in bankruptcy.
+33. Mutual credit and set off.
 
-33.
+34. Rules as to proof of debts.
 
-Mutual credit and set off.
+35. Priority of costs and charges.
 
-34.
+36. Priority of debts.
 
-Rules as to proof of debts.
+37. Preferential claims in case of apprenticeship.
 
-35.
+38. Landlord's power of distress.
 
-Priority of costs and charges.
-
-36.
-
-Priority of debts.
-
-37.
-
-Preferential claims in case of apprenticeship.
-
-38.
-
-Landlord's power of distress.
-
-39.
-
-Postponement of husband's and wife's claims.
+39. Postponement of husband's and wife's claims.
 
 Property available for payment of debts
 
-40.
+40. Relation back of trustee's title.
 
-Relation back of trustee's title.
+41. Description of bankrupt's property divisible amongst creditors.
 
-41.
-
-Description of bankrupt's property divisible amongst creditors.
-
-42.
-
-Provisions as to second bankruptcy.
+42. Provisions as to second bankruptcy.
 
 Effect of bankruptcy on antecedent and other transactions
 
-43.
+43. Restriction of rights of creditor under execution or attachment.
 
-Restriction of rights of creditor under execution or attachment.
+44. Duties of bailiff as to goods taken in execution.
 
-44.
+45. Avoidance of general assignments of book debts unless registered.
 
-Duties of bailiff as to goods taken in execution.
+46. Avoidance of preference in certain cases.
 
-45.
+47. Protection of bona fide transaction without notice.
 
-Avoidance of general assignments of book debts unless registered.
+48. Recovery of property transferred without knowledge of receiving order.
 
-46.
+49. Validity of certain payments to bankrupt and assignee.
 
-Avoidance of preference in certain cases.
-
-47.
-
-Protection of bona fide transaction without notice.
-
-48.
-
-Recovery of property transferred without knowledge of receiving order.
-
-49.
-
-Validity of certain payments to bankrupt and assignee.
-
-50.
-
-Dealings with undischarged bankrupt.
+50. Dealings with undischarged bankrupt.
 
 Realisation of Property
 
-51.
+51. Possession of property by trustee.
 
-Possession of property by trustee.
+52. Seizure of property of bankrupt.
 
-52.
+53. Sale of property out of Nigeria.
 
-Seizure of property of bankrupt.
+54. Appropriation of portion of pay etc. to creditors.
 
-53.
+55. Vesting and transfer of property.
 
-Sale of property out of Nigeria.
+56. Disclaimer of onerous property.
 
-54.
+57. Powers of trustee to deal with property.
 
-Appropriation of portion of pay etc. to creditors.
+58. Powers exercisable by trustee with permission of committee of inspection.
 
-55.
+59. Power to allow bankrupt to manage property.
 
-Vesting and transfer of property.
+60. Allowance to bankrupt for maintenance or service.
 
-56.
+61. Right of trustee to inspect goods pawned, etc.
 
-Disclaimer of onerous property.
+62. Limitation of trustees powers in relation to copyright.
 
-57.
-
-Powers of trustee to deal with property.
-
-58.
-
-Powers exercisable by trustee with permission of committee of inspection.
-
-59.
-
-Power to allow bankrupt to manage property.
-
-60.
-
-Allowance to bankrupt for maintenance or service.
-
-61.
-
-Right of trustee to inspect goods pawned, etc.
-
-62.
-
-Limitation of trustees powers in relation to copyright.
-
-63.
-
-Protection of Official Receiver and trustee from personal liability in certain cases.
+63. Protection of Official Receiver and trustee from personal liability in certain cases.
 
 Distribution of Property
 
-64.
+64. Declaration and distribution of dividends.
 
-Declaration and distribution of dividends.
+65. Joint and separate dividends.
 
-65.
+66. Provision for creditors residing at a distance, etc.
 
-Joint and separate dividends.
+67. Right of creditor who has not proved debt before declaration of a dividend.
 
-66.
+68. Interest on debts.
 
-Provision for creditors residing at a distance, etc.
+69. Final dividends.
 
-67.
+70. No action for dividend.
 
-Right of creditor who has not proved debt before declaration of a dividend.
-
-68.
-
-Interest on debts.
-
-69.
-
-Final dividends.
-
-70.
-
-No action for dividend.
-
-71.
-
-Right of bankrupt to surplus.
+71. Right of bankrupt to surplus.
 
 ### Part III
 
 Official receiver
 
-72.
+72. The Official Receiver.
 
-The Official Receiver.
+73. Status of Official Receiver.
 
-73.
+74. Duties of Official Receiver as regards the debtor's conduct.
 
-Status of Official Receiver.
+75. Duties of Official Receiver as to debtor's estate.
 
-74.
-
-Duties of Official Receiver as regards the debtor's conduct.
-
-75.
-
-Duties of Official Receiver as to debtor's estate.
-
-### Part IV: Trustees in bankruptcy
+### Part IV : Trustees in bankruptcy
 
 Official Name
 
@@ -340,83 +190,49 @@ Official Name
 
 Appointment
 
-77.
+77. Power to appoint joint or successive trustees.
 
-Power to appoint joint or successive trustees.
-
-78.
-
-Proceedings in case of vacancy in office of trustees.
+78. Proceedings in case of vacancy in office of trustees.
 
 Control of Trustee
 
-79.
+79. Discretionary powers of trustee and control thereof.
 
-Discretionary powers of trustee and control thereof.
+80. Appeal to court against trustee.
 
-80.
-
-Appeal to court against trustee.
-
-81.
-
-Control of court over trustee.
+81. Control of court over trustee.
 
 Remuneration
 
-82.
+82. Remuneration of trustee.
 
-Remuneration of trustee.
-
-83.
-
-Allowance and taxation of costs.
+83. Allowance and taxation of costs.
 
 Receipts, payments, accounts and audit
 
-84.
+84. Trustee to furnish list of creditors.
 
-Trustee to furnish list of creditors.
+85. Trustee to furnish statement of accounts.
 
-85.
+86. Annual statement of proceedings.
 
-Trustee to furnish statement of accounts.
+87. Trustee not to pay into private accounts.
 
-86.
+88. Payment of money into banks.
 
-Annual statement of proceedings.
+89. Records and account to be kept by trustee.
 
-87.
-
-Trustee not to pay into private accounts.
-
-88.
-
-Payment of money into banks.
-
-89.
-
-Records and account to be kept by trustee.
-
-90.
-
-Audit of trustee's account.
+90. Audit of trustee's account.
 
 Vacation of Office by Trustee
 
-91.
+91. Release of trustee.
 
-Release of trustee.
+92. Office of trustee vacated by insolvency.
 
-92.
+93. Removal of trustee.
 
-Office of trustee vacated by insolvency.
-
-93.
-
-Removal of trustee.
-
-### Part V: Constitution, Procedure and Powers of Court
+### Part V : Constitution, Procedure and Powers of Court
 
 Jurisdiction
 
@@ -428,51 +244,29 @@ Review and Appeals
 
 Procedure
 
-96.
+96. General rules of procedure.
 
-General rules of procedure.
+97. Discretionary power of court.
 
-97.
+98. Consolidation of petitions.
 
-Discretionary power of court.
+99. Power to change or substitute creditors.
 
-98.
+100. Continuance of proceedings on death of debtor.
 
-Consolidation of petitions.
+101. Power to stay proceedings.
 
-99.
+102. Power to present petition against one partner.
 
-Power to change or substitute creditors.
+103. Power to dismiss petition against some respondents only.
 
-100.
+104. Actions by trustee and bankrupt's partner.
 
-Continuance of proceedings on death of debtor.
+105. Actions on joint contracts.
 
-101.
+106. Proceedings in partnership
 
-Power to stay proceedings.
-
-102.
-
-Power to present petition against one partner.
-
-103.
-
-Power to dismiss petition against some respondents only.
-
-104.
-
-Actions by trustee and bankrupt's partner.
-
-105.
-
-Actions on joint contracts.
-
-106.
-
-Proceedings in partnership
-
-### Part VI: Supplemental Provisions
+### Part VI : Supplemental Provisions
 
 Disobedience to order of court
 
@@ -480,13 +274,9 @@ Disobedience to order of court
 
 Application of Act
 
-108.
+108. Exclusion of corporations and companies.
 
-Exclusion of corporations and companies.
-
-109.
-
-Administration in bankruptcy of estate of person dying insolvent.
+109. Administration in bankruptcy of estate of person dying insolvent.
 
 General Regulations
 
@@ -494,155 +284,91 @@ General Regulations
 
 Fees and Remuneration
 
-111.
+111. Fees and remuneration.
 
-Fees and remuneration.
-
-112.
-
-Disposal of Official Receiver's fees.
+112. Disposal of Official Receiver's fees.
 
 Evidence
 
-113.
+113. Evidence of proceedings at meetings of creditors.
 
-Evidence of proceedings at meetings of creditors.
+114. Evidence of proceedings in bankruptcy.
 
-114.
+115. Swearing of affidavit.
 
-Evidence of proceedings in bankruptcy.
+116. Death of debtor or witness.
 
-115.
+117. Statements made by Official Receiver or trustee through an interpreter.
 
-Swearing of affidavit.
-
-116.
-
-Death of debtor or witness.
-
-117.
-
-Statements made by Official Receiver or trustee through an interpreter.
-
-118.
-
-Certificate of appointment of trustee.
+118. Certificate of appointment of trustee.
 
 Miscellaneous
 
-119.
+119. Computation of time.
 
-Computation of time.
+120. Service of notices.
 
-120.
+121. Formal defect not to invalidate proceedings.
 
-Service of notices.
+122. Exemptions of deeds, etc. from stamp duty.
 
-121.
+123. Action of corporations, partners, etc.
 
-Formal defect not to invalidate proceedings.
-
-122.
-
-Exemptions of deeds, etc. from stamp duty.
-
-123.
-
-Action of corporations, partners, etc.
-
-124.
-
-Certain provisions to bind the State.
+124. Certain provisions to bind the State.
 
 Unclaimed Funds' or Dividends
 
 125. Unclaimed and undistributed dividends or funds.
 
-### Part VII: Disqualificationof Bankruptcy
+### Part VII : Disqualificationof Bankruptcy
 
-126.
+126. Disqualifications of bankrupt.
 
-Disqualifications of bankrupt.
+127. Offences and penalty.
 
-127.
+128. Vacation of office, etc. by bankrupt.
 
-Offences and penalty.
+### Part VIII : Bankruptcy offences
 
-128.
+129. Fraudulent debtors.
 
-Vacation of office, etc. by bankrupt.
+130. Certain offences by persons other than the debtor.
 
-### Part VIII: Bankruptcy offences
+131. Undischarged bankrupt obtaining credit.
 
-129.
+132. Frauds by bankrupts, etc.
 
-Fraudulent debtors.
+133. Bankrupt guilty of gambling, etc.
 
-130.
+134. Bankrupt failing to keep proper account.
 
-Certain offences by persons other than the debtor.
+135. Bankrupt absconding with property.
 
-131.
+136. Debtor concealing himself to avoid service, etc.
 
-Undischarged bankrupt obtaining credit.
+137. False claim, etc.
 
-132.
+138. Order by court for prosecution on report of trustee.
 
-Frauds by bankrupts, etc.
+139. Criminal liability after discharge or composition.
 
-133.
+140. Trial and punishment of offences.
 
-Bankrupt guilty of gambling, etc.
+141. Summary trial.
 
-134.
+### Part IX : Supplementary
 
-Bankrupt failing to keep proper account.
+142. Interpretation.
 
-135.
-
-Bankrupt absconding with property.
-
-136.
-
-Debtor concealing himself to avoid service, etc.
-
-137.
-
-False claim, etc.
-
-138.
-
-Order by court for prosecution on report of trustee.
-
-139.
-
-Criminal liability after discharge or composition.
-
-140.
-
-Trial and punishment of offences.
-
-141.
-
-Summary trial.
-
-### Part IX: Supplementary
-
-142.
-
-Interpretation.
-
-143.
-
-Bankruptcy Act
+143. Bankruptcy Act
 
 An Act to make provisions for declaring as bankrupt any person who cannot pay his debts of a specified amount and to disqualify him from holding certain elective and other public offices or from practicing any regulated profession (except as an employee).
 
 [20th day of April 1979] [Commencement]
 
-### Part I: Proceedings from act of bankruptcy to discharge
+## Part I : Proceedings from act of bankruptcy to discharge
 
-Acts of Bankruptcy
+### Acts of Bankruptcy
 
 1. A debtor commits an act of bankruptcy in each of the following cases-
 
@@ -826,7 +552,7 @@ but the court may in either case for special reasons extend the time.
 
 (11) Where the debtor suffers from any mental or physical disability as in the opinion of the court makes him unfit to attend his public examination, or is absent from Nigeria, the court may make an order dispensing with such examination or direction that the debtor be examined on such terms, in such manner and at such place as to the court seems expedient.
 
-Compositions and Schemes of Arrangement
+### Compositions and Schemes of Arrangement
 
 18. (1) Where a debtor intends to make a proposal for a composition in satisfaction of his debts or a proposal for a scheme of arrangement of his affairs, he shall, within seven days of submitting his statement of affairs or within such time thereafter as the Official Receiver may fix, lodge with the Official Receiver a proposal in writing, signed by him, embodying the terms of the composition or scheme which he is desirous of submitting for the consideration of his creditors and setting out particulars of any sureties or securities proposed.
 
@@ -1048,7 +774,7 @@ Provided further that, if at any time after the expiration of two years from the
 
 31. Notwithstanding the provisions of sections 28 to 30 of this Act, a bankrupt shall be discharged after five years from the date a receiving order was made against him.
 
-### Part II: Administrationof property
+## Part II : Administrationof property
 
 Proof of debts
 
@@ -1340,9 +1066,9 @@ Distribution of property
 
 71. The bankrupt shall be entitled to any surplus remaining after payment in full of his creditors, with interest, as by this Act provided, and of the costs, charges and expenses of the proceedings under the bankruptcy petition.
 
-### Part III
+## Part III
 
-Official receiver
+### Official receiver
 
 72. (1) The Minister shall, by an instrument published in the Gazette designate an officer of the Ministry as the Official Receiver.
 
@@ -1390,7 +1116,7 @@ Official receiver
 
 (3) TheOfficial Receiver shall account to the court and pay over all moneys and deal with all securities in such manner as the court from time to time directs.
 
-### Part IV: Trustees in bankruptcy
+## Part IV : Trustees in bankruptcy
 
 Official name
 
@@ -1516,7 +1242,7 @@ Vacation of officer by trustee
 
 (e) that the interests of the creditors require it, the court may remove him from his office and appoint another person in his place.
 
-### Part V: Constitution, Procedure and Powers of Court
+## Part V : Constitution, Procedure and Powers of Court
 
 Jurisdiction
 
@@ -1564,11 +1290,11 @@ Procedure
 
 106. Any two or more persons, being partners, or any person carrying on business under a partnership name, may take proceedings or be proceeded against under this Act in the name of the firm, but in such case the court may, on application by any person interested, order the names of the persons who are partners in such firm or the name of such person to be disclosed in such manner, and verified on oath or otherwise, as the court may direct.
 
-### Part VI
+## Part VI
 
 Supplemental Provisions
 
-Disobedience to order of court
+### Disobedience to order of court
 
 107. Wheredefault is made by a trustee, debtor or other person in obeying any order or direction made or given by the court under this Act, the court may make an immediate order for the committal of such trustee, debtor or other person for contempt of court:
 
@@ -1606,7 +1332,7 @@ General Regulations
 
 110. The Minister may, with the approval of the National Council of Ministers, make regulations not inconsistent the Act and any general rules made thereunder for the carrying into effect the objects of this Act.
 
-Fees and Remuneration
+### Fees and Remuneration
 
 111. The President of the court may, with the approval of the National Council of Ministers, prescribe a scale of fees and percentages to be charged for or in respect of proceedings under this Act.
 
@@ -1670,7 +1396,7 @@ Unclaimed Funds or Dividends
 
 (6) After any money has remained unclaimed in the Bankruptcy Estates Account for a period of five years it shall be paid into the Consolidated Revenue Fund of the Federation.
 
-### Part VII: Disqualification of bankrupt
+## Part VII : Disqualification of bankrupt
 
 126. (1) Where a person is adjudged bankrupt under this Act, he shall, subject to the other provisions of this Act, be disqualified for -
 
@@ -1708,7 +1434,7 @@ Unclaimed Funds or Dividends
 
 (6) Any person guilty of an offence under this Part, in respect of which no penalty is imposed pursuant to any other enactment, shall be liable on conviction to a fine of N1,000 or imprisonment for six months or to both such fine and imprisonment.
 
-### Part VIII: Bankruptcy offences
+## Part VIII : Bankruptcy offences
 
 129. (1) Any person who has been adjudged bankrupt or in respect of whose estate a receiving order has been made shall, in each of the cases following, be guilty of an offence under this Act -
 
@@ -1830,7 +1556,7 @@ and shall be liable on conviction to imprisonment for one year or N200 fine or t
 
 141. Any offence under this Act may be dealt with summarily by a magistrate.
 
-### Part IX: Supplementary
+## Part IX : Supplementary
 
 142. In this Act, unless the context otherwise requires-
 

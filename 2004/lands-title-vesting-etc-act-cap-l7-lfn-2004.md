@@ -4,7 +4,7 @@ CAP. L7 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Vesting of ownership of lands in the Federal Government of Nigeria.
 
@@ -26,23 +26,23 @@ An Act to provide among other things, for the vesting of the title of all land w
 
 [1st January, 1975] [Commencement.]
 
-1. Vesting of ownership of lands in the Federal Government of Nigeria
+## 1. Vesting of ownership of lands in the Federal Government of Nigeria
 
 (1) For the avoidance of any doubt and notwithstanding anything to the contrary contained in the Constitution of the Federal Republic of Nigeria or any enactment, law or vesting instrument, the title to all the lands within 100 metres limit of the 1967 shoreline of Nigeria and any other land reclaimed from any lagoon, sea or ocean in or bordering Nigeria or of oceans bordering the Federal Republic of Nigeria shall, to the exclusion of any right accruing to anybody corporate or un-incorporate or industry, vest in the Federal Government of Nigeria without any further assurance than this Act.
 
 (2) Accordingly, any purported title to any land referred to in subsection (1) of this section held by any State or local government, any individual or by any body corporate or un-incorporate before the commencement of this Act, is hereby vested in the Federal Government of Nigeria.
 
-2. Control and management of lands
+## 2. Control and management of lands
 
 All the lands referred to in section 1 of this Act shall be controlled and managed for and on behalf of the Federal Government of Nigeria by the Federal Ministry charged with responsibility for lands and land matters or any other authority designated by that Ministry for the purposes of this Act.
 
-3. Invalidation of all allocations, etc.
+## 3. Invalidation of all allocations, etc.
 
 (1) Any lease purportedly granted by any State or local government, individual or anybody corporate or un-incorporate or any agency of the State or local government, in respect of any such land, before the commencement of this Act shall abate, be null and void and of no effect whatsoever.
 
 (2) In subsection (1) of this section, "agency" includes any statutory corporation or any other statutory body (corporate or un-incorporate) or any company wholly owned by the State or local government or any individual or body corporate or un-incorporate.
 
-4. Regularisation of leases
+## 4. Regularisation of leases
 
 (1) Subject to this Act, the holder of a lease purportedly granted before the commencement of this Act by any of the persons referred to in section 3 of this Act, shall be deemed to have been granted the said lease by the Federal Government of Nigeria.
 
@@ -54,17 +54,17 @@ All the lands referred to in section 1 of this Act shall be controlled and manag
 
 (5) Where the contravention is by a body corporate, it shall be guilty of an offence and liable on conviction to a fine of N20,000 on the first conviction and N5,000 for each day on which the offence continues and in addition to the revocation of the lease.
 
-5. Registration of property to which Act applies
+## 5. Registration of property to which Act applies
 
 The Registrar of Titles in the Federal Land Registry in which any land referred to in subsection (1) of this Act is situate shall, without the payment of any fee, register the title to the said property in the name of the Federal Government of Nigeria and ensure that the registration is effected free of any encumbrances as provided in this Act.
 
-6. Short title
+## 6. Short title
 
 This Act may be cited as the Lands (Title Vesting, etc.) Act.
 
 LANDS (TITLE VESTING, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

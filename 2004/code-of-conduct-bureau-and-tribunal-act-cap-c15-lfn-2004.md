@@ -4,7 +4,7 @@ CAP. C15 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -72,15 +72,15 @@ Miscellaneous
 
 27. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Form (CCB.1)
 
 Public officers for the purposes of the Code of Conduct
 
-THIRD SCHEDULE
+### Third Schedule
 
 Code of Conduct Tribunal Rules of Procedure
 
@@ -92,11 +92,11 @@ Corruption by public servants for the breaches of its provisions.
 
 [Commencement.] [1st January, 1991]
 
-### PART I
+## PART I
 
 Code of Conduct Bureau
 
-1. Establishment of the Code of Conduct Bureau
+### 1. Establishment of the Code of Conduct Bureau
 
 (1) There is hereby established a bureau to be known as the Code of Conduct Bureau (in this Act referred to as "the Bureau").
 
@@ -110,11 +110,11 @@ Code of Conduct Bureau
 
 (4) The chairman and any member shall vacate office upon attaining the age of seventy.
 
-2. Aims and objectives of the Bureau
+### 2. Aims and objectives of the Bureau
 
 The aims and objectives of the Bureau shall be to establish and maintain a high standard of morality in the conduct of government business and to ensure that the actions and behaviour of public officers conform to the highest standards of public morality and accountability.
 
-3. Functions of the Bureau
+### 3. Functions of the Bureau
 
 The functions of the Bureau shall be to-
 
@@ -128,17 +128,17 @@ The functions of the Bureau shall be to-
 
 Providedthat where the person concerned makes a written admission of such breach or non-compliance, no reference to the Tribunal shall be necessary.
 
-4. Members of staff of the Bureau
+### 4. Members of staff of the Bureau
 
 (1) Subject to the provisions of this Act, the tenure of office of staff of the Bureau shall be the same as that provided for in respect of officers in the civil service of the Federation.
 
 (2) The power to appoint members of staff of the Bureau and to exercise disciplinary control over them shall vest in the Bureau, and shall be exercisable in accordance with the provisions of rules and regulations as may, from time to time, be made by the President.
 
-5. Conflict of interest with duty
+### 5. Conflict of interest with duty
 
 A public officer shall not put himself in a position where his personal interest conflicts with his duties and responsibilities.
 
-6. Restrictions on specified officers
+### 6. Restrictions on specified officers
 
 Withoutprejudice to the generality of section 5 of this Act, a public officer shall not-
 
@@ -146,23 +146,23 @@ Withoutprejudice to the generality of section 5 of this Act, a public officer sh
 
 (b) except where he is not employed on full-time basis, engage or participate in the management or running of any private business, profession or trade; but nothing in this paragraph shall prevent a public officer from engaging in farming or participating in the management or running of any farm.
 
-7. Prohibition of foreign accounts
+### 7. Prohibition of foreign accounts
 
 Any public officer specified in the Second Schedule to this Act or any other persons as the President may, from time to time, by order prescribe, shall not maintain or operate a bank account in any country outside Nigeria.
 
 [SecondSchedule.]
 
-8. Retired public officers
+### 8. Retired public officers
 
 A public officer shall not, after his retirement from public service and while receiving pension from public funds, accept more than one remunerative position as chairman, director or employee of a company owned or controlled by any Government or public authority or receive any other remuneration from public funds in addition to his pension and the emolument of one such remunerative position.
 
-9. Certain retired public officers
+### 9. Certain retired public officers
 
 (1) Retired public officers who have held offices to which this section applies are prohibited from service or employment in foreign companies or foreign enterprises.
 
 (2) This section applies to the office of President, Vice-President, Chief Justice of Nigeria, Governor and Deputy Governor of a State.
 
-10. Gifts or benefits in kind
+### 10. Gifts or benefits in kind
 
 (1) A public officer shall not ask for or accept any property or benefits of any kind for himself or any other person on account of anything done or omitted to be done by him in the discharge of his duties.
 
@@ -172,7 +172,7 @@ A public officer shall not, after his retirement from public service and while r
 
 Providedthat any gift or benefit to a public officer on any public or ceremonial occasion shall be treated as gifts or benefits to the appropriate institution represented by the public officer, and accordingly, the mere acceptance or receipt of any such gift or benefit shall not be treated as a contravention of this provision.
 
-11. Restriction on loans, gifts or benefits to certain public officers
+### 11. Restriction on loans, gifts or benefits to certain public officers
 
 The President or Vice-President, Governor or Deputy Governor, Minister of the Government of the Federation or Commissioner of the Government of a State or any other public officer who holds office of a Director-General or head of any public corporation, university, or other parastatals organisation shall not accept-
 
@@ -182,19 +182,19 @@ The President or Vice-President, Governor or Deputy Governor, Minister of the Go
 
 Providedthat the head of a public corporation or of a university or other parastatals organisation may, subject to the rules and regulations of any such body, accept a loan from any such body.
 
-12. Bribery of public officers
+### 12. Bribery of public officers
 
 No person shall offer a public officer any property, gift or benefit of any kind as an inducement or bribe for the granting of any favour or the discharge in his favour of the public officer's duties.
 
-13. Abuse of powers
+### 13. Abuse of powers
 
 A public officer shall not do or direct to be done, in abuse of his office, any act prejudicial to the rights of any other person, knowing that such act is unlawful or contrary to any government policy.
 
-14. Membership of societies
+### 14. Membership of societies
 
 A public officer shall not be a member of or belong to or take part in any society the membership of which is incompatible with the functions or dignity of his office.
 
-15. Declaration of assets
+### 15. Declaration of assets
 
 (1) Every public officer shall, within fifteen months after the coming into force of this Act or immediately after taking office and thereafter-
 
@@ -208,29 +208,29 @@ A public officer shall not be a member of or belong to or take part in any socie
 
 (3) Any property or assets acquired by a public officer after any declaration required by subsection (1) of this section and which is not fairly attributable to income, gifts or loan approved by this Act, shall be deemed to have been acquired in breach of this Act unless the contrary is proved.
 
-16. Allegation of breach of provisions of this Act
+### 16. Allegation of breach of provisions of this Act
 
 Any complaint that a public officer has committed a breach of or has not complied with the provisions of this Act shall be made to the Bureau.
 
-17. Agents and nominees
+### 17. Agents and nominees
 
 A public officer who does any act prohibited by this Act through a nominee, trustee or other agent shall be deemed ipso facto to have committed a breach of this Act.
 
-18. Exemption
+### 18. Exemption
 
 (1) The President may by order exempt any cadre of public officers from the provisions of this Act if it appears to him that their position in the public service is below the rank which it considers appropriate for the application of those provisions.
 
 (2) The President may by order confer on the Bureau such additional powers as may appear to it to be necessary to enable it to discharge more effectively the functions conferred upon it under this Act.
 
-19. Indemnity of members of the Bureau
+### 19. Indemnity of members of the Bureau
 
 The chairman and other members of the Bureau shall not be liable, and shall be indemnified, in any action or litigation for any acts or omissions done or purported to be done in the course of the discharge of their duties under this Act.
 
-### PART II
+## PART II
 
 Code of Conduct Tribunal
 
-20. Establishment of Code of Conduct Tribunal
+### 20. Establishment of Code of Conduct Tribunal
 
 (1) There is hereby established a tribunal to be known as the Code of Conduct Tribunal (in this Act referred to as "the Tribunal").
 
@@ -242,13 +242,13 @@ Code of Conduct Tribunal
 
 (5) The National Assembly may by law confer on the Tribunal such additional powers as may appear to it to be necessary to enable the Tribunal to discharge more effectively the functions conferred on it under this Act.
 
-21. Staff
+### 21. Staff
 
 (1) The tenure of office of the staff of the Tribunal shall, subject to the provisions of this Act, be the same as that provided for in respect of officers in the civil service of the Federation.
 
 (2) The power to appoint the staff of the Tribunal and to exercise disciplinary control over them shall vest in the members of the Tribunal and shall be exercisable in accordance with the provisions of this Act.
 
-22. Tenure of office of Chairman and member
+### 22. Tenure of office of Chairman and member
 
 (1) Subject to the provisions of this section, a person holding the office of chairman or member of the Tribunal shall vacate his office when he attains the age of seventy years.
 
@@ -258,7 +258,7 @@ Code of Conduct Tribunal
 
 (4) A person holding the office of chairman or member of the Tribunal shall not be removed from office before retiring age, save in accordance with the provisions of this section.
 
-23. Powers of the Tribunal to impose punishment
+### 23. Powers of the Tribunal to impose punishment
 
 (1) Where the Tribunal finds a public officer guilty of contravening any of the provisions of this Act, it shall impose upon that officer any of the punishments specified under subsection (2) of this section.
 
@@ -282,7 +282,7 @@ Code of Conduct Tribunal
 
 (7) The provisions of the Constitution of the Federal Republic of Nigeria 1999, relating to prerogative of mercy, shall not apply to any punishment imposed in accordance with the provisions of this section.
 
-24. Rules of procedure and institution of proceedings
+### 24. Rules of procedure and institution of proceedings
 
 (1) The rules of procedure to be adopted in any prosecution for the offences under this Act before the Tribunal, and the forms to be used in such prosecutions shall be as set out in the Third Schedule to this Act.
 
@@ -298,15 +298,15 @@ Providedthat the question whether any authority has been given in pursuance of t
 
 (4) Any person accused of any offence referred to in this Act shall be entitled to defend himself in person or by a person of his own choice who is a legal practitioner resident in Nigeria.
 
-25. Power to issue search warrants
+### 25. Power to issue search warrants
 
 Notwithstandingthe provisions of any other enactment conferring power to search, if the chairman of the Tribunal is satisfied that there is a reasonable ground to suspect that there may be found in any building or other place whatsoever, any books, records, statements or information in any form whatsoever, which, in his opinion, are or may be material to the charge or any trial under this Act, he may issue a warrant under his hand authorising any police officer or any member of the security agencies to enter, if necessary by force, the said building or other place and every part thereof, and to search for, seize and remove any such material as aforesaid, found therein.
 
-### PART III
+## PART III
 
 Miscellaneous
 
-26. Interpretation
+### 26. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -330,13 +330,13 @@ In this Act, unless the context otherwise requires-
 
 "The Tribunal"means the Tribunal established by and under section 20 of this Act.
 
-27. Short title
+### 27. Short title
 
 This Act may be cited as Code of Conduct Bureau and Tribunal Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 FORM (CCB. 1)
 
@@ -480,7 +480,7 @@ Receiving officer…………………..
 
 Date…………………………………………………….
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 7.]
 
@@ -518,7 +518,7 @@ Public officers for the purposes of the Code of Conduct
 
 16. Chairmen and other members and staff of permanent commissions or councils appointed on full-time basis.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 7.]
 
@@ -832,7 +832,7 @@ Chairman of the Tribunal
 
 (iv) Insert name of accused.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

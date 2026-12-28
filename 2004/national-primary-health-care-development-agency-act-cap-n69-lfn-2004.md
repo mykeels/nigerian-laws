@@ -4,7 +4,7 @@ CAP. N69 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -48,7 +48,7 @@ Financial provisions
 
 Miscellaneous
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Board and the Agency
 
@@ -60,11 +60,11 @@ An Act to provide for the establishment of the National Primary Health Care Deve
 
 [26th June, 1992] [Commencement.]
 
-### PART I
+## PART I
 
 Establishment of the National Primary Health Care Development Agency and its Governing Board, etc.
 
-1. Establishment of the National Primary Health Care Development Agency
+### 1. Establishment of the National Primary Health Care Development Agency
 
 (1) There is hereby established a body to be known as the National Primary Health Care Development Agency (in this Act referred to as "the Agency") which shall be supervised by the Federal Ministry of Health.
 
@@ -74,7 +74,7 @@ Establishment of the National Primary Health Care Development Agency and its Gov
 
 (b) may sue and be sued in its corporate name.
 
-2. Establishment and composition of the Governing Board of the Agency
+### 2. Establishment and composition of the Governing Board of the Agency
 
 (1) There is hereby established for the Agency a Governing Board (in this Act referred to as "the Board") which shall consist of-
 
@@ -124,9 +124,9 @@ Establishment of the National Primary Health Care Development Agency and its Gov
 
 (5) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
 
-### PART II
+## PART II
 
-Functions of the Agency
+### Functions of the Agency
 
 3. The functions of the Agency shall be-
 
@@ -216,11 +216,11 @@ Functions of the Agency
 
 (j) to perform such other functions as may, from time to time, be assigned to it.
 
-### PART III
+## PART III
 
 Staff of the Agency
 
-4. Appointment of the Executive Director and other staff of the Agency
+### 4. Appointment of the Executive Director and other staff of the Agency
 
 (1) There shall be appointed for the Agency by the President, an Executive Director whose rank shall be equivalent to that of a Permanent Secretary in the civil service of the Federation. .
 
@@ -234,7 +234,7 @@ Staff of the Agency
 
 (6) The staff of the Agency shall be public officers as defined in the Constitution of the Federal Republic of Nigeria 1999.
 
-5. Pensions
+### 5. Pensions
 
 (1) Service in the Agency shall be approved service for the purpose of the Pensions Act and accordingly, officers and other persons employed in the Agency shall be entitled to pensions, gratuities and other benefits as are prescribed there under.
 
@@ -242,11 +242,11 @@ Staff of the Agency
 
 (3) For the purpose of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Agency and not by any other person or authority.
 
-### PART IV
+## PART IV
 
 Establishment of Primary Health Care Zones
 
-6. Primary Health Care Zones
+### 6. Primary Health Care Zones
 
 For the purpose of effectively discharging its functions under this Act, the Agency shall decentralise its field activities and for that purpose, cause the country to be divided into four Primary Health Care Zones made up as follows-
 
@@ -258,17 +258,17 @@ For the purpose of effectively discharging its functions under this Act, the Age
 
 (d) Zone "D" with headquarters at Bauchi, comprising of Adamawa, Bauchi, Borno, Gombe, Jigawa, Kano, Nasarawa, Plateau, Taraba and Yobe States.
 
-### PART V
+## PART V
 
 Financial provisions
 
-7. Fund of the Agency
+### 7. Fund of the Agency
 
 (1) The Agency shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Agency.
 
 (2) There shall be paid and credited to the fund established in pursuance of subsection (1) of this section such payments as may be made to it by the Federal Government for the running expenses of the Agency and all other assets accruing, from time to time, to the Agency.
 
-8. Expenditure of the Agency
+### 8. Expenditure of the Agency
 
 The Agency may, from time to time, apply the proceeds of the fund established in pursuance of section 7 of this Act-
 
@@ -282,13 +282,13 @@ The Agency may, from time to time, apply the proceeds of the fund established in
 
 (e) for and in connection with all of its functions under this Act.
 
-9. Annual estimates and accounts
+### 9. Annual estimates and accounts
 
 (1) The Board shall, not later than 31 October in each year, submit to the Minister an estimate of the expenditure and income of the Agency during the following year.
 
 (2) The Board shall keep proper accounts of the Agency in respect of each year and proper records in relation thereto and shall cause the accounts to be audited not later than six months after the end of each year by auditors appointed from the list and in accordance with guidelines supplied by the Auditor-General of the Federation.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
@@ -330,7 +330,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Primary Health Care Development Agency Act.
 
-SCHEDULE [Section 2 (5).]
+## Schedule
+
+[Section 2 (5).]
 
 Supplementary provisions relating tothe Board and the Agency Proceedings of the Board
 
@@ -368,7 +370,7 @@ Miscellaneous
 
 11. A member of the Board or committee who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or committee shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

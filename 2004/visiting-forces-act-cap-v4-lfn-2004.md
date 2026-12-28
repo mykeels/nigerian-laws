@@ -4,7 +4,7 @@ CAP. V4 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Orders applying provisions of Act.
 
@@ -46,13 +46,13 @@ An Act to make provision with respect to military, naval and air forces of other
 
 [10th November, 1965] [Commencement.]
 
-1. Orders applying provisions of Act
+## 1. Orders applying provisions of Act
 
 (1) The President may by order published in the Federal Gazette direct that the following provisions of this Act, or any of them, shall have effect in relation to any country (other than Nigeria) specified in the order; and references in this Act to a country to which a provision of this Act applies are references to any country in relation to which that provision has effect by virtue of an order under this section.
 
 (2) The President may by order published as aforesaid provide that in so far as this Act has effect in relation to any country by virtue of an order under this section, it shall have effect subject to such limitations, adaptations or modifications as may be specified in the order.
 
-2. Powers in Nigeria of sending country’s service courts, etc.
+## 2. Powers in Nigeria of sending country’s service courts, etc.
 
 (1) Subject to the provisions of this Act, the service courts and service authorities of a country to which this section applies may within Nigeria, or on board a Nigerian ship or aircraft, exercise over members of any visiting force of that country all such powers as are exercisable by them according to the law of that country.
 
@@ -76,7 +76,7 @@ An Act to make provision with respect to military, naval and air forces of other
 
 (6) Subsection (5) of this section is without prejudice to the powers conferred by section 10 of this Act.
 
-3. Assistance in arrest of offenders from visiting forces
+## 3. Assistance in arrest of offenders from visiting forces
 
 (1) For the purpose of enabling the service courts and service authorities of a country to which this section applies to exercise more effectively the powers mentioned in section 2 (1) of this Act, the Nigerian Army Council, the Navy Board or the Nigerian Air Council, if so requested by the appropriate authority of that country, may from time to time by general or special orders direct members of the home forces for whom they respectively have responsibilities to arrest any person, being a member of a visiting force of that country, who is alleged to be guilty of an offence punishable under the law of that country, and to hand him over to such service authority of that country as may be designated by or under the orders.
 
@@ -88,7 +88,7 @@ Provided that, without prejudice to section 10 of this Act, nothing in this subs
 
 Provided that the Minister shall not give any directions under this section to the Inspector-General of the Nigeria Police except with the consent of the President.
 
-4. Restriction of right to try members of visiting forces
+## 4. Restriction of right to try members of visiting forces
 
 (1) Where a person charged with an offence against Nigerian law was at the time when the offence is alleged to have been committed a member of a visiting force of a country to which this section applies, then, subject to subsection (3) of this section—
 
@@ -132,7 +132,7 @@ Provided that the Minister shall not give any directions under this section to t
 
 5. Nigerian courts to have regard to sentences of visiting forces’ service courts where a person who has been convicted by a service court of a country to which this section applies in the exercise of the powers mentioned in section 2 (1) of this Act is convicted by a Nigerian court for a different crime, but it appears to that court that the conviction by the service court was wholly or partly in respect of acts or omissions in respect of which he is convicted by the Nigerian court, the Nigerian court shall have regard to the sentence of the service court.
 
-6. Arrest, custody, etc., of offenders against Nigerian law
+## 6. Arrest, custody, etc., of offenders against Nigerian law
 
 (1) Nothing in section 4 or 5 of this Act shall affect—
 
@@ -144,7 +144,7 @@ Provided that the Minister shall not give any directions under this section to t
 
 (2) Where a person has been taken into custody without a warrant for such an offence as aforesaid committed or believed to have been committed against Nigerian law, and there is reasonable ground for believing that in accordance with section 2 of this Act he is subject to the jurisdiction of the service courts of a country to which this section applies, then, with a view to its being determined whether he is to be dealt with for that offence under Nigerian law or dealt with by the service courts of that country for an offence under the law of that country, he may, notwithstanding anything in any law relating to criminal procedure, be detained in custody for a period not exceeding three days without being brought before a court, magistrate or justice of the peace; but if within that period he is not delivered into the custody of a service authority of that country, he shall as soon as practicable after the expiration of that period be released on bail or brought before a court, magistrate or justice of the peace having jurisdiction to deal with the case.
 
-7. Exclusion from Nigerian courts of proceedings relating to visiting forces’ terms of service
+## 7. Exclusion from Nigerian courts of proceedings relating to visiting forces’ terms of service
 
 No proceedings shall be entertained by any Nigerian court with respect to—
 
@@ -154,7 +154,7 @@ No proceedings shall be entertained by any Nigerian court with respect to—
 
 (c) any person’s discharge from such service.
 
-8. Apprehension, etc., of deserters and absentees without leave
+## 8. Apprehension, etc., of deserters and absentees without leave
 
 (1) Subject to the provisions of this section, sections 241 to 243 and 245 of the Armed Forces Act (which relate to the apprehension, custody and delivery into military custody of deserters and absentees without leave from the armed forces of Nigeria) shall within Nigeria apply in relation to deserters and absentees without leave from the forces of any country to which this section applies as they apply in relation to deserters and absentees without leave from the armed forces of Nigeria.
 
@@ -170,7 +170,7 @@ No proceedings shall be entertained by any Nigerian court with respect to—
 
 (5) References in this section to the country to which a person belongs are references to the country from whose forces he is suspected of being, or (where he has surrendered himself) appears from his confession to be, a deserter or absentee without leave.
 
-9. Detention by Nigerian service authorities of sentenced members of visiting forces
+## 9. Detention by Nigerian service authorities of sentenced members of visiting forces
 
 (1) Where any sentence of imprisonment or detention has been passed in Nigeria by a service court of a country to which this section applies upon a person who immediately before the sentence was passed was a member of a visiting force of that country, the Minister, if so requested by the appropriate authority of that country, may issue a warrant in writing authorising any Nigerian service authority to detain that person in custody for such period not exceeding the term of his sentence as may be specified in the warrant.
 
@@ -178,7 +178,7 @@ No proceedings shall be entertained by any Nigerian court with respect to—
 
 (3) For the purposes of any proceedings arising out of the foregoing provisions of this section, a certificate issued by or on behalf of the Minister, stating that a request has been made for the issue of a warrant under this section in respect of a person named in the certificate shall be sufficient evidence, unless the contrary is proved, of the facts stated therein.
 
-10. Application to visiting forces of law relating to home forces
+## 10. Application to visiting forces of law relating to home forces
 
 (1) Where under any enactment a power is exercisable by any authority or person—
 
@@ -212,7 +212,7 @@ No proceedings shall be entertained by any Nigerian court with respect to—
 
 (d) any order, rules, regulations, rules of court or bye-laws made before or after the commencement of this Act in exercise of powers conferred by any such Act, law or instrument.
 
-11. Attachment of personnel
+## 11. Attachment of personnel
 
 (1) The appropriate authority—
 
@@ -242,7 +242,7 @@ Provided that if the Minister by order made under this subsection so directs in 
 
 (b) “The appropriate authority” means the Nigerian Army Council, the Navy Board or the Nigerian Air Council, and “the appropriate service Act” means the Armed Forces Act.
 
-12. Attendance of civilian witnesses before visiting forces’ service courts
+## 12. Attendance of civilian witnesses before visiting forces’ service courts
 
 (1) Where any person not subject to the service law of Nigeria is required as a witness for the purpose of proceedings before a service court of any visiting forces of a country to which this section applies, the following provisions of this section shall apply, and he shall not be liable to attend before that court unless summoned in accordance with those provisions.
 
@@ -268,7 +268,7 @@ Provided that if the Minister by order made under this subsection so directs in 
 
 (6) The provisions of this section are without prejudice to the powers conferred by section 10 of this Act.
 
-13. Proof of facts by certificate
+## 13. Proof of facts by certificate
 
 (1) For the purposes of this Act, a certificate issued by or on behalf of the appropriate authority of a country stating that at a time specified in the certificate a person so specified either was or was not a member of a visiting force of that country shall, in any proceedings in any Nigerian court, be sufficient evidence of the fact so stated unless the contrary is proved.
 
@@ -290,7 +290,7 @@ Provided that if the Minister by order made under this subsection so directs in 
 
 (6) Any document purporting to be a certificate issued for the purpose of any provision of this Act, and to be signed by or on behalf of an authority specified in the certificate, shall be received in evidence and shall, unless the contrary is proved, be taken to be a certificate issued by or on behalf of the appropriate authority of a country, and the document purports to be signed by or on behalf of an authority of that country, that authority shall, unless the contrary is proved, be taken to be the appropriate authority of that country for the purposes of that provision.
 
-14. Interpretation
+## 14. Interpretation
 
 (1) In this Act, unless the context otherwise requires, the following expressions have the meaning hereby assigned to them, that is to say—
 
@@ -332,11 +332,11 @@ Provided that if the Minister by order made under this subsection so directs in 
 
 (3) For the purpose of this Act a member of a force of any country which (by whatever name called) is in the nature of a reserve or auxiliary force shall be taken to be a member of that country’s forces so long as, but only so long as, he is called into actual service (by whatever expression described) or is called out for training.
 
-15. Short title
+## 15. Short title
 
 This Act may be cited as the Visiting Forces Act.
 
-Schedule
+## Schedule
 
 OFFENCES REFERRED TO IN SECTION 4
 
@@ -370,9 +370,7 @@ Offences against property
 
 (1)
 
-(2)
-
-The Criminal Code
+(2) The Criminal Code
 
 Sections 76, 77, 390, 392 to 396,404,
 
@@ -418,7 +416,7 @@ Supplementary provisions
 
 VISITING FORCES ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. R8 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -22,11 +22,11 @@ An Act to establish a fund to be known as the Revolving Loans Fund for Industry.
 
 [31st August, 1959] [ Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Revolving Loans Fund for Industry Act.
 
-2. Establishment of Revolving Loans Fund for Industry
+## 2. Establishment of Revolving Loans Fund for Industry
 
 (1) There shall be established a fund (hereinafter referred to as "the fund") to be known as the Revolving Loans Fund for Industry.
 
@@ -38,21 +38,21 @@ This Act may be cited as the Revolving Loans Fund for Industry Act.
 
 (c) such sums as may from time to time be paid to the fund by way of repayment of the principal of or payment of the interest on or other charge in respect of any loan made out of the fund.
 
-3. Purpose of the fund
+## 3. Purpose of the fund
 
 The fund may be utilised for providing loans to assist in the establishment, expansion or modernisation of industrial enterprises of a productive character, including the provision of services, within Nigeria.
 
-4. Disbursements from the fund
+## 4. Disbursements from the fund
 
 Disbursements from the fund shall be made in accordance with rules made under section 23 of the Finance (Control and Management) Act.
 
-5. Amendment of First Schedule to Cap. F26
+## 5. Amendment of First Schedule to Cap. F26
 
 (1) The First Schedule to the Finance (Control and Management) Act, is amended by the insertion in Part Il of the following item-
 
 (2) "Revolving Loans Fund for Industry: The Fund established by section 2 of the Revolving Loans Fund for Industry Act, for the purposes specified in section 3 of that Act".
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

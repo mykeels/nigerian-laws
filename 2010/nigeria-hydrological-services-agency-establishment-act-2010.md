@@ -4,13 +4,13 @@
 
 ____________________________________
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act establishes the Nigeria Hydrological Services Agency charged with the responsibility for, among other things, providing hydrological services in Nigeria.
 
 ________________________________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART 1 - ESTABLISHMENT OF THE NIGERIA HYDROLOGICAL SERVICES AGENCY
 
@@ -76,7 +76,7 @@ ARRANGEMENT OF SECTIONS
 
 26. Citation.
 
-Schedule
+### Schedule
 
 NIGERIA HYDROLOGICAL SERVICES AGENCY (ESTABLISHMENT) ACT, 2010.
 
@@ -84,9 +84,9 @@ An Act to establish the Nigeria Hydrological Services Agency charged with the re
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
-### PART 1 - ESTABLISHMENT OF HYDROLOGICAL SERVICES AGENCY OF NIGERIA
+## PART 1 - ESTABLISHMENT OF HYDROLOGICAL SERVICES AGENCY OF NIGERIA
 
-Establishment of the Nigeria Hydrological Services Agency.
+### Establishment of the Nigeria Hydrological Services Agency.
 
 1. (1) There is established the Nigeria Hydrological Services Agency (in this Act referred to as "the Agency").
 
@@ -100,7 +100,7 @@ Establishment of the Nigeria Hydrological Services Agency.
 
 (d) shall do all such things as are necessary for or incidental to the carrying out of its functions and duties under this Act.
 
-Establishment and membership of the Governing Board.
+### Establishment and membership of the Governing Board.
 
 2. (1) There is established for the Agency, a Governing Board (in this Act referred to as "the Board") which consists of -
 
@@ -132,7 +132,7 @@ Establishment and membership of the Governing Board.
 
 (3) The supplementary provisions set out in the Schedule in this Act shall have effect with respect to the proceedings of the Board and other matters contained therein.
 
-Tenure of office.
+### Tenure of office.
 
 3. A member shall hold office -
 
@@ -140,7 +140,7 @@ Tenure of office.
 
 (b) on such other terms and conditions as may be specified in his letter of appointment.
 
-Cessation of membership.
+### Cessation of membership.
 
 4. (1) Notwithstanding the provisions of section 3 of this Act, a person shall cease to hold office as a member of the Board if -
 
@@ -160,7 +160,7 @@ Cessation of membership.
 
 (3) A member may be removed by the President directly or on the recommendation of the Minister if he is satisfied that it is not in the interest of the Agency or public that the member continues in that Schedule
 
-Dissolution of the Governing Board.
+### Dissolution of the Governing Board.
 
 5. Notwithstanding anything to the contrary in this Act, the Minister shall, not more than 3 months, exercise all the powers of the Board where -
 
@@ -170,13 +170,13 @@ Dissolution of the Governing Board.
 
 (c) any action taken or decision reached in compliance with the provision of this subsection shall be valid for all intent and purposes.
 
-Allowances of members, etc.
+### Allowances of members, etc.
 
 6. A member shall be paid such allowances as the Federal Government may, from time to time, direct.
 
-### PART II - FUNCTIONS OF THE AGENCY
+## PART II - FUNCTIONS OF THE AGENCY
 
-Functions of the Agency.
+### Functions of the Agency.
 
 7. (1) The Agency shall -
 
@@ -214,7 +214,7 @@ Functions of the Agency.
 
 (2) Without prejudice to the functions in subsection (1) of this section, the Agency shall, where it is required, prescribe the hydrological requirements for all sectoral activities including environmental water way transportation, natural disaster and relief management issues.
 
-Powers of the Board.
+### Powers of the Board.
 
 8. TheBoard shall have power to-
 
@@ -226,11 +226,11 @@ Powers of the Board.
 
 (d) formulate policy guidelines which, in the opinion of the Board, are necessary to ensure the efficient performance of the functions of the Agency.
 
-### PART III - APPOINTMENT OF THE DIRECTOR-GENERAL AND OTHER STAFF OF THE AGENCY.
+## PART III - APPOINTMENT OF THE DIRECTOR-GENERAL AND OTHER STAFF OF THE AGENCY.
 
-### PART III - APPOINTMENT OF THE DIRECTOR-GENERAL AND OTHER STAFF OF THE AGENCY.
+## PART III - APPOINTMENT OF THE DIRECTOR-GENERAL AND OTHER STAFF OF THE AGENCY.
 
-Appointment, etc. of the Director-General.
+### Appointment, etc. of the Director-General.
 
 9. (1) There shall be for the Agency a Director-General who shall be appointed by the President on the recommendation of the Minister.
 
@@ -250,7 +250,7 @@ Appointment, etc. of the Director-General.
 
 (b) on such terms and conditions as are specified in his letter of appointment.
 
-Appointment of Secretary and Legal Adviser
+### Appointment of Secretary and Legal Adviser
 
 10.(1) The Board shall appoint for the Agency a Secretary and Legal Adviser who shall be a legal practitioner and shall have been so qualified for a period of not less than 10 years.
 
@@ -268,15 +268,15 @@ Appointment of Secretary and Legal Adviser
 
 (f) perform such other functions as the Board or the Director- General, as the case may be, may, from time to time, assign to him.
 
-Appointment of other staff.
+### Appointment of other staff.
 
 11. (1) The Board may deploy or appoint for the Agency other employees, upon such terms and conditions as may be determined by the Board.
 
 (2) Service in the Agency shall be approved service for the purpose of the Pension Reform Act. Act No.2, 2004
 
-### PART IV -FINANCIAL PROVISIONS
+## PART IV -FINANCIAL PROVISIONS
 
-Funds of the Agency.
+### Funds of the Agency.
 
 12. There is established for the Agency a fund into which shall be paid-
 
@@ -288,7 +288,7 @@ Funds of the Agency.
 
 (d) returnson investments made by the Agency,
 
-Expenditure
+### Expenditure
 
 13. (1) Subjectto subsection (2) of this section, the Agency shall apply the proceeds of the Fund established under section 11 of this Act -
 
@@ -308,21 +308,21 @@ provided that no payment of any kind under this paragraph (except such as may be
 
 (2) Funds generated internally by the Agency through fines, charges, fees and consultancy services shall be paid directly into the Federation Account.
 
-Annual estimates and accounts.
+### Annual estimates and accounts.
 
 14. (1) The Agency shall, not later than 30th September in each year, submit to the Minister an estimate of its expenditure and income (including payments to the Fund) for the next succeeding year.
 
 (2) The Agency shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause its accounts to be audited within 6 months after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General of the Federation.
 
-Annual reports.
+### Annual reports.
 
 15. The Agency shall prepare and submit to the Federal Executive Council, through the Minister, not later than 6 months after the end of each year, a report in such form as he may direct on the activities of the Agency during the immediately preceding year, and shall include in the report a copy of the audited accounts of the Agency for that year and the auditor's report on the accounts.
 
-Power to accept gifts
+### Power to accept gifts
 
 16. The Agency may accept any gift of land, money or other property on such terms and conditions, if any, as may be specified by the person or organization making the gift provided that such terms and conditions are not in conflict with the provisions of this Act.
 
-Power to borrow.
+### Power to borrow.
 
 17. (1) TheAgency may, from time to time, borrow by way of overdraft or otherwise such sums as it may require for the performance of its functions under this Act.
 
@@ -330,9 +330,9 @@ Power to borrow.
 
 (3) Where the sum to be borrowed is in foreign currency, the Agency shall seek and obtain the approval of the Minister through the Board.
 
-### PART VI - LEGAL PROCEEDINGS
+## PART VI - LEGAL PROCEEDINGS
 
-Limitation of suits against the Agency, etc.
+### Limitation of suits against the Agency, etc.
 
 18. (1) A suit shall not lie or be instituted in any court against the Agency or its employees unless it is commenced -
 
@@ -352,7 +352,7 @@ Limitation of suits against the Agency, etc.
 
 (d) reliefwhich is sought
 
-Service of document.
+### Service of document.
 
 19. The notice in section 20(2) of this Act, summons or other document required or authorized to be served on the Agency under the provisions of this Act or any other law or enactment may be served by -
 
@@ -360,31 +360,31 @@ Service of document.
 
 (b) sending by registered post addressed to the Director-General at the principal office of the Agency.
 
-Restriction on execution against property.
+### Restriction on execution against property.
 
 20. (1) In any action or suit against the Agency, no execution or attachment of process in any nature shall be issued against the Agency unless a notice of not less than 3 months of the intention to execute or attach has been given to the Agency.
 
 (2) Any sum of money which by the judgment of any court is awarded against the agency shall, subject to any direction given by the court where notice of appeal against the judgment has been given, be paid from the Fund of the Agency.
 
-Indemnity of members and employees.
+### Indemnity of members and employees.
 
 21. A member or employee shall be indemnified out of the asset of the Agency for any liability incurred by him in defending any civil proceeding if such proceeding is brought against him in his capacity as a member or employee of the Agency.
 
-### PART VII – MISCELLANEAOUS
+## PART VII – MISCELLANEAOUS
 
-Power to give directives.
+### Power to give directives.
 
 22. Subject to the provisions of this Act, the President may give to the Agency directives of a general nature or relating generally to matters of policy with regard to the performance by the Agency of its functions and the Agency shall comply with the directives.
 
-Fixing of the seal of the Agency.
+### Fixing of the seal of the Agency.
 
 23. The fixing of the seal of the Agency shall be authenticated by the signature of the Chairman Director-General or any other person generally or specifically authorized by the Board to act for that purpose.
 
-Regulations.
+### Regulations.
 
 24. The Minister may make such regulations necessary or expedient for giving full effect to the provisions of this Act and for the due administration of its provisions.
 
-Interpretation
+### Interpretation
 
 25. (1) In this Act -
 
@@ -416,11 +416,11 @@ Interpretation
 
 (2) Every other term shall have the same meaning as contained in the basic documents of the World Meteorological Organization.
 
-Citation
+### Citation
 
 26. This Bill may be cited as the Nigeria Hydrological Services Agency (Establishment) Act, 2010.
 
-SCHEDULE
+## Schedule
 
 [Section 2(3)]
 

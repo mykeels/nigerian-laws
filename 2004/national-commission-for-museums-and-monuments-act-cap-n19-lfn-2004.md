@@ -4,63 +4,39 @@ CAP. N19 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-### Part I: Establishment of the Commission
+### Part I : Establishment of the Commission
 
-1
+1. Establishment of National Commission for Museums and Monuments.
 
-Establishment of National Commission for Museums and Monuments.
+2. Membership and tenure of office.
 
-2
+3. Functions of the Commission
 
-Membership and tenure of office.
+4. Declaration of Nation Museums.
 
-3
+5. Director-General of the Commission.
 
-Functions of the Commission
+6. Appointment of Secretary, Directors and other staff of the Commission.
 
-4
-
-Declaration of Nation Museums.
-
-5
-
-Director-General of the Commission.
-
-6
-
-Appointment of Secretary, Directors and other staff of the Commission.
-
-7
-
-Service in the Commission to be pension able
+7. Service in the Commission to be pension able
 
 Financial Provisions
 
-8
+8. Establishment of fund by the Commission
 
-Establishment of fund by the Commission
+9. Power to accept gifts.
 
-9
+10. Borrowing powers, etc.
 
-Power to accept gifts.
+11. Annual estimates, accounts and audits.
 
-10
-
-Borrowing powers, etc.
-
-11
-
-Annual estimates, accounts and audits.
-
-### Part II: Declaration of Antiquities as National Monuments, etc.
+### Part II : Declaration of Antiquities as National Monuments, etc.
 
 National Monuments
 
-12.
-
-Special powers of the Commission
+12. Special powers of the Commission
 
 13
 
@@ -88,19 +64,15 @@ Offences in relation to monuments
 
 Excavations and Discoveries
 
-19.
-
-Restrictions on excavations
+19. Restrictions on excavations
 
 20
 
 Discovery of objects of archaeological
 
-### Part III: Prohibited Transfer
+### Part III : Prohibited Transfer
 
-21.
-
-Ban on buying or selling of antiquities
+21. Ban on buying or selling of antiquities
 
 22
 
@@ -110,9 +82,7 @@ Search without warrant by Police or Custom
 
 Registration of antiquities.
 
-24.
-
-Clearance permit
+24. Clearance permit
 
 25
 
@@ -126,7 +96,7 @@ Compulsory purchase of antiquity
 
 Interpretation of this Part
 
-### Part IV: Miscellaneous and Supplementary
+### Part IV : Miscellaneous and Supplementary
 
 28
 
@@ -166,7 +136,7 @@ CITATION
 
 An Act to provide for the dissolution of both the Antiquities Commission and the Federal Department of Antiquities and to create a Nation Commission for Museums and Monuments there from and other matters ancillary thereto.
 
-### Part I: Establishment of the Commission
+## Part I : Establishment of the Commission
 
 1. (1) There us hereby established a body to be known as the National commission for Museums and Monuments (hereinafter in this Act referred to as "the Commission") which shall have the functions assigned to it by this Act.
 
@@ -296,7 +266,7 @@ Financial Provisions
 
 (4) Beforeappointing auditors as provided in subsection (3) of this section, the commission shall consult the Minister of Finance and Economic Development.
 
-### Part II: Declaration of Antiquities as National Monuments. Etc.
+## Part II : Declaration of Antiquities as National Monuments. Etc.
 
 National Monuments
 
@@ -392,7 +362,7 @@ Excavations and Discoveries
 
 (3) Any person who knowingly fails to comply with any of the foregoing provisions of this section shall be guilty of an offence and liable on conviction to a fine of N500 or to imprisonment for six months or to both fine and imprisonment.
 
-### Part III: Prohibited Transfers
+## Part III : Prohibited Transfers
 
 21. (1) No person shall-
 
@@ -456,7 +426,7 @@ Excavations and Discoveries
 
 "value" means the price for which an antiquity would be sold if it were offered for sale in an international art market.
 
-### Part IV: Miscellaneous and Supplementary
+## Part IV : Miscellaneous and Supplementary
 
 28. The Commission shall, not later than 30th June in each year, submit to the National Council of Ministers through the Minister a report on the activities of the Commission and its administration during the immediately preceding year and shall include in such report the audited accounts of the Commission.
 
@@ -526,7 +496,7 @@ and in the case of any object or relic mentioned in paragraph (a) or (b) of this
 
 33. This Act may be cited as the National Commission for Museums and Monuments Act.
 
-Schedules
+## Schedules
 
 First Schedule: Supplementary Provisions Relating To the Commission Proceedings
 
@@ -588,7 +558,7 @@ Second Schedule: National Museums
 
 Third Schedule: Transitional and Savings Provisions
 
-### Part A: Provisions relating to the dissolved Antiquities Commission
+### Part A : Provisions relating to the dissolved Antiquities Commission
 
 1. By virtue of this Act. There shall be vested in the National Commission for Museums and Monuments (in this Part of this Schedule hereafter referred to as "the new Commission") on the appointed day and without further assurance all assets, funds, resources and other movable and immovable property which immediately before the appointed day were vested in the Antiquities Commission dissolved by this Act (in this Part of this Schedule hereafter referred to as "the old Commission")
 
@@ -604,7 +574,7 @@ Third Schedule: Transitional and Savings Provisions
 
 4. Notwithstanding the dissolution of the old Commission by this Act, any person who immediately before the appointed day held office as a member of the old Commission shall as from the appointed day, continue to hold such office as a member of the new Commission as if appointed pursuant to section 2 of this Act and until such time as new appointments are made there under
 
-### Part B: Provision Relating to the Dissolved Federal Department of Antiquities.
+### Part B : Provision Relating to the Dissolved Federal Department of Antiquities.
 
 5. Notwithstanding the dissolution of the Federal Department of Antiquities by this Act but subject as hereinafter provided, any person who immediately before the appointed day held office in the said Department shall, on the appointed day, be deemed to have been deployed to the Commission by the Federal Civil Service Commission.
 
@@ -634,7 +604,7 @@ Provided that nothing herein shall be construed as extinguishing the right of an
 
 (4) For the avoidance of doubt, it is hereby declared that the provisions of this paragraph or the relevant provisions of the Constitution of the Federal Republic of Nigeria.
 
-### Part C: Supplementary
+### Part C : Supplementary
 
 10. Within the twelve months nest after the making of this Act the Minister, if he thinks fit, may by order in the Federal Gazette make additional transitional or saving provisions for the better carrying out of the objectives of this Schedule.
 
@@ -656,11 +626,11 @@ What should be a fair and reasonable local price for the antiquity for which –
 
 and any other questions connected with the local price of the antiquity.
 
-CHAPTER 242
+### CHAPTER 242
 
-Subsidiary Legislation
+## Subsidiary Legislation
 
-List of subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. National Monument (Old Secretarial Building) Declaration Order
 
@@ -698,7 +668,7 @@ COMMENCEMENT
 
 2. This Order may be cited as the National Monument (Old Secretariat Building) Declaration Order.
 
-Schedule
+### Schedule
 
 The building known and referred to as the Old Secretarial Building, and all its appurtenances access to which is gained via the Marina, Lagos and bounded by the Marina, Brook Street and Broad Street on three sides and by a building on Oil Mill Street.
 
@@ -810,7 +780,7 @@ Notice 1959 (Under section 13)
 
 2. The antiquity set forth in the Schedule to this notice is declared to be a monuments.
 
-Schedule
+### Schedule
 
 A strip of land, on the eastern side of the Ife-Ilesha Road at the place on the edge of Ife Town known as Ita Yemoo, measuring approximately 1,585 feet by 400 feet, and following the building line of the Ife-Ilesha Road from beacon No, 2156 in a southerly direction to the point where the inner wall meets the Ife-Ilesha Road.
 
@@ -826,7 +796,7 @@ Under section 13
 
 2. The antiquities set forth in the Schedule to this notice are declared to be monuments.
 
-Schedule
+### Schedule
 
 (1) The old West African Frontier Force fort situated at Okuta and the area within three hundred feet of the perimeter wall of the fort;
 
@@ -854,7 +824,7 @@ Under section 13
 
 2. The antiquities set forth in the Schedule to this notice is declared to be a monument.
 
-Schedule
+### Schedule
 
 The house and compound in Benin known as Chief Ogiamien’s House.
 
@@ -868,7 +838,7 @@ Under section 13
 
 2. The antiquities set forth in the Schedule to this notice are declared to be monuments.
 
-Schedule
+### Schedule
 
 (1) The state in Opobo representing King Jaja and the land lying within a radius of one hundred feet thereof,
 
@@ -908,7 +878,7 @@ under section 30
 
 (c) with the approval of the Commission, take any such other steps as may be deemed necessary for the preservation of any such scheduled antiquity.
 
-Schedule
+### Schedule
 
 1. 214 Broad Street, known as Elephant House.
 
@@ -924,7 +894,7 @@ Under section 13
 
 2. The antiquities set forth in the Schedule to this notice are declared to be monuments.
 
-Schedule
+### Schedule
 
 Carved Stone Figures of Maghabe.
 
@@ -958,7 +928,7 @@ Notice 1964
 
 3. Theantiquities (Monuments) Declaration Notice, is hereby revoked.
 
-Schedule
+### Schedule
 
 1. The carved stone figures between Maghabe and Alok villages in Ogoja Province of Imo State.
 
@@ -988,7 +958,7 @@ Under section 13
 
 2. The antiquities set forth in the Schedule to this notice are declared to be monuments.
 
-Schedule
+### Schedule
 
 (i) Habe Mosque at Maigana, Kaduna State.
 
@@ -1020,7 +990,7 @@ Under section 13
 
 2. The antiquities set forth in the Schedule to this notice are declared to be monuments.
 
-Schedule
+### Schedule
 
 1. The rock Paintings of Dutsen Habude at Brinin Kudu in Kano State, Northern Nigeria, consist of two rock shelters and have many paintings of long-horned humpless cattle.
 

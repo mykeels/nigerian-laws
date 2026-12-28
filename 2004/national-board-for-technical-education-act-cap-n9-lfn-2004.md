@@ -4,7 +4,7 @@ CAP. N9 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Establishment, etc., of National Board for Technical Education
 
@@ -38,7 +38,7 @@ Finance
 
 Miscellaneous and supplementary
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Board, etc.
 
@@ -50,15 +50,15 @@ An Act to establish the National Board for Technical Education as a body corpora
 
 [11th January, 1977] [Commencement.]
 
-Establishment, etc., of National Board for Technical Education
+## Establishment, etc., of National Board for Technical Education
 
-1. Establishment of the National Board for Technical Education
+## 1. Establishment of the National Board for Technical Education
 
 (1) There is hereby established a body to be known as the National Board for Technical Education (in this Act, referred to as "the Board") which shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
 (2) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and other matters mentioned therein.
 
-2. Membership of the Board
+## 2. Membership of the Board
 
 (1) The Board shall consist of a chairman who shall be appointed by the President and the following other members, that is-
 
@@ -94,7 +94,7 @@ Establishment, etc., of National Board for Technical Education
 
 (2) The chairman and the members of the Board, not mentioned under paragraphs (a), (b), (c) and (d) of subsection (1) of this section, shall be appointed by the President.
 
-3. Tenure of office
+## 3. Tenure of office
 
 (1) Subject to the provisions of this Act, a person appointed to be a member of the Board, not being a public officer or appointed under paragraph (h) of section 2 (1) of this Act, shall hold office for a period of three years from the date of his appointment and shall be eligible for re-appointment.
 
@@ -102,7 +102,7 @@ Establishment, etc., of National Board for Technical Education
 
 (3) Members of the Board, not being public officers, shall be paid such remuneration and allowances as the President may determine.
 
-4. Removal from office of member of the Board
+## 4. Removal from office of member of the Board
 
 (1) The Minister may at any time remove any member of the Board from office if he is of the opinion that it is not in the interest of the Board for the member to continue in office and shall notify the member in writing to that effect.
 
@@ -142,7 +142,7 @@ The functions of the Board shall be-
 
 (m) to carry out such other activities as are conducive to the discharge of its functions under this Act.
 
-6. Provisions supplementary to section 5
+## 6. Provisions supplementary to section 5
 
 In its role of advising on all aspects of technical education, the Board shall make recommendation as to how best-
 
@@ -158,7 +158,7 @@ In its role of advising on all aspects of technical education, the Board shall m
 
 (j) to provide encouragement for women to enter a wider range of fields of technical education.
 
-7. Executive secretary to the Board
+## 7. Executive secretary to the Board
 
 (1) There shall be appointed by the President on the recommendation of the Minister, an executive secretary who shall have appropriate qualifications.
 
@@ -168,7 +168,7 @@ In its role of advising on all aspects of technical education, the Board shall m
 
 (4) Subject to this section, the executive secretary shall hold office on such terms as to emolument and otherwise as may be specified in his letter of appointment, and as may, from time to time, be approved by the President.
 
-8. Staff of the Board
+## 8. Staff of the Board
 
 (1) The Board may appoint other employees of the Board to assist the executive secretary in the exercise of his functions.
 
@@ -176,7 +176,7 @@ In its role of advising on all aspects of technical education, the Board shall m
 
 (3) Notwithstanding the provisions of subsection (1) of this section, employees of the Board may be appointed by the Board of the transfer or secondment from any of the civil services of the Federation.
 
-9. Application of Pensions Act
+## 9. Application of Pensions Act
 
 (1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of any person employed by the Board to be a pensionable office for the purposed of the Pensions Act.
 
@@ -192,7 +192,7 @@ In its role of advising on all aspects of technical education, the Board shall m
 
 Finance
 
-10. Establishment of the National Board for Technical Education Fund
+## 10. Establishment of the National Board for Technical Education Fund
 
 (1) There shall be established by the Board, a fund to be known as the National Board for Technical Education Fund.
 
@@ -212,13 +212,13 @@ Finance
 
 (d) requiring copies of accounts and of the auditor's report on them to be furnished to the President through the Minister.
 
-11. Maintenance of separate fund by the Board
+## 11. Maintenance of separate fund by the Board
 
 (1) The Board shall establish and maintain a separate fund from which shall be defrayed all expenditure incurred by the Board except such expenditure as may be incurred pursuant to section 10 of this Act.
 
 (2) There shall be paid and credited to the fund established in pursuance of subsection (1) of this section such payments as may be made to it by the Federal Government for the running expenses of the Board and all other assets from time to time accruing to the Board otherwise than in pursuance of section 10 of this Act.
 
-12. Expenditure of the Board
+## 12. Expenditure of the Board
 
 (1) The Board may, from time to time, apply the proceeds of the fund established in pursuance of section II (l) of this Act-
 
@@ -230,7 +230,7 @@ Finance
 
 (d) for and in connection with any of its functions under this Act.
 
-13. Annual estimates and accounts
+## 13. Annual estimates and accounts
 
 (1) The Board shall submit to the Minister not later than 31 December in each financial year an estimate of its expenditure and income (including payments from the National Board for Technical Education Fund) during the next succeeding financial year.
 
@@ -276,7 +276,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Board for Technical Education Act.
 
-SCHEDULE [Section I (2).]
+## Schedule
+
+[Section I (2).]
 
 Supplementary provisions relating to the Board, etc., proceedings
 
@@ -312,7 +314,7 @@ Committees
 
 11. Any member of the Board or a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or committee shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

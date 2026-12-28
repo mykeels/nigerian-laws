@@ -4,7 +4,7 @@ CAP. F30 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -32,11 +32,11 @@ An Act to regulate the display and use of the National Flag, certain other flags
 
 [1st October, 1960] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Flag and Coats of Arms Act.
 
-2. Interpretation
+## 2. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -44,7 +44,7 @@ In this Act, unless the context otherwise requires-
 
 "public place" means any highway, wharf, street, bridge and thoroughfare, and includes every place (including any foreshore or any beach or open space belonging to the State) to which the public under ordinary circumstances have the right of legal access, whether with or without payment of any entrance fee or gate money, and also includes all land and land covered with water contiguous to a public place from which an act constituting an offence against this Act would ordinarily be viewable by persons in such public place.
 
-3. Restriction on flying certain flags
+## 3. Restriction on flying certain flags
 
 (1) Anyperson who otherwise than in conformity with the terms of a licence granted by the Minister or under other lawful authority, flies or exhibits in any public place any of the following flags, that is to say-
 
@@ -70,7 +70,7 @@ if the flag so flown or exhibited bears thereon any addition, or is in any way m
 
 Provided that nothing in this subsection shall be deemed to restrict the flying or exhibiting of the flag of any State in so far as the National Flag forms part thereof.
 
-4. Flying of National Flag in public
+## 4. Flying of National Flag in public
 
 (1) Subjectto the provisions of this section, if in any public place in Nigeria the National Flag is to be exhibited or flown for any purpose, it shall not be exhibited with or be flown on the same staff or cross bar with the flag of any State, or the flag of any Commonwealth or foreign country; and the National Flag or any other flag when exhibited or flown shall not appear in a defaced or tattered condition; but the National Flag shall not be deemed to be defaced by reason only of the fact that it is embodied in or forms part of a State flag.
 
@@ -82,7 +82,7 @@ Provided that nothing in this subsection shall be deemed to restrict the flying 
 
 (5) Thefailure to comply with the requirements of this section shall be an offence against this Act.
 
-5. Power to fly certain flags without a licence
+## 5. Power to fly certain flags without a licence
 
 For the avoidance of doubt, nothing in this Act shall be construed so as to require a licence to exhibit or fly any flag within the meaning of subsection (2) of section (3) of this Act, if the person flying or exhibiting any such flag in a public place is actuated by no other motive than that of patriotism, the proof whereof shall lie upon such person.
 
@@ -96,11 +96,11 @@ Any person who, otherwise than in conformity with the terms of a licence granted
 
 the National Flag, the National Coat of Arms or the Coat of Arms of royalty as Head of the Commonwealth, or any flag or arms so closely resembling that flag or either of those coat of arms that they might reasonably be taken to be that flag or coat of arms, shall be guilty of an offence against this Act.
 
-7. National Flag not to be displayed in faded or bad condition
+## 7. National Flag not to be displayed in faded or bad condition
 
 Any person who flies or exhibits the National Flag in a defaced or bad condition shall be guilty of an offence against this Act.
 
-8. Power of police to seize and remove flags
+## 8. Power of police to seize and remove flags
 
 Any police officer may seize and remove any flag in respect of which any offence against this Act has occurred, and may cause any flag so seized and removed to be disposed of in such manner as the Minister may direct.
 
@@ -110,13 +110,13 @@ Any police officer may seize and remove any flag in respect of which any offence
 
 (2) Allapplications for such licences shall be in writing addressed to the Permanent Secretary of the Ministry having authority in matters to which this Act relates, and shall contain such information as the Minister may, from time to time, require.
 
-10. Penalty
+## 10. Penalty
 
 Any person guilty of an offence against this Act shall be liable to a fine of one hundred naira and in the case of a continuing offence to a fine of ten naira for every day or part of a day during which the offence is continued after the day on which such person is first convicted.
 
 FLAGS AND COATS OF ARMS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

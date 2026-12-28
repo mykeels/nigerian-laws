@@ -2,13 +2,13 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act establishes a council for the regulation of freight forwarding in Nigeria and charged with the responsibility amongst others, of determining the standards of knowledge and skill to be attained by persons seeking to be registered members of freight forwarders of Nigeria in accordance with the provisions of this act; and for related purposes.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I: Establishment of the Council for the Regulation of Freight Forwarding in Nigeria
+### PART I : Establishment of the Council for the Regulation of Freight Forwarding in Nigeria
 
 1. Establishment of the Council for the Regulation of Freight Forwarding in Nigeria.
 
@@ -20,7 +20,7 @@ ARRANGEMENT OF SECTIONS
 
 5. Control of the Council by the Minister.
 
-### PART II: Financial Provisions
+### PART II : Financial Provisions
 
 6. Establishment of a fund for the Council.
 
@@ -32,13 +32,13 @@ ARRANGEMENT OF SECTIONS
 
 10. Expenditure of the Council.
 
-### PART III: The Register
+### PART III : The Register
 
 11. Preparation and maintenance of the Register.
 
 12. Publication of Register and list of corrections.
 
-### PART IV: Registration
+### PART IV : Registration
 
 13. Registration as Freight Forwarder.
 
@@ -82,17 +82,17 @@ ARRANGEMENT OF SECTIONS
 
 31. Citation.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULES
+### First Schedules
 
 Supplementary Provisions relating to the Council
 
-SECOND SCHEDULES
+### Second Schedules
 
 Supplementary Provisions relating to the Disciplinary Tribunal and Investigating Panel
 
-THIRD SCHEDULES
+### Third Schedules
 
 Transitional and Transitory Provisions
 
@@ -106,9 +106,9 @@ An Act to establish a council for the regulation of freight forwarding in Nigeri
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
-### PART I - Establishment, Membership, Tenure of Office and Functions of the Council for the Regulation of Freight Forwarding in Nigeria.
+## PART I - Establishment, Membership, Tenure of Office and Functions of the Council for the Regulation of Freight Forwarding in Nigeria.
 
-1. Establishmentof the Council for the Regulation of Freight Forwarding in Nigeria
+### 1. Establishmentof the Council for the Regulation of Freight Forwarding in Nigeria
 
 (1) There is established a body to be known as the Council for the Regulation of Freight Forwarding in Nigeria (in this Act referred to as "the Council") which shall be a body corporate under that name.
 
@@ -116,7 +116,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (3) The Council may sue and be sued in its corporate name and may hold, acquire and dispose of any property, movable or immovable.
 
-2. Membership of the Council
+### 2. Membership of the Council
 
 (1) The Council shall consist of the following members from the Register of Freight Forwarders--
 
@@ -166,7 +166,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (4) If the Chairman or the Vice-Chairman ceases to be a member of the Council, he shall cease to hold any Offices designated under this Section.
 
-3. Qualification and tenure of Office
+### 3. Qualification and tenure of Office
 
 (1) The provisions of the First Schedule to this Act shall have effect with respect to the qualifications and tenure of Office of members of the Council, powers and procedure of the Council and other matters therein mentioned.
 
@@ -174,7 +174,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (2) Regulations may provide for increasing or reducing the membership of the Council.
 
-Functions of the Council
+### Functions of the Council
 
 4. The Council is charged with the general duty of-
 
@@ -198,15 +198,15 @@ Functions of the Council
 
 (j) performing any other functions conferred on the Council by this Act.
 
-5. Control of the Council by the Minister
+### 5. Control of the Council by the Minister
 
 (1) The Minister may give to the Council directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions and it shall be the duty of the Council to comply with the directions.
 
 (2) Prior to giving a direction under subsection (1) of this section, the Minister shall serve a copy of the proposed direction on the Council and shall afford the Council the opportunity of making representations to him with respect to the directions; and the Minister may after giving due consideration to any representations made to him thereof, issue the direction either without modifications or with such modifications as appear to him to be appropriate having regard to the representations.
 
-### PART II - Financial Provisions
+## PART II - Financial Provisions
 
-6. Establishment of a fund for the Council
+### 6. Establishment of a fund for the Council
 
 (1) The Council shall establish and maintain a fund for the purpose of this Act, the management and control of which shall be in the hands of the Council.
 
@@ -226,25 +226,25 @@ Functions of the Council
 
 (c) any other expenses approved and incurred by the Council in the discharge of its functions under this Act.
 
-Investment
+### Investment
 
 7. The Council may invest moneys in the Fund in any security created or issued by or on behalf of the Government of the Federation or in any other securities in Nigeria approved by the Council.
 
-Power to borrow
+### Power to borrow
 
 8. The Council may, from time to time, borrow money for the purposes of the Council and any interest payable on moneys so borrowed shall be paid out of the fund.
 
-Annual estimate and accounts
+### Annual estimate and accounts
 
 9. The Council shall keep proper accounts in respect of each financial year and proper records in relation to those accounts and the Council shall cause the account to be audited by a firm chartered accountant approved by the Council and when audited, the accounts shall be submitted to the members of the Council for approval by them at a meeting of the Council.
 
-Expenditure of the Council
+### Expenditure of the Council
 
 10. The Council shall prepare and submit to the Minister not later than the 31st day of December of the year in which this Act comes into force and of each subsequent year an estimate of its expenditure and income during the next succeeding financial year.
 
-### PART III - The Register
+## PART III - The Register
 
-11. Preparationand maintenance of the Register
+### 11. Preparationand maintenance of the Register
 
 (1) The Council shall appoint a lit and proper person to be the Registrar for the purpose of this Act, and such other persons as the Council may, from time to time, think necessary to assist the Registrar in the performance of his functions under this Act.
 
@@ -280,7 +280,7 @@ Expenditure of the Council
 
 (b) upon the expiration of that period sends in the like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the Register; and that the council may direct the Registrar to restore to the appropriate part of the Register any particulars removed therefrom under this subsection.
 
-12. Publicationof Register and list of corrections
+### 12. Publicationof Register and list of corrections
 
 (1) The Registrar shall-
 
@@ -296,9 +296,9 @@ Expenditure of the Council
 
 (3) Where in accordance with subsection (2) of this section, a person is, in any proceeding shown to have been or not to have been registered at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be, or not to be so registered or enrolled.
 
-### PART IV - Registration
+## PART IV - Registration
 
-13. Registrationas Freight Forwarder
+### 13. Registrationas Freight Forwarder
 
 (1) Subject to section 22 of this Act, and to rules made under section 11 (4) of this Act, a person shall be entitled to be registered under this Act if--
 
@@ -334,13 +334,13 @@ Expenditure of the Council
 
 (6) The Council shall, from time to time, publish in the Gazette particulars of qualifications for the time being accepted for registration under this Act.
 
-14. Titles to be used by registered persons
+### 14. Titles to be used by registered persons
 
 (1) A registered freight forwarder shall use the abbreviation "RFF" after his name.
 
 (2) Subject to the provisions of this Act, a person shall not practice or carry on business under any name, style or title containing the words "freight forwarder" unless he is registered under this Act.
 
-15. Approval of courses, qualification and institutions
+### 15. Approval of courses, qualification and institutions
 
 (1) Subject to subsection 2 of this section, the Council may approve any institution for the purposes of this Act and may for those purposes approve--
 
@@ -370,7 +370,7 @@ Expenditure of the Council
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-16. Supervision of instructions and examinations leading to approved qualifications
+### 16. Supervision of instructions and examinations leading to approved qualifications
 
 (1) The Council shall keep itself informed of the nature of--
 
@@ -392,7 +392,7 @@ Expenditure of the Council
 
 (5) An educational institution applying for approval shall provide necessary facility to qualify for interim approval before the first visitation is conducted by the Council.
 
-17. Power to compile list of establishments
+### 17. Power to compile list of establishments
 
 (1) The Council shall compile the list of establishments or institutions which maintain adequate facilities for the training of freight forwarders.
 
@@ -402,19 +402,19 @@ Expenditure of the Council
 
 (4) The Council shall promote and update freight forwarders through continuing education.
 
-18. Registration of organisations or firms performing freight forwarding services
+### 18. Registration of organisations or firms performing freight forwarding services
 
 (1) The Council shall register annually all organizations or firms performing freight forwarding services.
 
 (2) Notwithstanding the provisions of any other laws, no organization or firm shall practice as freight forwarders in Nigeria unless it is registered by the Council.
 
-19. Requirement for certification of registration
+### 19. Requirement for certification of registration
 
 (1) Notwithstanding the provisions of any other laws, any government agency responsible for granting of permits, approvals and licenses to freight forwarders shall in addition to any other requirement, require the applicant to submit a certificate of registration as a registered freight forwarder issued by the Council.
 
 (2) Every freight forwarder licensed under the Customs and Excise Management Act prior to the coming into force of this Act, shall immediately after the commencement of this Act, submit to the Nigerian Customs Service and any relevant authority, a certificate of registration issued by the Council.
 
-20. Certificate of experience
+### 20. Certificate of experience
 
 (1) A person who, after obtaining an approved qualification, satisfies the conditions mentioned in subsection (2) of this section shall be entitled to receive a certificate of experience in the prescribed form from the person in charge of the institution mentioned in that subsection.
 
@@ -438,9 +438,9 @@ and on any such appeal the Committee shall either dismiss the appeal or itself i
 
 (5) Regulations may provide for the issue of certificates of experience in respect of employment and institutions outside Nigeria.
 
-### PART V - Professional Discipline
+## PART V - Professional Discipline
 
-21. Establishment of Disciplinary Tribunal and Investigation Panel
+### 21. Establishment of Disciplinary Tribunal and Investigation Panel
 
 (1) There shall be a tribunal to be known as the Registered Freight Forwarders Disciplinary Tribunal (in this Act referred to as “the Tribunal”) which shall be charged with the duty of considering and determining any case referred to it by the Investigating Panel established by the following provisions of this section and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
@@ -458,7 +458,7 @@ and on any such appeal the Committee shall either dismiss the appeal or itself i
 
 (6) The Council may make rules not inconsistent with this Act as to acts, which constitute professional misconduct.
 
-22. Penalties for unprofessional conduct
+### 22. Penalties for unprofessional conduct
 
 (1) Where-
 
@@ -498,13 +498,13 @@ and shall not take effect except in accordance with the foregoing provision of t
 
 (7) A person whose name is struck off the Register in pursuance of a direction of the Tribunal under this section, shall not be entitled to be enrolled or registered again except in pursuance of a direction in that behalf given by the Tribunal on the application of that person; and a direction under this section far the striking off of a person’s name from the Register may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction:
 
-### PART VI - Miscellaneous
+## PART VI - Miscellaneous
 
-23. Application of this Act to unregistered persons
+### 23. Application of this Act to unregistered persons
 
 Any person not a registered freight forwarders who but for this Act, would have been qualified to apply for and be registered may, within the period of three months beginning from the commencement of this Act apply to the Council for registration in such manner as may be prescribed by rules made by the Council; and if approved, he shall be enrolled and registered, as the case may be according to his qualifications.
 
-24. When a person is deemed to practice as a freight forwarder
+### 24. When a person is deemed to practice as a freight forwarder
 
 (1) Subject to subsection (2) of this section, a person shall be deemed to practice as a freight forwarder if, in consideration of remuneration received or to be received, and whether by himself or in partnership with any other person--
 
@@ -516,7 +516,7 @@ Any person not a registered freight forwarders who but for this Act, would have 
 
 (2) Nothing in this section shall be construed so as to apply to persons who, while in the employment of any Government or, are required under the terms of or in the course of such employment to perform the duties or any of the duties of a freight forwarder.
 
-25. Rules as to practice etc.
+### 25. Rules as to practice etc.
 
 (1) The Council may make rules—
 
@@ -534,7 +534,7 @@ Any person not a registered freight forwarders who but for this Act, would have 
 
 (3 Rules made under this section shall, if the Chairman of the Council so directs, be published in the Gazette.
 
-26. Provisions of library facilities, etc.
+### 26. Provisions of library facilities, etc.
 
 The Council shall-
 
@@ -542,7 +542,7 @@ The Council shall-
 
 (b) encourage research into freight forwarding methods and allied subjects to the extent that the Council may from time to time consider necessary.
 
-27. Offences
+### 27. Offences
 
 (1) Any person not a registered freight forwarder who—
 
@@ -576,7 +576,7 @@ commits an offence.
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to at in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-28. Miscellaneous supplementary provisions
+### 28. Miscellaneous supplementary provisions
 
 (1) A certificate required by any written law from persons for persons whom a register is maintained under this Act shall not be valid unless the person signing it is registered in accordance with this Act.
 
@@ -586,7 +586,7 @@ commits an offence.
 
 (4) Notwithstanding the provisions of any other law or enactment, no remuneration shall be recoverable by legal proceedings in respect of any at done or omitted to be done by a person not registered under this Act, in pursuance of any contract while purporting to act as a registered freight forwarder or by any person who is prohibited from performing such act for gain.-
 
-29. Regulations, rules and orders
+### 29. Regulations, rules and orders
 
 (1) Any power to make regulations, rules or orders conferred by this Act shall include power, to make-
 
@@ -598,7 +598,7 @@ commits an offence.
 
 (3) Rules made for the purposes of this Act, shall be the subject to confirmation by the Council at its next general meeting or at any special meeting of the Council convened for that purpose, and if annulled, shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance to any such rules.
 
-30. Interpretation
+### 30. Interpretation
 
 In this Act-
 
@@ -622,15 +622,15 @@ In this Act-
 
 “Register" means the register maintained under this Act, and registered shall be construed accordingly.
 
-31. Citation
+### 31. Citation
 
 This Act may be cited as the Council for the Regulation of Freight Forwarding in Nigeria Act, 2007.
 
 ___________________________
 
-SCHEDULES
+## Schedules
 
-FIRSTSCHEDULE
+## Firstschedule
 
 [Section 3.]
 
@@ -704,7 +704,7 @@ Supplementary Provisions relating to the Council
 
 _______________________
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 21(5).]
 
@@ -768,7 +768,7 @@ The quorum of the investigating panel shall be three.
 
 10. Any expenses of the Disciplinary Tribunal or the Investigating Panel shall be defrayed by the Council.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 2 (1) (c).]
 
@@ -780,7 +780,7 @@ ____________________________
 
 COUNCIL FOR THE REGULATION OF FREIGHT FORWARDING IN NIGERIA ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 ___________________
 

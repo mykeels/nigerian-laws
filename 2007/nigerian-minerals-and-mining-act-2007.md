@@ -2,15 +2,15 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act repeals the Minerals and Mining Act, No. 34 of 1999 and re-enacts the Nigerian Minerals and Mining Act 2007 for the purposes of regulating all aspects of the exploration and exploitation of solid minerals in Nigeria; and for related purposes.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-CHAPTER I: Minerals, Prospecting, Mining and Quarrying
+### CHAPTER I : Minerals, Prospecting, Mining and Quarrying
 
-### PART I: Ownership and Control of Minerals
+#### PART I : Ownership and Control of Minerals
 
 1. Control of property in minerals, water, etc., vested in the State.
 
@@ -18,7 +18,7 @@ CHAPTER I: Minerals, Prospecting, Mining and Quarrying
 
 3. Lands excluded from minerals exploration and exploitation.
 
-### PART II: Administration of the Act
+#### PART II : Administration of the Act
 
 4. Functions of the Minister.
 
@@ -58,7 +58,7 @@ CHAPTER I: Minerals, Prospecting, Mining and Quarrying
 
 22. Use of land for mining a priority.
 
-### PART III: Mining Incentives
+#### PART III : Mining Incentives
 
 23. Persons eligible.
 
@@ -100,7 +100,7 @@ CHAPTER I: Minerals, Prospecting, Mining and Quarrying
 
 42. Annual reports.
 
-### PART IV: Minerals Exploration
+#### PART IV : Minerals Exploration
 
 43. Records and plans of exploration and exploitation.
 
@@ -146,7 +146,7 @@ CHAPTER I: Minerals, Prospecting, Mining and Quarrying
 
 64. Discovery of additional minerals.
 
-### PART V: Mining
+#### PART V : Mining
 
 65. Grant of Mining Lease.
 
@@ -168,7 +168,7 @@ CHAPTER I: Minerals, Prospecting, Mining and Quarrying
 
 74. Rights of lessee to remove fixtures.
 
-### PART VI: Quarrying
+#### PART VI : Quarrying
 
 75. Application.
 
@@ -182,7 +182,7 @@ CHAPTER I: Minerals, Prospecting, Mining and Quarrying
 
 80. Consequential amendment.
 
-### PART VII: Roads
+#### PART VII : Roads
 
 81. Construction of roads.
 
@@ -190,7 +190,7 @@ CHAPTER I: Minerals, Prospecting, Mining and Quarrying
 
 83. Obstruction of rights of way prohibited.
 
-### PART VIII: Inquiry into Accidents
+#### PART VIII : Inquiry into Accidents
 
 84. Report of accident.
 
@@ -204,13 +204,13 @@ CHAPTER I: Minerals, Prospecting, Mining and Quarrying
 
 89. Interpretation of this Part.
 
-CHAPTER 2 - Small-scale Mining
+### CHAPTER 2 - Small-scale Mining
 
 90. The area of small-scale lease.
 
 91. Extension services.
 
-CHAPTER 3 - Possession and Purchase of Minerals
+### CHAPTER 3 - Possession and Purchase of Minerals
 
 92. Exemption.
 
@@ -222,7 +222,7 @@ CHAPTER 3 - Possession and Purchase of Minerals
 
 96. Registration as a buying centre.
 
-CHAPTER 4 - Environmental Considerations and Rights of Host Communities
+### CHAPTER 4 - Environmental Considerations and Rights of Host Communities
 
 97. Saving as to winning of certain minerals.
 
@@ -316,7 +316,7 @@ Offences and Penalties
 
 142. Jurisdiction of the Federal High Court.
 
-CHAPTER 6 - Miscellaneous Provisions
+### CHAPTER 6 - Miscellaneous Provisions
 
 143. Exporter of minerals to make declaration, etc.
 
@@ -366,11 +366,11 @@ An Act to repeal the Minerals and Mining Act, No. 34 of 1999 and re-enact the Ni
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
-CHAPTER 1 - Minerals, Exploration, Mining and Quarrying
+## CHAPTER 1 - Minerals, Exploration, Mining and Quarrying
 
-### PART I: Ownership and Control of Minerals
+### PART I : Ownership and Control of Minerals
 
-1. Control of property in minerals, water, etc. vested in the State
+#### 1. Control of property in minerals, water, etc. vested in the State
 
 (1) The entire property in and control of all mineral resources in, under or upon any land in Nigeria, its contiguous continental shelf and all rivers, streams and watercourses throughout Nigeria, any area covered by its territorial waters or constituency and the Exclusive Economic Zone is and shall be vested in the Government of the Federation for and on behalf of the people of Nigeria.
 
@@ -378,13 +378,13 @@ CHAPTER 1 - Minerals, Exploration, Mining and Quarrying
 
 (3) The property in mineral resources shall pass from the Government to the person by whom the mineral resources are lawfully won, upon their recovery in accordance with this Act.
 
-2. Prohibition of exploration or exploitation of minerals without authority
+#### 2. Prohibition of exploration or exploitation of minerals without authority
 
 (1) No person shall search for or exploit mineral resources in Nigeria or divert or impound water for the purpose of mining except as provided in this Act.
 
 (2) The provisions of this Act in respect of reconnaissance, exploration and exploitation of mineral resources in Nigeria shall apply to radio-active minerals with such modifications as may be determined by health and public policy considerations.
 
-3. Lands excluded from minerals exploration and exploitation
+#### 3. Lands excluded from minerals exploration and exploitation
 
 (1) No mineral title granted under this Act shall authorise reconnaissance, exploration or exploitation of mineral resources on, or in, or the erection of beacons on or the occupation of any land-
 
@@ -400,9 +400,9 @@ CHAPTER 1 - Minerals, Exploration, Mining and Quarrying
 
 (2) No reconnaissance activity shall be carried out and no mineral title shall be granted under this Act over any area that is designated as closed to mining operations.
 
-### PART II: Administration of the Act
+### PART II : Administration of the Act
 
-4. Functions of the Minister
+#### 4. Functions of the Minister
 
 Subject to the provision of this Act, the Minister shall-
 
@@ -448,7 +448,7 @@ Subject to the provision of this Act, the Minister shall-
 
 (u) have the power to designate a mineral as a radio-active mineral and by radioactive regulations make special provisions for the exploration, exploitation, possession, export or otherwise dealing in the radio-active mineral.
 
-5. Establishment of the Mining Cadastre Office
+#### 5. Establishment of the Mining Cadastre Office
 
 (1) There shall be established within six (6) months of the coming into effect of this Act a Mining Cadastre Office with the responsibility for the administration of mineral titles and the maintenance of the cadastral registers.
 
@@ -478,11 +478,11 @@ Subject to the provision of this Act, the Minister shall-
 
 (d) undertake such other activities reasonably necessary for the purpose of carrying out its duties and responsibilities under the provisions of this Act.
 
-6. Central and Zonal Offices of the Mining Cadastre Office
+#### 6. Central and Zonal Offices of the Mining Cadastre Office
 
 A Central Mining Cadastre Office with exclusive authority and jurisdiction over the whole of the country shall be established in Abuja as the headquarters of the Mining Cadastre Office. The Mining Cadastre Office shall, according to administrative convenience, maintain an appropriate number of Zonal offices.
 
-7. Mining Cadastre Registers
+#### 7. Mining Cadastre Registers
 
 The Mining Cadastre Office shall open a series of files to be known as Mining Cadastre Office Registers for the purposes of this Act, comprising of-
 
@@ -498,7 +498,7 @@ The Mining Cadastre Office shall open a series of files to be known as Mining Ca
 
 (f) a register of Quarry Leases.
 
-8. Priority
+#### 8. Priority
 
 (1) Where several applications are received on the same area or for overlapping areas from two or more persons on the same business day the application which is first received in the proper form shall be deemed to have priority over the others.
 
@@ -510,7 +510,7 @@ The Mining Cadastre Office shall open a series of files to be known as Mining Ca
 
 (ii) the date and time of the application.
 
-9. Competitive bidding
+#### 9. Competitive bidding
 
 (1) The Minister shall by regulations determine areas wherein an exploration licence and a mining lease shall be granted based on competitive bidding requirements.
 
@@ -524,7 +524,7 @@ The Mining Cadastre Office shall open a series of files to be known as Mining Ca
 
 (3) The successful application shall be treated as an application under section 59 or 65.
 
-10. Fees payable to the Mining Cadastre Office
+#### 10. Fees payable to the Mining Cadastre Office
 
 The Mining Cadastre Office shall collect-
 
@@ -532,27 +532,27 @@ The Mining Cadastre Office shall collect-
 
 (b) an annual service fee established at a fixed rate per square cadastral unit for administrative and management services rendered by the Cadastre.
 
-11. Revocationof mineral title for failure to pay fees
+#### 11. Revocationof mineral title for failure to pay fees
 
 A mineral title shall become liable to revocation where the holder thereof has failed to pay the prescribed fees.
 
-12. Process for revocation when mineral titleholder fails to pay fees
+#### 12. Process for revocation when mineral titleholder fails to pay fees
 
 In case of default of payment of the annual service fee due to the Mining Cadastre Office, the Mining Cadastre Office shall give a thirty day written default notice to the defaulting party and, if payment is not effected during that period, the Mining Cadastre Office shall record the default and revoke the mineral title.
 
-13. Determination of fees payable
+#### 13. Determination of fees payable
 
 The amount of the fees payable under section 10, administration and modalities for their payment shall be determined in the regulations issued by the Minister.
 
-14. Noticeto applicant
+#### 14. Noticeto applicant
 
 Any notice required to be sent by the Mining Cadastre Office to an applicant for, or holder of a mineral title shall be sent by courier service or registered mail to the last known address in Nigeria of the mineral titleholder or given in person to an authorized representative of the applicant or holder of the mineral title in Nigeria or published in the Gazette. Thenotice shall for all purposes be sufficient notice of the subject-matter of the notice to the applicant for or holder of a mineral title.
 
-15. Relationship between the Minister and the Mining Cadastre Office
+#### 15. Relationship between the Minister and the Mining Cadastre Office
 
 In the execution of his functions and relationship with the Mining Cadastre Office, the Minister shall, at all times ensure the independence of the Mining Cadastre Office in regard to the discharge of its functions and operations under this Act.
 
-16. Establishmentof departments
+#### 16. Establishmentof departments
 
 (1) For the purposes of carrying out his functions under this Act, the Minister shall establish in the Ministry-
 
@@ -566,7 +566,7 @@ In the execution of his functions and relationship with the Mining Cadastre Offi
 
 (3) The powers and duties of the inspectors, officers, or other employees appointed under subsection (1) of this section shall be those assigned to them respectively under this Act, its regulations and in accordance with the provisions of the Public Service Rules in force.
 
-17. Functionsof the Mines Inspectorate Department
+#### 17. Functionsof the Mines Inspectorate Department
 
 The Mines Inspectorate Department shall in addition to any other functions prescribed by this Act and subject to the direction of the Minister-
 
@@ -586,7 +586,7 @@ The Mines Inspectorate Department shall in addition to any other functions presc
 
 (h) review and recommend to the Minister, programmes for controlling mining operations.
 
-18. Functionsof the Mines Environmental Compliance Department
+#### 18. Functionsof the Mines Environmental Compliance Department
 
 The Mines Environmental Compliance Department shall in addition to any other function prescribed by this Act and subject to the direction of the Minister-
 
@@ -598,7 +598,7 @@ The Mines Environmental Compliance Department shall in addition to any other fun
 
 (d) liaise with relevant agencies of Government with respect to the social and environmental issues involved in mining operations, mine closure and reclamation of land.
 
-19. Establisbment of State Mineral Resources and Environmental Management Committee
+#### 19. Establisbment of State Mineral Resources and Environmental Management Committee
 
 (1) There is hereby established for each State of the Federation a committee to be known as the Mineral Resources and Environmental Management Committee, in this section referred to as "the Committee".
 
@@ -660,7 +660,7 @@ The Mines Environmental Compliance Department shall in addition to any other fun
 
 (11) The Committee shall have the power to determine its own procedure.
 
-20. Delegationof powers by the Minister
+#### 20. Delegationof powers by the Minister
 
 (1) The Minister may, by notification in the Gazette, delegate to any department or officer of the Ministry the exercise or performance, subject to such conditions and restrictions as may be prescribed in the notification, of any function conferred on the Minister under this Act provided that it shall not apply to any function of the Minister to make Regulations.
 
@@ -672,19 +672,19 @@ The Mines Environmental Compliance Department shall in addition to any other fun
 
 The Minister shall subject to the provisions of this Act make regulations in respect of any matter required to be prescribed by regulations under this Act and generally for giving full effect to the provisions of this Act, including prescribing, amending or withdrawing any form that may be required under this Act.
 
-22. Use of land for mining a priority
+#### 22. Use of land for mining a priority
 
 (1) The use of land for mining operations shall have a priority over other uses of land and be considered for the purposes of access, use and occupation of land for mining operations as constituting an overriding public interest within the meaning of the Land Use Act.
 
 (2) In the event that a mining lease, a small-scale mining lease or a quarry lease is granted over land subject to an existing and valid statutory or customary right of occupancy, the Governor of the State within which such rights are granted shall within sixty days of such grant or declaration revoke such right of occupancy in accordance with the provisions of section 28 of the Land Use Act.
 
-### PART III: Mining Incentives
+### PART III : Mining Incentives
 
-23. Persons eligible
+#### 23. Persons eligible
 
 The persons eligible for the fiscal regime set out in this Part of this Act shall include companies or enterprises engaged in mining operations.
 
-24. Capital allowances
+#### 24. Capital allowances
 
 (1) Any licence holder eligible under the provisions of this Part of this Act shall be entitled, in determining its total profits, to deduct from its assessable profits a capital allowance of ninety-five percent of qualifying capital expenditure incurred in the year in which the investment is incurred-
 
@@ -694,7 +694,7 @@ The persons eligible for the fiscal regime set out in this Part of this Act shal
 
 (2) The amount of any loss incurred by any person eligible under the provisions of this Part of this Act shall be deducted as far as it is possible from the assessable profits of the first year of assessment after that in which the loss was incurred and in so far as it cannot be so made, then from such amounts of such assessable profits of the next year of assessment, and so on up to a limit of four years after which period any unrelieved loss shall lapse.
 
-25. Exemptionfrom customs duty and other benefits
+#### 25. Exemptionfrom customs duty and other benefits
 
 (1) All operators in the mining industry shall be granted the following benefits-
 
@@ -710,11 +710,11 @@ The persons eligible for the fiscal regime set out in this Part of this Act shal
 
 (4) The Mines Inspectorate Department shall ensure compliance with this section of this Act.
 
-26. Permissionto retain and use earned foreign exchange
+#### 26. Permissionto retain and use earned foreign exchange
 
 Where the holder of a mineral title earns foreign exchange from the sale of his minerals he may be permitted by the Central Bank of Nigeria to retain in a foreign exchange domiciliary account a portion of his foreign exchange earnings for use in acquiring spare parts and other inputs required for the mining operations which would otherwise not be readily available without the use of such earning.
 
-27. Free transferability of funds
+#### 27. Free transferability of funds
 
 Subject to the provisions of this Act, a holder of a mineral title shall be guaranteed free transferability through the Central Bank in convertible currency of-
 
@@ -722,7 +722,7 @@ Subject to the provisions of this Act, a holder of a mineral title shall be guar
 
 (b) the remittance of foreign capital in the event of sale or liquidation of the mining operations or any interest therein attributable to foreign investment.
 
-28. Tax relief period
+#### 28. Tax relief period
 
 (1) The tax relief period of a company granted mineral title under this Act shall commence on the date of operation and subject to the provisions of this Act or any other relevant financial enactment, the relief shall continue for three years.
 
@@ -736,13 +736,13 @@ Subject to the provisions of this Act, a holder of a mineral title shall be guar
 
 (c) the training and development of Nigerian personnel in the operation of the mineral concerned.
 
-29. Applicationof Cap. F34 L.F.N. 2004 and the NIPC Act
+#### 29. Applicationof Cap. F34 L.F.N. 2004 and the NIPC Act
 
 (1) The provisions of the Foreign Exchange (Monitoring and Miscellaneous Provisions) Act shall apply to any investment in foreign currency made in respect of any mineral title granted pursuant to this Act.
 
 (2) The provisions of the Nigerian Investment Promotion Commission Act shall apply to any foreign investment made in respect of any mineral title granted pursuant to this Act.
 
-30. Deductibilityof environmental costs
+#### 30. Deductibilityof environmental costs
 
 A tax deductible reserve for environmental protection, mine rehabilitation, reclamation and mine closure costs shall be established by companies engaged in the exploitation of mineral resources; provided however, that the appropriateness of the reserve is certified by an independent qualified person taking into account the determination made under the provisions of this Act-
 
@@ -752,15 +752,15 @@ A tax deductible reserve for environmental protection, mine rehabilitation, recl
 
 (c) a sum equivalent to the reserve amount is set aside every year and invested in a dedicated account or trust fund managed by independent trustees appointed pursuant to the provisions of the Act.
 
-31. PensionReform Act No.2, 2004
+#### 31. PensionReform Act No.2, 2004
 
 A tax deductible amount established in accordance with the applicable rate set out in the Pension Reform Act shall be imposed on mining companies or enterprises, towards the payment of pensions to each employee.
 
-32. Annualcapital cost indexation
+#### 32. Annualcapital cost indexation
 
 An annual capital cost indexation, whereby the unclaimed balance of capital costs is increased yearly by five percent, shall apply to mines starting production within five years from the date of enactment of this Act.
 
-33. Royalty
+#### 33. Royalty
 
 (1) Any mineral obtained in the course of exploration or mining operations shall be liable to pay royalty as prescribed in the regulations made under this Act.
 
@@ -768,7 +768,7 @@ An annual capital cost indexation, whereby the unclaimed balance of capital cost
 
 (3) The Minister may defer payment of royalty on any minerals for a specific period, on the approval of the Federal Executive Council.
 
-34. Establishmentof the Solid Minerals Development Fund
+#### 34. Establishmentof the Solid Minerals Development Fund
 
 (1) There is hereby established a fund to be known as the Solid Minerals Development Fund (in this Chapter of this Act referred to as "the Fund").
 
@@ -784,7 +784,7 @@ An annual capital cost indexation, whereby the unclaimed balance of capital cost
 
 (e) provision of infrastructure in mines land.
 
-35. Managementboard of the Fund
+#### 35. Managementboard of the Fund
 
 (1) The Fund shall be managed by a body to be known as the Solid Minerals Development Board (in this Chapter of the Act referred to as "the Board") which shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
@@ -814,7 +814,7 @@ An annual capital cost indexation, whereby the unclaimed balance of capital cost
 
 (9) The administrative expenses of the Board shall be borne by the Federal Government.
 
-36. Functionsand powers of the Board
+#### 36. Functionsand powers of the Board
 
 Notwithstanding any other provision of this Act, the Board shall-
 
@@ -834,11 +834,11 @@ Notwithstanding any other provision of this Act, the Board shall-
 
 (h) perform such other functions relating to the Fund as may be assigned to it by the Minister.
 
-37. Custodianof the Fund
+#### 37. Custodianof the Fund
 
 The Central Bank shall be deemed to have been appointed as the Custodian of the Fund for the purpose of this section.
 
-38. Financial provisions
+#### 38. Financial provisions
 
 The Fund shall consist of-
 
@@ -850,15 +850,15 @@ The Fund shall consist of-
 
 (d) any sums appropriated to it by the Federal Government budgetary allocation.
 
-39. Annual budget
+#### 39. Annual budget
 
 The Ministry of Solid Minerals Development shall each year present to the National Assembly a budget proposal for the administering of the Fund.
 
-40. Investmentof surplus monies in the Fund
+#### 40. Investmentof surplus monies in the Fund
 
 Money in the Fund which may at any time be surplus to the current needs of the Fund may be invested in Government securities and bonds, as may, from time to time, be determined by the Board.
 
-41. Accountsand audit
+#### 41. Accountsand audit
 
 (1) The Board shall keep proper accounts in respect of monies forming part of the Fund and proper records in relation to those accounts and shall prepare annually, a statement of account.
 
@@ -866,7 +866,7 @@ Money in the Fund which may at any time be surplus to the current needs of the F
 
 (3) The account of the Fund shall be audited annually by an auditor appointed by the Board from a list of auditors provided by the Auditor-General of the Federation.
 
-42. Annual reports
+#### 42. Annual reports
 
 (1) It shall be the duty of the Board to prepare and submit to the Minister, not later than three months after the end of each financial year, a report which shall be in such form as the Minister may direct.
 
@@ -874,9 +874,9 @@ Money in the Fund which may at any time be surplus to the current needs of the F
 
 (3) The report shall include the audited account of the Fund in respect of the period in question together with the auditor's report on the accounts and shall be presented by the Minister to the Federal Executive Council not later than one month thereof.
 
-### PART IV: Minerals Exploration
+### PART IV : Minerals Exploration
 
-43. Recordsand plans of exploration and exploitation
+#### 43. Recordsand plans of exploration and exploitation
 
 (1) Any person that undertakes or is involved in reconnaissance or exploration or exploitation of mineral resources under a mineral title or further to the authorisation of the Minister in accordance with the provisions of this Act shall-
 
@@ -908,7 +908,7 @@ Money in the Fund which may at any time be surplus to the current needs of the F
 
 (7) Any person that undertakes or is involved in the search for or exploitation of mineral resources in contravention of the provisions of subsection (1) of this section shall be guilty of an offence.
 
-44. Discoveryof radio-active minerals
+#### 44. Discoveryof radio-active minerals
 
 (2) The holder of a mineral title shall, if he discovers during the course of mining, any radio-active mineral or any mineral that may reasonably be expected to be radioactive, immediately notify the Mines Inspectorate Department of the discovery in writing.
 
@@ -916,7 +916,7 @@ Money in the Fund which may at any time be surplus to the current needs of the F
 
 (3) The Mines Inspectorate Department may, in consultation with other relevant authorities and with the approval of the Minister, authorise the removal of the radio-active minerals from the land where they have been obtained to any other place approved by the Minister for safe custody and in accordance with subsection (2) of this section.
 
-45. Disclosureof confidential information
+#### 45. Disclosureof confidential information
 
 (1) Any officer or former officer responsible for the administration of this Act who has any confidential information, which if generally known might reasonably be expected to materially affect a mineral exploitation activity which-
 
@@ -930,7 +930,7 @@ No officer shall directly or indirectly acquire any mineral title under this Act
 
 (3) Any officer who fails to comply with the provisions of subsection (1) or (2) of this section commits an offence.
 
-46. Grant of mineral titles
+#### 46. Grant of mineral titles
 
 (1) Subject to the provisions of this Act, the right to search for or exploit mineral resources is obtained through one of the following mineral titles in the form of-
 
@@ -952,7 +952,7 @@ No officer shall directly or indirectly acquire any mineral title under this Act
 
 (4) The form of all mineral titles shall be prescribed.
 
-47. Qualificationfor Reconnaissance Permit
+#### 47. Qualificationfor Reconnaissance Permit
 
 A qualified applicant for a Reconnaissance Permit is-
 
@@ -962,7 +962,7 @@ A qualified applicant for a Reconnaissance Permit is-
 
 (c) a Mining Co-operative.
 
-48. Qualificationfor Exploration Licence
+#### 48. Qualificationfor Exploration Licence
 
 A qualified applicant for an Exploration Licence is-
 
@@ -972,7 +972,7 @@ A qualified applicant for an Exploration Licence is-
 
 (c) the holder of a Reconnaissance Permit granted in respect of the area subject to the application; provided that the applicant has fulfilled all the conditions attached to the Reconnaissance Permit.
 
-49. Qualificationfor Small-scale Mining Lease
+#### 49. Qualificationfor Small-scale Mining Lease
 
 A qualified applicant for a Small-scale Mining Lease is-
 
@@ -984,7 +984,7 @@ A qualified applicant for a Small-scale Mining Lease is-
 
 (d) the holder of an Exploration Licence granted in respect of the area subject to the application; provided that the applicant has fulfilled all the conditions attached to the Exploration Licence.
 
-50. Qualificationfor Mining Lease
+#### 50. Qualificationfor Mining Lease
 
 A qualified applicant for a Mining Lease is a body corporate duly incorporated under the Companies and Allied Matters Act or other legal entity that-
 
@@ -992,7 +992,7 @@ A qualified applicant for a Mining Lease is a body corporate duly incorporated u
 
 (b) has fulfilled all the conditions attached to the Exploration Licence in respect of the area subject to the application.
 
-51. Qualificationfor Quarry Lease
+#### 51. Qualificationfor Quarry Lease
 
 A qualified applicant for a Quarry Lease is-
 
@@ -1004,7 +1004,7 @@ A qualified applicant for a Quarry Lease is-
 
 (d) any person extracting construction materials for the construction of roads, railway lines, dams and other engineering works or structures of public interest.
 
-52. Qualificationfor Water Use Permit
+#### 52. Qualificationfor Water Use Permit
 
 A qualified applicant for a Water Use Permit is-
 
@@ -1012,11 +1012,11 @@ A qualified applicant for a Water Use Permit is-
 
 (b) an applicant for a Mining Lease, Small-scale Mining Lease or Quarry Lease for which the water right will be required to be used.
 
-53. Prohibitionof certain persons from obtaining mineral titles
+#### 53. Prohibitionof certain persons from obtaining mineral titles
 
 The Mining Cadastre Office shall not grant a mineral title under this Act to an applicant if it is shown that within a period of five years before the date of the application a shareholder holding a controlling share of the applicant has been convicted of an offence under this Act.
 
-54. Working capital
+#### 54. Working capital
 
 (1) The Mining Cadastre Office shall require an applicant for mineral title to provide-
 
@@ -1026,11 +1026,11 @@ The Mining Cadastre Office shall not grant a mineral title under this Act to an 
 
 (2) Where an applicant fails to satisfy the Mining Cadastre Office as provided in subsection (1) of this section, the Mining Cadastre Office shall, upon consultation with the Minister refuse the application. The applicant may submit a new application to the Mining Cadastre Office.
 
-55. Grant of Reconnaissance Permit
+#### 55. Grant of Reconnaissance Permit
 
 Subject to the provisions of this Act, the Mining Cadastral Office shall, within 30 days of the receipt of the application of any qualified applicant and upon payment of the prescribed fees, grant and issue to that person a Reconnaissance Permit to search for mineral resources.
 
-56. Conditionsfor grant of Reconnaissance Permit
+#### 56. Conditionsfor grant of Reconnaissance Permit
 
 (1) A Reconnaissance Permit shall be granted subject to the covenants and conditions that the holder thereof shall-
 
@@ -1050,9 +1050,9 @@ Subject to the provisions of this Act, the Mining Cadastral Office shall, within
 
 (4) A Reconnaissance Permit is not transferable.
 
-57. Duration of Reconnaissance Permit
+#### 57. Duration of Reconnaissance Permit
 
-58. Rights of holder of Reconnaissance Permit
+#### 58. Rights of holder of Reconnaissance Permit
 
 A Reconnaissance Permit shall be issued for a period of one year and is renewable annually provided the requirements of this Act and its Regulations have been met.
 
@@ -1064,7 +1064,7 @@ A Reconnaissance Permit shall be issued for a period of one year and is renewabl
 
 (2) Subject to the provisions of this Act, the Reconnaissance Permit shall not be granted over any land that is or has become subject to an Exploration Licence, Small scale Mining Lease, Mining Lease or Water Use Permit.
 
-59. Grant of Exploration Licence
+#### 59. Grant of Exploration Licence
 
 (1) Subject to the provisions of this Act, the Mining Cadastre Office shall, upon receipt of a valid application from a qualified applicant, grant and issue to that person, an exploration Licence within thirty days of the filing of such application.
 
@@ -1072,7 +1072,7 @@ A Reconnaissance Permit shall be issued for a period of one year and is renewabl
 
 (3) An Exploration Licence shall not be granted in respect of an area exceeding 200 square kilometers.
 
-60. Rightsof Exploration Licence holder
+#### 60. Rightsof Exploration Licence holder
 
 (1) The holder of an Exploration Licence shall have the exclusive right to conduct exploration upon the land within the area of his licence and for that purpose may-
 
@@ -1094,7 +1094,7 @@ A Reconnaissance Permit shall be issued for a period of one year and is renewabl
 
 (2) Who has fulfilled all the conditions attached and subject to the provisions of this Act, shall be entitled to the grant of a Mining Lease for any mineral for which he was authorised to explore (the authority not having been determined by a notice) under the provisions of this Act in respect of any portion of the area included in the licence
 
-61. Obligationsof an Exploration Licence holder
+#### 61. Obligationsof an Exploration Licence holder
 
 (1) Every holder of an Exploration Licence shall-
 
@@ -1124,7 +1124,7 @@ A Reconnaissance Permit shall be issued for a period of one year and is renewabl
 
 (4) The holder of an Exploration Licence has the exclusive right to apply for, and to be granted subject to this Act, one or more Small-scale Mining Leases, Mining Leases or Quarry Leases in respect of any part or parts of the exploration area, if the exploration titleholder has complied with the obligations of the Exploration Licence under this Act
 
-62. Durationof an Exploration Licence
+#### 62. Durationof an Exploration Licence
 
 The duration of an Exploration Licence is for three years and it may be renewed for two further periods of two years each provided-
 
@@ -1132,11 +1132,11 @@ The duration of an Exploration Licence is for three years and it may be renewed 
 
 (b) all other requirements of this Act and its Regulations have been met.
 
-63. Payment of royalty for sale of mineral resources under Exploration Licence
+#### 63. Payment of royalty for sale of mineral resources under Exploration Licence
 
 The holder of an Exploration Licence who sells any mineral resources as provided for in this Act shall be subject to the payment of royalty as if the mineral resources sold were obtained under a Mining Lease.
 
-64. Discoveryof additional minerals
+#### 64. Discoveryof additional minerals
 
 (1) An applicant for an Exploration Licence, Mining Lease, Small-scale Mining Lease and Quarry Lease shall indicate the minerals, which he intends to explore or mine within his Lease on his application.
 
@@ -1158,15 +1158,15 @@ The holder of an Exploration Licence who sells any mineral resources as provided
 
 (5) It shall be an offence for a mineral titleholder or any of his agents or employees to conduct mining operations with respect to any mineral not included in the mineral title without complying with the provisions of this section.
 
-### PART V: Mining
+### PART V : Mining
 
-65. Grant of Mining Lease
+#### 65. Grant of Mining Lease
 
 (1) Subject to the provisions of this Act, the Minister shall, upon receipt of a valid application from a qualified applicant, grant and issue to that person a Mining Lease for the purposes required within forty-five days of such application.
 
 (2) No Mining Lease shall be granted in respect of any area within an Exploration Licence Area or a Small-scale Mining Area except to the holder of the Exploration Licence or Small-scale Mining Lease covering such area.
 
-66. Durationof Mining Lease
+#### 66. Durationof Mining Lease
 
 The duration of a Mining Lease is twenty-five years, and shall be renewable every twenty-four years; provided that-
 
@@ -1174,11 +1174,11 @@ The duration of a Mining Lease is twenty-five years, and shall be renewable ever
 
 (b) all other requirements of this Act and its Regulations have been met.
 
-67. Area for Mining Lease
+#### 67. Area for Mining Lease
 
 The area of land in respect of which any Mining Lease is granted shall be determined in relation to the ore body as defined in the feasibility study submitted in respect of the Mining Lease together with an area reasonably required for the workings of the mineral resources; provided such area shall not exceed fifty square kilometres.
 
-68. Rightsof Mining Lease holder
+#### 68. Rightsof Mining Lease holder
 
 A Mining Lease confers on the holder the right within the Mining Lease Area to-
 
@@ -1196,11 +1196,11 @@ A Mining Lease confers on the holder the right within the Mining Lease Area to-
 
 (g) market, sell, export or otherwise dispose of the mineral products resulting from the mining operations.
 
-69. Prohibition of sale of plants, animals, water obtained in the Mining Lease Area without authorisation
+#### 69. Prohibition of sale of plants, animals, water obtained in the Mining Lease Area without authorisation
 
 The holder of a Mining Lease shall not, unless authorised under any other Federal Law, remove beyond the boundaries of the Mining Lease Area for commercial gain any of the timber or other forest produce, plants, vegetables, animals, poultry, fish, or water obtained from or raised on the Mining Lease Area.
 
-70. Obligationsof Mining Lease holder
+#### 70. Obligationsof Mining Lease holder
 
 (1) Every holder of a Mining Lease shall-
 
@@ -1234,7 +1234,7 @@ and to produce such books upon request from duly authorised officers; and
 
 (2) The activities allowed under a Mining Lease together with corresponding environmental and social obligations shall be further specified in Regulations.
 
-71. Pre-conditionsfor commencement of development
+#### 71. Pre-conditionsfor commencement of development
 
 (1) The holder of a Mining Lease shall not commence any development work or extraction of mineral resources on the Mining Lease Area until after-
 
@@ -1250,11 +1250,11 @@ and to produce such books upon request from duly authorised officers; and
 
 (3) The holder of a Mining Lease for Mineral Water Exploitation is required to have complied with the conditions specified in subsection (1) (a) and (b) of this section within two years from the issue of the Mining Lease for Mineral Water, failing which the Mining Lease may be suspended.
 
-72. Rights to graze livestock by occupier of land or holder of certificate of occupancy
+#### 72. Rights to graze livestock by occupier of land or holder of certificate of occupancy
 
 Subject to this Act and any other enactment, the lawful occupier of any land within an area subject to Mining Lease shall retain the right to graze livestock upon or to cultivate the surface of the land in so far as the grazing or cultivation does not interfere with the mining operations in the Mining Lease Area.
 
-73. Technicalsupervision of mining under a Mining Lease
+#### 73. Technicalsupervision of mining under a Mining Lease
 
 (1) A Mining Lease shall not be granted by the Minister to any company unless the company has employed a person who possesses adequate professional qualification and experience in mining and the Minister is satisfied that the company shall, during the currency of the lease, have such qualified person in its employment.
 
@@ -1262,7 +1262,7 @@ Subject to this Act and any other enactment, the lawful occupier of any land wit
 
 (3) Where a person with adequate mining qualification and experience in mining I not available to supervise the mining operations being undertaken under a lease, the company shall cease operations until a suitably qualified person is available.
 
-74. Rightsof lessee to remove fixtures
+#### 74. Rightsof lessee to remove fixtures
 
 (1) The lessee of a Mining Lease who has paid all rents, royalties and other payments due to be made by it under this Act or under the terms of its lease may, within three months, in the case of alluvial lease, and six months, in the case of lode lease, after the expiration or other determination of his lease, remove all or any of the plants, building or other property of the lessee.
 
@@ -1274,13 +1274,13 @@ Subject to this Act and any other enactment, the lawful occupier of any land wit
 
 (c) such further period, if any, as the Mines Inspectorate may allow, the plant, building and property of the lessee on the land, the subject of the lease, shall become the property of the Federal Government and may be dealt with and disposed of in lieu of the rent, royalty or other payments, as the case may be.
 
-### PART VI: Quarrying
+### PART VI : Quarrying
 
-75. Application
+#### 75. Application
 
 This Part applies in relation to all naturally occurring quarriable minerals, such as asbestos, china clay, fuller's earth, gypsum, marble, limestone, mica, pipe clay, slate, sand, stone, laterite, gravel, etc. which may also be lawfully extracted under Mining Leases.
 
-76. Prohibitionof unauthorised quarrying
+#### 76. Prohibitionof unauthorised quarrying
 
 (1) Notwithstanding the provisions of any other enactment, consent or approval provided for under an enactment and in particular, sections 9 (1), 29 (1), 10, 11, 12 and 13 of the National Inland Waterway Authority Act, every operation for the purpose of extracting any quarriable mineral from a quarry including sand dredging in the navigable waterways or elsewhere, for industrial use (in this Part referred to as a "quarrying operation") shall be conducted under a lease or licence granted by the Minister under this Act.
 
@@ -1290,7 +1290,7 @@ This Part applies in relation to all naturally occurring quarriable minerals, su
 
 (4) In this section, "industrial use" includes sale, bargain and usage for or in connection with any industry or trade and excludes sand dredging for the improvement of navigability of waterways, in so far as the sand dredged is not sold or used for commercial purposes.
 
-77. Area and validity of quarry lease
+#### 77. Area and validity of quarry lease
 
 A quarry lease shall-
 
@@ -1298,7 +1298,7 @@ A quarry lease shall-
 
 (b) unless previously revoked or otherwise determined, remain in force for a period of five years; or any lesser period for which the lease has been granted, from the date of the grant of the lease and shall then expire unless renewed.
 
-78. Rightsof the holder of a Quarry Lease
+#### 78. Rightsof the holder of a Quarry Lease
 
 (1) Subject to the provisions of this Act, a Quarry Lease shall confer on the lessee the right to-
 
@@ -1334,17 +1334,17 @@ A quarry lease shall-
 
 (5) Nothing in this section shall authorise the holder of a Quarry Lease to make such alteration in the flow of water in any navigable water as would obstruct or interfere with or is likely to obstruct or interfere with the free and safe passage of any vessel, boat, canoe or other craft.
 
-79. Survey
+#### 79. Survey
 
 Subject to the provision of this section, the Mining Cadastre Office shall, before granting a lease, require the area specified in the application to be surveyed in accordance with the provisions of the Survey Co-ordination Act and the cost of the survey shall be paid by the application in accordance with the scale prescribed by or under that Act.
 
-80. Consequential amendment
+#### 80. Consequential amendment
 
 A reference in any enactment (apart from this Act, the Factories Act and the Criminal Code Act) to a mine or mining operations shall be construed, unless it is otherwise expressly provided or the context otherwise requires, as including a reference to a quarry or quarrying operations and effect shall be given to the enactment with any necessary modifications.
 
 ### PART VII - Roads
 
-81. Constructionof roads
+#### 81. Constructionof roads
 
 No person shall, in the course of exploration or carrying out mining operations under this Act, construct a road, tramway or railway over, on or under-
 
@@ -1356,7 +1356,7 @@ No person shall, in the course of exploration or carrying out mining operations 
 
 (ii) obtaining the consent of the Mining Cadastre Office.
 
-82. Use of mining road
+#### 82. Use of mining road
 
 (1) A person who has constructed a road, tramway or railway in accordance with the provisions of this Act shall not hinder or prevent any other person from having access to using the road, tramway or railway.
 
@@ -1378,13 +1378,13 @@ No person shall, in the course of exploration or carrying out mining operations 
 
 (8) For the purpose of this section "road, tramway or railway" includes a road, tramway or railway constructed by a local community or person and used in connection with exploration or mining operations.
 
-83. Obstructionof right of way prohibited
+#### 83. Obstructionof right of way prohibited
 
 No person shall, except in relation to minerals designated by the Minister as strategic in accordance with the provisions of this Act in the course of exploration or carrying on mining operations under this Act impede or obstruct the right of way over any public road.
 
 ### PART VIII - Inquiry into Accidents
 
-84. Reportof accident
+#### 84. Reportof accident
 
 (1) The holder of a Mining Lease or licence shall, if an accident occurs in any mine or in connection with the mining operations conducted under its lease, temporary title or licence granted under this Act involving loss of life or serious injury to a person, report the accident as soon as possible, with full particulars of the accident-
 
@@ -1398,11 +1398,11 @@ No person shall, except in relation to minerals designated by the Minister as st
 
 (4) The place where the accident occurred shall be left undisturbed, and no person shall interfere with the surface working or any part in which or on which the accident has occurred until the place or anything at the place, has been visited or examined by an Inspector or quarry officer.
 
-85. Panel of inquiry
+#### 85. Panel of inquiry
 
 If an accident occurs in a mine the Minister shall set up a panel consisting of not less than four members to inquire into the cause of the accident.
 
-86. Mattersto be determined on inquiry
+#### 86. Mattersto be determined on inquiry
 
 The panel of inquiry shall determine the cause of the accident including-
 
@@ -1412,7 +1412,7 @@ The panel of inquiry shall determine the cause of the accident including-
 
 (c) how future accidents might be prevented.
 
-87. Power of panel of inquiry
+#### 87. Power of panel of inquiry
 
 (1) For the purposes of an inquiry under the provisions of this Act, the panel appointed by the Minister to conduct the inquiry shall have power to-
 
@@ -1430,13 +1430,13 @@ The panel of inquiry shall determine the cause of the accident including-
 
 (5) A witness attending at the request of or on summons by a panel holding an inquiry shall, subject to any order made by the panel, be entitled to the like expenses as if summoned to attend the Court, and payment shall be made in the same manner as if the person were a witness in a criminal trial.
 
-88. Inquiryby court
+#### 88. Inquiryby court
 
 (1) Where in the opinion of a panel conducting an inquiry under section 85 of this Act, the accident was not due to any of the causes mentioned in that section he may recommend that the report be referred to a Judge of the Federal High Court who shall hold an inquiry into the cause of the accident.
 
 (2) The Judge shall within fourteen days of the determination of the inquiry, send a copy of his findings to the Minister and, if so requested, a copy of the record of the proceedings.
 
-89. Interpretationof this Part
+#### 89. Interpretationof this Part
 
 In this Part of this Act "serious injury" means-
 
@@ -1450,9 +1450,9 @@ In this Part of this Act "serious injury" means-
 
 (e) any other serious bodily injury, including internal hemorrhage or burns or asphyxia, if the injury is likely to endanger life, cause permanent incapacity or impair efficiency subsequently.
 
-CHAPTER 2 - Small-scale Mining
+## CHAPTER 2 - Small-scale Mining
 
-90. The area of small-scale lease
+### 90. The area of small-scale lease
 
 (1) The area covered by a Small-scale Mining Lease shall not be less than 5 acres and shall not exceed 3 square kilometres.
 
@@ -1460,7 +1460,7 @@ CHAPTER 2 - Small-scale Mining
 
 (3) The Small-scale and Artisanal Mining Department shall ensure that mining activities are restricted to the established zones of mineralisation.
 
-91. Extension services
+#### 91. Extension services
 
 The Government through the Ministry shall provide the following extension services to duly registered and performing Mining Co-operatives of small-scale and artisanal miners-
 
@@ -1486,13 +1486,13 @@ The Government through the Ministry shall provide the following extension servic
 
 (k) facilitate mineral testing and the determination of mineral grades.
 
-CHAPTER 3 - Possession and Purchase of Minerals
+## CHAPTER 3 - Possession and Purchase of Minerals
 
-92. Exemption
+### 92. Exemption
 
 The provisions of this Part do not apply to bona fide specimens of mineralogical, geological, or educational interest or to the receipt by an employer of minerals from his tributers.
 
-93. Possessionof minerals
+#### 93. Possessionof minerals
 
 No person, other than an officer of the Ministry authorised in that behalf by the Minister and acting in the execution of his duty, shall possess any mineral unless-
 
@@ -1502,23 +1502,23 @@ No person, other than an officer of the Ministry authorised in that behalf by th
 
 (c) the person is in respect of that mineral within the meaning of regulations made under this Act, a duly authorised agent or employee of any person permitted by paragraphs (a) and (b) ofthis subsection to possess that mineral.
 
-94. Purchaseof minerals
+#### 94. Purchaseof minerals
 
 No person shall purchase any mineral unless he holds a licence to purchase minerals issued under this Act.
 
-95. Establishmentof mineral buying centres
+#### 95. Establishmentof mineral buying centres
 
 Proceeds recovered under a Small-scale Mining Lease shall be sold to a licensed Mineral Procurement Centre, hereinafter referred to as a "Mineral Buying Centre" and valid sales receipts obtained and when required shall be produced for inspection by an authorised officer of the Cadastre Office.
 
-96. Registrationas a buying centre
+#### 96. Registrationas a buying centre
 
 (1) The requirements for registration as a buying centre shall be in accordance with this Act.
 
 (2) All buying centres, so registered shall be required to keep an up to date record of all purchases and sales of minerals acquired with details as to which mine within the country the minerals were won and obtained.
 
-CHAPTER 4 - Environmental Considerations and Rights of Host Communities
+## CHAPTER 4 - Environmental Considerations and Rights of Host Communities
 
-97. Savingas to winning of certain minerals
+### 97. Savingas to winning of certain minerals
 
 (1) Nothing in this Act shall be construed as preventing any citizen of Nigeria from winning, subject to such conditions as may be prescribed by the Minister, salt, soda, potash or galena from any land (other than land within the area of mining lease or land) designated by the Minister as security land pursuant to section 1 (2) of this Act from which it has been the custom of the members of the community to which he belongs to win before the coming into force of this Act.
 
@@ -1526,7 +1526,7 @@ CHAPTER 4 - Environmental Considerations and Rights of Host Communities
 
 (3) Where before the commencement of this Act, it was the custom of the members of any community to win any of the minerals to which subsections (1) and (2) of this section apply from any lands over which a mining lease is granted, the lease shall, during the continuance of the lease, pay to the members of that community as means to determine best a Government levied value.
 
-98. Prohibitionof mineral exploration in certain areas
+#### 98. Prohibitionof mineral exploration in certain areas
 
 (1) No person shall, in the course of exploration or mining, carry out operations, in or under any area held to be sacred or permit injury or destruction of any tree or other thing which is the object of veneration.
 
@@ -1534,17 +1534,17 @@ CHAPTER 4 - Environmental Considerations and Rights of Host Communities
 
 (3) A licensee or lessee who causes injury or damage to any area, tree or thing mentioned in subsection (1) of this section shall pay fair and adequate compensation to the persons or communities affected by injury or damage.
 
-99. Savingas to certain quarriable minerals
+#### 99. Savingas to certain quarriable minerals
 
 (1) Subject to subsection (2) of this section, nothing in this Chapter shall be deemed to apply in relation to the extraction of sand, clay, laterite and stone for personal use by the local inhabitants of an area in accordance with the local custom of the community of that area.
 
 (2) No explosive shall be used for the extraction of any of the minerals referred to in subsection (1) of this section.
 
-100. Notice to owner or occupier
+#### 100. Notice to owner or occupier
 
 When an application is made for a mineral title in respect of an area which includes any private land or land occupied under a State lease or right of occupancy, the notice of the application, shall be given in the prescribed manner to the owner or occupier of the land and consent obtained before the licence is granted, otherwise the licence may be granted with exclusion of the private land in question.
 
-101. Reservation of rights of owner or occupier
+#### 101. Reservation of rights of owner or occupier
 
 (1) The holder of a Mining Lease shall exercise his rights under the Act subject to such limitations relating to surface rights as the Minister may prescribe in accordance with the Act.
 
@@ -1552,7 +1552,7 @@ When an application is made for a mineral title in respect of an area which incl
 
 (3) Subject to the provisions of subsection (2) of this Act, the lawful occupier of any land within an area subject to a Mining Lease shall retain the right to graze livestock upon or cultivate the surface of the land in so far as the grazing or cultivation does not interfere with the mining operations in the area.
 
-102. Surface rent
+#### 102. Surface rent
 
 (1) The lessee of a Mining Lease shall pay rent, in advance without demand being made of it, at such rate per annum as shall be determined by the Minister for all lands occupied or used by it in connection with its mining operations.
 
@@ -1572,7 +1572,7 @@ When an application is made for a mineral title in respect of an area which incl
 
 (7) If in the opinion of the Minister it is impracticable or undesirable to determine the extent of the land occupied or used by a mining lessee, the Minister may permit the lessee to pay surface rent at such rate as the Minister may determine over the whole area of the lease.
 
-103. Land Use Allocation Committee
+#### 103. Land Use Allocation Committee
 
 Any question arising as to-
 
@@ -1582,11 +1582,11 @@ Any question arising as to-
 
 (c) the proportion of the surface rent payable to the persons entitled to receive any portion of the surface rent shall be referred to the Land Use Allocation Committee of the relevant State for determination, and the report of the Land Use Allocation Committee shall be taken into consideration by the Minister in making a decision.
 
-104. Compensation on Certificate of Occupancy
+#### 104. Compensation on Certificate of Occupancy
 
 Where, by reason of the grant or existence of a mining lease, the President, in the case of Federal land, the Governor of a State, in any other case, revokes a right of occupancy over land, the subject of a Certificate of Occupancy or resumes possession of any land occupied under State lease, the mining lessee, shall pay to the Government the amount of the compensation paid by the Governor to the holder of the Certificate of Occupancy or the State lessee by reason of the revocation or resumption of possession, as the case may be.
 
-105. Acceptance of rent not to operate as waiver of forfeiture
+#### 105. Acceptance of rent not to operate as waiver of forfeiture
 
 The acceptance of any rent by or on behalf of the State shall not be held to operate as waiver by the State of-
 
@@ -1594,7 +1594,7 @@ The acceptance of any rent by or on behalf of the State shall not be held to ope
 
 (b) any covenant or condition, express or implied, in any lease granted under any previous enactment or instrument.
 
-106. Security
+#### 106. Security
 
 (1) The Minister may, before granting a mineral title to any person, direct that person to-
 
@@ -1604,7 +1604,7 @@ The acceptance of any rent by or on behalf of the State shall not be held to ope
 
 (2) The Minister may accept a banker's guarantee as prescribed in the Regulations to this Act in lieu of the deposit prescribed by this section.
 
-107. Compensation
+#### 107. Compensation
 
 A holder of mineral title may, in addition to any other amounts payable under the provisions of this Act and subject to a valuation report by a Government licensed valuer, pay to the occupier of land held under a State lease or the subject of right of occupancy-
 
@@ -1612,11 +1612,11 @@ A holder of mineral title may, in addition to any other amounts payable under th
 
 (b) in addition pay to the owner of any crop, economic tree, building or work damaged, removed or destroyed by the holder of the mining title or by any of its agents or servants, compensation for the damage, removal or destruction of the crop, economic tree, building or work.
 
-108. Assessment of compensation
+#### 108. Assessment of compensation
 
 The amount of the compensation payable under the provisions of this Part of this Chapter shall be determined by the Mining Cadastre Office after consultation with the State Minerals Resource and Environmental Management Committee and a Government licensed Valuer.
 
-109. Non-payment of compensation
+#### 109. Non-payment of compensation
 
 (1) Where the holder, six months after the grant of a mineral title, defaults in payment of the compensation, the Minister may suspend the mineral title until-
 
@@ -1626,15 +1626,15 @@ The amount of the compensation payable under the provisions of this Part of this
 
 (2) If the holder does not make payment and deposit within 30 days after the suspension of the mineral title in accordance with subsection (1) of this section, the Minister may revoke the mineral title of the person in default.
 
-110. Payment of compensation an implied condition
+#### 110. Payment of compensation an implied condition
 
 It is an implied condition in this Part of this Chapter that the holder of mining title shall pay the compensation prescribed in this Part of this Chapter to the person entitled to it.
 
-111. Prevention of pollution of environment
+#### 111. Prevention of pollution of environment
 
 The holder of mineral title shall, in exercise of his rights under the mineral title, have regard to the effect of the mining operations on the environment and take such steps as may be necessary to prevent pollution of the environment resulting from the mining operation.
 
-112. Compensation to Lessee
+#### 112. Compensation to Lessee
 
 (1) The holder of a mineral title who surrenders any land as provided for under this Act shall be paid compensation for any interference with any way, work building or plant or for the expenses incurred in the exploration of the area required for public purpose and, in the case of a mining lease, for the loss or reasonable expectation of profits from proved minerals on the land required for public purpose.
 
@@ -1644,7 +1644,7 @@ The holder of mineral title shall, in exercise of his rights under the mineral t
 
 (4) The holder of a mineral title shall not disturb the occupier of any part of the land specified in the Mineral Title Area during the course of any quarrying operation until the land is actually required for the purpose.
 
-113. Compensation for Crops, Economic Trees, etc.
+#### 113. Compensation for Crops, Economic Trees, etc.
 
 (1) In addition to any reimbursement payable to the Federal Government, the holder of a mineral title shall pay to the owner or occupier of any land within the area of the lease or licence, compensation for any crop, economic tree, building or work damaged, removed or destroyed by the holder of the lease or licence or by his agent or servant.
 
@@ -1658,17 +1658,17 @@ The holder of mineral title shall, in exercise of his rights under the mineral t
 
 (b) refer any question as of his interest in the subject-matter of the damage, loss or disturbance and as to the amount of compensation payable for determination to the Federal High Court having jurisdiction in the area in which the subject-matter is situate.
 
-114. Restoration of Mine Land
+#### 114. Restoration of Mine Land
 
 (1) The Minister shall by order require the grantee of a Mining Lease to restore any area in respect of which mining operation has been, is being, or is to be carried out, on or after the date on which this Act comes into operation.
 
 2) Any order made pursuant to subsection (1) of this section may contain all or any of the provisions of the covenants and conditions which may be imposed under the provision of that subsection and upon due service of the order, the provisions thereof shall be deemed to be covenants and conditions of the lease or grant concerned.
 
-115. Reclamation
+#### 115. Reclamation
 
 Where land which is the subject of a Mining Lease has been exploited, the mined out areas shall be restored by the applicant under the condition of its grant otherwise the relevant provision of section 10 of this Act shall apply
 
-116. Community Development Agreement
+#### 116. Community Development Agreement
 
 (1) Subject to the provisions of this section, the holder of a Mining Lease, Small-scale Mining Lease or Quarry Lease shall prior to the commencement of any development activity within the lease area, conclude with the host community where the operations are to be conducted an agreement referred to as a Community Development Agreement or other such agreement that will ensure the transfer of social and economic benefits to the community
 
@@ -1702,7 +1702,7 @@ Every holder of a mineral title under this Act shall as far as it is reasonably 
 
 (b) rehabilitate and reclaim, where applicable, the land disturbed, excavated, explored, mined or covered with tailings arising from mining operations to its natural or predetermined state or to such state as may be specified in this Act, its Regulations and other pertinent laws in force, and in accordance with established best practices.
 
-119. Environmental Impact Assessment
+#### 119. Environmental Impact Assessment
 
 Every holder of an Exploration Licence, Small-scale Mining Lease, Mining Lease, Quarry Lease and Water Use Permit shall-
 
@@ -1716,7 +1716,7 @@ Every holder of an Exploration Licence, Small-scale Mining Lease, Mining Lease, 
 
 (ii) an Environmental Protection and Rehabilitation Program containing such details as may be provided for in the environmental regulations issued pursuant to this Act.
 
-120. Contents of the Environmental Protection and Rehabilitation Program
+#### 120. Contents of the Environmental Protection and Rehabilitation Program
 
 (1) The Environmental Protection and Rehabilitation Program required under the provisions of this Act shall-
 
@@ -1742,7 +1742,7 @@ Every holder of an Exploration Licence, Small-scale Mining Lease, Mining Lease, 
 
 (6) In the case of its approval, the Mines Environmental Compliance Department shall ensure the implementation of the Environmental Protection and Rehabilitation Program.
 
-121. Establishment of the Environmental Protection and Rehabilitation Fund
+#### 121. Establishment of the Environmental Protection and Rehabilitation Fund
 
 (1) The Minister shall establish an Environmental Protection and Rehabilitation Fund for the purpose of guaranteeing the environmental obligations of holders of mineral titles as provided under this Act.
 
@@ -1770,7 +1770,7 @@ Every holder of an Exploration Licence, Small-scale Mining Lease, Mining Lease, 
 
 (11) When the Environmental Protection and Rehabilitation Program has been fully implemented and completed further to a certification by an independent external audit that has confirmed that the implementation of the Environmental Protection and Rehabilitation Program has been satisfactorily completed, the Head of the Mines Environmental Compliance Department shall authorise the refund of any sum remaining in the Environmental Protection and Rehabilitation Fund to the titleholder within thirty days of the receipt of the certification.
 
-122. Service of Demand Notice
+#### 122. Service of Demand Notice
 
 (1) Where a holder of a mining lease is required to make a payment to the Environmental Protection and Rehabilitation Fund under section 121 of this Act and fails to do so within thirty days of a written notice given by the Mines Environmental Compliance Department requesting payment of the amount owing, the Mines Environmental Compliance Department shall-
 
@@ -1786,11 +1786,11 @@ Every holder of an Exploration Licence, Small-scale Mining Lease, Mining Lease, 
 
 (b) suspend payment of any amount payable from the Environmental Protection and Rehabilitation Fund to the defaulting titleholder in accordance with the provisions of this Part, and the Mining Lease shall thereon become liable to suspension.
 
-123. Pollution of watercourse prohibited
+#### 123. Pollution of watercourse prohibited
 
 No person shall, in the course of mining or exploration for minerals, pollute or cause to be polluted any water or watercourse in the area within the Mining Lease or beyond that area.
 
-124. Purification of water
+#### 124. Purification of water
 
 Every person who uses water in connection with mining operation, whether for-
 
@@ -1802,7 +1802,7 @@ Every person who uses water in connection with mining operation, whether for-
 
 shall, whatever may be the nature and date of the document of title under which the use is enjoyed, make such provisions as shall ensure that the water so used does not contain injurious substances in quantities likely to prove detrimental to animal or vegetable life when the water leaves the mining area in which it has been so used.
 
-125. Compensationfor damages and pollution
+#### 125. Compensationfor damages and pollution
 
 A licensee or lessee shall pay compensation to the owner or occupier-
 
@@ -1810,7 +1810,7 @@ A licensee or lessee shall pay compensation to the owner or occupier-
 
 (b) who suffers damages as a result of pollution of any source of water, used for domestic and other purposes, as a consequence of the exploration or operations in any work connected with the property, for any such damage not otherwise made good.
 
-126. Deposit of tailings
+#### 126. Deposit of tailings
 
 (1) The Minister may by regulations prescribe the quantity of tailing that may be deposited in any natural watercourse by a lessee under this Act.
 
@@ -1820,13 +1820,13 @@ A licensee or lessee shall pay compensation to the owner or occupier-
 
 (4) The Mines Inspectorate may revoke or vary the conditions of any permit granted under this section if the holder commits a breach of any of the conditions of the permit.
 
-127. Alterations in water supply prohibited
+#### 127. Alterations in water supply prohibited
 
 (1) No person shall make or permit any other person to make, without the permission of the Mines Inspectorate Department, any alterations in the water supply of any land so as to prejudicially affect the water supply enjoyed by any other person or land.
 
 (2) Whenever any alteration as in subsection (1) of this section is made the lessees benefiting by the alteration shall, in the absence of proof to the contrary, be presumed to have made it.
 
-128. Restoration of river bank
+#### 128. Restoration of river bank
 
 The Mines Inspectorate Department shall by order in writing, require any person who, in the course of mining operations, unlawfully interferes with the bank of any water-course to—
 
@@ -1834,7 +1834,7 @@ The Mines Inspectorate Department shall by order in writing, require any person 
 
 (b) remake the bank in such a manner as may be specified in the order
 
-129. Amendment of water licence
+#### 129. Amendment of water licence
 
 (1) A holder of a water licence may apply to the Mining Cadastre Office for an amendment to be made to the water licence with respect to-
 
@@ -1848,15 +1848,15 @@ The Mines Inspectorate Department shall by order in writing, require any person 
 
 (2) No amendment shall be made in respect of an increase in the volume of water to be diverted unless notice of the application for the increase is given in the manner provided under this Act and no objection is received concerning the application.
 
-130. Agreement of other interested persons
+#### 130. Agreement of other interested persons
 
 (1) It shall be the duty of every applicant for a water licence to reach agreement with all persons likely to be adversely affected by the grant of such water licence at or before the time of making his application and to inform the Mining Cadastre Office of any conditions in the water licence.
 
 (2) Where no agreement is reached pursuant to subsection (1) of this section, the matter should be referred to the Minister for appropriate action, and where the Minister's action is not accepted, the matter should be referred to arbitration.
 
-CHAPTER 5 - Offences and Penalties
+## CHAPTER 5 - Offences and Penalties
 
-131. Illegal mining; false and misleading statements; false or non-declaration; smuggling
+### 131. Illegal mining; false and misleading statements; false or non-declaration; smuggling
 
 A person who--
 
@@ -1868,7 +1868,7 @@ A person who--
 
 (d) removes, possesses or disposes of any mineral contrary to the provisions ofthis Act,commits an offence.
 
-132. Loans
+#### 132. Loans
 
 (1) No loan granted pursuant to Part III of this Act shall be applied to any purpose other than that for which the loan was granted.
 
@@ -1876,11 +1876,11 @@ A person who--
 
 (3) Where an offence under this section is committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate (or any person purporting to act in any such capacity) he as well as the body corporate shall be deemed to be guilty of the offence and may be proceeded against and punished in accordance with subsection (2) above.
 
-133. Offences
+#### 133. Offences
 
 A mineral titleholder who is guilty of an offence under section 131 is liable to have his licence revoked and on conviction at the first instance, to a fine not less than N20,000,000; and imprisonment of not less five years, if the offence is a continuing one, whether or not it is a first offence, the person convicted shall, in addition, be liable to a fine of N 20,000 in respect of each day during which the offence continues.
 
-134. Salting
+#### 134. Salting
 
 A person who-
 
@@ -1890,11 +1890,11 @@ A person who-
 
 (c) engages in the business of milling, leaching, sampling, concentrating, reducing, assaying, transporting, or dealing in ores, metals or minerals, contrary to the provisions of this Act,commits an offence under this Act and is liable on conviction to a fine of not less than N500,000.00or to imprisonment for a term not exceeding 2 years or to both fine and imprisonment.
 
-135. Use of false or fraudulent scales
+#### 135. Use of false or fraudulent scales
 
 A person who keeps or uses any false or fraudulent scale or weight for weighing ores, metals or minerals, or uses any false or fraudulent assay scale or weight or enriched fluxes used for ascertaining the assay value of minerals, knowing them to be false or fraudulent commits an offence under this Act, and is liable on conviction to a fine of not less than N100,000.00 or more than N1,000,000.00 or to imprisonment for a term not less than 1 year or to both fine and imprisonment.
 
-136. Misrepresentation
+#### 136. Misrepresentation
 
 (1) A person who falsely represents that he obtained the grant of an exploration licence, temporary title, mining, or other mining title and by that representation, induces or attempts to induce any person to invest capital in a company or syndicate connected with the company, before he actually obtains the grant of the mining title, shall forfeit any claim to the grant of the mining title.
 
@@ -1902,11 +1902,11 @@ A person who keeps or uses any false or fraudulent scale or weight for weighing 
 
 (3) Nothing in this section shall be construed as preventing a person who makes a false representation from liability to civil action or a criminal prosecution in respect of the representation.
 
-137. Unlawful interference
+#### 137. Unlawful interference
 
 A person who without lawful authority wilfully breaks, defaces or removes or in any other way interferes with any boundary mark, beacon pillar or post erected for any of the purposes of this Act or the Regulations made under it, without necessary approval or authority under this Act commits an offence.
 
-138. Obstruction
+#### 138. Obstruction
 
 (1) Any person who without lawful cause-
 
@@ -1922,7 +1922,7 @@ A person who without lawful authority wilfully breaks, defaces or removes or in 
 
 (3) If the offence is a continuing one whether or not it is a first offence, the person convicted shall, in addition, be liable to a fine of N10,000.00 in respect of each day or part of a day during which the offence continues.
 
-139. Offence by a body of persons
+#### 139. Offence by a body of persons
 
 (1) Where an offence under this Act or under the Regulations made thereunder is committed by a body of persons-
 
@@ -1932,7 +1932,7 @@ A person who without lawful authority wilfully breaks, defaces or removes or in 
 
 (2) Nothing in this section shall be construed as exempting any person who actually committed an offence under this Act from the penalties provided for the offences committed by him.
 
-140. Offence by body corporate
+#### 140. Offence by body corporate
 
 (1) Where an offence under this Act has been committed by a body corporate or firm or other association of individuals, a person who at the time the commission of the offence was an officer thereof or was purporting to act in such capacity is severally guilty of that offence and liable to be prosecuted against and punished for the offence in like manner as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
@@ -1944,7 +1944,7 @@ A person who without lawful authority wilfully breaks, defaces or removes or in 
 
 (c) in relation to any other association of individuals, includes a person concerned in the management of the affairs of such association.
 
-141. Dispute resolution
+#### 141. Dispute resolution
 
 (1) Any dispute arising between the holder of a mineral title and the Government in respect of the interpretation and application of this Act, its Regulations and the terms and conditions of mineral titles shall be resolved, in the first instance, on an amicable basis.
 
@@ -1952,15 +1952,15 @@ A person who without lawful authority wilfully breaks, defaces or removes or in 
 
 (3) Any other dispute between the holder of a mineral title and the Government shall be resolved in the Federal High Court, if not settled in accordance with the provisions of subsection (1) or (2) of this section.
 
-142. Jurisdiction of the Federal High Court
+#### 142. Jurisdiction of the Federal High Court
 
 An offence under this Act and the Regulations made under it shall be tried by the Federal High Court.
 
-CHAPTER 6
+## CHAPTER 6
 
 Miscellaneous Provisions
 
-143. Exporter of minerals to make declaration, etc.
+### 143. Exporter of minerals to make declaration, etc.
 
 (1) An exporter of any mineral shall-
 
@@ -1976,17 +1976,17 @@ Miscellaneous Provisions
 
 (3) A proper officer of the Nigerian Customs Service may refuse to accept the entry of any mineral in respect of which he is satisfied that the provisions of subsection (1) of this section have not been complied with.
 
-144. Scientific specimen
+#### 144. Scientific specimen
 
 (1) Whenever any mineral is exported solely for the purpose of analysis or experiment or as a scientific specimen, the certificate shall be forwarded to the Minister and the person exporting the sample shall obtain a certificate of the result of analysis of the sample and deliver, within six months of the exports of the sample, a true copy of the certificate to the Minister.
 
 (2) A person who fails to comply with the provisions of this section commits an offence and is liable on conviction to a fine of not more than N100,000.00 and not less than N50,000.00.
 
-145. Boundary
+#### 145. Boundary
 
 Every mineral title, temporary title or mining lease shall be bounded by vertical planes from the surface boundary lines drawn downwards to an unlimited depth from surface.
 
-146. Power to seize
+#### 146. Power to seize
 
 (1) An officer of the Ministry authorised in that behalf may arrest without warrant, any person whom he finds committing or reasonably suspects to have committed an offence under this Act or regulations made under it and may seize-
 
@@ -2004,7 +2004,7 @@ Every mineral title, temporary title or mining lease shall be bounded by vertica
 
 (6) An order made under subsection (4) of this section shall lapse after 14 days of its issuance, unless it is confirmed by the Mines Inspectorate Department.
 
-147. Transfer of mineral title
+#### 147. Transfer of mineral title
 
 (1) Subject to subsections (2), (5) and (6) of this section, a mineral title is transferable under this Act subject to the approval of the transfer by the Minister and registration of the transfer with the Mining Cadastre Office as provided in subsections (3) and (4) of this section.
 
@@ -2026,11 +2026,11 @@ Every mineral title, temporary title or mining lease shall be bounded by vertica
 
 (10) No mineral title or rights therein may be assigned to a person to whom that mineral title could not have been granted under this Act.
 
-148. Renewal of mineral title
+#### 148. Renewal of mineral title
 
 Where the holder of a mineral title applies during the pendency of his title for a renewal of the mineral title, the current mineral title shall remain in force until the date of the renewal of the mineral title or the refusal of the application.
 
-149. Suspension of mineral title
+#### 149. Suspension of mineral title
 
 (1) Without prejudice to any other provisions of this Act, upon the written approval of the Minister, the Mining Cadastre Office may suspend a mineral title for a period not exceeding sixty days if the holder-
 
@@ -2048,7 +2048,7 @@ Where the holder of a mineral title applies during the pendency of his title for
 
 (2) A mineral title shall only be suspended after thirty days notice of the intention to suspend the mineral title containing in detail the grounds thereof is given to the holder and during the period fixed the holder has failed to remedy the breach or remove the grounds for suspension within the required period.
 
-150. Surrender of mineral title
+#### 150. Surrender of mineral title
 
 (1) The holder of a mineral title may, upon application in the prescribed form and manner, and upon meeting prescribed conditions, surrender the mineral title.
 
@@ -2062,7 +2062,7 @@ Where the holder of a mineral title applies during the pendency of his title for
 
 (d) the holder of the mineral title has surrendered the original title document.
 
-151. Revocation ofmineral title
+#### 151. Revocation ofmineral title
 
 (1) Without prejudice to the power of the Minister to determine a mineral title in any other manner, the Minister may, revoke any mineral title if-
 
@@ -2086,7 +2086,7 @@ Where the holder of a mineral title applies during the pendency of his title for
 
 (3) Any notice issued by the Minister and sent by registered mail to the last known address in Nigeria or given in person to an authorised representative of the mineral titleholder in Nigeria or published in the Gazette, shall for all purposes be sufficient notice of the revocation of the mineral title to the mineral titleholder.
 
-152. Delivery of documents
+#### 152. Delivery of documents
 
 Upon the revocation of a mineral title, the former holder thereof shall deliver to the Mines Inspectorate Department responsible for the area-
 
@@ -2096,23 +2096,23 @@ Upon the revocation of a mineral title, the former holder thereof shall deliver 
 
 (c) such other documents relating to the mineral title as the Mines Officer may request.
 
-153. Notice of requesting delivery of documents
+#### 153. Notice of requesting delivery of documents
 
 Upon revocation of a mineral title, a notice in the prescribed form requesting the delivery of the documents specified under this section shall be sent to the former mineral titleholder.
 
-154. Failure to deliver documents
+#### 154. Failure to deliver documents
 
 The failure of the recipient of the notice under this section to deliver the said documents, within thirty days of the delivery of the notice shall be an offence under this Act.
 
-155. Continuing obligations of mineral titleholder
+#### 155. Continuing obligations of mineral titleholder
 
 Notwithstanding the revocation of a mineral title in accordance with this Act the mineral title or permit holder, shall remain liable for the performance of any obligations arising out of the mineral title, including environmental obligations, incurred prior to the date of revocation as well as for any claims for damages or injuries by bona fide third parties.
 
-156. Appeal of revocation
+#### 156. Appeal of revocation
 
 The decision of the Mining Cadastre Office to revoke a mineral title shall be subject to appeal in accordance with the provisions of this Act.
 
-157. Relinquishment of part of mineral title
+#### 157. Relinquishment of part of mineral title
 
 (1) The holder of a mineral title may at any time during the period of the validity of such mineral title, upon application to the Mining Cadastre Office in the prescribed form and manner and upon meeting prescribed conditions, relinquish the area or part of area covered by the mineral title; provided, the geometry and dimensions of each surrendered area shall satisfy the prescriptions of this Act and its Regulations.
 
@@ -2122,13 +2122,13 @@ The decision of the Mining Cadastre Office to revoke a mineral title shall be su
 
 (4) The relinquishment of the area or part of the area shall not affect any liability incurred by the mineral titleholder in respect of the area relinquished prior to the relinquishment, including environmental obligations.
 
-158. Contiguous areas
+#### 158. Contiguous areas
 
 (1) The holder of several mineral titles whose areas are contiguous may at any time during the period of the validity of such mineral titles, upon application to the Mining Cadastre Office in the prescribed form and manner and upon meeting prescribed conditions, consolidate some or all of the contiguous areas covered by the mineral titles under a single one of such mineral titles; provided the geometry and dimensions of the consolidated area shall satisfy the prescriptions of this Act and its Regulations.
 
 (2) After the consolidation of mineral title areas under subsection (1) of this section, the validity of the resulting mineral title and the surface rents payable for the new area shall be the period of the validity and the surface rents payable for the oldest of the mineral title whose area was part of the consolidation.
 
-159. Abandonment or permanent cessation of production
+#### 159. Abandonment or permanent cessation of production
 
 (1) A holder of a Mining Lease, Small-scale Mining Lease and Quarry Lease intending to abandon or permanently cease production from the Lease Area shall provide a written notice to the relevant departments established under this Act three months before such intended abandonment or cessation of production. A copy of such a notice shall also be given at the same time to the Mining Cadastre Office.
 
@@ -2154,7 +2154,7 @@ The decision of the Mining Cadastre Office to revoke a mineral title shall be su
 
 (9) The requirements to be met and the procedure to be followed in case of abandonment, permanent cessation or suspension of production by a titleholder shall be defined in the Regulations.
 
-160. Geological studies and mapping
+#### 160. Geological studies and mapping
 
 (1) For the purpose of determination of the characteristics and undertaking of an inventory of mineral occurrences, the Minister may approve the conduct of geological studies and mapping of the national territory by specialised agencies of the Government, without obtaining a mineral title, on any land that is not closed by any other law; provided that if such activity is required to be conducted in an area subject to an Exploration Licence, a Mining Lease, a Small-scale Mining Lease or a Quarry Lease, a written notice of the proposed activity shall be given by the Minister to the mineral titleholder.
 
@@ -2166,7 +2166,7 @@ The decision of the Mining Cadastre Office to revoke a mineral title shall be su
 
 (5) The compensation payable pursuant to subsection (4) of this section may in default of an agreement be claimed and determined by arbitration and shall, in case of any disturbance or damage caused by any employee of Government or by staff or student of the educational institution, be payable by the Government or the educational institution as the case may be.
 
-161. Repeal of the Minerals and Mining Act, 1999
+#### 161. Repeal of the Minerals and Mining Act, 1999
 
 (1) The Minerals and Mining Decree No. 34 of 1999 is hereby repealed.
 
@@ -2176,7 +2176,7 @@ The decision of the Mining Cadastre Office to revoke a mineral title shall be su
 
 Any person who, immediately before the commencement of this Act, was holding any Office to which appointments may be made under this Act shall continue in that Office and be deemed for the purposes of this Act to have been so appointed.
 
-163. Savings provisions in respect of mineral titles granted under the repealed Act
+#### 163. Savings provisions in respect of mineral titles granted under the repealed Act
 
 (1) Any person who, immediately before the appointed date, was the holder of a right or a lease or a licence under the repealed Act shall be deemed to have become on the appointed date the holder of an interim right, lease or licence.
 
@@ -2372,7 +2372,7 @@ pitch blend, and other ores containing uranium;
 
 This Act may be cited as the Nigerian Minerals and Mining Act, 2007.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

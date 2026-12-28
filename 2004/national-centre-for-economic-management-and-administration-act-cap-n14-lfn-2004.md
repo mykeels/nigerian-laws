@@ -4,7 +4,7 @@ CAP. N14 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Centre.
 
@@ -38,7 +38,7 @@ ARRANGEMENT OF SECTIONS
 
 17. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Council
 
@@ -48,13 +48,13 @@ An Act to establish the Centre for Economic Management and Administration to ser
 
 [22nd May, 1986] [Commencement.]
 
-1. Establishment of the Centre
+## 1. Establishment of the Centre
 
 (1) There is hereby established a body to be known as the National Centre for Economic Management and Administration (in this Act referred to as "the Centre") which shall have the functions assigned to it by this Act.
 
 (2) The Centre shall be a body corporate, with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Objectives and functions of the Centre
+## 2. Objectives and functions of the Centre
 
 (1) The Centre shall-
 
@@ -86,7 +86,7 @@ An Act to establish the Centre for Economic Management and Administration to ser
 
 (c) the use of high-technology computational facilities in economic planning and management.
 
-3. Establishment of the Governing Council, etc.
+## 3. Establishment of the Governing Council, etc.
 
 (1) There shall be established for the Centre, a Governing Council (in this Act referred to as "the Council") which shall provide the general policy guidelines, for the day-to-day administration of the affairs of the Centre.
 
@@ -114,7 +114,7 @@ An Act to establish the Centre for Economic Management and Administration to ser
 
 (g) carry out such other activities as are necessary and expedient for the full discharge of any of the functions conferred on the Council under or pursuant to this Act.
 
-4. Membership of Council
+## 4. Membership of Council
 
 (1) The Council shall consist of a chairman to be appointed by the President on the advice of the Minister and the following other members, that is-
 
@@ -146,7 +146,7 @@ An Act to establish the Centre for Economic Management and Administration to ser
 
 (5) The supplementary provisions contained in the Schedule to this Act, shall have effect with respect to the proceedings of the Council and the other matters mentioned therein.
 
-5. Appointment of the Director-General of the Centre
+## 5. Appointment of the Director-General of the Centre
 
 (1) There shall be appointed by the President, on the recommendation of the Minister, a Director-General for the Centre.
 
@@ -154,7 +154,7 @@ An Act to establish the Centre for Economic Management and Administration to ser
 
 (3) The Director-General shall hold office on such terms and conditions as may be specified in his letter of appointment.
 
-6. Appointment of other staff of the Centre
+## 6. Appointment of other staff of the Centre
 
 (1) There shall be appointed by the Council, the following officers for the Centre, that is-
 
@@ -176,7 +176,7 @@ An Act to establish the Centre for Economic Management and Administration to ser
 
 (7) The officers and other employees of the Centre (other than the Director-General) shall hold office on such terms and conditions as apply in similar organisations and as may be specified by the Council after consultation with the Minister.
 
-7. Service in the Centre to be pensionable
+## 7. Service in the Centre to be pensionable
 
 (1) Service at the Centre shall be approved service for the purpose of the Pensions Act and, accordingly, officers and other persons employed in the Centre shall be entitled to pensions, gratuities and other retirement benefits as prescribed thereunder.
 
@@ -184,7 +184,7 @@ An Act to establish the Centre for Economic Management and Administration to ser
 
 (3) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Council and not by any other person or authority.
 
-8. Financial provisions
+## 8. Financial provisions
 
 (1) The Council shall establish and maintain a fund from which shall be defrayed all expenditures incurred by the Centre.
 
@@ -200,27 +200,27 @@ An Act to establish the Centre for Economic Management and Administration to ser
 
 Provided, however, that the Centre shall not accept any gift if the conditions attached by the person or organisation making the gift, to the acceptance thereof, are considered inconsistent with the functions of the Centre or its position as a non-partisan Centre, free from any undue external influence.
 
-9. Borrowing powers
+## 9. Borrowing powers
 
 The Centre may, with the consent of or in accordance with the general authority given by the Minister, borrow by way of loan or overdraft from any source, any monies required by the Centre for meeting its obligations and discharging its functions under this Act.
 
-10. Power to invest fund
+## 10. Power to invest fund
 
 (1) The Centre may, subject to the provision of this Act and the conditions of any trust created in respect of any property, invest all or any of its funds with the consent or general authority given by the Minister.
 
 (2) The Council may invest any surplus fund of the Centre in such securities as may be approved by the Minister.
 
-11. Estimatesof income and expenditure
+## 11. Estimatesof income and expenditure
 
 The Director-General of the Centre shall, not later than 31 October in each year, prepare an estimate of the income and expenditure of the Centre during the next succeeding year and, when so prepared, shall be submitted to the Minister for approval by the President.
 
-12. Audited account
+## 12. Audited account
 
 (1) The Council shall cause to be kept, proper accounts and proper records in relation to its income and expenditure and when certified by the Council, such accounts shall be audited as provided in subsection (2) of this section.
 
 (2) The accounts of the Centre shall be audited not later than six months after the end of each year by an auditor appointed by the Council from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-13. Annual report
+## 13. Annual report
 
 The Council shall, not later than 30 September in each year, prepare and submit to the Minister a report on the activities of the Centre during the immediately preceding year and shall include in such report the audited accounts of the Centre and the Auditor-General's report thereon.
 
@@ -256,7 +256,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Centre for Economic Management and Administration Act.
 
-SCHEDULE [Section 4 (5).]
+## Schedule
+
+[Section 4 (5).]
 
 Supplementary provisions relating to the Council
 
@@ -298,7 +300,9 @@ Miscellaneous
 
 (3) Any member of the Council, or any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement, entered into or proposed to be considered by the Council or a committee thereof, shall forthwith disclose his interest to the Council and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION NoSubsidiary Legislation
+## Subsidiary Legislation
+
+NoSubsidiary Legislation
 
 ## Reference
 

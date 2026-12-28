@@ -4,7 +4,7 @@ CAP. M14 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -22,11 +22,11 @@ An Act to provide for the transfer of statutory powers and duties to Ministers, 
 
 [17th April, 1958] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Ministers' Statutory Power and Duties (Miscellaneous Provisions) Act.
 
-2. Power to make orders for the transfer of statutory functions to Ministers
+## 2. Power to make orders for the transfer of statutory functions to Ministers
 
 (1) Subject to the provisions of this section, the President may, in any law enacted by the National Assembly or having effect as if it had been so enacted, by order make such modifications, whether by means of addition, substitution or deletion, as he may think fit for the purpose of-
 
@@ -48,7 +48,7 @@ This Act may be cited as the Ministers' Statutory Power and Duties (Miscellaneou
 
 [Cap. 123.]
 
-3. Power of delegation
+## 3. Power of delegation
 
 (1) Whereby any law enacted by the National Assembly or taking effect as if it had been so enacted, a Minister is empowered to exercise any powers or perform any duties, he may by a delegation notified in the Federal Gazette depute any of the following officers by name or office to exercise those powers or perform those duties, subject to such conditions, exceptions and qualifications as the Minister may prescribe-
 
@@ -66,13 +66,13 @@ This Act may be cited as the Ministers' Statutory Power and Duties (Miscellaneou
 
 (3) Any delegation made under the provisions of this section shall be revocable at will and no delegation shall prevent the exercise of any power by the Minister concerned.
 
-4. Signification of acts of Minister
+## 4. Signification of acts of Minister
 
 When any power is given to a Minister to make any declaration or appointment or to give any licence, authorisation, exemption, notice, direction, approval, permission or consent, it shall be sufficient, unless it be otherwise expressed, for the same to be signified under the hand of the Permanent Secretary having supervision over a department of government with which that Minister has been charged with responsibility; the signification of the exercise of the power shall be sufficient evidence that all necessary consents have been obtained, unless the contrary is proved.
 
 [L.N. 112 of 1964.]
 
-5. Saving of existing delegations
+## 5. Saving of existing delegations
 
 In respect of any power or duty vested in the President prior to the making of any order under section 2 of this Act, any delegation of such power shall remain in full force and effect until revoked or repealed by the Minister to whom the power or duty is transferred, but the continuance of such a delegation shall not prevent the exercise by such Minister of any such power or duty made and in operation immediately before the 20th day of January 1964 (being the date of the commencement of the Interpretation Act) and notwithstanding the repeal of the authority under which the delegation was made.
 

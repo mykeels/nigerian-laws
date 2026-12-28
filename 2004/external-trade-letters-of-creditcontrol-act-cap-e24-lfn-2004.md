@@ -4,7 +4,7 @@ CAP. E24 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -16,11 +16,11 @@ An Act to make better provision for the control of certain commercial documents.
 
 [1st June, 1961] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the External Trade Letters of Credit (Control) Act.
 
-2. Prohibition on issue of certain letters of credit
+## 2. Prohibition on issue of certain letters of credit
 
 (1) Subject to the provisions of this section, no person other than a licensed bank shall, whether in the ordinary course of business or not issue to or negotiate in favour of any other person a letter of credit unless the letter of credit is endorsed as confirmed by a licensed bank within the meaning of the Banks and other Financial Institutions Act; and the confirmation shall be in such form as the licensed bank may, from time to time, authorise and when given, the confirmation shall have effect as a guarantee of payment in due course, but nothing in this subsection shall be construed to require payment of duty in respect to any such guarantee under the Stamp Duties Act.
 
@@ -40,9 +40,9 @@ This Act may be cited as the External Trade Letters of Credit (Control) Act.
 
 EXTERNAL TRADE LETTERS OF CREDIT (CONTROL) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. External Trade Letters of Credit (Control) (Exemption) Notice.
 

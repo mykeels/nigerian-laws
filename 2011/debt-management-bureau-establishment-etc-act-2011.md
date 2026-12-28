@@ -2,13 +2,13 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act repeals the Debt Management Office (Establishment) Act No. 18 of 2003 and enacts the Debt Management Bureau Act, 2011 charged with the responsibility, among other things, to maintain a reliable database of all loans taken or guaranteed by the Federal, State Governments, Local Governments or any of their agencies.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
-### PART I- ESTABLISHMENT OF THE DEBT MANAGEMENT BUREAU, ETC.
+### PART I - ESTABLISHMENT OF THE DEBT MANAGEMENT BUREAU, ETC.
 
 1. Establishment of the Debt Management Bureau, etc.
 
@@ -98,9 +98,9 @@ AN ACT to repeal the Debt Management Office (Establishment) Act No.18 of 2003 an
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
-### PART I - ESTABLISHMENT OF THE DEBT MANAGEMENT BUREAU, ETC.
+## PART I - ESTABLISHMENT OF THE DEBT MANAGEMENT BUREAU, ETC.
 
-Establishmentof the Debt Management Bureau.
+### Establishmentof the Debt Management Bureau.
 
 1. (1) There is established the Debt Management Bureau (in this Act referred to as "the Bureau") which shall be a body corporate with perpetual succession and a common seal:
 
@@ -128,7 +128,7 @@ Establishmentand composition of the supervisory Board
 
 (h) the Director-General of the Bureau, who shall be the Secretary to the Board.
 
-Schedule
+## Schedule
 
 (2) TheSupplementary provisions set out in the Schedule to this Act shall have effect with the proceedings of the Board and the other matters therein.
 

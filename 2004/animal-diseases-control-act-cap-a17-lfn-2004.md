@@ -4,107 +4,59 @@ CAP. A17 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Section
 
 Section
 
-1
+1. Importation of animals, hatching eggs and poultry
 
-Importation of animals, hatching eggs and poultry
+2. Importation of animal products
 
-2
+3. Importation of biologics
 
-Importation of animal products
+4. Importation of infectious agent
 
-3
+5. Seizure or destruction of animal, etc
 
-Importation of biologics
+6. Exportation of animals, etc
 
-4
+7. Surveillance of importation
 
-Importation of infectious agent
+8. Notification of disease
 
-5
+9. Disposal of diseased animals
 
-Seizure or destruction of animal, etc
+10. Offences
 
-6
+11. Compensation
 
-Exportation of animals, etc
+12. Control of trade animals
 
-7
+13. Veterinary loading permit for trade animals
 
-Surveillance of importation
+14. Trade animal licence
 
-8
+15. Contravention of sections 13 and 14
 
-Notification of disease
+16. Duties of an owner of trade animal
 
-9
+17. Offences of trade animal owner
 
-Disposal of diseased animals
+18. Control of hatcheries and poultry farms
 
-10
+19. Licence for hatchery and poultry farm
 
-Offences
+20. Powers of the Minister
 
-11
+21. Regulations
 
-Compensation
+22. Burden of proof by owner of diseased animal
 
-12
+23. Interpretation
 
-Control of trade animals
-
-13
-
-Veterinary loading permit for trade animals
-
-14
-
-Trade animal licence
-
-15
-
-Contravention of sections 13 and 14
-
-16
-
-Duties of an owner of trade animal
-
-17
-
-Offences of trade animal owner
-
-18
-
-Control of hatcheries and poultry farms
-
-19
-
-Licence for hatchery and poultry farm
-
-20
-
-Powers of the Minister
-
-21
-
-Regulations
-
-22
-
-Burden of proof by owner of diseased animal
-
-23
-
-Interpretation
-
-24
-
-Short title
+24. Short title
 
 1ST SCHEDULE
 
@@ -160,7 +112,7 @@ An Act to provide for the control and prevention of animal diseases, with the ob
 
 COMMENCEMENT: [24th February, 1988]
 
-Importation of animals, hatching eggs and poultry
+## Importation of animals, hatching eggs and poultry
 
 1. (1) As from the commencement of this Act, the importation of any animal, hatching eggs or poultry into Nigeria from any other country by land, sea or air is prohibited except under a permit, in the form set out in the Fourth or Fifth Schedule to this Act, granted by the Director who in each case shall state the conditions under which the animal, hatching eggs or poultry may be imported.
 
@@ -168,29 +120,29 @@ Importation of animals, hatching eggs and poultry
 
 (3) Any animal, hatching eggs or poultry which for the purposes of trade is brought into Nigeria across an international border whether on the hoof or by road, rail, sea or air shall be subject to inspection at any of the quarantine stations or control posts listed in the Second and Third Schedules to this Act by an authorised officer for the purposes of ascertainment that such animal, hatching eggs or poultry is duly permitted to travel and fit to do so.
 
-Importation of animal products
+## Importation of animal products
 
 2. The importation of animal semen, egg or any other animal product into Nigeria from any country is prohibited except under a permit, in the form set out in the Sixth Schedule to this Act, granted by the Director who may in each case state the conditions under which the semen, egg or any other animal product may be imported.
 
-Importation of biologics
+## Importation of biologics
 
 3. The importation of any biologics into Nigeria from any country is prohibited except under a permit, in the form set out in the Eleventh Schedule to this Act, granted by the Director who may state the condition or conditions under which the biologics may be imported.
 
-Importation of infectious agent
+## Importation of infectious agent
 
 4. The importation into Nigeria of any infectious agent in any form is prohibited except under a permit, in the form set out in the Eleventh Schedule to this Act, granted by the Director.
 
-Seizure or destruction of animal, etc.
+## Seizure or destruction of animal, etc.
 
 5. Any animal, animal products, biologic or infectious agent which is not imported in accordance with the provisions of sections 1, 2, 3 and 4 of this Act shall be seized or caused to be destroyed immediately on arrival by the Director, or by an authorised officer without prejudice to the imposition of any penalty for the contravention of these provisions:
 
 Provided that such seizure or destruction shall be reported without delay to the magistrates having jurisdiction in that area.
 
-Exportation of animals, etc.
+## Exportation of animals, etc.
 
 6. The exportation of any animal, hatchery eggs or poultry out of Nigeria to any other country by land, sea, or air is prohibited except under a permit, in the form set out in the Twelfth Schedule to this Act, granted by the Director who in each case shall state the conditions under which the animal, hatching eggs or poultry may be exported.
 
-Surveillance of importation
+## Surveillance of importation
 
 7. (1) If a veterinary officer, police officer or any authorised officer has reason to believe that there is in any premises, animal, animal product, biologic or infectious agent which has been imported into Nigeria in contravention of the provisions of this Act, he shall-
 
@@ -202,7 +154,7 @@ Surveillance of importation
 
 (2) Any person who is guilty of any such breach, non-compliance or contravention under this section shall be guilty of an offence and shall be liable on conviction to a fine of not less than N1,000 or imprisonment for three months or to both such tine and imprisonment.
 
-Notification of disease
+## Notification of disease
 
 8. (1) Any person having in his charge or under his control any animal infected or suspected to be infected with any of the diseases listed in the First Schedule to this Act shall keep such animal separate from other animals not so infested or suspected to be infected and shall forthwith give notice of the fact of the animal being so infected or suspected to be infected to a veterinary officer or the nearest veterinary surgeon or the prescribed officer in the Local Government Area.
 
@@ -232,7 +184,7 @@ and its carcass is in the opinion of the veterinary officer infected with diseas
 
 (b) may seize and detain any animal in relation to which any such breach, non-compliance or contravention has been committed, provided that such seizure and detention shall be reported without delay to a magistrate or police officer having jurisdiction in the area in which the animal has been seized.
 
-Offences
+## Offences
 
 10. (1) Except as otherwise provided in this Act, any person who is guilty of an offence, non-compliance or contravention of this Act, shall be guilty of an offence and shall be liable on conviction to a fine of N250 or to imprisonment for three months, and any animal in relation to which the offence has been committed may be forfeited.
 
@@ -242,7 +194,7 @@ Provided that, no order shall be carried out under this subsection unless the ow
 
 (3) Whenever a magistrate is satisfied by evidence on oath that there is reason to believe that an offence has been committed in relation to any animal which has been seized and detained, he may order the owner of such animal to pay into court such sum as he may consider reasonable to cover the expenses of the seizure, removal and detention of the animal, and unless such sum be paid within such time as may be specified in the order, the animal shall be forfeited.
 
-Compensation
+## Compensation
 
 11. (1) Compensation may be paid to the owner of any animal which is slaughtered or of any hide or skin or other part of a carcass which is destroyed under this Act.
 
@@ -254,7 +206,7 @@ Compensation
 
 (5) Claims for compensation shall be made in writing to the Minister or Commissioner through a magistrate having jurisdiction in the area in which the animal was slaughtered, and the Minister or Commissioner if, after such inquiry as he may think proper, is satisfied that compensation may be paid in the circumstances of the claim, shall assess the compensation and direct the payment thereof.
 
-Control of trade animals
+## Control of trade animals
 
 12. (1) The Minister may, by notice published in the Federal Gazette, specify the areas to which the provisions hereunder shall apply.
 
@@ -290,7 +242,7 @@ Control of trade animals
 
 (12) An authorised officer shall inspect any trade animal brought to any of the control posts specified in the Third Schedule to this Act and the authorised officer may, if he thinks fit, brand or affix any identification mark to such animals and he may for the cure or prevention of any disease detain such animal for the purpose of observation or treatment at a control post.
 
-Veterinary loading permit for trade animals
+## Veterinary loading permit for trade animals
 
 13. (1) No trade animal shall be loaded on a railway wagon, motor vehicle, river or ocean vessel or on any aircraft for transportation from one area to another unless the owner of such animals is in possession of a movement permit issued by the authorised officer.
 
@@ -300,7 +252,7 @@ Veterinary loading permit for trade animals
 
 (4) A movement permit shall only be issued to a person who has been duly authorised under this Act.
 
-Trade animal licence
+## Trade animal licence
 
 14. (1) The owner of a trade animal licence shall not transport such animal by rail, motor vehicle, river or ocean vessel or by aircraft unless he is the holder of an annual licence granted in that behalf by the authorised officer.
 
@@ -312,7 +264,7 @@ Trade animal licence
 
 (5) A temporary licence shall not be transferable and shall be in the form set out in the Eighth Schedule to this Act and the fee payable shall be N35.
 
-Contravention of sections 13 and 14
+## Contravention of sections 13 and 14
 
 15. (1) Any person granted a licence under section 14 of this Act who fails to drive or take the trade animal through the specified route and control post contravenes the provisions of this Act, provided that, no animal infected or suspected of being infected with disease shall be driven, taken or moved, except in so far as may be necessary for effective isolation or for procuring food and water pending the direction of the authorised officer.
 
@@ -322,11 +274,11 @@ Contravention of sections 13 and 14
 
 (b) in the case of slaughter or sale resulting in the disposal of all animals in respect of which the movement loading permit has been issued, report the fact of such slaughter or sale either to the next control post on the prescribed route or the control post which he last departed from and in the case of any sale, full particulars of the place, date and name of the purchaser or purchasers.
 
-Duties of an owner of trade animal
+## Duties of an owner of trade animal
 
 16. The person in charge of any trade animal which shows any symptoms of suffering from any disease or dies while in the process of being moved from one place to another, shall report the illness or death of such animal to the authorised officer on arrival at the first inspection station or control post, along the prescribed route, and in the case of death of the animal, shall dispose of the carcass as directed by the authorised officer.
 
-Offences of trade animal owner
+## Offences of trade animal owner
 
 17. (1) Any person who-
 
@@ -340,7 +292,7 @@ Offences of trade animal owner
 
 (2) Any person contravening any provisions of this section shall on conviction be liable to a fine not exceeding N100 or to imprisonment for a term not exceeding thirty days for the first offence and to a fine not exceeding N200 or to imprisonment for a term not exceeding two months for each subsequent offence.
 
-Control of hatcheries and poultry farms
+## Control of hatcheries and poultry farms
 
 18. (1) Any person who establishes or intends to establish a hatchery or a poultry farm of up to 250 birds shall be required to obtain a licence for its establishment from the Chief Veterinary Officer of the State in which the hatchery or farm is situate.
 
@@ -348,7 +300,7 @@ Control of hatcheries and poultry farms
 
 (3) The owner of a hatchery or poultry farm shall manage and maintain such hatchery and poultry farm in a reasonable hygienic condition and comply with all vaccination measures in force in the State so as to prevent the outbreak and spread of disease.
 
-Licence for hatchery and poultry farm
+## Licence for hatchery and poultry farm
 
 19. (1) A registration licence in the form set out in the Tenth Schedule to this Act shall be issued in respect of each hatchery or poultry farm established in any one location.
 
@@ -356,7 +308,7 @@ Licence for hatchery and poultry farm
 
 (3) Any person who contravenes the provisions of this section shall be guilty of an offence and on conviction be liable to a fine of not less than N50 and not more than N100 or the closure of the hatchery or poultry farm.
 
-Powers of the Minister
+## Powers of the Minister
 
 20. The Minister may make regulations-
 
@@ -368,7 +320,7 @@ Powers of the Minister
 
 (d) for the declaration of any disease of national and economic importance and taking measures to control or eradicate such disease.
 
-Regulations
+## Regulations
 
 21. (1) The Director or Chief Veterinary Officer, as the case may be, may, subject to the approval of the Minister or Commissioner, make regulations-
 
@@ -408,11 +360,11 @@ Regulations
 
 (2) Any regulations made under this Act shall have effect from the date of its publication in the Federal Gazette or such later date as may be specified therein.
 
-Burden of proof by owner of diseased animal
+## Burden of proof by owner of diseased animal
 
 22. When an owner or person in charge of any animal suffering from disease is charged with an offence against any of the provisions of this Act, he shall be presumed to have known of the existence of such disease in such animal unless he satisfies the court that he had no such knowledge and could not within reasonable time have obtained such knowledge.
 
-Interpretation
+## Interpretation
 
 23. In this Act, unless the context otherwise requires-
 
@@ -464,13 +416,15 @@ Interpretation
 
 "Veterinary Surgeon" means a professional veterinarian duly registered to practise by the Veterinary Council in Nigeria.
 
-Short title
+## Short title
 
 24. This Act may be cited as the Animal Diseases (Control) Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 8 (l).]
+## First Schedule
+
+[Section 8 (l).]
 
 Diseases of Animal
 
@@ -634,7 +588,7 @@ Diseases of Animal
 
 80. Vesicular Stomatitis.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Sections 1 (3) and 20 (c).]
 
@@ -662,7 +616,7 @@ Location of Quarantine Stations
 
 11. Any other air or sea ports in Nigeria as may be declared at any time by the Minister.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Sections 1(3), 12 (12) and 20 (c).]
 
@@ -678,7 +632,9 @@ List of Inter-State Control Posts*
 
 5. Any other areas that may be declared as control posts within a State of the Federal Republic of Nigeria by the Commissioner.
 
-FOURTH SCHEDULE [Section 1 (1).]
+## Fourth Schedule
+
+[Section 1 (1).]
 
 Animal Import Permit for Animals
 
@@ -734,13 +690,15 @@ The above animals should be accompanied by individual health certificates issued
 
 3. Negative for Brucella Serum Tube agglutination test (mention time and date of test).
 
-4. Negative for tuberculin test by D.I.D_ method using Bovine P.P.D_ tuberculin (mention date of test).
+4. Negative for tuberculin test by D.I.D\_ method using Bovine P.P.D\_ tuberculin (mention date of test).
 
 5. Provision of feed, water while on journey.
 
 6. Animals have come from herd/flocks where the following diseases have not been reported in the last one year
 
-FIFTH SCHEDULE [Section 1 (1).]
+## Fifth Schedule
+
+[Section 1 (1).]
 
 Animal Import Permit for day-old chicks, day-old turkey chicks, etc.
 
@@ -788,7 +746,9 @@ Director, Federal Livestock Department
 
 Official Stamp
 
-SIXTH SCHEDULE [Section 2.]
+## Sixth Schedule
+
+[Section 2.]
 
 Animal Semen Import Permit
 
@@ -894,7 +854,9 @@ Director, Federal Livestock Department
 
 Official Stamp: .........................................................................................
 
-SEVENTH SCHEDULE [Section 14 (3).]
+## Seventh Schedule
+
+[Section 14 (3).]
 
 Trade Animal Licence (annual) (endorsements) Annual licence is hereby granted to-
 
@@ -962,7 +924,9 @@ Checked by initials
 
 N.B. Trade Animal Licence (Annual) shall be a printed booklet with 12 Sheets of endorsement forms, one for each calendar month. Further licences will be issued on the production of expired ones.
 
-EIGHTH SCHEDULE [Section 14 (5).]
+## Eighth Schedule
+
+[Section 14 (5).]
 
 Trade Animal Licence (temporary) Temporary licence is hereby granted to
 
@@ -1020,7 +984,9 @@ Signature
 
 Authorised Officer
 
-TENTH SCHEDULE [Section 19 (1).]
+## Tenth Schedule
+
+[Section 19 (1).]
 
 Licence for Poultry Farm/Hatchery Establishment A licence is hereby granted to
 
@@ -1068,7 +1034,9 @@ Signature
 
 Chief Veterinary Officer
 
-ELEVENTH SCHEDULE [Sections 3 and 4.]
+## Eleventh Schedule
+
+[Sections 3 and 4.]
 
 Animal vaccine, infectious agents and other biologics Import Permit Permission is hereby granted to-
 
@@ -1106,7 +1074,9 @@ Permit approved/not approved
 
 Director, Federal Livestock Department, Lagos
 
-TWELFTH SCHEDULE [Section 6.]
+## Twelfth Schedule
+
+[Section 6.]
 
 Animal export permit (pet birds and animals)
 
@@ -1186,7 +1156,7 @@ For Director,
 
 Federal Livestock Department
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@
 
 ___________________________________________________________
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act amends the National Human Rights Act cap. 61. N46 Laws of the Federation of Nigeria 2004 to provide, among other things for –
 
@@ -18,7 +18,7 @@ This Act amends the National Human Rights Act cap. 61. N46 Laws of the Federatio
 
 ___________________________________________________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Amendment of Cap. N46 LFN 2004
 
@@ -70,11 +70,11 @@ An Act to amend the National Human Rights Commission Act Cap. N46 Laws of the Fe
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria –
 
-Amendment of Cap. N46 LFN 2004
+## Amendment of Cap. N46 LFN 2004
 
 1. The National Human Rights Commission Act Cap. N46 Laws of the Federation of Nigeria, 2004 (in this Act referred to as “the Principal Act”) is amended as set out in this Act.
 
-Amendment of Preamble
+## Amendment of Preamble
 
 2. The Preamble to the Principal Act is substituted for a new “Preamble”.
 
@@ -86,7 +86,7 @@ AND WHEREAS the Federal Government of Nigeria is desirous of creating an enablin
 
 AND WHEREAS in furtherance of the above objectives and its determination to provide a forum for public enlightenment and dialogue on and to limit controversy and configuration over allegations of human rights violations by individuals, corporate bodies, public officers and agencies and to reaffirm the sacred and inviolable nature of human and other fundamental rights.”
 
-Substitution for section 2
+## Substitution for section 2
 
 3. Section 2 of the Principal Act is substituted for a new section “2”.
 
@@ -128,13 +128,13 @@ Substitution for section 2
 
 (6) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Council and other matters contained therein.
 
-Amendment of section 3
+## Amendment of section 3
 
 4. Section 3 (3) of the Principal Act is amended by susbstituting for a new section “3 (3)” –
 
 “3 (3) Members of the Council shall be paid such allowance as may be determined by the President, on the recommendation of the Revenue Mobilization, Allocation and Fiscal Commission”.
 
-Amendment of section 4
+## Amendment of section 4
 
 5. Section 4 of the Principal Act is amended by –
 
@@ -146,7 +146,7 @@ Amendment of section 4
 
 (c) renumberingthe section appropriately.
 
-Amendment of section 5
+## Amendment of section 5
 
 6. Section 5 of the Principal Act is amended by –
 
@@ -184,7 +184,7 @@ Amendment of section 5
 
 (c) renumbering the existing paragraph (j) as paragraph (s).
 
-Substitution for section 6
+## Substitution for section 6
 
 7. Section 6 of the Principal Act is substituted for a new section “6”:
 
@@ -216,19 +216,19 @@ Substitution for section 6
 
 “(5) A person who commits an offence under subsection (4) of this section is liable on conviction to imprisonment for a term of 6 months or to a fine of N100,000.00 or to both such punishment and fine.”
 
-Amendment of section 7
+## Amendment of section 7
 
 8. Section 7 (1) of the Principal Act is amended by substituting for a new section “7(1)” –
 
 “7 (1) There shall be for the Commission an Executive Secretary who shall be -
 
-Substitution for section 10
+## Substitution for section 10
 
 9. Section 10 of the Principal Act is substituted for a new section “10”
 
 “10” The Council shall determine the conditions of service including salaries, pensions and gratuities as are appropriate for its employees”.
 
-Substitution for section 12
+## Substitution for section 12
 
 10. Section 12 of the Principal Act is attended by –
 
@@ -238,7 +238,7 @@ Substitution for section 12
 
 (b) renumberingthe subsection (2) as subsection (3).
 
-Substitution for section 14
+## Substitution for section 14
 
 11. Section 14 of the Principal Act is substituted for a new section “14” –
 
@@ -250,7 +250,7 @@ Substitution for section 14
 
 “(4) Subject to the provisions of the Land Use Act, the Commission may acquire or lease any land required for its purpose under this Act.”
 
-Insertion of a new Section 15
+## Insertion of a new Section 15
 
 12. (1) insert, immediately after the existing section 14 of the Principal Act, a new section “15” –
 
@@ -270,17 +270,17 @@ Insertion of a new Section 15
 
 (2) Renumber the existing section 15 of the Principal Act as new section 16.
 
-Amendment of Section 16
+## Amendment of Section 16
 
 13. Section 16 of the Principal Act as renumbered is amended by deleting the words “through the Attorney – General of the Federation “.
 
-Substitution for section 17
+## Substitution for section 17
 
 14. Section 17 of the Principal Act as renumbered is substituted for a new section “17”-
 
 “17. The Commission shall, not later than 6 months after the end of each year, submit to the President and the National Assembly, a report on the activities of the Commission and its administration during the immediate preceding year and shall include in the report the audited accounts of the Commission and the auditor’s comments thereon.
 
-Insertion of a new section 18
+## Insertion of a new section 18
 
 15. insertimmediately after the new section 17 of the Principal Act a new section “18”.
 
@@ -302,25 +302,25 @@ Insertion of a new section 18
 
 (d) the relief which he claims”.
 
-Insertion of a new section 19
+## Insertion of a new section 19
 
 16. Insert immediately after the new section 18 of the Principal Act a new section “19”
 
 “19. A notice, summons or other document required or authorized to be served upon the Commission under the provisions of this Act or any other law or enactment may be served by delivering it to the Executive Secretary or by sending it by registered post and addressed to the Executive Secretary at the principal office of the Commission.”
 
-Insertion of a new section 20
+## Insertion of a new section 20
 
 17. Insert immediately after the new section 19 of the Principal Act, a new section “20”.
 
 “20. Any sum of money which may by the judgment of any Court be awarded against the Commission shall be paid from the general reserve fund of the Commission subject to any direction given by the Court”
 
-Insertion of a new section 21
+## Insertion of a new section 21
 
 18. Insert immediately after the new section 20 of the Principal Act, a new section “21”
 
 “21. A member of the Council, the Executive Secretary, any officer or employee of the Commission shall be indemnified out of the assets of the Commission against any proceedings whether civil or criminal in which judgment is given in favour of another or in which he is acquitted, if any such proceeding is brought against him in his capacity as a member of the Council, the Executive Secretary, officer or employee of the Commission provided that he acted in good faith”.
 
-Insertion of a new section 22
+## Insertion of a new section 22
 
 19. Insert immediately after the new section 21 of the Principal Act, a new section “22” –
 
@@ -328,13 +328,13 @@ Insertion of a new section 22
 
 “(2) In this section, “court” means the Federal High Court or the High Court of the Federal Capital Territory or the High Court of a State.”
 
-Substitution for the existing section 18 of the Principal Act
+## Substitution for the existing section 18 of the Principal Act
 
 20. Theexisting section 18 of the Principal Act is substituted for a new section “23”
 
 “The Commission may make such regulations as it deems necessary or expedient to give effect to the provisions of this Act.”
 
-Amendment of Schedule
+## Amendment of Schedule
 
 21. TheSchedule to the Principal Act is amended -
 
@@ -346,7 +346,7 @@ Amendment of Schedule
 
 “2(4) The quorum at any meeting of the Council shall be 6 excluding the ex-officio members”.
 
-Citation
+## Citation
 
 22. This Act may be cited as the National Human Rights Commission (Amendment) Act 2010.
 

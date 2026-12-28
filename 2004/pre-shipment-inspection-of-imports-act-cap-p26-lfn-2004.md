@@ -4,7 +4,7 @@ CAP. P26 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -48,7 +48,7 @@ Miscellaneous and supplementary
 
 16. Short title.
 
-SCHEDULE
+### Schedule
 
 ### Particulars to be supplied to the Central Bank by all importers
 
@@ -58,11 +58,11 @@ An Act to provide for pre-shipment inspection of imports and for matters connect
 
 [19th April, 1996] [Commencement.]
 
-### PART I
+## PART I
 
 Pre-shipment inspection of imports
 
-1. All imported goods liable to mandatory pre-shipment inspection
+### 1. All imported goods liable to mandatory pre-shipment inspection
 
 (1) As from the commencement of this Act, no goods to which this Act applies—
 
@@ -100,7 +100,7 @@ shall be imported into Nigeria unless accompanied by a Clean Report of Findings 
 
 (6) The expenses incurred by the inspecting agent pursuant to paragraph (d) of sub-section (3) of this section shall be borne by the overseas seller of the goods concerned.
 
-2. Issuance of Clean Report of Findings and Import Duty Report
+### 2. Issuance of Clean Report of Findings and Import Duty Report
 
 (1) Where, after inspecting the goods, the inspecting agent is satisfied that all requirements as to quality and quantity and price of the goods have been complied with, the inspecting agent shall issue the overseas seller of such goods documents to be known as a "Clean Report of Findings" and "Import Duty Report" and where the inspecting agent is not so satisfied, it shall issue a document to be known as "Non-negotiable Report of Findings" in respect of the goods.
 
@@ -108,17 +108,17 @@ shall be imported into Nigeria unless accompanied by a Clean Report of Findings 
 
 (3) Every Clean Report of Findings and Import Duty Report issued under this Act shall be attached by the seller to all the relevant shipping documents.
 
-3. Fees and duties payable by importers
+### 3. Fees and duties payable by importers
 
 (1) All importers shall pay into a special account designated for that purpose in the Central Bank, fees calculated as I per cent ad valorem of the FOB value of all imports assessed by the inspecting agent or such per centum of the FOB value of goods inspected as may be prescribed by the Federal Government of Nigeria from time to time, based on the exchange rate prevailing at the previous week of inspection as determined by the Central Bank.
 
 (2) All duties assessed as payable by the importers in respect of goods inspected by the inspecting agent shall be payable by the importers in accordance with procedures contained in the applicable guidelines as may be issued by the Federal Government of Nigeria as required and shall be based on the average autonomous rate of exchange of the previous week as determined by the Central Bank.
 
-### PART II
+## PART II
 
 Administration
 
-4. Appointment of Inspecting Agents
+### 4. Appointment of Inspecting Agents
 
 (1) The President shall appoint such number of bodies corporate as inspecting agents to carry out any pre-shipment inspection required by or pursuant to this Act
 
@@ -126,7 +126,7 @@ Administration
 
 (3) Nothing in subsection (1) or (2) of this section shall be construed as preventing pre-shiprnent inspection pursuant to this Act of any goods (whether or not goods of a description mentioned in this Act) by any department or agency of the government of the Federation or of a State or any statutory body (corporate or unincorporate) established by any such government or any accredited representative of any such government or by any importer or his authorised agent.
 
-5. General administration
+### 5. General administration
 
 (1) The Central Bank shall be charged generally with the responsibility of the administration of the provisions of this Act.
 
@@ -140,7 +140,7 @@ Administration
 
 (d) the Board of Customs and Excise.
 
-6. Proceedings of the Technical Committee
+### 6. Proceedings of the Technical Committee
 
 (1) The Technical Committee shall meet not less than four times in each year and on such other occasions as it may consider necessary.
 
@@ -156,7 +156,7 @@ Administration
 
 (6) There shall be a secretary to the Technical Committee who shall be an official of the Central Bank designated as such and the secretariat of the Committee shall be located in the Central Bank.
 
-7. Penalties for unlawful importation
+### 7. Penalties for unlawful importation
 
 Miscellaneous and supplementary
 
@@ -188,13 +188,13 @@ Provided that nothing in this subsection shall be construed as precluding proof 
 
 may exonerate himself by showing that the goods in question were shipped without any default on his part or by the fraud or negligence of the overseas seller or of any other person.
 
-8. Proof of certain documents
+### 8. Proof of certain documents
 
 (1) Without prejudice to any other mode of proof, if in any proceedings taken before a court under this Act any book or document in the official custody of the Central Bank or of any public officer is required to be used as evidence as to the transactions to which it relates, copies thereof or extracts therefrom certified by the Central Bank or the proper officer shall be admissible for that purpose, without production of the original.
 
 (2) In any proceedings under this Act, a document issued pursuant to or in connection to its provisions and copies of official documents purporting to be certified under the hand, seal or stamp of the principal officers of the inspecting agent in any foreign country or of any of their principal representatives of Nigeria abroad shall be sufficient evidence of the matters stated therein, unless the contrary is proved.
 
-9. Prosecution and trial of offences
+### 9. Prosecution and trial of offences
 
 (1) The prosecution of offences under this Act shall be at the instance of the Attorney-General of the Federation or by such other officer as the Attorney-General may authorise so to do:
 
@@ -202,7 +202,7 @@ Provided that the question whether any authority has been given in pursuance of 
 
 (2) Every proceeding under this Act shall, subject to the applicable procedure, be commenced in the Federal High Court and references in this Act to "court" shall be construed accordingly.
 
-10. Power of the Central Bank to compound proceedings
+### 10. Power of the Central Bank to compound proceedings
 
 (1) Subject to subsection (2) of this section, the Central Bank may-
 
@@ -212,21 +212,21 @@ Provided that the question whether any authority has been given in pursuance of 
 
 (2) The powers conferred on the Central Bank under this section shall be exercised so as not to defeat the objects of this Act.
 
-11. Regulations
+### 11. Regulations
 
 The Minister may make such regulations as may be required, from time to time, for carrying into effect the objects of this Act.
 
-12. Annual reports
+### 12. Annual reports
 
 (1) The Technical Committee shall, not later than fifteen months after the coming into operation of this Act and thereafter at intervals of twelve months each, prepare and submit, to the Minister, a report on the operation of the scheme during the immediately preceding year.
 
 (2) The Minister shall cause each report submitted to him under this section to be laid before the President.
 
-13. Mandatory inscription of Hologram of Import Duty Report number of goods
+### 13. Mandatory inscription of Hologram of Import Duty Report number of goods
 
 All goods inspected, whether containerised or not and for which Import Duty Reports are required, shall have pasted thereon the Hologram Mark issued by the pre-shiprnent inspection agents to conform with the Import Duty Report numbering of such goods.
 
-14. Repeals and savings provisions
+### 14. Repeals and savings provisions
 
 (1) The Pre-shipment Inspection oflmports Act is hereby consequentially repealed.
 
@@ -238,7 +238,7 @@ All goods inspected, whether containerised or not and for which Import Duty Repo
 
 (5) The Minister, if he deems fit, may, within twelve months after the commencement of this Act, by order published in the Gazette, make additional transitional or savings provisions for the beuer carrying out of the objectives of this section.
 
-15. Interpretation
+### 15. Interpretation
 
 (1) In this Act, unless the context otherwise requires--
 
@@ -260,11 +260,13 @@ All goods inspected, whether containerised or not and for which Import Duty Repo
 
 (2) Nothing in this Act shall be construed as relieving any overseas seller of his contractual obligations to the importer of any goods liable to pre-shiprnent inspection or of any other goods.
 
-16. Short title
+### 16. Short title
 
 This Act may be cited as the Pre-Shipment Inspection of Imports Act.
 
-SCHEDULE [Section 1 (2).]
+## Schedule
+
+[Section 1 (2).]
 
 ### Particulars to be supplied to the Central Bank by all importers
 
@@ -324,7 +326,7 @@ SCHEDULE [Section 1 (2).]
 
 …………………………………………………………………………………………………………………………….
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

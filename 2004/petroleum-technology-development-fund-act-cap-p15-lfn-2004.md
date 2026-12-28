@@ -4,7 +4,7 @@ CAP. P15 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Petroleum Technology Development Fund.
 
@@ -20,7 +20,7 @@ An Act to repeal the Gulf Oil Company Training Fund (Administration)Act 1964;and
 
 [4th June, 1973] [Commencement.]
 
-1. Establishment of the Petroleum Technology Development Fund
+## 1. Establishment of the Petroleum Technology Development Fund
 
 There is hereby established a fund to be known as the Petroleum Technology Development Fund (in this Act referred to as "the Fund") into which shall be paid moneys comprising the following, that is to say-
 
@@ -32,7 +32,7 @@ There is hereby established a fund to be known as the Petroleum Technology Devel
 
 and moneys in the said Fund together with interest (if any) payable in respect thereof shall be applied for the purposes specified in section 2 of this Act.
 
-2. Purposes of the Fund
+## 2. Purposes of the Fund
 
 The Fund shall be available for the purposes of training Nigerians to qualify as graduates, professionals, technicians and craftsmen, in the fields of engineering, geology, science and management in the petroleum industry in Nigeria or abroad; and in particular; and without prejudice to the generality of the foregoing, the Fund shall be utilised as follows-
 
@@ -48,7 +48,7 @@ The Fund shall be available for the purposes of training Nigerians to qualify as
 
 (f) for financing of and participation in seminars and conferences which are connected with the petroleum industry in Nigeria or abroad.
 
-3. Disbursements from the fund
+## 3. Disbursements from the fund
 
 Disbursements from the fund shall be applied in accordance with rules made under section 23 of the Finance (Control and Management) Act.
 
@@ -60,7 +60,7 @@ Short title, interpretation and repeal
 
 (3) The Gulf Oil Company Training Fund (Administration) Act 1964 is hereby repealed.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

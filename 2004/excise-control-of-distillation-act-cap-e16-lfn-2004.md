@@ -4,7 +4,7 @@ CAP. E16 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Distiller's licence.
 
@@ -64,17 +64,17 @@ ARRANGEMENT OF SECTIONS
 
 29. Short title.
 
-SCHEDULE
+### Schedule
 
-FIRST SCHEDULE
+### First Schedule
 
 Provisions relating to forfeiture
 
-SECOND SCHEDULE
+### Second Schedule
 
 Form of warrant of distress
 
-THIRD SCHEDULE
+### Third Schedule
 
 Enactments repealed or affected
 
@@ -86,7 +86,7 @@ An Act to make provision for the control and licencing for excise purposes of th
 
 [1st April, 1964] [Commencement. ]
 
-1. Distiller's licence
+## 1. Distiller's licence
 
 (2)Subject to the provisions of this Act, no person shall without a distiller's licence under this section make or distill spirits; and application for such licence shall be made to the Board of Customs and Excise in the prescribed manner.
 
@@ -106,7 +106,7 @@ An Act to make provision for the control and licencing for excise purposes of th
 
 (7) The provisions of this section shall, in any State or the Federal Capital Territory, Abuja be in addition to and not in substitution for any other provisions in force therein which affect the making of spirits, and nothing in the foregoing provisions of this section shall be construed as purporting to authorise the carrying on in any State or the Federal Capital Territory, Abuja of any activity which is prohibited by the law thereof.
 
-2. Still licence
+## 2. Still licence
 
 (1) Subject to the provisions of this section, no person shall posses any still unless‐
 
@@ -126,7 +126,7 @@ An Act to make provision for the control and licencing for excise purposes of th
 
 (b) on conviction on indictment, to a fine of not less than one thousand naira or to imprisonment for a term of two years, or to both.
 
-3. Manufacture of spirits from crude gin
+## 3. Manufacture of spirits from crude gin
 
 (1) Any person to whom a distiller's licence has been granted under section 1 of this Act may be approved by the Board for the purposes of this section.
 
@@ -164,7 +164,7 @@ An Act to make provision for the control and licencing for excise purposes of th
 
 "Registered agent" means an agent registered under subsection (2) of this section.
 
-4. Regulations
+## 4. Regulations
 
 (1) The Minister may make such regulations with respect to the conduct of premises specified in a distiller's licence under this Act as appear to the Minister to be appropriate for the purpose of ensuring the payment of excise duty on spirits made on the premises; and without prejudice to the generality of the powers conferred by this subsection, regulations may in particular provide for‐
 
@@ -188,7 +188,7 @@ An Act to make provision for the control and licencing for excise purposes of th
 
 (b) the disposal of stills or any part of a still by way of sale orotherwise, and the regulations may provide for the imposition of fines for offences against the regulations of not less than one hundred naira or more than four hundred naira in the case of any particular offence.
 
-5. Making of entries
+## 5. Making of entries
 
 (1) Where by or under any excise laws a person is required to make entry of any premises or article‐
 
@@ -212,7 +212,7 @@ An Act to make provision for the control and licencing for excise purposes of th
 
 (4) If any person making entry of any premises or article contravenes or fails to comply with any direction of the Board given under this section with respect thereto, he shall be guilty of an offence punishable on conviction by a fine of two hundred naira.
 
-6. New or further entries of same premises
+## 6. New or further entries of same premises
 
 (1) The Board may at any time, by notice in writing to the person by whom any existing entry was signed addressed to him at any premises entered by him, require a new entry to be made of any premises or article to which the existing entry relates, and the existing entry shall, without prejudice to any liability incurred, become void at the expiration of fourteen days from the delivery of the notice.
 
@@ -220,7 +220,7 @@ An Act to make provision for the control and licencing for excise purposes of th
 
 (3) Where the person by whom entry has been made of any premises absconds or quits possession of the premises and discontinues the trade in respect of which the entry was made, and the Board permits a further entry to be made of the premises by some other person, the former entry shall be deemed to have been withdrawn and shall be void.
 
-7. Proof as to entries
+## 7. Proof as to entries
 
 For the purpose of any proceedings before any court, if any question arises astowhether or not entry under the excise laws has been made by any person, or of any premises or article, or for any purpose, then‐
 
@@ -228,19 +228,19 @@ For the purpose of any proceedings before any court, if any question arises asto
 
 (b) if the officer in whose custody any such entry, if made, would be, gives evidence thatthe original entries produced by him to the court constitute all those in his custody andthatt no suchentry as is in question is among them, it shall be deemed, until the contrary is proved, that no such entry has been made.
 
-8. Offences in connection with entries
+## 8. Offences in connection with entries
 
 (1) If any person being the holder of a licence under this Act uses, for any purpose ofhis trade, any premises or article required by or under the excise laws to be entered forthat purpose without entry having been duly made thereof, he shall be guilty of an offence punishable on conviction by a fine of four hundred naira, and any goods found on any such premises shall be liable to forfeiture.
 
 (2) If any person who has made entry of any premises or article fraudulently uses those premises or that article for any purpose other than that for which entry was made thereof, he shall be liable to a fine of four hundred naira.
 
-9. Power to enter for inspection purposes
+## 9. Power to enter for inspection purposes
 
 (1) An officer may at any time enter upon any premises referred to in any licence under this Act for the purpose of inspecting the premises and may search for, examine andtake account of any equipment, vessels, utensils, goods or materials belonging to or inany way connected with distillation.
 
 (2) Where an officer, after having demanded admission into any such premises anddeclared his name and business at the entrance thereof, is not immediately admitted,that and any person acting in his aid may break open any door or window of thepremises or break through any wall thereof for the purpose of obtaining admission.
 
-10. Power to search for concealed pipes, etc.
+## 10. Power to search for concealed pipes, etc.
 
 (1) If an officer has reasonable ground to suspect that any secret pipe or other means of conveyance,cock, vessel or utensil is kept or used by a licensee under this Act, thatofficer may at any time, but by night only in the company of a police officer, break open any part of the premises of that trader and forcibly enter thereon, and so far as is reasonably necessary break up the ground in or adjourning those premises or any wall thereofto search for that pipe or other means of conveyance, cock, vessel or utensil.
 
@@ -250,7 +250,7 @@ For the purpose of any proceedings before any court, if any question arises asto
 
 (4) If any damage is done in any such search and the search is unsuccessful, the Board shall make good the damage.
 
-11. Power to prohibit use of certain substances in excisable goods
+## 11. Power to prohibit use of certain substances in excisable goods
 
 (1) If it appears to the satisfaction of the Board that any substance or liquor is used, oris capable of being used, in the manufacture or preparation for sale of any goods chargeable with a duty of excise, and that that substance or liquor is of a noxious or detrimental nature or, being a chemical or artificial extract or product, may affect prejudicially theinterests of the revenue, the Board may by notice in the Federal Gazette prohibit the use of that substance or liquor in the manufacture or preparation for sale of any goodsspecified in the notice.
 
@@ -258,13 +258,13 @@ For the purpose of any proceedings before any court, if any question arises asto
 
 (3) Any substance or liquor the use of which is for the time being prohibited by any such notice found in the possession of any person licensed for the manufacture or sale of any goods specified in the notice, and any goods in the manufacture or preparation of which any substance or liquid has been used contrary to any such prohibition, shall be liable to forfeiture.
 
-12. Payment of duty by excise traders
+## 12. Payment of duty by excise traders
 
 (1) Every licensee shall pay any duty of excise payable in respect of his trade at orwithin such time, at such place and to such person as the Board may direct, whether or not payment of that duty has been secured by bond or otherwise.
 
 (2) If any duty payable is not paid as aforesaid, it shall be paid on demand made by the Board either to the licensee personally or by delivering the demand in writing at hisplaceof abode or business, and if it is not paid on demand the licensee shall in additionbe liable to a penalty of double the amount due.
 
-13. Liability of ostensible owner
+## 13. Liability of ostensible owner
 
 Any person who acts ostensibly as the owner or who is a principal manager of the business of a licensee under this Act in respect of which entry of any premises or article hasbeen made or who occupies or uses any entered premises or article shall,notwithstanding that he is under the age of twenty‐one years, be liable in like manner as the real and true owner of the business for all duties charged and all penalties incurredin respect of that business.
 
@@ -280,15 +280,15 @@ Any person who acts ostensibly as the owner or who is a principal manager of the
 
 (c) of the stock of materials, any deficiency is found which cannot be accounted for tothe satisfaction of the Board, the quantity or value of materials representing suchdefieciency shall be deemed to have been used in manufacture and, in any particularcase, duty shall be charged on the quantity or value of excisable goods reckoned to have been produced with such quantity or value of materials.
 
-15. Power to enter on premises, etc., in case of unlawful distillation
+## 15. Power to enter on premises, etc., in case of unlawful distillation
 
 If any officer has reasonable grounds to suspect that distillation contrary to theprovisions of this Actis being carried out on any land or premises, he may enter thereon, if need be by force, and dismantle or seize the still or other apparatus used in conjunction therewith.
 
-16. Power to seize goods in particular cases
+## 16. Power to seize goods in particular cases
 
 Where spirits subject to excise duty become liable to forfeiture under this Act but spirits are not available in sufficient quantity for forfeiture, the Board may seize from the stock of the licensee, any quantity of spirits available or goods capable of conversion into spirits of such quantity, as would attract up to the same amount of duty as that on the spirits liable to forfeiture.
 
-17. Forfeiture and condemnation of spirits seized
+## 17. Forfeiture and condemnation of spirits seized
 
 (1) In the application of this section, the provisions of the First Schedule to this Act shall have effect for the purposes of forfeiture, and all proceedings for the condemnation ofany thing as being forfeited, under the excise laws.
 
@@ -298,7 +298,7 @@ Where spirits subject to excise duty become liable to forfeiture under this Act 
 
 (3) Spirits so seized or detained shall forthwith be delivered to the Board; and pending determination by the Board as to forfeiture or disposal, things delivered to the Board may be condemned as forfeiture or otherwise dealt with as the Board may direct.
 
-18. Power to levy distress
+## 18. Power to levy distress
 
 (1) Where any excise duty remains unpaid on spirits distilled under licence after the time within which the same is payable, the Board may authorise the levying of a distress‐
 
@@ -320,7 +320,7 @@ Where spirits subject to excise duty become liable to forfeiture under this Act 
 
 (7) In exercise of the power of distress conferred by this section, the person to whomauthority to levy duties is given may distrain upon all goods or things belonging to thelicensee wherever the same may be found.
 
-19. Power to require excise control facilities
+## 19. Power to require excise control facilities
 
 (1) The holder of a licence shall provide and maintain at his own expense onpremises referred to in the licence‐
 
@@ -344,7 +344,7 @@ Where spirits subject to excise duty become liable to forfeiture under this Act 
 
 (c) has any fitting on premises or on any apparatus or thing whatsoever fastened or attached in such fashion that adequate supervision and control by any proper officer for the purposes of this Act is not practicable, the holder, or member of his family, or the servant, as the case may be, shall on conviction be liable to a fine of one thousand naira.
 
-20. Licensees to keep record books
+## 20. Licensees to keep record books
 
 (1) Every holder of a distiller's licence shall keep on the premises mentioned in thelicence such records and make all entries therein relating to the manufacture, storage and delivery of spirits and materials as the Board may require.
 
@@ -352,7 +352,7 @@ Where spirits subject to excise duty become liable to forfeiture under this Act 
 
 (3) The failure to comply with the requirements of this section is an offence for which the offender shall be liable on summary conviction to a fine of four hundred naira.
 
-21. Power to require information, etc., from licensees
+## 21. Power to require information, etc., from licensees
 
 (1) The holder of any licence under this Act shall‐
 
@@ -374,15 +374,15 @@ Where spirits subject to excise duty become liable to forfeiture under this Act 
 
 (4) For the purpose of this section, "accountant approved by the Board" means anaccountant who is a member of one of the professional bodies for the time being declared by the Board, by notice in the Federal Gazette, to be approved for such purposes, but does not include any such member if he is the holder of a licence under this Act or isemployed by any such holder.
 
-22. Unlawful assumption of office
+## 22. Unlawful assumption of office
 
 If, for any of the purposes incidental to the control of distillation under this Act, anyperson without lawful authority assumes the name, designation or character of an officer he shall, in addition to any other punishment, be liable on conviction to a fine of not less than four hundred naira or more than one thousand naira, or to imprisonment for aterm of two years, or to both.
 
-23. Officers to have powers of police officers
+## 23. Officers to have powers of police officers
 
 For the avoidance of doubt, officers acting under this Act shall have the same powers,authorities and privileges as are given by law to police officers.
 
-24. Offences as to concealing, etc., of spirits on licensed premises
+## 24. Offences as to concealing, etc., of spirits on licensed premises
 
 If any person‐
 
@@ -394,7 +394,7 @@ If any person‐
 
 (d) knowingly possesses, buys, or receives any spirits removed from such premisesbefore duty (if any) has been charged and, as the case may be, paid or secured, the spirits shall be liable to forfeiture; and such person shall on conviction be liable to a fineofsix times the value of the goods or to four hundred naira, whichever is the greater, or to imprisonment for two years, or to both.
 
-25. Condemnation proceedings
+## 25. Condemnation proceedings
 
 (1) Where, in any proceedings for the condemnation of any thing seized as liable toforfeiture under this Act, judgment is given for the claimant, the court before which thecase is heard may, if it sees fit, certify that there were reasonable grounds for the seizure.
 
@@ -408,13 +408,13 @@ Provided that nothing in this subsection or in the next succeeding section shall
 
 (3) Any certificate under subsection (1) of this section may be approved by theproduction of either the original certificate or a certified copy thereof purporting to besigned by any officer of the court by which it was granted.
 
-26. Compensation in special cases
+## 26. Compensation in special cases
 
 (1) Where any spirits on the premises of the holder of a licence under this Act aredestroyed, stolen or unlawfully removed by or with assistance or connivance of an officer, and that officer is convinced of the offence, the Board shall, if the licensee was not aparty to the offence, pay compensation for any loss caused by any such destruction,theft or removal; and it is hereby declared that in any such case no duty shall bepayable on any such spirits by the licensee, and duty (if any) paid thereon by thelicensee shall be refunded.
 
 (2) Subject to the provisions of subsection (1) of this section, compensation shall not be payable by the Board, and no action shall lie against the Board or any officer for any loss or damage caused to any goods by any officer acting in the execution of his duty except where the loss or the damage occurs as the direct result of the unlawful act ornegligence of such officer or arises out of any unsuccessful search to which subsection(2) of section 9 of this Act applies.
 
-27. Interpretation
+## 27. Interpretation
 
 In this Act unless the context otherwise requires‐
 
@@ -438,7 +438,7 @@ In this Act unless the context otherwise requires‐
 
 "Still licence" means a licence granted for the purposes of section 2 of this Act.
 
-28. Repeals, etc.
+## 28. Repeals, etc.
 
 (1) The enactment mentioned in Part A of the Third Schedule to this Act is herebyrepealed to the extent therein specified.
 
@@ -454,13 +454,15 @@ and references shall be so construed, and the enactments mentioned in Part B of 
 
 [Cap. C45.]
 
-29. Short title
+## 29. Short title
 
 This Act may be cited as the Excise (Control of Distillation) Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 17 (1).]
+## First Schedule
+
+[Section 17 (1).]
 
 Provisions relating to forfeiture
 
@@ -538,7 +540,7 @@ Special Provisions as to certain claimants
 
 (3) If the claimant accepts any amount tendered to him under this paragraph, heshall not be entitled to maintain any action on account of the seizure, detention, sale ordestruction of the thing.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 18 (2).]
 
@@ -556,7 +558,7 @@ Signed or and on behalf of the Nigerian Customs Service Board at……………�
 
 Collector (or as the case may be)
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 28.]
 
@@ -564,7 +566,7 @@ THIRD SCHEDULE
 
 Enactments repealed
 
-### PARTB
+### PART B
 
 Enactments affected
 

@@ -2,7 +2,7 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to establish the National Institute of Marketing of Nigeria to regulate and control the practice of the Marketing Profession; and for matters connected therewith.
 
@@ -20,19 +20,19 @@ Establishment, etc., of the National Institute of Marketing of Nigeria
 
 5. Power of the Council.
 
-### PART II - Financial Provisions
+## PART II - Financial Provisions
 
 6. Funds of the Institute.
 
 7. Accounts, etc.
 
-### PART III - The Registrar and the Register
+## PART III - The Registrar and the Register
 
 8. Appointment of Registrar, etc., and preparation of the Register.
 
 9. Publication of Register and list of corrections.
 
-### PART IV - Registration
+## PART IV - Registration
 
 10. Registration of marketers.
 
@@ -40,7 +40,7 @@ Establishment, etc., of the National Institute of Marketing of Nigeria
 
 12. Supervision of instructions and examinations leading to approved qualifications.
 
-### PART V
+## PART V
 
 Professional Discipline
 
@@ -48,7 +48,7 @@ Professional Discipline
 
 14. Penalties for unprofessional conducts, etc.
 
-### PART VI - Miscellaneous and General
+## PART VI - Miscellaneous and General
 
 15. Application of the Act to un-enrolled persons.
 
@@ -74,7 +74,7 @@ Professional Discipline
 
 26. Short title.
 
-SCHEDULES
+## Schedules
 
 First Schedule Supplementary Provisions relating to the Council
 
@@ -560,9 +560,9 @@ In this Act—
 
 This Act may be cited as the National Institute of Marketing of Nigeria Act, 2003.
 
-SCHEDULES
+## Schedules
 
-First Schedule
+## First Schedule
 
 [Section 4 (3).]
 
@@ -668,7 +668,7 @@ The President, 2nd Vice-President, Deputy-Registrar and four Council members sha
 
 (4) Major decisions of the Council such as qualification of membership of the Institute shall require (two-thirds) majority votes to come into effect.
 
-Second Schedule
+## Second Schedule
 
 Supplementary Provisions relating to the Disciplinary Tribunal and Investigating
 
@@ -748,7 +748,7 @@ Any expenses of the Disciplinary Tribunal or the Investigating Panel shall be de
 
 NATIONAL INSTITUTE OF MARKETING OF NIGERIA ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

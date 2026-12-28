@@ -4,7 +4,7 @@ CAP. F3 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -112,7 +112,7 @@ General
 
 39. Short title.
 
-SCHEDULE
+### Schedule
 
 FAMILY ECONOMIC ADVANCEMENT PROGRAMME (ESTABLISHMENT, ETC.) ACT
 
@@ -120,11 +120,11 @@ An Act to establish the Family Economic Advancement Programme as an empowerment 
 
 [12th August, 1997] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the Family Economic Advancement Programme
+### Establishment of the Family Economic Advancement Programme
 
-1. Establishment of the Family Economic Advancement Programme
+### 1. Establishment of the Family Economic Advancement Programme
 
 (1) There is hereby established an empowerment programme designed specifically for local based producers of goods and services and potential entrepreneurs in the area of the establishment of cottage industries to be known as the Family Economic Advancement Programme (in this Act referred to "the Programme").
 
@@ -134,7 +134,7 @@ Establishment of the Family Economic Advancement Programme
 
 (b) may sue and be sued in its corporate name.
 
-2. Objectives of the Programme
+### 2. Objectives of the Programme
 
 The objectives of the programme shall be to-
 
@@ -152,7 +152,7 @@ The objectives of the programme shall be to-
 
 (g) provide an enabling environment for private sector and United Nations Agencies participation in the Programme.
 
-3. Target groups
+### 3. Target groups
 
 The Programme is designed for-
 
@@ -162,7 +162,7 @@ The Programme is designed for-
 
 (c) members of the armed forces, the Nigeria Police Force and the para-military services, who are directly engaged in productive agricultural activities and are registered with the Programme.
 
-4. Benefits of the Programme
+### 4. Benefits of the Programme
 
 The benefits of the Programme shall be-
 
@@ -194,11 +194,11 @@ The benefits of the Programme shall be-
 
 (h) such other benefits as may be derived from time to time.
 
-### PART II
+## PART II
 
-Establishment of the Governing Board
+### Establishment of the Governing Board
 
-5. Establishment of the Governing Board
+### 5. Establishment of the Governing Board
 
 (1) There is hereby established for the management of the Programme, a Governing Board (in this Act referred to as "the Board") which shall, subject to this Act, have general control of the Programme.
 
@@ -218,7 +218,7 @@ Establishment of the Governing Board
 
 [Schedule.]
 
-6. Tenure of office
+### 6. Tenure of office
 
 (1) The members of the Board, other than ex-officio members, shall hold office for a term of three years in the first instance and may be reappointed for a further term of three years and no more.
 
@@ -226,7 +226,7 @@ Establishment of the Governing Board
 
 (3) A member of the Board, other than an ex-officio member, may resign his appointment by notice in writing under his hand, addressed to the President and which resignation shall take effect only upon acknowledgement by the President.
 
-7. Cessation of membership
+### 7. Cessation of membership
 
 (1) A member of the Board shall cease to hold office if-
 
@@ -242,7 +242,7 @@ Establishment of the Governing Board
 
 (3) Where a vacancy occurs in the membership of the Board, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of his predecessor, so however, that the successor shall represent the same interest and shall be appointed by the President.
 
-8. Power of the Board
+### 8. Power of the Board
 
 The Board shall have power-
 
@@ -266,7 +266,7 @@ The Board shall have power-
 
 (j) to carry out such other activities as are necessary and expedient for the purpose of achieving the objectives of the Programme as set out in this Act.
 
-9. Establishment of the National Technical Advisory Committee
+### 9. Establishment of the National Technical Advisory Committee
 
 There is hereby established for the Programme a National Technical Advisory Committee which shall consist of-
 
@@ -310,7 +310,7 @@ There is hereby established for the Programme a National Technical Advisory Comm
 
 (3) For the attainment of the objectives of the Programme set out in section 2 of this Act, the National Technical Advisory Committee may, subject to provisions of paragraph 2 (3) of the Schedule to this Act, whenever it is expedient so to do, co-opt persons from Federal Ministries, Extra-Ministerial Departments and other bodies to serve on the National Technical Advisory Committee.
 
-10. Functions of the National Technical Advisory Committee
+### 10. Functions of the National Technical Advisory Committee
 
 (1) The National Technical Advisory Committee shall be charged with the responsibility of-
 
@@ -322,7 +322,7 @@ There is hereby established for the Programme a National Technical Advisory Comm
 
 (2) The National Technical Advisory Committee shall have power to regulate its proceedings and may make standing orders with respect to the holding of meetings, the notice to be given, the procedure thereat, the keeping of minutes of such proceedings and the custody and production for inspection of such minutes.
 
-11. Removal from office
+### 11. Removal from office
 
 The office of a member of the National Technical Advisory Committee shall become vacant if-
 
@@ -338,15 +338,15 @@ The office of a member of the National Technical Advisory Committee shall become
 
 (f) the Board is satisfied that it is not in the interest of the Programme or the interest of the public for the person appointed to continue in office.
 
-12. Supervision
+### 12. Supervision
 
 The Programme shall report to the President, through the office of the Secretary to the Government of the Federation.
 
-### PART III
+## PART III
 
 Staff of the Programme
 
-13. Appointment of the Director-General and other staff of the Programme
+### 13. Appointment of the Director-General and other staff of the Programme
 
 (1) There shall be appointed by the President for the Programme, a Director-General who shall-
 
@@ -374,7 +374,7 @@ Staff of the Programme
 
 (b) pay to persons so employed such remuneration (including allowances) as the Board may, after consultation with the Federal Civil Service Commission, determine.
 
-14. Service in the Programme to be pensionable
+### 14. Service in the Programme to be pensionable
 
 (1) Service in the Programme shall be approved service for purposes of the Pensions Act.
 
@@ -384,11 +384,11 @@ Staff of the Programme
 
 (4) For the purposes of the application of the provisions of the Pensions Act any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Board and not by any other person or authority.
 
-### PART IV
+## PART IV
 
 Financial provisions
 
-15. Fund, etc.
+### 15. Fund, etc.
 
 (1) The Board shall establish and maintain for the Programme a fund from which shall be defrayed all expenditure incurred by the Programme.
 
@@ -418,33 +418,33 @@ Financial provisions
 
 (e) for and in connection with all or any of the objectives of the Programme under this Act.
 
-16. Power to accept gifts
+### 16. Power to accept gifts
 
 (1) The Programme may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Programme shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the objectives of the Programme under this Act.
 
-17. Annual estimate, accounts and audit
+### 17. Annual estimate, accounts and audit
 
 (1) The Board shall cause to be prepared not later than 30 September in each year an estimate of the expenditure and income of the Programme during the next succeeding year and when prepared, they shall be submitted to the President.
 
 (2) The Board shall cause to be kept proper accounts of the Programme and proper records in relation thereto and when certified by the Board, the accounts shall be audited by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-18. Annual report
+### 18. Annual report
 
 The Board shall not less than six months immediately preceding the beginning of each year, submit to the President a report on the activities and the administration of the Programme during the immediately preceding year and shall include in such reports audited accounts of the Programme and the auditor's report thereon.
 
-19. Exemption from tax
+### 19. Exemption from tax
 
 (1) The Programme shall be exempted from the payment of tax on any income accruing from investments made by the Board or otherwise howsoever.
 
 (2) The provisions of any enactment relating to the taxation of companies or trust funds shall not apply to the Programme or the Board.
 
-### PART V
+## PART V
 
 Establishment of State Federal Capital Territory, Local Government, Area Council and Ward Co-ordinating Committees, etc.
 
-20. Establishment and membership of the State Co-ordinating Committee
+### 20. Establishment and membership of the State Co-ordinating Committee
 
 (1) There is hereby established for each State of the Federation, a State Co-ordinating Committee which shall consist of-
 
@@ -466,7 +466,7 @@ Establishment of State Federal Capital Territory, Local Government, Area Council
 
 (4) The provisions of section 11 of this Act shall apply mutatis mutandis to the State Co-ordinating Committee.
 
-21. Functions of the State Co-ordinating Committee
+### 21. Functions of the State Co-ordinating Committee
 
 The State Coordinating Committee shall be charged with responsibility for-
 
@@ -476,7 +476,7 @@ The State Coordinating Committee shall be charged with responsibility for-
 
 (c) monitoring, evaluating and training of beneficiaries at the State level.
 
-22. Establishment and membership of the Federal Capital Territory Co-ordinating Committee
+### 22. Establishment and membership of the Federal Capital Territory Co-ordinating Committee
 
 There is hereby established for the Federal Capital Territory a Co-ordinating Committee which shall consist of-
 
@@ -496,7 +496,7 @@ There is hereby established for the Federal Capital Territory a Co-ordinating Co
 
 (3) The provisions of sections 11 and 22 of this Act shall apply mutatis mutandis to the Federal Capital Territory Co-ordinating Committee.
 
-23. Establishment and membership of the Local Government and Area Council Co-ordinating Committee
+### 23. Establishment and membership of the Local Government and Area Council Co-ordinating Committee
 
 (1) There is hereby established for each local government area and the six Area Councils in the Capital Territory, a Local Government Co-ordinating Committee and an Area Council Co-ordinating Committee which shall consist of-
 
@@ -514,7 +514,7 @@ There is hereby established for the Federal Capital Territory a Co-ordinating Co
 
 (3) The provisions of section 11 of this Act shall apply mutatis mutandis to the Local Government and Area Council Co-ordinating Committees.
 
-24. Functions of the Local Government and Area Council Co-ordinating Committee
+### 24. Functions of the Local Government and Area Council Co-ordinating Committee
 
 The Local Government and Area Council Co-ordinating Committee shall each be charged with the responsibility for-
 
@@ -524,7 +524,7 @@ The Local Government and Area Council Co-ordinating Committee shall each be char
 
 (c) publicity, monitoring, evaluating and training of beneficiaries at the Local Government and the Area Council levels.
 
-25. Establishment, membership and function of the Ward Co-ordinating Committee
+### 25. Establishment, membership and function of the Ward Co-ordinating Committee
 
 (1) There is hereby established for each Ward in each Local Government Area and the six Area Councils in the Federal Capital Territory, a Ward Co-ordinating Committee which shall consist of all the village heads or such similar heads in the Ward.
 
@@ -536,11 +536,11 @@ The Local Government and Area Council Co-ordinating Committee shall each be char
 
 (b) training assistance under the Programme, as indigenes of the Ward.
 
-### PART VI
+## PART VI
 
 Miscellaneous provisions
 
-26. Participating banks
+### 26. Participating banks
 
 (1) For the purposes of implementing the objectives of the Programme under this Act, the following banks shall be known and referred to as participating banks, that is-
 
@@ -558,7 +558,7 @@ Miscellaneous provisions
 
 (4) The Board shall cause to be disbursed to a participating bank a percentage of the funds allocated to the Programme under section 16 of this Act for disbursement to applicants requiring loan facilities from the State, Federal Capital Territory, Local Government, Area Council and Ward Co-ordinating Committees under the Programme.
 
-27. Role of participating banks
+### 27. Role of participating banks
 
 A participating bank shall be charged with the responsibility of-
 
@@ -578,7 +578,7 @@ A participating bank shall be charged with the responsibility of-
 
 (h) submitting quarterly reports on loan disbursement and recovery to the Board and the National Technical Advisory Committee and make copies available to the State, Federal Capital Territory, Local Government and Ward Co-ordinating Committees.
 
-28. Credit guidelines
+### 28. Credit guidelines
 
 (1) Loans received under the Programme shall be for specific projects.
 
@@ -596,7 +596,7 @@ A participating bank shall be charged with the responsibility of-
 
 (6) The credit guidelines specified in section 27 (b) of this Act may be amended, altered, varied or substituted by the Board.
 
-29. Eligibility
+### 29. Eligibility
 
 (1) The following persons shall be eligible for loan facilities under this Act, that is-
 
@@ -612,7 +612,7 @@ A participating bank shall be charged with the responsibility of-
 
 (c) show evidence of the commitment of its own funds and resources to the proposed project to the value of at least ten per centum of the required capital for the project.
 
-30. Loan procedure
+### 30. Loan procedure
 
 A request for the grant of a loan under this Act shall be made on the Programme's approved application form obtainable from any of the branches of the participating banks and shall have attached to it-
 
@@ -628,7 +628,7 @@ A request for the grant of a loan under this Act shall be made on the Programme'
 
 (ii) which shall bear an attestation by the guarantor of the loan at the bank.
 
-31. Loan disbursement
+### 31. Loan disbursement
 
 Loan disbursement under the Programme shall be in two instalments as follows, that is-
 
@@ -636,7 +636,7 @@ Loan disbursement under the Programme shall be in two instalments as follows, th
 
 (b) for working capital, labour costs, cost of raw materials, including purchase of seeds.
 
-32. Security for loans
+### 32. Security for loans
 
 (1) An association of individuals or group of persons seeking loan facilities under this Programme shall be required to show a commitment ten per centum of the loan required with a branch of any of the participating banks.
 
@@ -650,31 +650,31 @@ Loan disbursement under the Programme shall be in two instalments as follows, th
 
 (3) The participating bank shall ensure that the plant, machinery and equipment purchased by the beneficiaries or movable or immovable properties of the beneficiaries are used as security for the loan required.
 
-33. Loan recovery
+### 33. Loan recovery
 
 A participating bank shall ensure that all loans disbursed under the Programme are accompanied by an appropriate loan recovery schedule.
 
-34. Monitoring and evaluation, etc.
+### 34. Monitoring and evaluation, etc.
 
 The Board shall, through the National Technical Advisory Committee, ensure adequate monitoring and evaluation of the Programme through the submission of quarterly reports through the State, Federal Capital Territory, Local Government Area Council and Ward Co-ordinating Committees and the participating banks.
 
-35. Marketing of productions
+### 35. Marketing of productions
 
 All goods and commodities including machineries produced from loan received under this Programme shall carry the "FEAP Logo and FSP" inscription.
 
-### PART VII
+## PART VII
 
 General
 
-36. Power of President to give directives
+### 36. Power of President to give directives
 
 Subject to the provisions of this Act, the President of the Federal Republic of Nigeria may give to the Board such directives of a general nature with regard to the exercise by the Board of its functions and the objectives of the Programme under this Act and it shall be the duty of the Board to comply with the directives.
 
-37. Regulations
+### 37. Regulations
 
 The President may make such regulations as he deems to be necessary or expedient for giving full effect to the provisions of this Act.
 
-38. Interpretation
+### 38. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -686,13 +686,13 @@ In this Act, unless the context otherwise requires-
 
 "Programme" means the Family Economic Advancement Programme established by section 1 of this Act.
 
-39. Short title
+### 39. Short title
 
 This Act may be cited as the Family Economic Advancement Programme (Establishment, etc.) Act.
 
 _______________________________
 
-SCHEDULE
+## Schedule
 
 [Section 5 (3).]
 
@@ -728,7 +728,7 @@ Miscellaneous
 
 FAMILY ECONOMIC ADVANCEMENT PROGRAMME (ESTABLISHMENT, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

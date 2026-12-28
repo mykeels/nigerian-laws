@@ -4,7 +4,7 @@ CAP. V3 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Veterinary Council of Nigeria
 
@@ -68,7 +68,7 @@ An Act to make provisions for the registration of veterinary surgeons and for ma
 
 Veterinary Council of Nigeria
 
-1. Establishment and Functions of the Council
+## 1. Establishment and Functions of the Council
 
 (1) For the purposes of this Act there shall continue to be a Council called the Veterinary Council of Nigeria (in this Act referredto as “the Council”) which shall be a body corporate with perpetual succession and a common seal and shall be constituted in accordance with the provisions of this Act.
 
@@ -80,7 +80,7 @@ Veterinary Council of Nigeria
 
 (c) performing the other functions conferred on the Council by this Act.
 
-2. Membership of the Council
+## 2. Membership of the Council
 
 (1) Subject to the provisions of this Act, the Council shall consist of the following members, that is to say—
 
@@ -98,7 +98,7 @@ Veterinary Council of Nigeria
 
 (2) The First Schedule to this Act shall have effect with respect to the tenure of office, electionand appointment of members of the Council and with respect to the powers and procedure of the Council and the other matters therein mentioned.
 
-3. Financial provisions
+## 3. Financial provisions
 
 (1) The Council shall maintain a fund from which shall be defrayed all expenditure incurred by the Council.
 
@@ -110,13 +110,13 @@ Veterinary Council of Nigeria
 
 (3) The Council shall keep proper accounts in respect of each financial year, and proper records in relation to those accounts and when certified by the Council shall be audited within six months after the end of the financial year to which the accounts relate by auditors appointed by the Council from the list and in accordance with guidelines supplied by the Auditor-General for the Federation.
 
-4. Control of Council by Minister
+## 4. Control of Council by Minister
 
 (1) The Minister may give to the Council directions of a general character or relating generally to particular matters (but not any individual person or case) with regard to the exercise by the Council of its functions, and it shall be the duty of the Council to comply with the directions.
 
 (2) Before giving a direction under the foregoing subsection, the Minister shall serve a copy of the proposed direction on the Council and shall afford the Council an opportunity of making representations to him with respect to the direction; and after considering any representations made to him in pursuance of this subsection, the Minister may give the direction either without modification or with such modifications as appear to him to be appropriate having regard to the representations.
 
-5. Preparation and maintenance of a register
+## 5. Preparation and maintenance of a register
 
 (1) The Council shall appoint—
 
@@ -140,7 +140,7 @@ Veterinary Council of Nigeria
 
 (f) specifying anything falling to be specified under the foregoing provisions of this section, but rules made for the purposes of paragraphs (d) and (e) of this subsection shall not come into force until they are confirmed by order of the Minister.
 
-6. Correction of register and removal of certain names from the register, etc.
+## 6. Correction of register and removal of certain names from the register, etc.
 
 (1) The registrar shall—
 
@@ -160,7 +160,7 @@ Veterinary Council of Nigeria
 
 (4) Where a person’s name has been removed from the register under subsection (2) or (3) of this section, the Council may, on the application of that person, direct the Registrar to restore the name or other particulars removed therefrom unless the original entry of his name or other particulars was incorrectly or fraudulently made.
 
-7. Publication of register and lists of corrections
+## 7. Publication of register and lists of corrections
 
 (1) It shall be the duty of the registrar—
 
@@ -176,7 +176,7 @@ Veterinary Council of Nigeria
 
 Qualification for registration
 
-8. Registration of veterinary surgeons
+## 8. Registration of veterinary surgeons
 
 (1) Subject to rules made under subsection (3) of section 5 of this Act, a person shall be entitled to be registered as a veterinary surgeon if—
 
@@ -198,7 +198,7 @@ Qualification for registration
 
 (3) Where any application for registration is received by the Council from any person who is not entitled to registration under subsection (1) or (2) of this section, the Council may refer the application to the Board of Examiners for investigation under section 12 of this Act.
 
-9. Approval of courses, qualification and institutions
+## 9. Approval of courses, qualification and institutions
 
 (1) Subject to subsection (2) of this section, the Council may approve for the purposes of section 8 of this Act—
 
@@ -236,7 +236,7 @@ Qualification for registration
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-10. Recognition of postgraduate degrees and diplomas
+## 10. Recognition of postgraduate degrees and diplomas
 
 (1) The Council shall, for the purpose of specialist professional designation and consultant grade, recognise postgraduate degrees and diplomas in all subjects of the veterinary curriculum including—
 
@@ -268,7 +268,7 @@ Qualification for registration
 
 (2) For the purpose of this section, a veterinary consultant is a registered veterinary surgeon who has a specialist qualification and has been qualified as a veterinary surgeon for at least five years.
 
-11. Supervision of instruction and examinations leading to approved qualifications
+## 11. Supervision of instruction and examinations leading to approved qualifications
 
 (1) It shall be the duty of the Council to keep itself informed of—
 
@@ -288,7 +288,7 @@ Qualification for registration
 
 (3) On receiving a report made in pursuance of this section, the Council shall as soon as may be send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-12. Power of Board of Examiners to investigate certain applications, etc.
+## 12. Power of Board of Examiners to investigate certain applications, etc.
 
 (1) There shall continue to be established a Board of Examiners (hereafter in this section referred to as “the Board”) which shall consist of two or more registered veterinary surgeons appointed by the Council.
 
@@ -302,7 +302,7 @@ Qualification for registration
 
 (4) Where any recommendation for registration of an applicant is made to the Council pursuant to subsection (3) of this section, the Council may, if it thinks fit, authorise and require the registrar to insert the name of such applicant in the register, on payment to the Council by the applicant of such fee as may be prescribed or without the payment of any fee.
 
-13. Establishment of Disciplinary Tribunal and Investigating Panel
+## 13. Establishment of Disciplinary Tribunal and Investigating Panel
 
 (1) There shall be a tribunal, to be known as the Veterinary Surgeons Disciplinary Tribunal (in this Act referred to as “the Tribunal”), which shall be charged with the duty of considering and determining any case referred to it by the panel established by the following provisions of this section and any other case of which the tribunal has cognisance under the following provisions of this Act.
 
@@ -318,7 +318,7 @@ Qualification for registration
 
 (5) The provisions of the Second Schedule to this Act shall, so far as applicable to the Tribunal and the Panel respectively, have effect with respect to those bodies.
 
-14. Penalties for unprofessional conduct, etc.
+## 14. Penalties for unprofessional conduct, etc.
 
 (1) Where—
 
@@ -352,7 +352,7 @@ Qualification for registration
 
 Miscellaneous and general
 
-15. Offences
+## 15. Offences
 
 (1) If any person who is not a registered veterinary surgeon—
 
@@ -374,7 +374,7 @@ Miscellaneous and general
 
 (5) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-16. Miscellaneous supplementary provisions
+## 16. Miscellaneous supplementary provisions
 
 (1) Where any office in the Public Service of the Federation or of a State therein, or in the Armed Forces of the Federation or in a university therein, requires a veterinary qualification, a person shall not be appointed to that office, or hold or remain in that office unless he is a registered veterinary surgeon.
 
@@ -386,7 +386,7 @@ Miscellaneous and general
 
 (5) It shall be the duty of the person in charge of each veterinary school, university or similar institution in the Federation at which there is held a course of training intended for persons who are seeking to become veterinary surgeons, to furnish to the Registrar, not later than the thirty-first day of March in every year, a list of the names, and of such other particulars as the Council may by order specify, of all persons who attended any such course at the institution in question at any time during the preceding year.
 
-17. Regulations, Rules and Orders
+## 17. Regulations, Rules and Orders
 
 (1) Any power to make regulations, rules or orders conferred by this Act shall include power—
 
@@ -398,7 +398,7 @@ Miscellaneous and general
 
 (3) Nothing in this Act shall be construed as indicating a contrary intention for the purposes of section 12 (1) of the Interpretation Act (which contains additional provisions with respect to powers to make subordinate legislation).
 
-18. Amendment of Veterinary Council (Election) Rules 1953, etc.
+## 18. Amendment of Veterinary Council (Election) Rules 1953, etc.
 
 (1) Without prejudice to section 17 of this Act, the Veterinary Council (Elections) Rules 1953 shall, until replaced by rules made under paragraph 8 of the First Schedule to this Act, remain in force as though made under the provisions of that paragraph and shall have effect subject to the amendment specified in subsection (2) of this section.
 
@@ -408,7 +408,7 @@ Miscellaneous and general
 
 “2. Subject to the provisions of the First Schedule to this Act, whenever a vacancy occurs among the elected members of the Council, and that vacancy is required under this Act to be filled by a fresh election, the registrar shall.”
 
-19. Transitional provisions and repeals
+## 19. Transitional provisions and repeals
 
 (1) Subject to section 14 of this Act and to subsection (2) of this section, a person shall be entitled to be registered as a veterinary surgeon if he has at any time been registered in the register maintained under section8 of the repealed Veterinary Surgeons Act; and the Registrar shall accordingly, without any application in that behalf make the necessary entries in the appropriate list in the register maintained under this Act.
 
@@ -426,7 +426,7 @@ Miscellaneous and general
 
 (6) The Veterinary Surgeons Act is hereby repealed; and, subject to the provisions of subsection (5) of this section, the register maintained under that Act is hereby abolished.
 
-20. Interpretation
+## 20. Interpretation
 
 (1) In this Act, unless the context otherwise requires, the following expressions have the meanings hereby assigned to them respectively, that is to say—
 
@@ -474,13 +474,13 @@ Miscellaneous and general
 
 (3) Any approval, consent, direction, notice, observation, report, representation or request authorised or required to be given or made by or under this Act shall be in writing and may, without prejudice to any other method of service but subject to the provisions of rules made under the Second Schedule to this Act, be served by post.
 
-21. Short title
+## 21. Short title
 
 This Act may be cited as the Veterinary Surgeons Act.
 
-Schedules
+## Schedules
 
-First Schedule
+## First Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE COUNCIL
 
@@ -568,7 +568,7 @@ Supplementary
 
 15. A person shall not, by reason only of his membership of the Council, be treated as holding an office of emolument under the Federal Government or the government of a State.
 
-Second Schedule
+## Second Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE DISCIPLINARY
 

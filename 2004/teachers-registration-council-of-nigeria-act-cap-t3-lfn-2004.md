@@ -4,7 +4,7 @@ CAP. T3 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Teachers Registration Council of Nigeria.
 
@@ -44,13 +44,13 @@ ARRANGEMENT OF SECTIONS
 
 19. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary provisions relating to the Disciplinary Committee and Investigating Panel
 
@@ -60,7 +60,7 @@ An Act to establish the Teachers Registration Council of Nigeria charged with th
 
 [4th May, 1993] [Commencement.]
 
-1. Establishment of the Teachers Registration Council of Nigeria
+## 1. Establishment of the Teachers Registration Council of Nigeria
 
 (1) There is hereby established a body to be known as the Teachers Registration Council of Nigeria (in this Act referred to as "the Council") which shall be a body corporate under that name and be charged with the general duty of-
 
@@ -80,7 +80,7 @@ An Act to establish the Teachers Registration Council of Nigeria charged with th
 
 (3) The Council may sue and be sued in its corporate name and may, subject to the Land Use Act, hold, acquire and dispose of any property, movable or immovable.
 
-2. Membership of the Council
+## 2. Membership of the Council
 
 (1) The Council shall consist of a chairman to be appointed by the President and the following other members, that is
 
@@ -238,7 +238,7 @@ and it shall be the duty of the Council to keep the register and lists so deposi
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-8. Supervision of instructions and examinations leading to approved qualifications
+## 8. Supervision of instructions and examinations leading to approved qualifications
 
 (1) It shall be the duty of the members of the Council to keep themselves informed of the nature of—
 
@@ -274,7 +274,7 @@ and for the purposes of performing that duty, the Council may appoint, either fr
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-10. Penalties for unprofessional conduct, etc.
+## 10. Penalties for unprofessional conduct, etc.
 
 (1) Where-
 
@@ -310,13 +310,13 @@ and shall not take effect except in accordance with the foregoing provisions of 
 
 (7) A person whose name is removed from the register in pursuance of a direction of the Committee under this section, shall not be entitled to be registered again except in pursuance of a direction in that behalf given by the Committee on the application of that person; and a direction under this section for the removal of a person's name from the register, may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction.
 
-11. Duty to report
+## 11. Duty to report
 
 (1) It shall be the duty of the head of an educational institution to report any misconduct by a egistered member to the Panel.
 
 (2) A person in breach of the provisions of subsection C I) of this section shall be guilty of an offence and liable on conviction to a fine of NI 000 or to imprisonment for a term of three months.
 
-12. When person is deemed a registered member
+## 12. When person is deemed a registered member
 
 A person shall be deemed to practice as a registered teacher if, in consideration of remuneration received or to be received, and whether by himself or in partnership with any other person-
 
@@ -324,7 +324,7 @@ A person shall be deemed to practice as a registered teacher if, in consideratio
 
 (b) he renders any other service which may by regulations made by the Council with the approval of the Minister be designated as service constituting teaching.
 
-13. Rules as to practising fees, etc.
+## 13. Rules as to practising fees, etc.
 
 (1) The Council may make rules-
 
@@ -338,11 +338,11 @@ A person shall be deemed to practice as a registered teacher if, in consideratio
 
 (3) Rules when made under this section shall, if the chairman of the Council so directs, be published in the newspapers.
 
-14. Honorary membership
+## 14. Honorary membership
 
 The Council may, if it thinks fit, award honorary membership of the profession to persons whom it considers worthy of such honour, on terms and conditions as may be prescribed by the Council.
 
-15. Provision of library facilities, etc.
+## 15. Provision of library facilities, etc.
 
 The Council shall-
 
@@ -350,11 +350,11 @@ The Council shall-
 
 (b) encourage research into teaching methods and allied subjects to the extent that the Council may, from time to time, consider necessary.
 
-16. Regulations and rules
+## 16. Regulations and rules
 
 Any regulations made under this Act shall be published in the newspaper as soon as may be after they are made.
 
-17. Offences
+## 17. Offences
 
 (1) If any person for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -382,7 +382,7 @@ Provided that, in the case of a person falling within section 10 of this Act-
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-18. Interpretation
+## 18. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -400,13 +400,15 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with responsibility for matters relating to education.
 
-19. Short title
+## 19. Short title
 
 This Act may be cited as the Teachers Registration Council of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 2 (2) and 3.]
+## First Schedule
+
+[Section 2 (2) and 3.]
 
 Supplementary provisions relating to the Council
 
@@ -466,7 +468,9 @@ Miscellaneous
 
 9. A person shall not by reason only of his membership of the Council be required to disclose any interest relating solely to the audit of the accounts of the Council.
 
-SECOND SCHEDULE [Section 9 (5).]
+## Second Schedule
+
+[Section 9 (5).]
 
 Supplementary provisions relating to the Disciplinary Committee and Investigating Panel
 
@@ -528,7 +532,7 @@ Miscellaneous
 
 10. Any expenses of the Committee or the Panel shall be defrayed by the Council.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

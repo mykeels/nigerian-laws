@@ -4,7 +4,7 @@ CAP. N2 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-### PART I
+## PART I
 
 Establishment of the National Agency for Population Programmes and Development and its Governing Board
 
@@ -14,7 +14,7 @@ Establishment of the National Agency for Population Programmes and Development a
 
 3. Tenure of office.
 
-### PART II
+## PART II
 
 Functions and powers
 
@@ -30,7 +30,7 @@ Health care zones
 
 7. Health zones.
 
-### PART IV
+## PART IV
 
 Establishment, etc., of special committees and working groups for the Agency
 
@@ -50,7 +50,7 @@ Establishment, etc., of special committees and working groups for the Agency
 
 15. Proceedings of bodies established under this Part.
 
-### PART V
+## PART V
 
 Staff of the Agency
 
@@ -58,13 +58,13 @@ Staff of the Agency
 
 17. Pension.
 
-### PART VI
+## PART VI
 
 Financial provisions
 
 SECTION
 
-### PART VII
+## PART VII
 
 Miscellaneous
 
@@ -76,7 +76,7 @@ An Act to establish the National Agency for Population Programmes and Developmen
 
 [2 1st July, 1993] [Commencement.]
 
-### PART I
+## PART I
 
 Establishment of the National Agency for Population Programmes and Development and its Governing Board
 
@@ -136,7 +136,7 @@ Establishment of the National Agency for Population Programmes and Development a
 
 (b) the Minister is satisfied that it is not in the interest of the Agency for the person appointed to continue in office and notifies the member in writing to that effect.
 
-### PART II
+## PART II
 
 Functions and powers
 
@@ -208,7 +208,7 @@ The Board shall have power-
 
 (c) to do such other things as are necessary for the successful performance of its functions under this Act.
 
-### PART III
+## PART III
 
 Health care zones
 
@@ -226,7 +226,7 @@ Health care zones
 
 (2) A health zone shall have a zonal office to co-ordinate population programmes and activities in that zone.
 
-### PART IV
+## PART IV
 
 Establishment, etc., of special committees and working groups for the Agency
 
@@ -440,7 +440,7 @@ The State Working Group shall-
 
 A body established under this Part of this Act shall determine its quorum and otherwise regulate its own procedure.
 
-### PART V
+## PART V
 
 Staff of the Agency
 
@@ -470,7 +470,7 @@ Staff of the Agency
 
 (3) For the purpose of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Agency and not by any other person or authority.
 
-### PART VI
+## PART VI
 
 Financial provisions
 
@@ -500,7 +500,7 @@ The Agency may, from time to time, apply the proceeds of the fund established in
 
 (2) The Board shall keep proper accounts of the Agency in respect of each year and proper records in relation thereto and shall cause the accounts to be audited not later than six months after the end of each year by auditors appointed from the list and in accordance with guidelines supplied by the Auditor-General for the Federation.
 
-### PART VII
+## PART VII
 
 Miscellaneous
 
@@ -542,7 +542,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Agency for Population Programmes and Development Act.
 
-SCHEDULE [Section 2 (3).]
+## Schedule
+
+[Section 2 (3).]
 
 Supplementary provisions relating to the Board and the Agency
 
@@ -582,7 +584,7 @@ Miscellaneous
 
 11. A member of the Board or committee who has a personal interest in a contract or an arrangement entered into or proposed to be considered by the Board or committee shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

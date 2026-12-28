@@ -4,141 +4,81 @@ CAP. N47 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-### Part I: Establishment of the National Inland Waterways Authority
+### Part I : Establishment of the National Inland Waterways Authority
 
-1.
+1. Establishment of the National Inland Waterways Authority
 
-Establishment of the National Inland Waterways Authority
+2. Objectives of the Authority
 
-2.
+3. Establishment and composition of the Board of the Authority
 
-Objectives of the Authority
+4. Tenure of office of members of the Board
 
-3.
+5. Remuneration.
 
-Establishment and composition of the Board of the Authority
+6. Termination of Board membership
 
-4.
+7. Frequency of Board attendance
 
-Tenure of office of members of the Board
+### Part II : Functions and powers
 
-5.
+8. General functions of the Authority
 
-Remuneration.
+9. Other functions and powers of the Authority
 
-6.
+### Part III : Declaration of Navigable Waterways
 
-Termination of Board membership
+10. Declaration of navigable waterways
 
-7.
+11. Area under control of the Authority
 
-Frequency of Board attendance
+12. Right to land use for navigable purposes including right of way
 
-### Part II: Functions and powers
+13. Right to land within right of way.
 
-8.
+### Part IV : Staff of the Authority
 
-General functions of the Authority
+14. Appointment, etc. of the Managing Director
 
-9.
+15. Appointment of secretary and other staff of the Authority
 
-Other functions and powers of the Authority
+16. Conditions of service of staff.
 
-### Part III: Declaration of Navigable Waterways
+17. Application of Pensions Act.
 
-10.
+### Part V : Financial provisions
 
-Declaration of navigable waterways
+18. Fund of the Authority.
 
-11.
+19. Surplus funds.
 
-Area under control of the Authority
+20. Borrowing power.
 
-12.
+21. Annual estimates, accounts and audit.
 
-Right to land use for navigable purposes including right of way
+22. Annual reports.
 
-13.
+### Part VI : Miscellaneous
 
-Right to land within right of way.
+23. Offences and penalties
 
-### Part IV: Staff of the Authority
+24. Power to own land.
 
-14.
+25. Power to accept gifts.
 
-Appointment, etc. of the Managing Director
+26. Time limitation of suits against the Authority.
 
-15.
+27. Dissolution of Inland Waterways Department and transfer of assets and liability
 
-Appointment of secretary and other staff of the Authority
+28. Power to make regulations
 
-16.
+29. Interpretation.
 
-Conditions of service of staff.
+30. Short title
 
-17.
-
-Application of Pensions Act.
-
-### Part V: Financial provisions
-
-18.
-
-Fund of the Authority.
-
-19.
-
-Surplus funds.
-
-20.
-
-Borrowing power.
-
-21.
-
-Annual estimates, accounts and audit.
-
-22.
-
-Annual reports.
-
-### Part VI: Miscellaneous
-
-23.
-
-Offences and penalties
-
-24.
-
-Power to own land.
-
-25.
-
-Power to accept gifts.
-
-26.
-
-Time limitation of suits against the Authority.
-
-27.
-
-Dissolution of Inland Waterways Department and transfer of assets and liability
-
-28.
-
-Power to make regulations
-
-29.
-
-Interpretation.
-
-30.
-
-Short title
-
-Schedules
+### Schedules
 
 First Schedule: Supplementary provisions relating to the Authority
 
@@ -154,7 +94,7 @@ This is an Act to establish the National Inland Waterways Authority with respons
 
 [Commencement] [1st January 1996]
 
-### Part I: Establishment of the National Inland Waterways Authority
+## Part I : Establishment of the National Inland Waterways Authority
 
 1. (1) There is hereby established a body to be known as the National Inland Waterways Authority (in this Act referred to as "the Authority").
 
@@ -218,7 +158,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (2) Without prejudice to section 6 of this Act any member who is absent from two consecutive ordinary meetings of the Board shall file his explanation in writing with the secretary for consideration by the Board and where the explanation is unacceptable to the Board the Board may recommend to the Minister that the member be removed, and the Minister may declare, in writing, such a removal.
 
-### Part II: Functions and powers
+## Part II : Functions and powers
 
 8. It shall be the functions of the Authority to
 
@@ -286,7 +226,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (z) clear water hyacinth and other aquatic weeds.
 
-### Part III: Declaration of Navigable Waterways
+## Part III : Declaration of Navigable Waterways
 
 10. The rivers and their tributaries, distributaries, creeks, lakes, lagoons and intra-coastal waterways specified in the Second Schedule to this Act are hereby declared Federal navigable waterways.
 
@@ -306,7 +246,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 (c) carry out any of the activities as specified in section 9 of this Act without the written consent, approval or permission of the Authority.
 
-### Part IV: Staff of the Authority
+## Part IV : Staff of the Authority
 
 14. (1) There shall be for the Authority a Managing Director who shall be
 
@@ -378,7 +318,7 @@ the Minister shall make a recommendation to that effect to the President which i
 
 22. The Authority shall prepare and submit to the President, through the Minister, not later than 30 June in each year a report in such form as may be directed on the activities of the Authority during the immediately preceding year, and shall include in such report a copy of the audited account of the Authority for that year and the auditor's report thereon.
 
-### Part VI: Miscellaneous
+## Part VI : Miscellaneous
 
 23. (1) Subjectto the provisions of the Lands (Title Vesting, etc.) Act and the Nigerian Ports Authority Act any person who wilfully or negligently and without the consent of the Authority—
 
@@ -520,9 +460,9 @@ the Minister shall make a recommendation to that effect to the President which i
 
 30. This Act may be cited as the National Inland Waterways Authority Act.
 
-Schedules
+## Schedules
 
-First Schedules
+## First Schedules
 
 Section 3 (3)
 
@@ -568,7 +508,7 @@ Miscellaneous
 
 12. No member of the Board shall be personally liable for any act or omission done or made in good faith while engaged in the business of the Board.
 
-Second Schedule
+## Second Schedule
 
 Section 10
 
@@ -598,7 +538,7 @@ Federal navigable waterways
 
 12. Lake Chad, that part within Nigeria.
 
-Third Schedule
+## Third Schedule
 
 Section 11
 
@@ -624,7 +564,7 @@ River ports whose approaches are exempted from the control of the Authority
 
 10. KokoTown.
 
-Fourth Schedule
+## Fourth Schedule
 
 Section 21
 

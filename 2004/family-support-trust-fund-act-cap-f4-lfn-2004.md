@@ -4,7 +4,7 @@ CAP. F4 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -70,7 +70,7 @@ Miscellaneous
 
 22. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Board
 
@@ -80,11 +80,11 @@ An Act to establish the Family Support Trust Fund for the improvement of Family 
 
 [15th June, 1995] [Commencement. ]
 
-### PART I
+## PART I
 
 Establishment and composition, etc., of the Family Support Trust Fund and Management Board, etc.
 
-1. Establishment of the Family Support Trust Fund
+### 1. Establishment of the Family Support Trust Fund
 
 (1) There is hereby established a fund to be known as the Family Support Trust Fund (in this Act referred to as "the Fund") into which shall be paid all the monies received as donations and contributions to the Family Support Programme and which Fund shall be operated and managed as provided in this Act.
 
@@ -96,7 +96,7 @@ Establishment and composition, etc., of the Family Support Trust Fund and Manage
 
 (3) The Fund shall be located in the Presidency and shall not be subject to the direction, control or supervision of any other authority or person in the performance of its function under this Act other than the President.
 
-2. Establishment of the Family Support Trust Fund Management Board
+### 2. Establishment of the Family Support Trust Fund Management Board
 
 (1) There is hereby established for the management of the Fund, a body to be known as the Family Support Trust Fund Management Board (in this Act referred to as "the Board") which shall, subject to this Act, have general control of the Fund.
 
@@ -124,7 +124,7 @@ Establishment and composition, etc., of the Family Support Trust Fund and Manage
 
 (4) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-3. Tenure of office
+### 3. Tenure of office
 
 (1) The chairman and members of the Board, other than ex-officio members, shall each hold office for a period of three years in the first instance and may be re-appointed for a further period of three years and no more.
 
@@ -132,7 +132,7 @@ Establishment and composition, etc., of the Family Support Trust Fund and Manage
 
 (3) A member of the Board, other than an ex-officio member, may resign his appointment by a notice in writing under his hand, addressed to the President and which resignation shall take effect only upon acknowledgement by the President.
 
-4. Cessation of membership
+### 4. Cessation of membership
 
 (1) A member of the Board shall cease to hold office if-
 
@@ -148,11 +148,11 @@ Establishment and composition, etc., of the Family Support Trust Fund and Manage
 
 (3) Where a vacancy occurs in the membership of the Board, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of his predecessor, so however that the successor shall represent the same interest and shall be appointed by the President.
 
-### PART II
+## PART II
 
-Functions of the Board
+### Functions of the Board
 
-5. Functions of the Board
+### 5. Functions of the Board
 
 (1) The Board shall be responsible for-
 
@@ -186,15 +186,15 @@ Functions of the Board
 
 (2) The Board shall also have power to carry out such activities as may appear to it to be incidental or conducive to the attainment of its objects under this Act.
 
-6. Power of the Board
+### 6. Power of the Board
 
 Notwithstanding the provisions of section 10 (3) of this Act, the Board shall, subject to the approval of the President, have power to allocate a percentage of monies accruing to the Fund to such of its activities at it may, from time to time, deem fit.
 
-### PART III
+## PART III
 
 Staff of the Fund
 
-7. The secretary and other staff of the Fund, etc.
+### 7. The secretary and other staff of the Fund, etc.
 
 (1) The Board shall appoint for the Fund, an officer to be known as the secretary to the Board who shall perform the functions of keeping the records of proceedings and decisions of the Board and such other functions as the Board may, from time to time, direct.
 
@@ -202,7 +202,7 @@ Staff of the Fund
 
 (3) The terms and conditions of service (including terms and conditions as to remuneration, allowances, pensions, gratuities and other benefits) of the persons employed by the Board shall be as determined by the Board from time to time.
 
-8. Staff regulations
+### 8. Staff regulations
 
 (1) The Board may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Fund and without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -214,17 +214,17 @@ until such regulations are made, any instrument relating to the conditions of se
 
 (2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the President, and when so approved they need not be published in the Gazette but the Board shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-9. Pensions
+### 9. Pensions
 
 (1) It is hereby declared that service in the Fund shall be public service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in the Fund shall in respect of their service in the Fund, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 
 (2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation (not being the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Board and not by any other person or authority.
 
-### PART IV
+## PART IV
 
 Financial provisions
 
-10. Sources of funding
+### 10. Sources of funding
 
 (1) There shall be paid and credited to the Fund established by this Act-
 
@@ -250,57 +250,57 @@ Financial provisions
 
 (b) the payment of salaries, fees and other remuneration, allowances, pension and gratuities payable to members or employees of the Fund or experts or professional appointed by the Board.
 
-11. Budgetary provisions
+### 11. Budgetary provisions
 
 The Board shall not later than 31 October submit to the President an estimate of its expenditure and income during the next succeeding year.
 
-12. Expenses to be paid out of the Fund
+### 12. Expenses to be paid out of the Fund
 
 All expenses incurred in the administration of the Fund shall be paid by the Board out of the monies of the Fund.
 
-13. Award of contracts
+### 13. Award of contracts
 
 The Board shall have power to award contracts up to an amount of N50,000,000 but shall be required to obtain the approval of the President for any contract in excess of that amount.
 
-14. Power to accept gifts
+### 14. Power to accept gifts
 
 (1) The Board may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The board shall not accept any gift if the condition attached by the person or organisation making the gift are inconsistent with the objectives of the Fund under this Act.
 
-15. Exemption from tax
+### 15. Exemption from tax
 
 (1) The Board shall be exempted from the payment of income tax on any income accruing from investment made by the Board or otherwise howsoever.
 
 (2) The provisions of any enactment relating to the taxation of companies or trust funds shall not apply to the Board or the Fund.
 
-16. Annual estimates, account and audit
+### 16. Annual estimates, account and audit
 
 (1) The Board shall cause to be prepared not later than 30 September in each year an estimate of the expenditure and income of the Fund during the next succeeding year and when prepared, they shall be submitted to the President for approval.
 
 (2) The Board shall cause to be kept proper accounts of the Fund and proper records in relation thereto and when certified by the Board, such accounts shall be audited by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General of the Federation.
 
-17. Quarterly report
+### 17. Quarterly report
 
 The Board shall, notwithstanding the provision of section 18 of this Act and at the end of every three months, submit to the President a report on its activities and administration of the Board in relation to the Fund.
 
-18. Annual report
+### 18. Annual report
 
 The Board shall not later than three months before the end of each year, submit to the President a report on the activities and the administration of the Board in relation to the Fund during the immediately preceding year and shall include in such reports the auditor's report thereon.
 
-### PART V
+## PART V
 
 Miscellaneous
 
-19. Power of President to give directives
+### 19. Power of President to give directives
 
 Subject to the provisions of this Act, the President may give to the Board such directives of a general nature with regard to the exercise by the Board of its functions under this Act and it shall be the duty of the Board to comply with the directives.
 
-20. Regulations
+### 20. Regulations
 
 The President may make such regulations as he deems to be necessary or expedient for giving full effect to the provisions of this Act.
 
-21. Interpretation
+### 21. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -312,11 +312,11 @@ In this Act, unless the context otherwise requires-
 
 "Secretary" means the secretary to the Board appointed by section 7 of this Act.
 
-22. Short title
+### 22. Short title
 
 This Act may be cited as the Family Support Trust Fund Act.
 
-SCHEDULE
+## Schedule
 
 [Section 2 (4).]
 
@@ -356,7 +356,7 @@ Miscellaneous
 
 FAMILY SUPPORT TRUST FUND ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

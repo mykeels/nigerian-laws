@@ -4,7 +4,7 @@ CAP. C26 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Power of Minister to make regulations with respect to advertisement.
 
@@ -16,7 +16,7 @@ An Act to give the Minister charged with responsibility for highway matters powe
 
 COMMENCEMENT [20th November,1986]
 
-1. Power of Minister to make regulations with respect to advertisements
+## 1. Power of Minister to make regulations with respect to advertisements
 
 (1) Subject to the provisions of this section, the Minister charged with responsibility for matters relating to Federal highways may make regulations-
 
@@ -58,13 +58,13 @@ COMMENCEMENT [20th November,1986]
 
 "prescribed" means prescribed by regulations made under this section.
 
-2. Short title
+## 2. Short title
 
 This Act may be cited as the Control of Advertisement (Federal Highways) Act.
 
 CONTROL OF ADVERTISEMENT (FEDERAL HIGHWAYS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

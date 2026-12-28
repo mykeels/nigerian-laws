@@ -4,7 +4,7 @@ CAP. F18 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Establishment of the Corporation
 
@@ -90,17 +90,17 @@ Miscellaneous and Supplementary
 
 34. Short title.
 
-SCHEDULES
+### Schedules
 
 FIRST SHEDULE
 
 Supplementary Provision relating to the Corporation
 
-SECONDSCHEDULE
+### Secondschedule
 
 The National Stations and their Responsibilities
 
-THIRD SCHEDULE
+### Third Schedule
 
 Transitional and Savings Provisions as to take-over, etc., of
 
@@ -114,7 +114,7 @@ An Act to establish the Federal Radio Corporation of Nigeria which in addition t
 
 Establishment of the Corporation
 
-1. Establishmentof the Federal Radio Corporation of Nigeria
+## 1. Establishmentof the Federal Radio Corporation of Nigeria
 
 (1) There is hereby established a body to be known as the Federal Radio Corporation of Nigeria (in this Act referred to as "the Corporation") which under that name shall be a body corporate with perpetual succession and common seal, and may sue and be sued in its corporate name.
 
@@ -122,7 +122,7 @@ Establishment of the Corporation
 
 [First Schedule.]
 
-2. Membershipof the Corporation and tenure of office
+## 2. Membershipof the Corporation and tenure of office
 
 (1) The Corporation shall consist of a Chairman and the following other members to be appointed by the Minister with the prior approval of the President, that is-
 
@@ -154,7 +154,7 @@ Establishment of the Corporation
 
 (4) Members of the Corporation, not being public officers, shall be paid such remuneration and allowances as may be determined from time to time by the President.
 
-3. Removalfrom office of members of the Corporation
+## 3. Removalfrom office of members of the Corporation
 
 (1) If it appears to the Minister that a member of the Corporation should be removed from office on the grounds of misconduct or inability to perform the functions of his office, the Minister shall after consultation with the interests, if any, represented by that member, make a recommendation to that effect to the President, and if the President approves the recommendation, the Minister may declare, in writing, the office of that member vacant.
 
@@ -164,7 +164,7 @@ Establishment of the Corporation
 
 (b) where the Corporation is satisfied that the continued presence on the Corporation of any member is not in the national interest or the interest of the Corporation, the Corporation may recommend to the Minister that the member be removed and the Minister may declare, in writing, the office of that member vacant.
 
-4. Appointment, etc., of the Director-General and other employees of the Corporation
+## 4. Appointment, etc., of the Director-General and other employees of the Corporation
 
 (1) There shall be an official of the Corporation to be known as the Director-General who shall be the Chief Executive Officer of the Corporation and shall, subject to section 15 of this Act, be responsible for the execution of the policy of the Corporation and its day-to-day business.
 
@@ -176,7 +176,7 @@ Establishment of the Corporation
 
 Functions of the Corporation
 
-5. General duties of the Corporation
+## 5. General duties of the Corporation
 
 (1) It shall be the duty of the Corporation to provide, as a public service in the interest of Nigeria, independent and impartial radio broadcasting services for general reception within Nigeria and to provide external services for general reception in countries outside Nigeria.
 
@@ -184,7 +184,7 @@ Functions of the Corporation
 
 [1998 No.9.]
 
-6. ParticularFunctions of the Corporation
+## 6. ParticularFunctions of the Corporation
 
 Without prejudice to the Second Schedule to this Act, the functions of the Corporation shall be-
 
@@ -216,7 +216,7 @@ Without prejudice to the Second Schedule to this Act, the functions of the Corpo
 
 (n) to carry out such other activities as are necessary or expedient for the full discharge of all or any of the functions conferred on it under or pursuant to this Act.
 
-7. Duty of the Corporation as to programmes and publications
+## 7. Duty of the Corporation as to programmes and publications
 
 (1) The Corporation shall satisfy itself that the programmes broadcast by the Corporation and the stations comply with the following requirements, that is to say-
 
@@ -238,7 +238,7 @@ Without prejudice to the Second Schedule to this Act, the functions of the Corpo
 
 (3) The Corporation shall secure the exclusion from any publication which may be issued by it or on its behalf, and without prejudice to the generality of the provisions of this section, from the programmes broadcast by it or on its behalf, of its own opinion as to the matters referred to in paragraph (d) of subsection (1) of this section, or of the opinion as to any such matters of any of its members or employees or of the opinion as in such matter of any member or employee or any agent of the Corporation.
 
-8. Broadcastingof certain matters
+## 8. Broadcastingof certain matters
 
 Without prejudice to the generality of section 5 of this Act, the Corporation shall provide such facilities as may appear to the Corporation to be desirable in the public interest for the broadcasting of-
 
@@ -246,13 +246,13 @@ Without prejudice to the generality of section 5 of this Act, the Corporation sh
 
 (b) matters of any kind (including religious services or ceremonies) relating to or representing the main streams of religious thought or belief in Nigeria.
 
-9. Duty to broadcast government announcements
+## 9. Duty to broadcast government announcements
 
 (1) The Corporation shall, whenever so requested by an authorised public officer, broadcast a Government programme, at the Corporation's own expense, which such officer may request the Corporation to broadcast and shall also, whenever so requested by any such officer in whose opinion an emergency has arisen or continues, at the like expense, broadcast as aforesaid any other matter which the officer may request the Corporation to broadcast and the Corporation may in its discretion announce or refrain from announcing that such a notice has been given or has been varied or revoked.
 
 (2) In this section, "authorised public officer" means any officer in any of the public services in the Federation declared to be such by the President.
 
-10. Commercial broadcasting
+## 10. Commercial broadcasting
 
 (1) Subject to the provisions of this section, the programmes broadcast by the Corporation or on its behalf may be sponsored and may include advertisement and sponsored announcement broadcast in consideration of the payment of fees to be specified by the Corporation, by persons requiring such sponsored programmes, advertisement and announcement.
 
@@ -270,7 +270,7 @@ Without prejudice to the generality of section 5 of this Act, the Corporation sh
 
 (8) The Corporation shall be exempted from the payment of entertainment levies or other charges as may be payable to any State Government.
 
-11. Items to be relayed by all stations of the Corporation
+## 11. Items to be relayed by all stations of the Corporation
 
 (1) News bulletins broadcast from the Federal Headquarters (in this Act referred to as "Federal programme") in English and any other language specified in the Second Schedule to this Act as the Corporation may direct for the purpose (not being more than three) shall be relayed from transmitting stations of the Corporation not more than three times each day but without prejudice to the rights of each station to cause items of news of interest to the station to be broadcast in English or any such language as specified in the Second Schedule to this Act or cause a translation into any language aforesaid of news bulletin broadcast in a Federal programme to be broadcast in the programme of the station.
 
@@ -280,7 +280,7 @@ Without prejudice to the generality of section 5 of this Act, the Corporation sh
 
 (b) other matters of national interest or importance which the Corporation requires to be relayed.
 
-12. Matters to be broadcast in external services
+## 12. Matters to be broadcast in external services
 
 (1) There shall be established an arm of the Corporation which shall be responsible for external services,
 
@@ -290,17 +290,17 @@ Without prejudice to the generality of section 5 of this Act, the Corporation sh
 
 (b) the Corporation shall consult and collaborate with such ministries, departments and agencies of the Government of the Federation as may be specified by the President and shall obtain and accept from them such information regarding conditions in, and the policy of the Government of the Federation towards, the countries so prescribed and other countries as will enable the Corporation to plan and prepare its programmes in the External Services in the interest of the Federation.
 
-13. Power of Minister to give directives
+## 13. Power of Minister to give directives
 
 The Minister may give the Corporation directives of a general character or relating generally to particular matters with regard to the exercise by the Corporation of its functions under this Act and it shall be the duty of the Corporation to comply with such directives.
 
 National Stations of the Corporation
 
-14. Establishment of National Stations of the Corporation
+## 14. Establishment of National Stations of the Corporation
 
 For the purposes of variety and better coverage, the Corporation shall have four National Stations and a local station at Abuja which shall be responsible for broadcasting in the language specified in respect of each such station in the Second Schedule to this Act.
 
-15. Functions of Managing Directors
+## 15. Functions of Managing Directors
 
 Subject to this Act, a Managing Director shall be responsible for-
 
@@ -310,7 +310,7 @@ Subject to this Act, a Managing Director shall be responsible for-
 
 (c) the performance of such other functions as the Corporation may delegate to him from time to time.
 
-16. Appointment of Managing Directors
+## 16. Appointment of Managing Directors
 
 (1) There shall be, for each station, an officer of the Corporation to be known as the Managing Director who shall be appointed by the Corporation.
 
@@ -322,7 +322,7 @@ Subject to this Act, a Managing Director shall be responsible for-
 
 Provisions as to entry on Land
 
-17. Power to enter on land
+## 17. Power to enter on land
 
 (1) The Corporation shall have power-
 
@@ -338,25 +338,25 @@ Provisions as to entry on Land
 
 (3) If any doubt arises whether any land, tree or underwood falls within those described in subsection (2) of this section, or as to the persons competent to give their assent under the said subsection, the decision of the Minister shall be final for the purpose of this section.
 
-18. Notice of entry on land
+## 18. Notice of entry on land
 
 (1) Subject to the provisions of this section, before entering on any land for the purpose defined in section 17 of this Act, the Corporation shall give notice to the occupier of the land and such notice may be served either personally or by delivery of same at the last known place of abode of the person to be served.
 
 (2) Where the condition of any installation is such as to endanger life or property, the Corporation may enter on the land on which it is situated for any of the purposes mentioned in section 17 of this Act without notice.
 
-19. Compensation for damage
+## 19. Compensation for damage
 
 (1) In the exercise of the powers conferred by section 17 of this Act, the Corporation shall do as little damage as may be necessary and the Corporation shall pay compensation for any damage done to any buildings, crops or economic trees.
 
 (2) In case of dispute as to the amount of compensation payable under this section, such dispute shall be referred to the appropriate Land Use and Allocation Committee set up under the Land Use Act.
 
-20. Restriction on alienation
+## 20. Restriction on alienation
 
 The Corporation shall not, without the approval in writing of the Minister, alienate, mortgage, charge or demise any immovable property which has been vested in the Corporation under or pursuant to the provision of this Act or in respect of which a right of occupancy has been granted to it.
 
 Financial Provisions
 
-21. Funds of the Corporation
+## 21. Funds of the Corporation
 
 The Corporation shall establish a fund which shall consist of-
 
@@ -366,7 +366,7 @@ The Corporation shall establish a fund which shall consist of-
 
 (c) such sums as may be collected or received by the Corporation from other sources either in the execution of its functions or in respect of any property vested in the Corporation or otherwise howsoever.
 
-22. Expenditure of the Corporation
+## 22. Expenditure of the Corporation
 
 The Corporation may, from time to time, apply the proceeds of the fund established in pursuance of section 21 of this Act-
 
@@ -380,7 +380,7 @@ The Corporation may, from time to time, apply the proceeds of the fund establish
 
 (e) for and in connection with all or any of the function of the Corporation under this Act.
 
-23. Borrowing powers
+## 23. Borrowing powers
 
 (1) Subject to subsection (2) of this section, the Corporation may, from time to time, borrow such sums as it may require in the exercise of its functions under this Act.
 
@@ -388,7 +388,7 @@ The Corporation may, from time to time, apply the proceeds of the fund establish
 
 (3) Notwithstandingsubsection (2) of this section, a person lending to the Corporation shall not be bound to enquire whether the borrowing is within the power of the Corporation or not.
 
-24. Annual estimates, accounts and audit
+## 24. Annual estimates, accounts and audit
 
 (1) The Corporation shall submit to the Minister not later than 31 December in each financial year (or such other date as the Minister may appoint in respect of the first year of existence of the Corporation) an estimate of its expenditure and income during the next succeeding financial year.
 
@@ -404,27 +404,27 @@ The Corporation may, from time to time, apply the proceeds of the fund establish
 
 Legal Proceedings
 
-25. Limitation of suits against the Corporation, etc.
+## 25. Limitation of suits against the Corporation, etc.
 
 (1) Notwithstandinganything to the contrary in any other enactment, no suit against the Corporation, a member or any employee of the Corporation for any act done in pursuance or execution of any enactment or law, or of any public duties or authority, or in respect of any alleged negligence or default in the execution of such enactment or law, duties or authority, shall lie or be instituted in any court unless it is commenced within twelve months next after the act, negligence or default complained of or, in the case of a continuance of damage or injury, within twelve months next after the ceasing thereof.
 
 (2) No suit shall be commenced against the Corporation before the expiration of a period of one month after the written notice of intention to commence the suit shall have been served upon the Corporation by the intending plaintiff or his authorised agent; and the notice shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief which he claims.
 
-26. Service of documents
+## 26. Service of documents
 
 The notice referred to in section 24 (2) of this Act and any summons, notice or other document required or authorised to be served upon the Corporation under the provisions of this Act or any other enactment or law, may be served by delivering the same to the Chairman or the Director-General of the Corporation or by sending it by registered post addressed to the Director-General at the principal office of the Corporation or the appropriate national station.
 
-27. Restriction on execution against the property of the Corporation
+## 27. Restriction on execution against the property of the Corporation
 
 In any action or suit against the Corporation no execution or attachment or process in the nature thereof shall be issued against the Corporation, but any sums of money which may by the judgment of the court be awarded against the Corporation shall, subject to any directive given by the court where notice of appeal has been given by the Corporation in respect of the said judgment, be paid by the Corporation from the funds of the Corporation.
 
-28. Indemnity of members and employees of the Corporation
+## 28. Indemnity of members and employees of the Corporation
 
 Every member, agent, auditor or employee for the time being of the Corporation shall be indemnified out of the assets of the Corporation against any liability incurred by him in defending any proceedings, whether civil or criminal, in which judgment is given in his favour or in which he is acquitted, if any such proceeding has been brought against him in his capacity as such member, agent, auditor or employee as aforesaid.
 
 Miscellaneous and Supplementary
 
-29. Dissolution of certain bodies and transfer of assets and liabilities thereof to the Corporation; repeals and savings
+## 29. Dissolution of certain bodies and transfer of assets and liabilities thereof to the Corporation; repeals and savings
 
 (1) The Nigeria Broadcasting Corporation established under the Nigerian Broadcasting Corporation Act is hereby dissolved and the said Act is hereby repealed and the following enactments are hereby consequentially repealed, that is-
 
@@ -438,7 +438,7 @@ Miscellaneous and Supplementary
 
 (3) The transitional and saving provisions in the Third Schedule to this Act shall have effect in relation to the employees, assets and liabilities of the bodies dissolved under this section and the other broadcasting organisations mentioned therein notwithstanding any other provisions of this Act or any other enactment.
 
-30. Staff regulations as to conditions of service of employees
+## 30. Staff regulations as to conditions of service of employees
 
 (1) The Corporation may, with the approval of the Minster, make staff regulations relating generally to the conditions of service of the employees of the Corporation; and without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -448,15 +448,15 @@ Miscellaneous and Supplementary
 
 (2) Regulations made under subsection (1) of this section, need not to be published in the Federal Gazette butthe Corporation shall bring them to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-31. Annual reports
+## 31. Annual reports
 
 The Corporation shall prepare and submit to the President, through the Minister, not later than 30 June in each year (or such other date as the Minister may appoint in respect of the first year of existence of the Corporation) a report in such form as he may direct on the activities of the Corporation during the immediately preceding financial year, and shall include in such report a copy of the audited accounts of the Corporation for that year and the auditors' report thereon.
 
-32. Regulations
+## 32. Regulations
 
 The President may make regulations generally for the proper carrying into effect of the provisions of this Act and the due administration thereof.
 
-33. Interpretation
+## 33. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -472,13 +472,13 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with responsibility for radio broadcasting.
 
-34. Short title
+## 34. Short title
 
 This Act may be cited as the Federal Radio Corporation of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 1 (2).]
 
@@ -524,7 +524,7 @@ Miscellaneous
 
 12. No member of the Corporation shall be personally liable for any act or omission done or made in good faith while engaged on the business of the Corporation.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 14 (1).]
 
@@ -542,7 +542,7 @@ Names of National Stations Linguistic and other Coverage
 
 5. F.R.C.N. Abuja (Located in Abuja) English and other local languages as may be approved by the Corporation from time to time.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 29.]
 

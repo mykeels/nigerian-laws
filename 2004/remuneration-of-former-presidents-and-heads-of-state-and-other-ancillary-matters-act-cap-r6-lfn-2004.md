@@ -4,7 +4,7 @@ CAP. R6 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Remuneration of former Presidents and Heads of State, etc.
 
@@ -18,7 +18,7 @@ ARRANGEMENT OF SECTIONS
 
 6. Short title.
 
-SCHEDULE
+### Schedule
 
 ### PART I
 
@@ -36,7 +36,7 @@ An Act to provide, among other things, for the remuneration and perquisites of o
 
 [1st January, 1999] [Commencement.]
 
-1. Remuneration of former Presidents and Heads of State, etc.
+## 1. Remuneration of former Presidents and Heads of State, etc.
 
 As from the commencement of this Act all former-
 
@@ -54,7 +54,7 @@ As from the commencement of this Act all former-
 
 [Part II. Schedule.]
 
-2. Allowances to members of families of deceased former Presidents and Heads of State, etc.
+## 2. Allowances to members of families of deceased former Presidents and Heads of State, etc.
 
 (1) The members of families of-
 
@@ -66,15 +66,15 @@ As from the commencement of this Act all former-
 
 (3) For the avoidance of doubt, the spouse of a deceased former Head of State or de- ceased former Vice-President shall not be entitled to the allowance specified in subsection (1) of this section if she re-marries.
 
-3. Revision of remuneration
+## 3. Revision of remuneration
 
 The remuneration of all former Heads of State and Vice-Presidents shall be subject to review whenever there is an increase in the salary of the serving President and Vice-President.
 
-4. Annual budget to provide for the remuneration
+## 4. Annual budget to provide for the remuneration
 
 The Federal Government of Nigeria shall in its annual budget make provision for the remuneration of former Heads of State and former Vice-Presidents.
 
-5. Interpretation
+## 5. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -82,15 +82,15 @@ In this Act, unless the context otherwise requires-
 
 "former Vice-Presidents" includes former Chiefs of General Staff of the Federal Republic of Nigeria.
 
-6. Short title
+## 6. Short title
 
 This Act may be cited as the Remuneration of Former Presidents and Heads of State (and other Ancillary Matters) Act.
 
-SCHEDULE
+## Schedule
 
 [Section 1 (a) (i) and (b) (ii).]
 
-### PARTI
+### PART I
 
 Perquisites of office of former Heads of State
 
@@ -156,7 +156,7 @@ National Flag
 
 (c) at all Nigerian Embassies outside Nigeria.
 
-### PARTII
+### PART II
 
 Perquisites of office of former Vice-Presidents
 

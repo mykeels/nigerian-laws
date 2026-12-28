@@ -6,9 +6,9 @@ CAP. U3 L.F.N. 2004
 >
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-SCHEDULES
+### Schedules
 
 UNIVERSITY OF BENIN (TRANSITIONAL PROVISIONS) ACT
 
@@ -58,13 +58,13 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the University of Benin (Transitional Provisions) Act.
 
-SCHEDULE
+## Schedule
 
 [Section 7.]
 
 UNIVERSITY OF BENIN LAW
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -80,21 +80,21 @@ SECTION
 
 Special provisions relating to the College of Medical Sciences
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 The Principal Officers of the University
 
-SECOND SCHEDULE
+### Second Schedule
 
 Constituent bodies of the University
 
-THIRD SCHEDULE
+### Third Schedule
 
 Organisation of colleges, faculties, schools, etc.
 
-FOURTH SCHEDULE
+### Fourth Schedule
 
 Creation of Post and appointments
 
@@ -104,11 +104,11 @@ A Law to make provisions for the incorporation of the University of Benin, and t
 
 [1st December, 1975] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Law may be cited as the University of Benin Law 1975.
 
-2. Interpretation
+## 2. Interpretation
 
 In this Law unless the context otherwise requires-
 
@@ -154,7 +154,7 @@ In this Law unless the context otherwise requires-
 
 (b) a person of such description as may be prescribed for the purposes of this definition.
 
-### PART I
+## PART I
 
 Constitution, Powers, etc., of the University
 
@@ -472,7 +472,7 @@ Except as may be otherwise provided by this Law or the Statute or by regulations
 
 Subject to the provisions of this Law and of the Statutes and regulations, the academic work of the University shall be organised in the manner set out in the Third Schedule to this Law and the establishment of and appointments to selection boards and the creation of posts at the University shall be in the manner set out in the Fourth Schedule to this Law.
 
-### PART II
+## PART II
 
 Special provisions relating to the College of Medical Sciences 28. Establishment of the College of Medical Sciences
 
@@ -610,9 +610,11 @@ Special provisions relating to the College of Medical Sciences 28. Establishment
 
 [For sections 33 to 51 relating to the Teaching Hospital (see Chapter U3).]
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 3 (c).]
+## First Schedule
+
+[Section 3 (c).]
 
 The Principal Officers of the University
 
@@ -746,7 +748,9 @@ Resignation and re-appointment
 
 (2) Without prejudice to paragraphs 4 and 5 of this Schedule, a person who has ceased to hold office so mentioned otherwise than by removal for misconduct shall be eligible for reappointment to the office.
 
-SECOND SCHEDULE [Section 8 (3).]
+## Second Schedule
+
+[Section 8 (3).]
 
 Constituent bodies of the University
 
@@ -836,7 +840,9 @@ Convocation
 
 (9) Convocation shall have such functions, in addition to the function of appointing a member of the Council, as may be prescribed by Statute.
 
-THIRD SCHEDULE [Section 24.]
+## Third Schedule
+
+[Section 24.]
 
 Organisation of colleges, faculties, schools, etc.
 
@@ -906,7 +912,7 @@ Teaching Hospitals as integral parts of the University
 
 5. The Teaching Hospitals operating under the direction of the Board of Governors as established in Part Three of the Law shall form integral parts of the University of Benin.
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 Creation of Post and appointments
 
@@ -932,9 +938,9 @@ Power to make temporary appointments
 
 4. Where a vacancy exists for the time being in respect of any employment or office within the University, the Vice-Chancellor may, after making such consultations as he deems fit, make a temporary appointment to that post for a period not exceeding one year of assign a person to that office in an acting capacity.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. University of Benin (Re-Constitution of the Provisional Council, etc.) Order.
 

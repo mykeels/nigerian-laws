@@ -4,7 +4,7 @@ CAP. M19 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Licensing of mortgage institutions
 
@@ -76,7 +76,7 @@ An Act to make provisions for establishment and licensing of mortgage institutio
 
 Licensing of mortgage institutions
 
-1. Mortgage business by mortgage institutions
+## 1. Mortgage business by mortgage institutions
 
 (1) No mortgage business shall be transacted in Nigeria except by a company which is duly incorporated in Nigeria for that purpose and in possession of a valid licence granted by the Minister authorising it to do so.
 
@@ -88,7 +88,7 @@ Licensing of mortgage institutions
 
 (3) Any person who transacts any mortgage business in contravention of the provisions of this section shall be guilty of an offence and liable on conviction to a fine of N 1 00 for each day during which the offence continues.
 
-2. Licensing
+## 2. Licensing
 
 (1) If any company is desirous of carrying on mortgage business in Nigeria, it shall apply in writing through the Federal Mortgage Bank to the Minister for the grant of a licence in accordance with the following provisions of this Act.
 
@@ -126,7 +126,7 @@ Licensing of mortgage institutions
 
 (7) Any mortgage institution which fails to comply with any of the conditions of its licence shall be guilty of an offence and liable on conviction to a fine of N100 for each day during which the condition is not complied with.
 
-3. Revocation of licence
+## 3. Revocation of licence
 
 (1) The Minister may, on the recommendation of the Federal Mortgage Bank by order published in the Federal Gazette, revoke any licence granted under this Act-
 
@@ -140,13 +140,13 @@ Licensing of mortgage institutions
 
 intention to the mortgage institution concerned and shall give it an opportunity of making representations and submitting reasons why its licence should not be so revoked.
 
-4. Requirement as to minimum paid up capital
+## 4. Requirement as to minimum paid up capital
 
 No company shall be granted a licence as a mortgage institution and no mortgage institution shall hold a licence unless the paid-up capital of the company or mortgage institution is not less than N5,000,000
 
 Operations of mortgage institutions
 
-5. Power to grant building loans and accept savings deposits
+## 5. Power to grant building loans and accept savings deposits
 
 (1) Everymortgage institution shall have power to-
 
@@ -158,7 +158,7 @@ Operations of mortgage institutions
 
 (2) The interest rate applicable to any deposit, loan and advance shall be in accordance with the interest rate determined by the Federal Mortgage Bank.
 
-6. Duty to evaluate proposals
+## 6. Duty to evaluate proposals
 
 Every mortgage institution shall-
 
@@ -166,7 +166,7 @@ Every mortgage institution shall-
 
 (b) monitor the construction or extension of any dwelling house in respect of which a loan is granted.
 
-7. Requirements as to security, and certain restrictions on operations
+## 7. Requirements as to security, and certain restrictions on operations
 
 A mortgage institution shall not-
 
@@ -178,11 +178,11 @@ A mortgage institution shall not-
 
 (d) engage in any commercial, agricultural, industrial or any other undertaking except as permitted under this Act or as the mortgage institution may in any way acquire in the course of the satisfaction of debts due to it so however that any interest in such undertaking shall be disposed of within a reasonable time.
 
-8. Opening and closing of branches
+## 8. Opening and closing of branches
 
 No mortgage institution shall after the coming into force of this Act, open or close any of its branch offices in Nigeria without the prior consent in writing of the Federal Mortgage Bank.
 
-9. Maintenance of reserve fund
+## 9. Maintenance of reserve fund
 
 (1) Every mortgage institution shall maintain a reserve fund and shall, out of its net profits each year and before any dividend is declared, transfer to the reserve fund-
 
@@ -192,7 +192,7 @@ No mortgage institution shall after the coming into force of this Act, open or c
 
 (2) No transfer under subsection (1) of this section shall be made until any past losses have been made good.
 
-10. Restriction on dividend
+## 10. Restriction on dividend
 
 (1) Nomortgage institution shall pay any dividend on its shares until-
 
@@ -202,13 +202,13 @@ No mortgage institution shall after the coming into force of this Act, open or c
 
 (c) adequate transfers have been made to the reserve fund in compliance with section 9 of this Act.
 
-11. Liquidity requirements
+## 11. Liquidity requirements
 
 (1) Every mortgage institution shall maintain a minimum percentage of its total de- posit liabilities as deposits with the Federal Mortgage Bank as may be prescribed, from time to time, by the Federal Mortgage Bank.
 
 (2) Except as required for the purposes of subsection (1) of this section, a mortgage institution may commit all its deposit liabilities to the granting of loans in the manner permitted under this Act.
 
-12. Restriction as to amalgamation
+## 12. Restriction as to amalgamation
 
 (1) Every mortgage institution shall notify the Minister through the Federal Mortgage Bank of-
 
@@ -220,7 +220,7 @@ where the Minister withholds approval under subsection (1) of this section, the 
 
 Books of account
 
-13. Keeping of books of account
+## 13. Keeping of books of account
 
 (1) Every mortgage institution shall keep proper books of account with respect to all its transactions.
 
@@ -232,11 +232,11 @@ Books of account
 
 (5) In any proceeding against a person in respect of an offence under this section, it shall be a defence to prove that he had reasonable grounds to believe and did believe that another person, who is competent and reliable, was charged with the duty of seeing that the said provisions were complied with.
 
-14. Contents of balance sheet
+## 14. Contents of balance sheet
 
 The balance sheet of every mortgage institution shall give a true and fair view of the state of affairs of the mortgage institution for each year.
 
-15. Publication of balance sheet and profit and loss account
+## 15. Publication of balance sheet and profit and loss account
 
 (1) Every mortgage institution shall, not later than 4 months after the end of each year-
 
@@ -254,7 +254,7 @@ copies of its balance sheet and profit and loss account duly signed and containi
 
 (4) Any mortgage institution which fails to comply with any of the requirements of this section shall in respect of each such failure be guilty of an offence and liable on conviction to a fine of N200.
 
-16. Appointment and powers of auditor
+## 16. Appointment and powers of auditor
 
 (1) Every mortgage institution shall appoint annually, a person approved by the Minister, in this section referred to as "the approved auditor" whose duties shall be to make to the shareholders a report upon the annual balance sheet and profit and loss account of that institution.
 
@@ -298,7 +298,7 @@ the Minister shall, after consultation with the Federal Mortgage Bank, appoint t
 
 General and supplemental
 
-17. Submission of returns to the Federal Mortgage Bank
+## 17. Submission of returns to the Federal Mortgage Bank
 
 (1) Everymortgage institution shall submit to the Federal Mortgage Bank-
 
@@ -322,7 +322,7 @@ Provided that the Federal Mortgage Bank-
 
 (b) may in support of its opinion convey to the Minister such information as it possesses concerning the state of affairs of any mortgage institution.
 
-18. Appointment and powers of examiners
+## 18. Appointment and powers of examiners
 
 (1) Thereshall be an examiner who shall-
 
@@ -336,7 +336,7 @@ Provided that the Federal Mortgage Bank-
 
 (2) An examiner shall make a report of his findings to the Federal Mortgage Bank which shall forward a copy of such report to the Minister.
 
-19. Disclosure of interests by directors
+## 19. Disclosure of interests by directors
 
 (1) Every director of a mortgage institution who is in any manner whatsoever, whether directly or indirectly, interested in any advance, loan or credit facility from that mortgage institution shall, as soon as practicable, declare the nature of his interest to the board of directors of that mortgage institution and the secretary of the mortgage institution shall cause the declaration to be circulated forthwith to all the other directors.
 
@@ -348,7 +348,7 @@ Provided that the Federal Mortgage Bank-
 
 (b) if already a director, after he commenced to hold office or to possess the property.
 
-20. Restriction of interests by officials of mortgage institutions
+## 20. Restriction of interests by officials of mortgage institutions
 
 (1) Nomanager, official or employee of a mortgage institution shaIl-
 
@@ -358,7 +358,7 @@ Provided that the Federal Mortgage Bank-
 
 (2) Every manager or other official who contravenes or fails to comply with the provisions of this section shall be guilty of an offence and liable on conviction to a fine of N10,000 or to imprisonment for a term of three years and in addition any money or property accruing to any person by reason of the contravention shall be forfeited to the Federal Government.
 
-21. Prohibition of receipt of commission, etc., by staff
+## 21. Prohibition of receipt of commission, etc., by staff
 
 Any director, officer or employee of a mortgage institution or other persons being persons receiving remuneration from such mortgage institution, who asks for or receives, consents or agrees to receive any gift, commission, emolument, service, gratuity, money, property or thing of value for his own personal benefit or advantage or for that of any of his relations, from any person other than from the mortgage institution-
 
@@ -368,15 +368,15 @@ Any director, officer or employee of a mortgage institution or other persons bei
 
 shall be guilty of an offence and liable on conviction to a fine of N 10,000 or to imprisonment for a term of three years and in addition any money, property or thing of value accruing to any person by reason of the offence shall be forfeited to the Federal Government.
 
-22. Priority of deposit liabilities
+## 22. Priority of deposit liabilities
 
 Where a mortgage institution becomes unable to meet its obligation or suspends payments, the assets of such mortgage institution shall be available to meet all deposit liabilities of the mortgage institution and such deposit liabilities shall have priority over all other liabilities of the mortgage institution.
 
-23. Jurisdiction
+## 23. Jurisdiction
 
 The Federal High Court shall have jurisdiction to try all offences created under this Act.
 
-24. Application of Companies and Allied Matters Act
+## 24. Application of Companies and Allied Matters Act
 
 The provisions of this Act are without prejudice to the provisions of the Companies and Allied Matters Act in so far as they relate to mortgage institutions and to winding up by the court:
 
@@ -386,7 +386,7 @@ Provided that where any of the provisions of that Act are inconsistent with any 
 
 The Minister may in consultation with the Federal Mortgage Bank make such regula- tions as may be required from time to time for carrying into effect the object of this Act.
 
-26. Interpretation
+## 26. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -406,13 +406,13 @@ In this Act, unless the context otherwise requires-
 
 "mortgage institution" means any company licensed to carryon mortgage business under this Act.
 
-27. Short title
+## 27. Short title
 
 This Act may be cited as the Mortgage Institutions Act.
 
 MORTGAGE INSTITUTIONS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

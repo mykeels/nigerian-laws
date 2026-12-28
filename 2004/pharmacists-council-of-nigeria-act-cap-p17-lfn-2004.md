@@ -4,7 +4,7 @@ CAP. P17 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -86,17 +86,17 @@ Miscellaneous
 
 28. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary provisions relating tothe Disciplinary Tribunal and Investigating Panel
 
-SUBSIDIARY LEGISLATION
+### Subsidiary Legislation
 
 Registration of Pharmaceutical Premises Regulation
 
@@ -106,11 +106,11 @@ An Act to establish the Pharmacists Council of Nigeria to regulate members of th
 
 [15th December, 1992] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment, etc., of the Pharmacists Council of Nigeria
+### Establishment, etc., of the Pharmacists Council of Nigeria
 
-1. Establishment of the Pharmacists Council of Nigeria
+### 1. Establishment of the Pharmacists Council of Nigeria
 
 (1) There is hereby established a body to be known as the Pharmacists Council of Nigeria (in this Act referred to as "the Council") which shall be a body corporate under that name and be charged with the general duty of -
 
@@ -126,7 +126,7 @@ Establishment, etc., of the Pharmacists Council of Nigeria
 
 (2) The Council shall have perpetual succession and a common seal which shall be kept in such custody as the Council may, from time to time, authorise.
 
-2. Membership of the pharmacy profession
+### 2. Membership of the pharmacy profession
 
 (1) Subject to the provisions of this Act, persons admitted to membership of the profession shall be registered as members in the category of-
 
@@ -140,7 +140,7 @@ Establishment, etc., of the Pharmacists Council of Nigeria
 
 (b) members, if they satisfy the council that they are fully registered as pharmacists, have passed the Council's examinations and are otherwise tit and proper persons to be enrolled.
 
-3. Composition of Council
+### 3. Composition of Council
 
 (1) The Council shall consist of the following members who shall be citizens of Nigeria and registered pharmacists, that is-
 
@@ -160,17 +160,17 @@ Establishment, etc., of the Pharmacists Council of Nigeria
 
 (h) the Executive Director of the National Institute of Pharmaceutical Research and Development.
 
-4. Chairman
+### 4. Chairman
 
 (1) The chairman shall hold office for a term of three years from the date of his appointment and shall be eligible for re-appointment for one more term, and shall preside over all meetings of the Council, but in the event of the death, incapacity or inability or for any reason a new chairman shall be appointed for the unexpired portion of the term of office of the erstwhile chairman.
 
 (2) The provisions of the First Schedule to this Act shall have effect with respect to the qualifications and tenure of office of members of the Council and other matters therein mentioned.
 
-### PART II
+## PART II
 
 Financial provisions
 
-5. Fund of the Council
+### 5. Fund of the Council
 
 (1) The Council shall establish and maintain a fund for the purpose of this Act.
 
@@ -194,21 +194,21 @@ Financial provisions
 
 (5) The Council may, from time to time, borrow money for the purposes of the Council and any interest payable on money so borrowed shall be paid out of the fund.
 
-6. Annual estimates
+### 6. Annual estimates
 
 (1) The Council shall prepare and submit to the Minister not later than the 30th day of September of the year in which this subsection comes into force and of each subsequent year an estimate of its expenditure and income during the next succeeding year.
 
 (2) The Minister may, out of money provided by the Federal Government to the Council, either by way of grant or by way of loan, make payments of such amounts as the Federal Government may from time to time determine.
 
-7. Accounts and records
+### 7. Accounts and records
 
 The Council shall keep proper accounts and records in respect of each year and shall cause its accounts to be audited as soon as may be after the end of the year to which the accounts relate by a firm of auditors appointed from the list and in accordance with guidelines supplied by the Auditor-General for the Federation.
 
-### PART III
+## PART III
 
 The Registrar and the register
 
-8. Appointment of Registrar, etc., and preparation of the register
+### 8. Appointment of Registrar, etc., and preparation of the register
 
 (1) The Council shall appoint a fit and proper person to be the Registrar for the purposes of this Act, and such other persons as the Council may, from time to time, think necessary to assist the Registrar in the performance of his function under this Act on terms and conditions of service prevailing in other regulatory councils.
 
@@ -260,7 +260,7 @@ Provided that the Council may direct the Registrar to return to the appropriate 
 
 (7) When a person's name is entered on the register of pharmacists maintained under this section, that person shall thereupon be taken to become a member of the Pharmacists Council of Nigeria.
 
-9. Publication of register and list of corrections
+### 9. Publication of register and list of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -276,17 +276,17 @@ Provided that the Council may direct the Registrar to return to the appropriate 
 
 (3) Where in accordance with subsection (2) of this section, a person is, in any proceeding shown to have been or not to have been registered at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be, or not to be, so enrolled or registered.
 
-### PART IV
+## PART IV
 
 Registration
 
-10. Pharmacists tobe registered
+### 10. Pharmacists tobe registered
 
 (1) A person shall not hold an appointment or practise as a pharmacist in Nigeria unless he is registered with the Council under the provisions of this Act.
 
 (2) A registered pharmacist shall be entitled to practise as a pharmacist throughout Nigeria.
 
-11. Registration of pharmacists
+### 11. Registration of pharmacists
 
 (1) Subject to section 12 of this Act and to rules made under section 8 (4) of this Act a person shall be entitled-
 
@@ -330,7 +330,7 @@ Registration
 
 (4) A person aggrieved by a decision of the Council made under this section may appeal to the Minister within one month after notification of the refusal is communicated to him
 
-12. Registrationof non-Nigerian pharmacists
+### 12. Registrationof non-Nigerian pharmacists
 
 (1) A person who is not a citizen of Nigeria may be registered as pharmacist under this Act if the country of which he is a citizen or national, as the case may be, grants reciprocal registration facilities to Nigerian citizens and if-
 
@@ -354,11 +354,11 @@ Registration
 
 (4) Any entry directed to be made in the register under subsection (3) of this section, shall show that such registration is provisional and no entry so made shall be converted to full registration without the consent of the Council signified in writing in that behalf.
 
-13. Publication of qualification for registration
+### 13. Publication of qualification for registration
 
 The Council shall, from time to time, publish in the Gazette particulars of qualifications for the time being accepted for registration under this Act.
 
-14. Practising fees
+### 14. Practising fees
 
 (1) No registered person shall practise as a pharmacist in any year unless he has paid to the Council in respect of that year, the appropriate practising fee which shall be due every January as prescribed hereunder-
 
@@ -390,7 +390,7 @@ The Council shall, from time to time, publish in the Gazette particulars of qual
 
 (b) in the case of a second or subsequent offence, to a fine of not less than ten times the prescribed practising fee and if the pharmacist is in the employment of any person, the employer is also guilty of an offence punishable in like manner as the pharmacist if it is proved that the failure to pay the practising fee was with his knowledge, consent and connivance.
 
-15. Approval of institutions, courses of training and qualifications by Council
+### 15. Approval of institutions, courses of training and qualifications by Council
 
 (1) The Council may approve any institution for the purpose of this Act and may for those purposes approve-
 
@@ -418,7 +418,7 @@ in respect of any course, qualification or institution, but before withdrawing s
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-16. Supervisionof instructions and examinations, etc.
+### 16. Supervisionof instructions and examinations, etc.
 
 (1) It shall be the duty of the Council to keep itself informed of the nature of-
 
@@ -438,11 +438,11 @@ and for the purposes of performing that duty the Council may appoint, either fro
 
 (3) On receiving a report made in pursuance of this section, the Council may, if it thinks fit, and shall, if so required by the institutions, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examination to which the report relates, requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-### PART V
+## PART V
 
 Professional discipline
 
-17. Establishmentof Disciplinary Tribunal and Investigating Panel
+### 17. Establishmentof Disciplinary Tribunal and Investigating Panel
 
 (1) There shall be established a Tribunal to be known as the Pharmacists Council of Nigeria Disciplinary Tribunal (in this Act referred to as "the Tribunal") which shall be charged with the duty of considering and determining any case referred to it by the Investigating Panel established by subsection (3) of this section and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
@@ -460,7 +460,7 @@ Professional discipline
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-18. Penaltiesfor unprofessional conduct
+### 18. Penaltiesfor unprofessional conduct
 
 (1) Where-
 
@@ -498,15 +498,15 @@ and shall not take effect in accordance with the foregoing provisions of this su
 
 (8) A direction under subsection (7) of this section for the striking off of a person's name from the register, may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
-19. Application of this Act to unregistered persons
+### 19. Application of this Act to unregistered persons
 
 Any person not a member of the Pharmaceutical Society of Nigeria (in this Act referred to as "Society") who, but for this Act, would have been qualified to apply for and obtain membership of the Society may, within the period of three months beginning from the commencement of this Act, apply for membership of the profession in such manner as may be prescribed by rules made by the Council; and if approved, he shall be registered, according to his qualification.
 
-20. When a person is deemed to practice as a pharmacist
+### 20. When a person is deemed to practice as a pharmacist
 
 (1) Subject to subsection (2) of this section, a person shall be deemed to practice as a pharmacist if, in consideration of remuneration received or to be received and whether by him or in partnership with any other person-
 
@@ -516,7 +516,7 @@ Any person not a member of the Pharmaceutical Society of Nigeria (in this Act re
 
 (c) he renders any other service which may by regulations made by the Council, with the approval of the Minister, be designed as service constituting practice as a pharmacist.
 
-21. Rules as to practice, etc.
+### 21. Rules as to practice, etc.
 
 (1) The Council may make rules-
 
@@ -534,7 +534,7 @@ Any person not a member of the Pharmaceutical Society of Nigeria (in this Act re
 
 (3) Rules when made under this section shall, if the chairman of the Council so directs, be published in the Gazette.
 
-22. Provisionof library facilities, etc.
+### 22. Provisionof library facilities, etc.
 
 The Council shall-
 
@@ -542,7 +542,7 @@ The Council shall-
 
 (b) encourage research into pharmaceutical disciplines and allied subjects to the extent that the Council may, from time to time, consider necessary.
 
-23. Offences
+### 23. Offences
 
 (1) If any person, for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -570,7 +570,7 @@ he is guilty of an offence.
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be prosecuted against and punished accordingly.
 
-24. Regulationsand rules
+### 24. Regulationsand rules
 
 (1) In this section, "the relevant date" means the third anniversary of the coming into force of this Act or such earlier date as may be prescribed for the purposes of this section by order of the Minister published in the Gazette.
 
@@ -578,7 +578,7 @@ he is guilty of an offence.
 
 (3) Rules made for the purposes of this Act shall be subject to confirmation by the Pharmaceutical Society of Nigeria at its next meeting or at any special meeting of the Pharmaceutical Society of Nigeria convened for that purpose, and if then annulled, shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended to be done in pursuance of any such rules.
 
-25. Miscellaneous supplementary provisions
+### 25. Miscellaneous supplementary provisions
 
 (1) Without prejudice to the rule of law whereby a contract may be void if it is inconsistent with the provision of an enactment, no person other than a fully registered pharmacist shall be entitled to bring any proceedings in any court of law for the purpose of recovering any fee or other consideration whatsoever payable in respect of services as rendered or facilities or things supplied by him when purporting to act as a pharmacist.
 
@@ -586,7 +586,7 @@ he is guilty of an offence.
 
 (3) It shall be the duty of the dean of every faculty or school of pharmacy in Nigeria approved by the Council to furnish the Registrar with the list of candidates successful at the final pharmacy degree examination immediately after the release of the result.
 
-26. Repeal, etc.
+### 26. Repeal, etc.
 
 (1) The Pharmacists Act (in the Act referred to as "the former Act") is hereby repealed.
 
@@ -606,7 +606,7 @@ he is guilty of an offence.
 
 (f) all property held by or on behalf of the Board immediately before the commencement of this Act, shall on the commencement of this Act be deemed to have been vested in the Council without further assurance than by virtue of this Act.
 
-27. Interpretation
+### 27. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -630,13 +630,15 @@ In this Act, unless the context otherwise requires-
 
 "society" means the Pharmaceutical Society of Nigeria.
 
-28. Short title
+### 28. Short title
 
 This Act may be cited as the Pharmacists Council of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 4 (3).]
+## First Schedule
+
+[Section 4 (3).]
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE COUNCIL
 
@@ -698,7 +700,9 @@ Miscellaneous
 
 8. A person shall not by reason only of his membership of the Council be treated as holding an office in the public service of the Federation.
 
-SECOND SCHEDULE [Section 17 (5).]
+## Second Schedule
+
+[Section 17 (5).]
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE DISCIPLINARY TRIBUNAL AND INVESTIGATING PANEL
 
@@ -762,13 +766,13 @@ Miscellaneous
 
 11. A person shall not by reason of his appointment as an assessor to the Disciplinary Tribunal, be treated as holding an office in the public service of the Federation.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Pharmacists Council of Nigeria (Disciplinary Tribunal) Rules.
 
-PHARMACISTS COUNCIL OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES
+### PHARMACISTS COUNCIL OF NIGERIA (DISCIPLINARY TRIBUNAL) RULES
 
 [under paragraph 4 (2)
 
@@ -900,7 +904,9 @@ In these Rules, unless the context otherwise requires-
 
 These Rules may be cited as the Pharmacists Council of Nigeria (Disciplinary Tribunal) Rules 2000.
 
-SCHEDULE [Rule 5.]
+#### Schedule
+
+[Rule 5.]
 
 Noticeof hearing by the Tribunal
 

@@ -4,7 +4,7 @@ CAP. L11 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
 1. Establishment of bar council.
 
@@ -24,45 +24,25 @@ Call to the Bar.
 
 Conferment etc. of the rank of Senior Advocate of Nigeria.
 
-6.
+6. Privilege of Law Officers.
 
-Privilege of Law Officers.
+7. Enrolment.
 
-7.
+8. Right of audience, and precedence.
 
-Enrolment.
+9. Liability for negligence.
 
-8.
+10. Establishment of disciplinary committee.
 
-Right of audience, and precedence.
+11. Establishment of disciplinary committee.
 
-9.
+12. Establishment of Appeal Committee of the Body of Benchers, etc.
 
-Liability for negligence.
+13. Disciplinary jurisdiction of the Supreme Court.
 
-10.
+14. Restoration of names to roll, etc.
 
-Establishment of disciplinary committee.
-
-11.
-
-Establishment of disciplinary committee.
-
-12.
-
-Establishment of Appeal Committee of the Body of Benchers, etc.
-
-13.
-
-Disciplinary jurisdiction of the Supreme Court.
-
-14.
-
-Restoration of names to roll, etc.
-
-15.
-
-Scales of charges.
+15. Scales of charges.
 
 16
 
@@ -104,11 +84,11 @@ Interpretation.
 
 Short title.
 
-First Schedule
+### First Schedule
 
 Table of Precedence
 
-Second Schedule
+### Second Schedule
 
 Supplementary Provisions as to the disciplinary committee
 
@@ -604,7 +584,7 @@ and any such direction may, where appropriate, include provision requiring the r
 
 25. This Act may be cited as the Legal Practitioners Act.
 
-First Schedule
+## First Schedule
 
 Table of precedence
 
@@ -622,7 +602,7 @@ Table of precedence
 
 For the purposes of this table, orders of seniority shall be ascertained by reference to the date of the relevant instrument, appointment, first enrolment or warrant (the earlier the date, the greater the seniority) and, in the case of persons taking seniority within the same category from the same date m such manner as the Chief Justice may direct.
 
-Second Schedule
+## Second Schedule
 
 Supplementary provisions as to the disciplinary committee
 

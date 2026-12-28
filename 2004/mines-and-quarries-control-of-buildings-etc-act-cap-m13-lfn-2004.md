@@ -4,7 +4,7 @@ CAP. M13 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Control of building or other structure used in connection with mines or quarries. 2. Short title.
 

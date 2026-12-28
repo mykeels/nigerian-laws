@@ -4,7 +4,7 @@ CAP. C12 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 Establishmentof the Citizenship and Leadership Training Centre, etc.
 
@@ -60,13 +60,13 @@ Miscellaneous
 
 22. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Zoning for States representation
 
-SECOND SCHEDULE
+### Second Schedule
 
 Proceedingsof the Board, etc.
 
@@ -76,13 +76,13 @@ An Act to provide for the establishment of the Citizenship and Leadership Traini
 
 [Commencement.] [11th December, 1989]
 
-Establishmentof the Citizenship and Leadership Training Centre, etc.
+## Establishmentof the Citizenship and Leadership Training Centre, etc.
 
-1. Establishment of the Citizenship and Leadership Training Centre.
+## 1. Establishment of the Citizenship and Leadership Training Centre.
 
 There is hereby established a centre to be known as the Citizenship and Leadership Training Centre (hereby in this Act referred to as "the Centre") which shall be located in such place or places as the Minister may, from time to time, by order published in the Gazette, declare.
 
-2. Objects of the Centre.
+## 2. Objects of the Centre.
 
 The objects of the Centre shall be to -
 
@@ -94,13 +94,13 @@ The objects of the Centre shall be to -
 
 (d) develop national consciousness and international understanding.
 
-3. Establishment of the Management.
+## 3. Establishment of the Management.
 
 (1) There is hereby established a Board to be known as the Citizenship Training Centre Management Board (hereafter in this Act referred to as "the Board") which, subject to the provisions of this Act , shall be charged with the general management and control of the Centre.
 
 (2) The Board shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-4. Membership of the Board.
+## 4. Membership of the Board.
 
 The Board shall consist of -
 
@@ -128,7 +128,7 @@ The Board shall consist of -
 
 (vii) the Nigerian Employers Consultative Association.
 
-5. Tenure of office of members.
+## 5. Tenure of office of members.
 
 (1) Subject to the provisions of this section, a member of the Board shall hold office for four years and shall be eligible for re-appointment except if appointed on zonal basis under section 4 (b) of this Act in which case the appointment shall terminate at the end of the first four years.
 
@@ -150,7 +150,7 @@ The Board shall consist of -
 
 (6) Members of the Board, other than ex-officio members, shall be paid, out of the moneys at the disposal of the Board, such remunerations and allowances as the Minister may, with the approval of the President, Commander-in-Chief of the Armed Forces, determine.
 
-6. Proceedings of the Board.
+## 6. Proceedings of the Board.
 
 The provisions contained in Schedule 2 to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
@@ -178,7 +178,7 @@ The Board shall have power to -
 
 (j) do anything which in its opinion may advance the objects for which the Centre was set up.
 
-8. Power to use land
+## 8. Power to use land
 
 (1) In furtherance of the objects of the centre, the Board or any person authorised by the Board may, upon giving such notice as is specified in subsection (2) of this section, use any land to do such things as are necessary or incidental to the promotion of the training programme of the centre.
 
@@ -186,7 +186,7 @@ The Board shall have power to -
 
 (3) The Board shall pay reasonable compensation for any damage attributable to the exercise of its powers under subsection (1) of this section.
 
-9. Delegation of power.
+## 9. Delegation of power.
 
 TheBoard may appoint committees from among its members to -
 
@@ -196,7 +196,7 @@ TheBoard may appoint committees from among its members to -
 
 (c) appoint staff for the Centre and exercise disciplinary control over such staff.
 
-10. Power to co-opt members.
+## 10. Power to co-opt members.
 
 (1) The Board may, from time to time, co-opt any person or persons not exceeding two in number to assist the Board in carrying out the objects of the Centre under this Act .
 
@@ -204,7 +204,7 @@ TheBoard may appoint committees from among its members to -
 
 Director and other Staff of the Centre
 
-11. Appointment, etc of the Director.
+## 11. Appointment, etc of the Director.
 
 (1) There shall be a director of the Centre who shall be appointed by the President, on the recommendation of the Minister.
 
@@ -224,7 +224,7 @@ Director and other Staff of the Centre
 
 (f) exercise such powers and perform such duties as may be conferred or imposed upon him, from time to time, by the Board.
 
-12. Appointment of other staff.
+## 12. Appointment of other staff.
 
 (1) Subject to section 11 of this Act , the Board may appoint such other staff for the Centre as it may determine and pay to its staff such remuneration and allowances as are payable to persons on equivalent grades in the civil of the Federation.
 
@@ -236,7 +236,7 @@ Director and other Staff of the Centre
 
 (3) The Board may delegate to the Director, generally or specifically, the power to appoint such categories of staff of the Centre as the Board may, from time to time, specify.
 
-13. Pensions.
+## 13. Pensions.
 
 (1) Services in the Centre shall be approved service for the purposes of the Pensions Act 1979.
 
@@ -246,7 +246,7 @@ Director and other Staff of the Centre
 
 Financial Provisions
 
-14. Fund of the Board.
+## 14. Fund of the Board.
 
 (1) The Board shall establish and maintain a fund from which shall be defrayed, with the general or specific approval of the Minister in any case, all expenditure incurred by the Board.
 
@@ -266,7 +266,7 @@ Financial Provisions
 
 (3) All sums of money received on account of the Centre by the Board and accruing to the fund shall be paid into the Central Bank of Nigeria for the credit of the Centre.
 
-15. Accounts and audit.
+## 15. Accounts and audit.
 
 (1) The Board shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause to be prepared in each year:-
 
@@ -276,11 +276,11 @@ Financial Provisions
 
 (2) The Board shall cause every statement prepared under this section to be audited within six months after the end of the year to which the statement relates by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General of the Federation.
 
-16. Annual estimate.
+## 16. Annual estimate.
 
 The Board shall cause to be prepared not later than 1st of June in each year an estimate of the expenditure necessary to carry out the programme approved by the Board for the next succeeding year and shall not later than 31st October in each year submit to the Minister the estimate of expenditure and that of its income during the next succeeding year.
 
-17. Annual report.
+## 17. Annual report.
 
 (1) The Board shall prepare and submit to the Minister once every year a report, in such form as the Minister may direct, on the activities of the board during the immediately preceding year and shall include in the report a copy of the audited accounts of the Centre for that year and of the auditor's report thereon.
 
@@ -288,17 +288,17 @@ The Board shall cause to be prepared not later than 1st of June in each year an 
 
 Miscellaneous
 
-18. Power of Minister to give directives to the Board.
+## 18. Power of Minister to give directives to the Board.
 
 The Minister may give to the Board directives of a general nature with regard to the carrying out of the objects of the Centre under this Act and it shall be the duty of the Board to comply with such directives.
 
-19. Regulations.
+## 19. Regulations.
 
 (1) The Board may, with the approval of the Minister, make regulations for prescribing fees to be paid by students and sponsors for training by the Centre and generally for carrying into effect the provisions of this Act and the due administration thereof.
 
 (2) Any regulations made under subsection (1) of this section shall be published in the Gazette.
 
-20. Repeal
+## 20. Repeal
 
 (1) The Citizenship and Leadership Training Centre Act 1960 is hereby repealed and the Citizenship and Leadership Training Centre (Amendment) Act 1969 is hereby, consequentially, repealed.
 
@@ -308,7 +308,7 @@ The Minister may give to the Board directives of a general nature with regard to
 
 [CAP. I23.]
 
-21. Interpretation.
+## 21. Interpretation.
 
 In this Act , unless the context otherwise requires-
 
@@ -326,15 +326,15 @@ In this Act , unless the context otherwise requires-
 
 "Power"includes duties and functions.
 
-22. Short title
+## 22. Short title
 
 This Act may be cited as the Citizenship and Leadership Training Centre Act.
 
 _______________
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 4 (b)]
 
@@ -350,7 +350,7 @@ Zone 4 - Sokoto, Kwara, Niger, Katsina and Kaduna States and the Federal Capital
 
 Zone 5 -Lagos State (Lagos as Headquarters).
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 6]
 
@@ -386,7 +386,7 @@ Proceedingsof the Board, etc.
 
 8. Any member of the Board or a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or a committee thereof shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to such contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

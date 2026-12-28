@@ -4,7 +4,7 @@ CAP. N35 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the National Endowment for the Arts.
 
@@ -44,13 +44,13 @@ An Act to provide for National Endowment for the Arts.
 
 [23rd November, 1991] [Commencement.]
 
-1. Establishment of the National Endowment for the Arts
+## 1. Establishment of the National Endowment for the Arts
 
 (1) There is hereby established an endowment to be known as the National Endowment for the Arts (in this Act referred to as “the Endowment”).
 
 (2) The Endowment shall have its office within the premises of the National Council for Arts and Culture and shall operate through a Board of Trustees.
 
-2. Objectives of the Endowment
+## 2. Objectives of the Endowment
 
 The objectives of the Endowment shall be—
 
@@ -66,7 +66,7 @@ The objectives of the Endowment shall be—
 
 (f) to foster professional excellence in the arts and create a climate in which it might flourish and be enjoyed by the generality of Nigerians.
 
-3. Establishment and membership of the Board of Trustees
+## 3. Establishment and membership of the Board of Trustees
 
 (1) Subject to the provisions of this Act, the management of the funds of the Endowment and the responsibility for carrying out the objectives of the Endowment shall be vested in a Board of Trustees (in this Act referred to as “the Board”).
 
@@ -82,7 +82,7 @@ The objectives of the Endowment shall be—
 
 (4) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-4. Functions of the Board
+## 4. Functions of the Board
 
 Without prejudice to section 2 of this Act, the Board shall have the following functions, that is—
 
@@ -92,17 +92,17 @@ Without prejudice to section 2 of this Act, the Board shall have the following f
 
 (c) investment of funds of the Endowment in profit-making ventures as may be approved by the Minister.
 
-5. Tenure of office of members
+## 5. Tenure of office of members
 
 Members of the Board shall be appointed for a period of three years in the first instance, on such terms and conditions as may be specified in their letters of appointment, so however, that not more than three members of the Board may be replaced at the end of each period.
 
-6. Secretary of the Board and other staff
+## 6. Secretary of the Board and other staff
 
 (1) The chief executive of the National Council for Arts and Culture shall act as the secretary to the Board and be responsible for the execution of the day-to-day policy of the Board.
 
 (2) The National Council for Arts and Culture shall post to the Board such other staff as the Board may require for the purpose of this Act.
 
-7. Sources of the fund of the Endowment
+## 7. Sources of the fund of the Endowment
 
 The Endowment shall draw its funds from the following sources, that is—
 
@@ -120,11 +120,11 @@ The Endowment shall draw its funds from the following sources, that is—
 
 (g) subject to section 8 of this Act, all sums accruing to the Endowment by way of gifts, testamentary disposition, contributions from philanthropic persons or organisations or otherwise howsoever.
 
-8. Power to accept gifts
+## 8. Power to accept gifts
 
 The Endowment may accept gifts of money or other property and upon such terms and conditions, if any, as may be specified by the person or organisation making the gift provided that such gifts are not inconsistent with the objectives and functions of the Endowment under this Act.
 
-9. Beneficiaries of the Endowment
+## 9. Beneficiaries of the Endowment
 
 The Endowment shall—
 
@@ -194,19 +194,19 @@ The Endowment shall—
 
 (k) provide grants for supporting acquisitions and commissioning of art work for public places.
 
-10. Accounts, audit, etc.
+## 10. Accounts, audit, etc.
 
 (1) The Board shall prepare and send to the Minister through the Council of the National Council for Arts and Culture, not later than 30 September in each year, an estimate of its expenditure and income during the next succeeding year.
 
 (2) The Board shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause the accounts to be audited not later than three months after the end of each year by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-11. Annual report
+## 11. Annual report
 
 (1) The Board shall prepare and submit to the Minister, through the Council of the National Council for Arts and Culture in each year, a report in such form as the Minister may determine, of its activities during the preceding year and shall include in the report a copy of the audited accounts of the Endowment for the year and of the auditor’s report thereon.
 
 (2) The Minister shall cause a copy of the report submitted to him under subsection (1) of this section to be laid before the President.
 
-12. Regulations
+## 12. Regulations
 
 The Minister may make regulations generally for the better carrying on of the purpose of this Act and, without prejudice to the generality of the foregoing, such regulations may make provisions for—
 
@@ -214,7 +214,7 @@ The Minister may make regulations generally for the better carrying on of the pu
 
 (b) the form of any contributions made or raised under section 7 of this Act and which may be considered as deductible expenses in computing business profit for tax purposes.
 
-13. Interpretation
+## 13. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -226,11 +226,11 @@ In this Act, unless the context otherwise requires—
 
 “National Council for Arts and Culture” means the National Council for Arts and Culture established under to the National Council for Arts and Culture Act.
 
-14. Short title
+## 14. Short title
 
 This Act may be cited as the National Endowment for the Arts Act.
 
-Schedule
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE BOARD
 
@@ -270,7 +270,7 @@ General
 
 NATIONAL ENDOWMENT FOR THE ARTS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. N94 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Control of Air Navigation
 
@@ -14,7 +14,7 @@ ARRANGEMENT OF SECTIONS
 
 2. Establishment of the Nigerian Civil Aviation Authority.
 
-### PARTIII - The Governing Board of the Authority
+### PART III - The Governing Board of the Authority
 
 3. Membership of the Governing Board.
 
@@ -62,7 +62,7 @@ ARRANGEMENT OF SECTIONS
 
 22. Service of documents.
 
-### PARTVII - Miscellaneous Provisions.
+### PART VII - Miscellaneous Provisions.
 
 23. Power to acquire land
 
@@ -72,7 +72,7 @@ ARRANGEMENT OF SECTIONS
 
 26. Indemnification of Officers.
 
-### PARTVIII - Investigation and Enforcement
+### PART VIII - Investigation and Enforcement
 
 27. Power to investigate, impose fines and enforce.
 
@@ -102,7 +102,7 @@ ARRANGEMENT OF SECTIONS
 
 37. General duties in relation to licensing functions of the Authority.
 
-### PARTXII - Provision of Aerodromes, Control of Land for Aviation Purposes, etc.
+### PART XII - Provision of Aerodromes, Control of Land for Aviation Purposes, etc.
 
 38. Power of Minister to approve the establishment aerodromes.
 
@@ -124,7 +124,7 @@ ARRANGEMENT OF SECTIONS
 
 47. Trespass on aerodromes, etc.
 
-### PARTXIII - Special Provisions as to Trespass, Nuisance, Salvage and Patents, etc
+### PART XIII - Special Provisions as to Trespass, Nuisance, Salvage and Patents, etc
 
 48. Carriers’ Liability.
 
@@ -138,7 +138,7 @@ ARRANGEMENT OF SECTIONS
 
 53. Detention of aircraft.
 
-### PARTXIV - Offences
+### PART XIV - Offences
 
 54. Offences.
 
@@ -194,29 +194,29 @@ ARRANGEMENT OF SECTIONS
 
 79. Short Title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Convention for the Suppression of Unlawful Seizure of Aircraft
 
-SECOND SCHEDULE
+### Second Schedule
 
 Convention for the Unification of certain Rules relating to International Carriage by Air
 
 (Montreal, 1999)
 
-THIRD SCHEDULE
+### Third Schedule
 
 Modification to the Convention for the Unification of certain Rules relating to International Carriage by Air
 
-FOURTH SCHEDULE
+### Fourth Schedule
 
 Convention on International Recognition of Rights in Aircraft, 1948
 
-FIFTH SCHEDULE
+### Fifth Schedule
 
-SIXTH SCHEDULE
+### Sixth Schedule
 
 Supplementary Provisions with respect to the Proceedings of the Board and other matters
 
@@ -226,19 +226,19 @@ An Act to repeal the Civil Aviation Act Cap. 51 Laws of the Federation of Nigeri
 
 Nigerian Civil Aviation Authority; and for related matters
 
-[Commencement][14th November, 2006]
+[Commencement] [14th November, 2006]
 
 ENACTEDby the National Assembly of the Federal Republic of Nigeria
 
-### PART I - Control of Air Navigation
+## PART I - Control of Air Navigation
 
-1. Control and supervision of civil aviation
+### 1. Control and supervision of civil aviation
 
 TheMinister shall be responsible for the formulation of policies and strategies for the promotion and encouragement of Civil Aviation in Nigeria and the fostering of sound economic policies that assure the provision of efficient and safe services by air carriers and other aviation and allied service providers as well as greater access to air transport in a sustainable manner and to assist with ensuring that Nigeria’s obligations under international agreements are implemented and adhered to.
 
-### PART II - The Nigerian Civil Aviation Authority
+## PART II - The Nigerian Civil Aviation Authority
 
-2. Establishment of the Nigerian Civil Aviation Authority
+### 2. Establishment of the Nigerian Civil Aviation Authority
 
 (1) There is established a body to be known as the Nigerian Civil Aviation Authority (in this Act referred to as “the Authority”).
 
@@ -250,9 +250,9 @@ TheMinister shall be responsible for the formulation of policies and strategies 
 
 (c) may acquire, hold or dispose of property whether moveable or immovable.
 
-### PARTIII - The Governing Board of the Authority
+## PART III - The Governing Board of the Authority
 
-3. Membership of the Governing Board
+### 3. Membership of the Governing Board
 
 (1) The Authority shall have a Governing Board (in this Act referred to as “the Board”) which shall consist of:
 
@@ -288,7 +288,7 @@ TheMinister shall be responsible for the formulation of policies and strategies 
 
 (4) The supplementary provisions set out in the Sixth Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-4. Tenure of Office
+### 4. Tenure of Office
 
 A member of the Board, other than the Director‐General, shall hold office:
 
@@ -296,7 +296,7 @@ A member of the Board, other than the Director‐General, shall hold office:
 
 (b) on such terms and conditions as may be specified in the letter of appointment.
 
-5. Cessation of Office
+### 5. Cessation of Office
 
 (1) Notwithstanding the provisions of Section 4 of this Act, a person shall cease to hold office as a member of the Board if
 
@@ -316,11 +316,11 @@ A member of the Board, other than the Director‐General, shall hold office:
 
 (3) If a member of the Board ceases to hold office for any reason whatsoever before the expiration of the term for which he is appointed, another person representing the same interest as that member shall be appointed to the Board for the unexpired term.
 
-6. Allowances, expenses, etc., of Chairman and members
+### 6. Allowances, expenses, etc., of Chairman and members
 
 TheChairman and members of the Board shall be paid such allowances, expenses and benefits in accordance with extant Federal Government Financial Guidelines.
 
-7. Functions of the Board
+### 7. Functions of the Board
 
 TheBoard shall‐
 
@@ -332,9 +332,9 @@ TheBoard shall‐
 
 (d) cause to be kept, proper accounts of the Authority in respect of each year and proper records in relation thereto and shall cause the accounts to be audited not later than 6 months after the end of each year by authority appointed from the list and in accordance with the guidelines supplied by the Auditor‐General of the Federation.
 
-### PART IV - Staff of the Authority.
+## PART IV - Staff of the Authority.
 
-8. Director‐General of the Authority
+### 8. Director‐General of the Authority
 
 (1) There shall be for the Authority a Director‐General who shall be appointed by the President, on such terms and conditions as stipulated in the Act, subject to the confirmation by the Senate.
 
@@ -378,7 +378,7 @@ TheBoard shall‐
 
 (4) Nothing in subsection (3) of this section shall preclude the Authority from appointing persons from outside the public service of the Federation of a State.
 
-10. Conflict of interest
+### 10. Conflict of interest
 
 (1) The Minister of Aviation, Members of the Governing Board, Director‐General and employees of the Ministry of Aviation and the Authority shall not control, manage or operate any aviation enterprise while in office.
 
@@ -386,7 +386,7 @@ TheBoard shall‐
 
 (3) Any of the persons mentioned in subsection (1) above is prohibited from participating in any action or decision that may, whether directly or indirectly, affect their financial interest(s) in any aviation enterprise.
 
-11. Pensions Act No. 2, 2004
+### 11. Pensions Act No. 2, 2004
 
 (1) Service in the Authority shall be approved service for the purpose of the Pension Reform Act or any other Act for the time being in force.
 
@@ -396,9 +396,9 @@ TheBoard shall‐
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable there under by a Minister or other authority (other than the power to make regulations the Pensions Act) is hereby vested in and shall be exercisable solely by the Board.
 
-### PART V - Financial Provisions
+## PART V - Financial Provisions
 
-12. Air ticket and cargo sales charge
+### 12. Air ticket and cargo sales charge
 
 (1) There shall continue to be a 5% air ticket contract, charter and cargo sales charge to be collected by the airlines and paid over to the Authority.
 
@@ -418,7 +418,7 @@ TheBoard shall‐
 
 Providedthat if any of the above listed agencies is privatized it shall immediately cease to share in the funds as aforesaid and the Minister may by regulation specify how the share of such privatized agency shall be applied or disbursed.
 
-13. Fund of the Authority
+### 13. Fund of the Authority
 
 Thereshall be established and maintained for the Authority a fund into which shall be paid and credited‐
 
@@ -474,7 +474,7 @@ Thereshall be established and maintained for the Authority a fund into which sha
 
 (g) all other sums which may, from time to time, accrue to the Authority.
 
-14. Expenditure by the Authority
+### 14. Expenditure by the Authority
 
 The Director‐General of the Authority shall, from time to time, apply the funds of the Authority to‐
 
@@ -490,13 +490,13 @@ The Director‐General of the Authority shall, from time to time, apply the fund
 
 (f) undertake such other activities as are connected with all or any of the functions of the Authority under this Act.
 
-15. Power to accept gifts
+### 15. Power to accept gifts
 
 (1) The Authority may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organization making the gift.
 
 (2) The Authority shall not accept any gift if the conditions attached by the person or organizations making the gift are inconsistent with the functions of the Authority under this Act.
 
-16. Power to borrow and invest
+### 16. Power to borrow and invest
 
 (1) Subject to all applicable laws, the Board may, from time to time, borrow by overdraft or otherwise, such money as the Authority, may require for the performance of its functions under this Act.
 
@@ -508,21 +508,21 @@ The Director‐General of the Authority shall, from time to time, apply the fund
 
 (5) The Board may invest funds in such securities as it deems fit and proper.
 
-17. Exemption from tax
+### 17. Exemption from tax
 
 (1) The Authority shall be exempted from the payment of tenement rates and income tax.
 
 (2) The provision of any enactment relating to the taxation of companies or trust funds shall not apply to the Authority.
 
-18. Duty to be financially prudent
+### 18. Duty to be financially prudent
 
 (1) The Director‐General shall conduct the Authority’s affairs with prudence and due diligence to ensure that the Authority does not become insolvent.
 
 (2) The Authority shall strive to recover the whole of its costs and to achieve reasonable returns on capital and investment.
 
-### PART VI - Information, Notices, etc.
+## PART VI - Information, Notices, etc.
 
-19. Power to Request for Information
+### 19. Power to Request for Information
 
 (1) For the purpose of obtaining required information for the proper discharge of the functions conferred upon it by this Act, any authorized officer of the Authority may by notice, in writing‐
 
@@ -534,7 +534,7 @@ The Director‐General of the Authority shall, from time to time, apply the fund
 
 (3) In this section, “authorised officer” means the Director‐General or any other officer of the Authority specifically or generally authorised by the Director‐General to carry out the functions of the Authority under this Act.
 
-20. Restriction on Disclosure of Information
+### 20. Restriction on Disclosure of Information
 
 (1) No estimates, returns or information relating to an air transport undertaking obtained under the foregoing provisions of this Act, shall, without the prior consent in writing of the person carrying on the undertaking which is the subject of the estimates, returns, or information, be disclosed except ‐
 
@@ -544,7 +544,7 @@ The Director‐General of the Authority shall, from time to time, apply the fund
 
 (2) Any person who discloses any estimates, returns or any information in contravention of subsection 1 of this section, commits an offence and is liable on conviction to imprisonment for a term not less than 1 month or a fine not less than N25, 000.00 or both.
 
-21. Service of Notices
+### 21. Service of Notices
 
 (1) Any notice required or authorised under this Act to be served on any person may be served either by
 
@@ -562,13 +562,13 @@ The Director‐General of the Authority shall, from time to time, apply the fund
 
 (b) in any other case, be the last known address of the person.
 
-22. Service of Documents
+### 22. Service of Documents
 
 A notice, summons or other document required or authorised to be served upon the Authority under the provisions of this Act shall be served by delivering same to the office of the Director‐General of the Authority situate at the Headquarters of the Authority.
 
-### PARTVII - Miscellaneous Provisions
+## PART VII - Miscellaneous Provisions
 
-23. Power to Acquire Land
+### 23. Power to Acquire Land
 
 (1) The Authority, may subject to the Land Use Act, acquire any land for the purpose of discharging its functions under this Act.
 
@@ -594,25 +594,25 @@ A notice, summons or other document required or authorised to be served upon the
 
 (c) signed by a licensed surveyor and the Director‐General, shall be sufficient description of the land for the purpose of an application under that subsection.
 
-24. Limitation of suits against the Authority
+### 24. Limitation of suits against the Authority
 
 (1) Notwithstanding anything contained in any other law or enactment, no suit shall lie against the Authority, a member of its Board, its Director‐General, or any other employee of the Authority for any act done in pursuance or execution of any public duty under this Act or any law or enactment, or in respect of any alleged neglect or default in the execution of any public duty under this Act or such law or enactment, unless it is commenced within one (1) year next after the act, neglect or default complained of, or in the case of a continuance of damage or injury, within one (1) year after the ceasing thereof.
 
 (2) No suit shall be commenced against the Authority, a member of its Board, its Director‐General or any employee of the Authority, before the expiration of a period of one (1) month after written notice of intention to commence the suit shall have been served upon the Authority by the intending plaintiff or his agent; and the notice shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the plaintiff and the relief sought.
 
-25. Restriction on Execution against Property of the Authority
+### 25. Restriction on Execution against Property of the Authority
 
 (1) In any action or suit against the Authority, no execution or attachment or process in the nature thereof save a garnishee process shall be issued against the Authority.
 
 (2) Any sum of money, which may by the Judgment of any court be awarded against the Authority, shall, subject to any direction given by a competent court where notice of appeal of the said judgment has been given, be paid from the fund of the Authority.
 
-26. Indemnification of Officers
+### 26. Indemnification of Officers
 
 A member of the Board, the Director‐General or employee of the Authority shall be indemnified by the Authority against any civil proceeding brought against him arising from the lawful discharge of any of the functions or the exercise of any of the powers conferred on the Authority under this Act or any other enactment.
 
-### PARTVIII - Investigation and Enforcement
+## PART VIII - Investigation and Enforcement
 
-27. Power to investigate, impose fines and enforce
+### 27. Power to investigate, impose fines and enforce
 
 (1) The Authority shall have power to carry out investigations into complaints and occurrences, save for accidents and serious incidents, after due notice to the person concerned.
 
@@ -620,7 +620,7 @@ A member of the Board, the Director‐General or employee of the Authority shall
 
 (3) The Authority shall have power to take all steps reasonably necessary, including the power to ground any aircraft and to seal the premises of any air transport service provider or provider of allied aviation service, in order to ensure compliance with the provisions of this Act and the regulations, rules and orders made pursuant to it.
 
-28. Directions by the Minister
+### 28. Directions by the Minister
 
 (1) The Minister may after consultation with the Authority give such directions, not inconsistent with the provisions of this Act, to the Authority on matters of policy‐
 
@@ -638,7 +638,7 @@ A member of the Board, the Director‐General or employee of the Authority shall
 
 (3) The Authority shall furnish the Board with such information or facilities for obtaining information with respect to its activities as the Minister may from time to time require.
 
-29. Investigation of Accidents/ Accident Investigation Bureau
+### 29. Investigation of Accidents/ Accident Investigation Bureau
 
 (1) There is established an Accident Investigation Bureau hereinafter in this Act referred to as “the Bureau” which shall be a body corporate with power to sue and be sued in its corporate name except for matters associated with accident reports and to acquire, hold and dispose of property whether movable or immovable.
 
@@ -694,9 +694,9 @@ A member of the Board, the Director‐General or employee of the Authority shall
 
 [Cap. E14]
 
-### PART IX - The Authority’s Power to regulate Civil Aviation.
+## PART IX - The Authority’s Power to regulate Civil Aviation.
 
-30. Power to regulate air navigation
+### 30. Power to regulate air navigation
 
 (1) The Authority may by regulation make such provision as expedient
 
@@ -868,9 +868,9 @@ or other staff of the Authority.
 
 (12) In the exercise of its power to make regulations under this section, the Authority shall consult with stakeholders including airlines, aerodrome operators, air traffic control service providers, consumers and other relevant bodies and organizations in the aviation industry.
 
-### PART X - Functions of the Authority
+## PART X - Functions of the Authority
 
-31. Functions of the Authority
+### 31. Functions of the Authority
 
 TheAuthority shall be responsible for‐
 
@@ -894,9 +894,9 @@ TheAuthority shall be responsible for‐
 
 (j) the collation and maintenance of a data bank of aviation and aircraft accidents, incidents, and occurrences and promote accident prevention programmes.
 
-### PART XI - Control of Air Transport Undertaking
+## PART XI - Control of Air Transport Undertaking
 
-32. Licensing of air transport undertakings
+### 32. Licensing of air transport undertakings
 
 (1) Subject to the provisions of section 34 of this Act‐
 
@@ -918,7 +918,7 @@ TheAuthority shall be responsible for‐
 
 (6) Upon receipt of the notice aforesaid, the Authority may approve or disapprove the grant of such license, permit, certificate or other authorisation and the Authority shall proceed to grant the said license, permit, certificate or other authorisation; Provided that, the Authority shall not approve any applicant for the grant of a licence, permit, certificate or other authorisation in respect of whom the Authority has given notice that such an applicant has met and complied with all the requirements for the grant of such license, permit, certificate or other authorisation.
 
-33. Eligibility for licenses, permits, etc.
+### 33. Eligibility for licenses, permits, etc.
 
 (1) Notwithstanding the provisions of section 17 of the Nigeria Investment Promotion Commission Act, the Authority shall refuse to grant a license permit, certificate or other authorisation in pursuance of an application if it is not satisfied that‐
 
@@ -938,7 +938,7 @@ TheAuthority shall be responsible for‐
 
 (2) The provisions of subsection (1) of this section shall not apply to any license, permit, certificate or other authorisation needed by a person for the purpose of operating an aircraft for private use only.
 
-34. Air Operator Certificate (A.O.C.) and other safety certificates
+### 34. Air Operator Certificate (A.O.C.) and other safety certificates
 
 (1) The Authority shall issue Air Operators Certificates and all other certificates relating to the safety of air transport undertakings.
 
@@ -948,7 +948,7 @@ TheAuthority shall be responsible for‐
 
 (4) The Authority shall by regulation prescribe conditions for the revocation, suspension or other limitation of Air Operator Certificates.
 
-35. Variation, suspension and revocation of licenses, permits, etc.
+### 35. Variation, suspension and revocation of licenses, permits, etc.
 
 (1) An application for the variation, suspension or revocation of a licence, permit, certificate or other authorisation may be made to the Authority at any time in such manner and by such person(s) as may be prescribed in writing by the Authority.
 
@@ -972,7 +972,7 @@ TheAuthority shall be responsible for‐
 
 (6) The Authority may, while a license, permit, certificate or other authorisation is ineffective by virtue of such a notice, by a further notice in writing served in the prescribed manner on the holder, provide that the license, permit, certificate or other authorisation shall be effective on and after a date specified in the further notice but the further notice shall not prejudice the Authority’s powers to suspend the license, permit, certificate or other authorisation again or to revoke or vary it.
 
-36. Supplementaryprovisions relating to licensing, permits, etc.
+### 36. Supplementaryprovisions relating to licensing, permits, etc.
 
 (1) Where the Authority takes a decision refusing to grant, vary, suspend or revoke a license, permit, certificate or other authorisation, the Authority shall subject to subsection (2) below, furnish a statement of the reasons for the decision to the applicant for the license, permit, certificate or other authorization, or as the case may be, to the holder and to any other person who in accordance with rules made pursuant to this Act has filed an objection in the case or requested such a statement, provided that, no statement of reasons need be furnished in pursuance of this subsection in a case in which the decision is taken in pursuance of a request by the holder of a license, permit, certificate or other authorisation for the variation, suspension or revocation of it.
 
@@ -982,7 +982,7 @@ TheAuthority shall be responsible for‐
 
 (4) A person who, for the purpose of obtaining for himself or another person a license, permit, certificate or other authorisation or with regard to a variation or the cancellation or suspension of a license, permit, certificate or other authorisation knowingly or recklessly furnishes to the Authority any information which is false, commits an offence and liable on conviction to imprisonment for a term of not less than 6 months or a fine of not less than N500,000.00 (Five Hundred Thousand Naira) or both.
 
-37. General duties in relation to licensing function of the authority
+### 37. General duties in relation to licensing function of the authority
 
 (1) The Authority shall perform its air transport licensing functions in the manner which it considers best to ensure that Nigerian registered airlines compete as effectively as possible with other airlines in providing air transport services on international routes: and in performing those functions the Authority shall also have regard to‐
 
@@ -994,15 +994,15 @@ TheAuthority shall be responsible for‐
 
 (3) Where two or more applicants have applied for the same license, permit, certificate or other authorisation under which each proposes to provide similar services, the Authority shall have regard in particular to any benefits which may arise from enabling two or more airlines to provide the services in question.
 
-### PARTXII - Provision of Aerodromes, Control of Land for Aviation Purposes etc.
+## PART XII - Provision of Aerodromes, Control of Land for Aviation Purposes etc.
 
-38. Power of minister to approve the establishment aerodromes
+### 38. Power of minister to approve the establishment aerodromes
 
 (1) The Minister may approve the establishment and development of aerodromes anywhere in Nigeria.
 
 (2) Roads, approaches, apparatus, equipment, buildings and other accommodations in connection to such aerodromes shall be maintained by the owners in conformity with rules and regulations made under this Act.
 
-39. Eligibility for an aerodrome license
+### 39. Eligibility for an aerodrome license
 
 A license for an aerodrome shall not be granted to any person other than‐
 
@@ -1012,11 +1012,11 @@ A license for an aerodrome shall not be granted to any person other than‐
 
 (c) a company or a corporation registered in Nigeria and having its principal place of business in Nigeria.
 
-40. Duty of the authority to consider environmental factors when licensing aerodromes
+### 40. Duty of the authority to consider environmental factors when licensing aerodromes
 
 TheAuthority in exercising its functions in relation to the licensing of aerodromes shall have regard to the need to minimize so far as practicable any adverse effect the presence of such aerodromes may have on the environment.
 
-41. Fixing by reference to noise factors, the charges for using licensed aerodromes
+### 41. Fixing by reference to noise factors, the charges for using licensed aerodromes
 
 Withoutprejudice to any power of an aerodrome operator to enter into an agreement on such terms as he or it thinks fit, an aerodrome operator may for the purpose of encouraging the use of quieter aircraft and of diminishing inconvenience from aircraft noise, fix his or its charges by reference, among other things, to any fact or matter relating to ‐
 
@@ -1024,7 +1024,7 @@ Withoutprejudice to any power of an aerodrome operator to enter into an agreemen
 
 (b) the extent or nature of any inconvenience resulting from such noise, vibration or emission.
 
-42. Requirements for approval of aerodrome security programme
+### 42. Requirements for approval of aerodrome security programme
 
 (1) No aerodrome operator shall permit his or its aerodrome to be used for operation of air transport service unless he or it has the airport security programme approved by the Authority.
 
@@ -1032,7 +1032,7 @@ Withoutprejudice to any power of an aerodrome operator to enter into an agreemen
 
 (3) Every breach of the provisions of the approved airport security programme shall attract a fine of not less than N200,000.00 (two hundred thousand naira),
 
-43. Requirements for approval of airline security programme
+### 43. Requirements for approval of airline security programme
 
 (1) No airline operator shall operate air transport service to, from and within Nigeria unless he has a security programme approved by the Authority.
 
@@ -1042,7 +1042,7 @@ Withoutprejudice to any power of an aerodrome operator to enter into an agreemen
 
 (4) Every breach of the provisions of the approved airline security programme shall attract a fine of not less than N200,000.00 (two hundred thousand naira).
 
-44. Security surveys, audits, test and inspections
+### 44. Security surveys, audits, test and inspections
 
 TheAuthority or any other person authorised by it by general or special order in writing in this behalf may ‐
 
@@ -1050,7 +1050,7 @@ TheAuthority or any other person authorised by it by general or special order in
 
 (b) conduct an exercise to check the professional efficiency of those personnel responsible for implementing the aviation security procedures and also to test the adequacy of security measures at any aerodrome in Nigeria.
 
-45. Security checks of persons and baggage
+### 45. Security checks of persons and baggage
 
 (1) Every person entering an aerodrome and every person before proceeding for boarding an aircraft and his hand baggage, if any, shall be liable to be searched and shall permit to be searched by an aviation security officer or any other person authorized in that behalf in writing by the Minister.
 
@@ -1060,7 +1060,7 @@ TheAuthority or any other person authorised by it by general or special order in
 
 (4) Every breach of the provisions of this Section shall attract a fine of not less than N50,000.00 (fifty thousand naira).
 
-46. Obstructions near aerodromes
+### 46. Obstructions near aerodromes
 
 (1) If the Authority is satisfied, with respect to any building or structure in the vicinity of an aerodrome to which this section applies, that in order to avoid danger to aircraft flying in that vicinity in darkness or conditions of poor visibility, provision ought to be made (whether by lighting or otherwise) for giving to such aircraft warning of the presence of that building or structure, it may by order direct (subject to any conditions specified in the order) the operator of the aerodrome and any person acting under the operator’s instructions
 
@@ -1108,9 +1108,9 @@ TheAuthority or any other person authorised by it by general or special order in
 
 (2) No person shall be liable under this section. unless it is proved that at the material time, notices warning trespassers of their liability under this section were posted, so as to be readily seen and read by members of the public, in such position on or near the boundary of the aerodrome or land upon which any navigational aid or ancillary facility is situated as appear to the court to be proper.
 
-### PARTXIII - Special Provisions as to Trespass, Nuisance, Salvage and Patents, etc.
+## PART XIII - Special Provisions as to Trespass, Nuisance, Salvage and Patents, etc.
 
-48. Carriers’ Liability
+### 48. Carriers’ Liability
 
 (1) The provisions contained in the Convention for the Unification of certain rules relating to International Carriage by Air signed at Montreal on 28th May, 1999 set out in the Second Schedule of this Act and as Amended from time to tune, shall from the commencement of this Act have force of law and apply to international carriage by air to and from Nigeria, in relation to any carriage by air to which those rules apply irrespective of the nationality of the aircraft performing the carriage, and shall, subject to the provisions of this Act, govern the rights and liabilities of carriers, passengers, consignors, consignees and other persons.
 
@@ -1118,7 +1118,7 @@ TheAuthority or any other person authorised by it by general or special order in
 
 (3) In any case of aircraft accident resulting in death or injury of passengers the carrier shall make advance payments of at least US $30,000.00 (thirty thousand United States Dollars) within 30 (thirty) days from the date of such accident to the natural person or such natural persons who are entitled to claim compensation in order to meet the immediate economic needs of such persons and such advance payments shall not constitute recognition of liability and may be offset against any amounts subsequently paid as damages by the carrier.
 
-49. Action in trespass, nuisance and damage from Aircraft
+### 49. Action in trespass, nuisance and damage from Aircraft
 
 (1) No action shall lie in respect of trespass or nuisance by reason only of the flight of an aircraft over any property at a height above the ground which, having regard to wind, weather and all the circumstances of the case as reasonable, or the ordinary incidents of such flight, so long as the flight over such property duly complies with any regulations in force made in respect thereto.
 
@@ -1132,7 +1132,7 @@ Providedthat where the injury, loss or damage is caused in circumstances in whic
 
 (3) Where any aircraft has been bona fide demised, let or hired not to any person by the owner thereof and no pilot, commander, navigator or operative member of the crew of the aircraft is in the employment of the owner, this section shall have effect as though references to the owner here were substituted for references to the person to whom the aircraft has been so demised, let or hired out.
 
-50. Application to Aircraft of law of wreck and salvage
+### 50. Application to Aircraft of law of wreck and salvage
 
 (1) Any services rendered in assisting, or in saving life from, or in saving the cargo or apparel of, an aircraft in, on or over the sea or any tidal water, or on or over the shores of the sea or any tidal water, shall be deemed to be salvage services in all cases in which they would have been salvage service if they had been rendered in relation to a vessel.
 
@@ -1144,7 +1144,7 @@ Providedthat where the injury, loss or damage is caused in circumstances in whic
 
 (5) For the purposes of this section, any provisions of any law in force in Nigeria, which relate to vessels laid by, or neglected as unfit for sea service shall be deemed to be provisions relating to wreck.
 
-51. Patent claims
+### 51. Patent claims
 
 (1) Any lawful entry into Nigeria or any lawful transit across Nigeria, with or without landings, of an aircraft to which this sub‐section applies, shall not, entail any seizure or detention of the aircraft or any proceedings against the owner or operator of the aircraft or any other interference with the aircraft by or on behalf of any person in Nigeria on the ground that the construction, mechanism, parts, accessories, or operation of the aircraft is an infringement of any patent, design or model.
 
@@ -1158,7 +1158,7 @@ Providedthat, this subsection shall not apply in relation to any spare parts or 
 
 (b) such other aircraft as the Minister may by order specify.
 
-52. Infringement of patent
+### 52. Infringement of patent
 
 (1) Where it is alleged by any interested person that a foreign aircraft which is not an aircraft to which section 51 (1) of this Act applies and which is making a passage through or over Nigeria, infringes in itself or part of it any invention, design or model which is entitled to protection in Nigeria, subject to and in accordance with any order made by the Minister, it shall be detained until the owner of it deposits or secures in respect of the alleged infringement a sum (hereafter in this section referred to as “the deposited sum”); and thereupon the aircraft shall not, during the continuance of the passage, be subject to any lien, arrest, detention or prohibition, whether by order of a court or otherwise, on account of the alleged infringement.
 
@@ -1168,13 +1168,13 @@ Providedthat, this subsection shall not apply in relation to any spare parts or 
 
 (4) For the purposes of subsection (1) of this section, the expression “owner” shall include the actual owner of an aircraft and any person claiming through or under him, and the expression “passage” shall include all reasonable landings and stoppages in the course of the passage.
 
-53. Detention of aircraft
+### 53. Detention of aircraft
 
 Anyregulation, rule or order made under or in pursuance of this Act in relation to aircraft may, provide for the detention of aircraft to secure compliance with the regulation, rule or order and may make such further provisions as appear necessary or expedient for securing the detention.
 
-### PARTXIV - Offences
+## PART XIV - Offences
 
-54. Offences
+### 54. Offences
 
 (1) Any act done by any person on a Nigerian aircraft outside Nigeria which, if it had been done by him in any part of Nigeria would have constituted an offence under the law in force in that part shall, for the purposes of any criminal proceedings in that part of Nigeria against that person in respect of that act, be deemed to have been done by him in that part of Nigeria.
 
@@ -1182,7 +1182,7 @@ Anyregulation, rule or order made under or in pursuance of this Act in relation 
 
 (3) Where it is alleged that an offence under this Act or regulations made by virtue of this Act has been committed, proceedings in respect of the offence may be brought in any court in Nigeria, which would have had jurisdiction in the matter if that offence had been committed in the part of Nigeria for which the Court acts.
 
-55. Dangerous flying
+### 55. Dangerous flying
 
 (1) Where an aircraft is flown in such a manner as to cause danger to any person or property in the aircraft, on land or water, the pilot or any other person in charge of the aircraft and the owner or any person having responsibility for safe navigation of the aircraft commits an offence and is liable on conviction to imprisonment for a term of not less than 2 years or a fine of not less than N1,000,000.00 (one million naira) or both.
 
@@ -1190,7 +1190,7 @@ Anyregulation, rule or order made under or in pursuance of this Act in relation 
 
 (3) In this section, “owner”, is in relation to an aircraft and an alleged offence, includes any person by whom the aircraft is hired at the time of the alleged offence.
 
-56. Hijacking and Interference
+### 56. Hijacking and Interference
 
 (1) The provisions contained in the Convention for the Suppression of the Unlawful Seizure of Aircrafts signed at the Hague on the 16th day of December 1970 set out in the First Schedule to this Act and as amended from time to time shall from the commencement of this Act have force of law in Nigeria.
 
@@ -1214,7 +1214,7 @@ Anyregulation, rule or order made under or in pursuance of this Act in relation 
 
 (d) the offence is committed on board a non‐Nigerianregistered Aircraft whilst such an aircraft is within the territory of the Federal Republic of Nigeria.
 
-57. Offences of endangering safety, destroying or damaging of an Aircraft in flight, etc.
+### 57. Offences of endangering safety, destroying or damaging of an Aircraft in flight, etc.
 
 (1) Any person who unlawfully and intentionally
 
@@ -1230,11 +1230,11 @@ Anyregulation, rule or order made under or in pursuance of this Act in relation 
 
 (3) Whoever attempts to commit or abets the commission of any offence under subsection (1) or (2) of this section shall also be deemed to have committed such offence and be liable on conviction to the punishment for such offence.
 
-58. Prohibition of unruly and indecent conduct
+### 58. Prohibition of unruly and indecent conduct
 
 TheAuthority may by regulations prohibit certain acts which constitute unruly or indecent behaviour on board aircraft in or over Nigeria and such regulations may include appropriate criminal sanctions.
 
-59. Offences at aerodromes
+### 59. Offences at aerodromes
 
 (1) Any person who, at any aerodrome, unlawfully and intentionally, uses any device, substance or weapon to‐
 
@@ -1244,7 +1244,7 @@ TheAuthority may by regulations prohibit certain acts which constitute unruly or
 
 (2) Any person who attempts to commit, or abets the commission of any offence under subsection (1) of this section is also deemed to have committed such offence and is liable on conviction to the punishment provided for such offence.
 
-60. Destruction of, or damage to, air navigation and other facilities
+### 60. Destruction of, or damage to, air navigation and other facilities
 
 (1) Any person who unlawfully and intentionally destroys or damages air navigation and meteorological facilities or interferes with their operation in such a manner as is likely to endanger the safety of aircraft in flight commits an offence and is liable on conviction to imprisonment for a term of not less than 1 (one) year or to a fine of not less than N500,000 (five hundred thousand naira) or both.
 
@@ -1252,7 +1252,7 @@ TheAuthority may by regulations prohibit certain acts which constitute unruly or
 
 that offense.
 
-61. Duties of operator and personnel, etc.
+### 61. Duties of operator and personnel, etc.
 
 (1) Each operator shall make or cause to be made, such inspection, maintenance, overhaul, and/or repair of all equipment used in civil aviation and to ensure that the operations conducted are in accordance with this Act and the regulations, by‐laws, directives and orders of the Director‐General issued by this Act.
 
@@ -1264,25 +1264,25 @@ that offense.
 
 (5) Every person who offers, or accepts shipment of cargo, or baggage for civil air transport, whether originating or arriving in international flights to or from Nigeria, or for flights within Nigeria, shall offer or accept such shipment of cargo, or baggage in accordance with the provisions of Annex 18 to the Chicago Convention and the ICAO Technical Instructions for the Safe Transport of Dangerous Goods by Air or any regulations on Dangerous Goods made pursuant to this Act.
 
-62. Transportation of dangerous goods by air
+### 62. Transportation of dangerous goods by air
 
 TheAuthority shall monitor and enforce compliance with the provisions of Annex 18 to the Chicago Convention and the ICAO Technical Instructions for the Safe Transport of Dangerous Goods by Air, and is authorised to submit variations to the Technical Instructions on behalf of Nigeria where necessary.
 
-63. Federal High Court to try offences
+### 63. Federal High Court to try offences
 
 (1) The Federal High Court shall have jurisdiction to try offences committed under this Act, and to hear all other matters involving the Authority and its obligations under any law.
 
 (2) Without prejudice to the power of the Attorney‐General of the Federation in section 174 of the Constitution of the Federal Republic of Nigeria, 1999, the Authority shall with the consent of the Attorney‐General of the Federation have power to initiate and undertake the prosecution, in its name, of any person in respect of any offence created under the provisions of this Act, or any regulation, rule or order made pursuant to this Act.
 
-### PART XV - General
+## PART XV - General
 
-64. Power of the Authority to make rules for protecting public health
+### 64. Power of the Authority to make rules for protecting public health
 
 (1) The Authority in consultation with either relevant government agencies may make regulations for the prevention of danger arising to public health by the introduction or spread of any infectious or contagious disease from aircraft arriving at or being at any aerodrome and for the prevention of the conveyance of infection or contagion by means of any aircraft leaving an aerodrome.
 
 (2) The Authority may, by regulation provide that a breach of any regulation made pursuant to subsection (1) of this section shall be punishable with imprisonment for a period not less than 1 month or a fine of not less N100,000.00 or both.
 
-65. Emergency power for protecting public health
+### 65. Emergency power for protecting public health
 
 (1) If the Minister is satisfied that Nigeria or any part thereof is visited by or threatened with an outbreak of any dangerous epidemic disease, and that the ordinary provisions of the law for the time being in force are insufficient for the prevention of danger arising to public health through the introduction or spread of the disease by the agency of the aircraft, the Minister may take such measures as deemed necessary to prevent such danger.
 
@@ -1292,7 +1292,7 @@ TheAuthority shall monitor and enforce compliance with the provisions of Annex 1
 
 (4) In making any order under this section, the Minister may direct that a breach of it shall be punishable with imprisonment for a period not less than one year, or a fine not less than N500,000.00 or both.
 
-66. Power of Minister to make orders in emergency
+### 66. Power of Minister to make orders in emergency
 
 (1) In time of war, whether actual or imminent or when a proclamation of emergency under the Constitution is in force in the Federal Republic of Nigeria or any part thereof, if the Minister is of the opinion that in the interest of public safety or tranquility, the issue of all or any of the following orders is expedient, he may by notification in the Official Gazette‐
 
@@ -1314,7 +1314,7 @@ TheAuthority shall monitor and enforce compliance with the provisions of Annex 1
 
 (5) Any person who knowingly disobeys, or fails to comply with, or does any act in contravention of an order made under subsection (1) of this section, commits an offence and is liable on conviction to imprisonment for a term not less than 6 months, or a fine not less than N100,000.00 (one hundred thousand naira), or both, and the court by which he is convicted may direct that the aircraft or thing, if any, in respect of which the offence has been committed, or any part of such aircraft or thing, shall be forfeited to the Federal Government.
 
-67. Designation of essential Service
+### 67. Designation of essential Service
 
 (1) All services which facilitate and maintain the smooth, orderly and safe take off, flight and handling of aircrafts and handling of aircrafts and the disembarkation and evacuation of passengers and cargo respectively in all aerodromes in Nigeria are hereby designated as essential services pursuant to the provisions of section 11 (1) of the Constitution of the Federal Republic of Nigeria.
 
@@ -1326,7 +1326,7 @@ TheAuthority shall monitor and enforce compliance with the provisions of Annex 1
 
 (b) “refusalto continue to work” includes a refusal to work at usual speed or with usual efficiency.
 
-68. Bilateral Exchanges of Safety oversight responsibilities
+### 68. Bilateral Exchanges of Safety oversight responsibilities
 
 (1) The Authority may pursuant to Article 83bis of the Convention on International Civil Aviation and by a Bilateral Agreement with the Aeronautical Authorities of another country exchange with that country all or part of their respective functions and duties with respect to registered aircrafts under the following articles of the conventions: Article 12 (Rules of the air), Article 31 (Certificates of airworthiness), or Article 32 (a) (Licenses of Personnel).
 
@@ -1344,7 +1344,7 @@ TheAuthority shall monitor and enforce compliance with the provisions of Annex 1
 
 (b) aircraft registered in a foreign country and operated under an agreement for the lease, charter, or interchange of the aircraft or any similar arrangement by an operator that has its principal place of business or, if it has no such place of business, its permanent residence in Nigeria.
 
-69. Regional co‐operative aviation safety agreements
+### 69. Regional co‐operative aviation safety agreements
 
 (1) The Authority shall encourage regional co‐operation in the regulation and administration of aviation safety.
 
@@ -1352,7 +1352,7 @@ TheAuthority shall monitor and enforce compliance with the provisions of Annex 1
 
 (3) The Authority may in the interest of public safety and the safety of civil aviation, delegate certain aviation safety tasks under the co‐operative agreement to citizens of Nigeria and citizens of the other state party in the agreement.
 
-70. Aviation safeguards
+### 70. Aviation safeguards
 
 (1) The Authority, subject to the approval of the Minister may, by regulation, make such provisions as it deems necessary, to prohibit and/or discourage anti‐competitive practices.
 
@@ -1368,13 +1368,13 @@ TheAuthority shall monitor and enforce compliance with the provisions of Annex 1
 
 (e) any behaviour indicating an abuse of dominant position on a route or routes or in respect of any allied service.
 
-71. Compensation schemes for passengers and other allied aviation services consumers
+### 71. Compensation schemes for passengers and other allied aviation services consumers
 
 (1) The Authority shall formulate schemes for suitable compensation of passengers and other aviation and allied service consumers arising from different forms of grievances.
 
 (2) The regulations under subsection (1) of this section shall be formulated after holding consultations with air carriers and other stake holders.
 
-72. Regulation of sale, distribution and provision of allied services
+### 72. Regulation of sale, distribution and provision of allied services
 
 (1) All persons engaged in the sale, distribution and provision of allied services shall obtain such license, permit or authorization from the Authority as may be specified.
 
@@ -1388,7 +1388,7 @@ TheAuthority shall monitor and enforce compliance with the provisions of Annex 1
 
 (d) the circumstances under which the license may be suspended or revoked
 
-73. Application of certain conventions
+### 73. Application of certain conventions
 
 (1) The provisions of the Convention on the International Recognition of Rights in Aircraft (Geneva Convention), 1948 set out in the Fourth Schedule to this Act, and as amended from time to time, shall from the commencement of this Act have the force of law in Nigeria subject to subsection (2) of this section.
 
@@ -1402,7 +1402,7 @@ TheAuthority shall monitor and enforce compliance with the provisions of Annex 1
 
 Providedhowever, that the Minister of Aviation shall have power to from time to time make declarations required or permitted to be made under the Convention and Protocol.
 
-74. Insurance
+### 74. Insurance
 
 (1) Any carrier operating air transport services to, from or within Nigeria, or aerodrome operator, aviation fuel supplier, or any provider of ground handling services, meteorological services, air traffic control services, aircraft maintenance services, or provider of such other class of allied service as the Authority may from time to time determine in writing shall maintain adequate insurance covering its liability under this Act and also its liability towards compensation for damages that may be sustained by third parties for an amount to be specified in regulations made by the Authority.
 
@@ -1412,11 +1412,11 @@ Providedhowever, that the Minister of Aviation shall have power to from time to 
 
 (4) Any carrier operating air transport services to, from or within Nigeria, or aerodrome operator, aviation fuel supplier, or any provider of ground services, air traffic control services, aircraft maintenance services, who contravenes the provisions of subsections (1) and (3) of this section, commits an offence and is liable on conviction to a fine of not less than Ten million Naira and its Principal Officers shall he liable to imprisonment for a term of not less than two years.
 
-75. Air services agreement
+### 75. Air services agreement
 
 Allfunds accruing from or as a result of air services agreements entered into by Nigeria whether multilateral or bilateral shall be paid to the Authority and maintained in a separate account to be used solely for the, development of Civil Aviation in Nigeria in accordance with regulations made by the Minister and appropriation by the National Assembly.
 
-76. Periodic Publication of aviation policy
+### 76. Periodic Publication of aviation policy
 
 (1) The Minister may publish from time to time a statement of the policies of the Government of the Federal Republic of Nigeria on civil aviation.
 
@@ -1430,7 +1430,7 @@ Allfunds accruing from or as a result of air services agreements entered into by
 
 (4) The manner of publication of any statement under this section shall be as the Authority may determine.
 
-77. Repeals and saving provisions
+### 77. Repeals and saving provisions
 
 (1) Subject to the provisions of subsection (2) of this section, the following enactments are hereby repealed;
 
@@ -1444,7 +1444,7 @@ Allfunds accruing from or as a result of air services agreements entered into by
 
 (2) All regulations, by‐laws, orders and subsidiary legislation made under the Civil Aviation Act, 1964 Cap. 511. FN 1990) shall continue to be in force until new regulations, by‐laws, orders and subsidiary legislation are made pursuant to this Act.
 
-78. Definitions
+### 78. Definitions
 
 (1) In this Act‐
 
@@ -1494,13 +1494,13 @@ Approvals/Certificates,Aircraft Maintenance Organization approvals/certificates 
 
 (2) Every other term shall have the same meaning as contained in the Chicago Convention.
 
-79. Short Title.
+### 79. Short Title.
 
 ThisAct may be cited as the Civil Aviation Act, 2006.
 
-SCHEDULE
+## Schedule
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section56 (1)]
 
@@ -1632,7 +1632,7 @@ INWITNESS WHEREOF the undersigned Plenipotentiaries, being duly authorized there
 
 DONE at The Hague, this sixteenth day of December, one thousand, nine hundred and seventy, in three originals, each being drawn up in four authentic texts in the English, French, Russian and Spanish languages.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section48 (1).]
 
@@ -1654,7 +1654,7 @@ CONVINCEDthat collective State action for further harmonization and codification
 
 HAVEAGREED AS FOLLOWS:
 
-CHAPTER 1
+### CHAPTER 1
 
 General Provisions
 
@@ -1680,7 +1680,7 @@ Carriage Performed by State and Carriage of Postal Items
 
 3. Except as provided in paragraph 2 of this Article, the provisions of this Convention shall not apply to the carriage of postal items.
 
-CHAPTER II
+### CHAPTER II
 
 Documentation and Duties if the Parties relating to the Carriage of Passengers,
 
@@ -1820,7 +1820,7 @@ Formalities of Customs, Police or Other Public Authorities
 
 2. The carrier is under no obligation to enquire into the correctness or sufficiency of such information or documents.
 
-CHAPTER III
+### CHAPTER III
 
 Liability of the Carrier and Extent of, Compensation for Damage
 
@@ -1998,7 +1998,7 @@ Right of Resources against Third Parties
 
 Nothingin this Convention shall prejudice the question whether a person liable for damage in accordance with its provisions has a right of recourse against any other person.
 
-CHAPTER IV
+### CHAPTER IV
 
 Combined Carriage
 
@@ -2010,7 +2010,7 @@ Combined Carriage
 
 2. Nothing in this Convention shall prevent the parties in the case of combine carriage from inserting in the document of air carriage conditions relating to other modes of carriage, provided that the provisions of this Convention are observed as regards the carriage by air.
 
-CHAPTERV - Carriage by Air Performed by a Person other than the Contracting Carrier
+### CHAPTER V - Carriage by Air Performed by a Person other than the Contracting Carrier
 
 ARTICLE 39
 
@@ -2070,7 +2070,7 @@ Mutual Relations of Contracting and Actual Carriers
 
 Exceptas provided in Article 45, nothing in this Chapter shall affect the rights and obligations of the carriers between themselves, including any right of recourse or indemnification.
 
-CHAPTER VI
+### CHAPTER VI
 
 Other Provisions
 
@@ -2098,7 +2098,7 @@ Definition of Days
 
 Theterm “days” whenused in this Convention means calendar days, not working days.
 
-CHAPTER VII
+### CHAPTER VII
 
 Final Clauses
 
@@ -2194,7 +2194,7 @@ ThisConvention shall remain deposited in the archives of the international Civil
 
 _____________________________
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section48 (2).]
 
@@ -2202,7 +2202,7 @@ Modifications to the Convention for the Unification of Certain rules relating to
 
 International Carriage by Air
 
-CHAPTER 1
+### CHAPTER 1
 
 General Provisions
 
@@ -2226,7 +2226,7 @@ Carriage Performed by State and Carriage of Postal Items
 
 3. Except as provided in paragraph 2 of this Article, the provisions of this of Convention shall not apply to the carriage of postal items.
 
-CHAPTER II
+### CHAPTER II
 
 Documentation and Duties of the Parties relating to the Carriage of Passengers Baggage and Cargo
 
@@ -2358,7 +2358,7 @@ Formalities of Customs, Police or Other Public Authorities
 
 2. The carrier is under no obligation to enquire into the correctness or sufficiency of such information or documents.
 
-CHAPTER III
+### CHAPTER III
 
 Liability of the Carrier and Extension Compensation for Damage
 
@@ -2542,7 +2542,7 @@ Right to Resources against Third Parties
 
 Nothingin this Convention shall prejudice the question whether a person liable for damage in accordance with its provisions has a right of resources against any other person.
 
-CHAPTER IV
+### CHAPTER IV
 
 ARTICLE 38
 
@@ -2552,7 +2552,7 @@ Combined Carriage
 
 2. Nothing in this convention shall prevent the parties in the case of combined carriage from inserting in the documents of air carriage conditions relating to other modes of carriage, provided that the provisions of this convention are observed as regards the carriage by air.
 
-CHAPTER V
+### CHAPTER V
 
 Carriage by Air Performed by a Person other than the Contracting Carrier
 
@@ -2618,7 +2618,7 @@ Mutual Relations of Contracting and Actual Carrier
 
 Except as provided in Article 45, nothing in this Chapter shall affect the rights and obligations of the carriers between themselves, including any right of recourse or indemnification.
 
-CHAPTER VI
+### CHAPTER VI
 
 Other Provisions
 
@@ -2642,7 +2642,7 @@ Definition of Days
 
 Theexpression “days” whenused in this Convention means working days, not calendar days.
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 [Section 73(1).]
 
@@ -2844,7 +2844,7 @@ ThisConvention shall be deposited in the archives of the International Civil Avi
 
 ________________________
 
-FIFTH SCHEDULE
+## Fifth Schedule
 
 [Section73 (2)]
 
@@ -2868,7 +2868,7 @@ TAKINGINTO CONSIDERATION the objective and Principles enunciated in existing Con
 
 HAVEAGREED upon the following provisions:
 
-CHAPTER 1
+### CHAPTER 1
 
 Sphere of Application and General Provisions
 
@@ -3040,7 +3040,7 @@ Relationship between the Convention and the Protocol
 
 2. To the extent of any inconsistency between this Convention and the Protocol, the Protocol shall prevail.
 
-CHAPTER II
+### CHAPTER II
 
 Constitution of an International Interest
 
@@ -3050,7 +3050,7 @@ Formal Requirements
 
 Aninterest is constituted as an international interest under this Convention where the agreement creating or providing for the interestis in writing; relates to an object of which the chargor, conditional seller or lessor has power to dispose; enables the object to be identified in conformity with the Protocol; and in the case of a security agreement, enables the secured obligations to be determined, but without the need to state a sum or maximum sum secured.
 
-CHAPTER III
+### CHAPTER III
 
 Default Remedies
 
@@ -3150,7 +3150,7 @@ Derogation
 
 Intheir relations with each other, any two or more of the parties referred to in this Chapter may at any time, by agreement in writing, derogate from or vary the effect of any of the preceding provisions of this Chapter except Articles 8 (3) to (6), 9 (3) and (4), 13 (2) and 14.
 
-CHAPTER IV
+### CHAPTER IV
 
 The International Registration System
 
@@ -3208,7 +3208,7 @@ The Supervisory Authority and the Registrar
 
 5. The Registrar shall ensure the efficient operation of the International Registry and perform the functions assigned to it by this Convention, the protocol and the regulations.
 
-CHAPTER V
+### CHAPTER V
 
 Other Matters Relating To Registration
 
@@ -3318,7 +3318,7 @@ Access to the International Registration Facilities
 
 Noperson shall be denied access to the registration and search facilities of the International Registry on any ground other than its failure to comply with the procedures prescribed by this Chapter.
 
-CHAPTER VI
+### CHAPTER VI
 
 Privileges and Immunities of the Supervisory Authority and the Registrar
 
@@ -3340,7 +3340,7 @@ Legal Personality; Immunity
 
 6. The Supervisory Authority may waive the inviolability and immunity conferred by paragraph 4.
 
-CHAPTER VII
+### CHAPTER VII
 
 Liability of the Registrar
 
@@ -3356,7 +3356,7 @@ Liability and Financial Assurance
 
 4. The Registrar shall procure insurance or a financial guarantee covering the liability referred to in this Article to the extent determined by the Supervisory Authority, in accordance with the Protocol.
 
-CHAPTER VIII
+### CHAPTER VIII
 
 Effects of an International Interest as Against Third Parties
 
@@ -3408,7 +3408,7 @@ Effects of Insolvency
 
 (b) any rules of procedure relating to the enforcement of rights to property which is under the control or supervision of the insolvency administrator.
 
-CHAPTER IX
+### CHAPTER IX
 
 Assignments of Associated Rights and International Interests; Rights of Subrogation
 
@@ -3516,7 +3516,7 @@ Subrogation
 
 2. The priority between any interest within the preceding paragraph and a competing interest may be varied by agreement in writing between the holders of the respective interests but an assignee of a subordinated interest is not bound by an agreement to subordinate that interest unless at the time of the assignment a subordination had been registered relating to that agreement.
 
-CHAPTER X
+### CHAPTER X
 
 Rights or Interests Subject to Declarations by Contracting States
 
@@ -3542,7 +3542,7 @@ Registrable Non‐consensual Rights or Interests
 
 A Contractual State may at any time in a declaration deposit with the Depository of the Protocol list the categories of non‐consensual right or interest which shall be registrable under this Convention as regards any category of object as if the right or interest were an international interest and shall be registered accordingly. Such a declaration may be modified from time to time.
 
-CHAPTER XI
+### CHAPTER XI
 
 Application of the Convention to Sales
 
@@ -3552,7 +3552,7 @@ Sale and Prospective Sale
 
 ThisConvention shall apply to the sale or prospective sale of an object as provided for in the Protocol with any modifications therein.
 
-CHAPTER XII
+### CHAPTER XII
 
 Jurisdiction
 
@@ -3592,7 +3592,7 @@ Jurisdiction in respect of Insolvency Proceedings
 
 Theprovisions of this Chapter are not applicable to insolvency proceedings.
 
-CHAPTER XIII
+### CHAPTER XIII
 
 Relationship with other Conventions
 
@@ -3608,7 +3608,7 @@ Relationship with the UNIDROIT Convention on International Finance Leasing
 
 TheProtocol may determine the relationship between this Convention and the UNIDROIT Convention on International Finance Leasing, signed at Ottawa on 28 May 1988.
 
-CHAPTER XIV
+### CHAPTER XIV
 
 Final Provisions
 
@@ -3834,7 +3834,7 @@ MINDFULof the principles and objectives of the Convention on International Civil
 
 HAVEAGREED upon the following provisions relating to aircraft equipments:
 
-CHAPTER 1
+### CHAPTER 1
 
 Sphere of Application and General Provisions
 
@@ -3976,7 +3976,7 @@ Choice of Law
 
 3. Unlessotherwise agreed, the reference in the preceding paragraph to the law chosen by the parties is to the domestic rules of law of the designated State or, where that State comprises several territorial units, to the domestic law of the designated territorial unit.
 
-CHAPTER II
+### CHAPTER II
 
 Default Remedies, Priorities and Assignments
 
@@ -4136,7 +4136,7 @@ Debtor Provisions
 
 2. Nothing in the Convention or this Protocol affects the liability of a creditor for any breach of the agreement under the applicable law in so far as that agreement relates to an aircraft object.
 
-CHAPTER III
+### CHAPTER III
 
 Registry Provisions relating to International Interests in Aircraft Objects
 
@@ -4186,7 +4186,7 @@ international interest or the person in whose favour a prospective sale has been
 
 6. Nothing in the Convention shall preclude the Registrar from procuring insurance or a financial guarantee covering events for which the Registrar is not liable under Article 28 of the Convention.
 
-CHAPTER IV
+### CHAPTER IV
 
 Jurisdiction
 
@@ -4204,7 +4204,7 @@ Waver of Sovereign Immunity
 
 2. A waiver under the preceding paragraph must be in writing and contain a description of the aircraft object.
 
-CHAPTER V
+### CHAPTER V
 
 Relationship with other Conventions
 
@@ -4230,7 +4230,7 @@ Relationship with the UNIDROIT Convention on International Financial Leasing
 
 TheConvention shall supersede the UNIDROIT Convention on International Financial Leasing, signed at Ottawa on 28 May, 1988 as it relates to aircraft objects.
 
-CHAPTER VI
+### CHAPTER VI
 
 Final Provisions
 
@@ -4444,7 +4444,7 @@ ________________________________________
 
 ________________________
 
-SIXTH SCHEDULE
+## Sixth Schedule
 
 [Section3 (4).]
 
@@ -4496,13 +4496,13 @@ purpose.
 
 12. No member of the Board shall be personally liable for any act or omission done or made in good faith while engaged in the business of the Authority.
 
-CHAPTER C13
+### CHAPTER C 13
 
 CIVILAVIATION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Civil Aviation (Air Transport) (Licensing) Regulations.
 
@@ -4518,11 +4518,11 @@ List of Subsidiary Legislation
 
 7. Civil Aviation (Air Navigation) Regulations.
 
-CIVIL AVIATION (AIR TRANSPORT) (LICENSING) REGULATIONS
+### CIVIL AVIATION (AIR TRANSPORT) (LICENSING) REGULATIONS
 
-ARRANGEMENTOF REGULATIONS
+#### Arrangement of Regulations
 
-### PART I
+##### PART I
 
 General
 
@@ -4532,7 +4532,7 @@ REGULATION
 
 2. Interpretation.
 
-### PART II
+##### PART II
 
 Licences for scheduled journeys
 
@@ -4554,7 +4554,7 @@ Licences for scheduled journeys
 
 11. Surrender of licence.
 
-### PART III
+##### PART III
 
 Permits for flights other than scheduled journeys
 
@@ -4568,7 +4568,7 @@ Permits for flights other than scheduled journeys
 
 16. Revocation or suspension of permits.
 
-### PART IV
+##### PART IV
 
 General provisions
 
@@ -4594,17 +4594,17 @@ General provisions
 
 27. Offences by officers of the body corporate.
 
-SCHEDULES
+##### Schedules
 
-FIRST SCHEDULE
+##### First Schedule
 
 Applications for licences
 
-SECOND SCHEDULE
+##### Second Schedule
 
 Publication of decisions
 
-THIRD SCHEDULE
+##### Third Schedule
 
 ` Applications for permits
 
@@ -4612,17 +4612,17 @@ CIVIL AVIATION (AIR TRANSPORT) (LICENSING) REGULATIONS
 
 undersection 24
 
-[Commencement.][1st December, 1965]
+[Commencement.] [1st December, 1965]
 
-### PART I
+#### PART I
 
 General
 
-1. Short title
+##### 1. Short title
 
 TheseRegulations may be cited as the Civil Aviation (Air Transport) (Licensing) Regulations.
 
-2. Interpretation
+##### 2. Interpretation
 
 (1) In these Regulations, unless the context otherwise requires‐
 
@@ -4648,15 +4648,15 @@ Providedthat a member of a club carried in an aircraft belonging to the club for
 
 [Cap. 123.]
 
-### PART II
+#### PART II
 
 Licencesfor scheduled journeys
 
-3. Application of Part II
+##### 3. Application of Part II
 
 ThisPart shall not apply to the carriage of passengers, mail or cargo by air for hire or reward upon journeys other than scheduled journeys.
 
-4. Restriction of operation of aircraft without a licence
+##### 4. Restriction of operation of aircraft without a licence
 
 (1) Subject to the provisions of these Regulations, it shall not be lawful for any person to use any aircraft in Nigeria for the carriage of passengers, mail or cargo for hire or reward upon any scheduled journey between two places of which at least one is in Nigeria, except under and in accordance with the provisions of a licence or a provisional licence.
 
@@ -4668,7 +4668,7 @@ ThisPart shall not apply to the carriage of passengers, mail or cargo by air for
 
 (b) in accordance with the terms of any permission granted by the Minister pending the completion of negotiations for such an agreement as aforesaid.
 
-5. Power of the Minister to grant a licence
+##### 5. Power of the Minister to grant a licence
 
 (1) The Minister may grant to any person applying therefore a licence to use in Nigeria, for the carriage of passengers, mail or cargo for hire or reward, such aircraft, on such scheduled journeys, subject to such conditions as may be specified respectively in the licence.
 
@@ -4684,17 +4684,17 @@ ThisPart shall not apply to the carriage of passengers, mail or cargo by air for
 
 (3) Any licence may if the Minister thinks fit be limited to the carriage of passengers or to the carriage of cargo.
 
-6. Application of First Schedule
+##### 6. Application of First Schedule
 
 Theprovisions set out in the First Schedule to these Regulations shall have effect in relation to applications for licences.
 
-7. Period of licence
+##### 7. Period of licence
 
 TheMinister may grant licences to remain in force for such period as he may in each case determine, commencing on the date on which the licence is expressed to take effect:
 
 Providedthat if, on the date of the expiration of a licence (herein referred to as the expiring licence), an application to the Minister by the holder of the expiring licence is pending for the grant of a new licence in substitution for or in continuance of the expiring licence, the expiring licence shall continue in force until such application is granted or refused.
 
-8. Power of the Minister to grant a provisional licence
+##### 8. Power of the Minister to grant a provisional licence
 
 (1) The Minister may if he thinks fit, pending the determination of an application for a licence, or a negotiation for a bilateral agreement, grant to the applicant a provisional licence to use in Nigeria for the carriage of passengers, mail or cargo for hire or reward such aircraft, on such scheduled journeys (being journeys of a kind to which the application relates), subject to such conditions as may be specified respectively in such provisional licence.
 
@@ -4702,11 +4702,11 @@ Providedthat if, on the date of the expiration of a licence (herein referred to 
 
 (3) Any provisional licence may, if the Minister thinks fit, be limited to the carriage of passengers or to carriage of cargo.
 
-9. Publication of decision of the Minister
+##### 9. Publication of decision of the Minister
 
 TheMinister shall cause to be published in the manner prescribed in the Second Schedule to these Regulations such particulars of his decisions on applications for licences and of his decisions to revoke or suspend a licence as are prescribed in the said Second Schedule.
 
-10. Revocation or suspension of licence
+##### 10. Revocation or suspension of licence
 
 (1) Subject to the provisions of this regulation, the Minister may revoke or suspend a licence if‐
 
@@ -4726,21 +4726,21 @@ TheMinister shall cause to be published in the manner prescribed in the Second S
 
 (3) The expression "officer" in this regulation means a director, general manager, secretary or other similar officer, and includes any person who purports to act in any such capacity.
 
-11. Surrender of licence
+##### 11. Surrender of licence
 
 A licence may at any time be surrendered by the holder to the Minister for cancellation; and if, during the currency of a licence, the holder applies to the Minister for a new licence in substitution for the current licence, he shall, if a new licence is granted, surrender the current licence for cancellation on the date from which the new licence is expressed to take effect.
 
-### PART III
+#### PART III
 
 Permits for flights other than scheduled journeys
 
-12. Application of Part III
+##### 12. Application of Part III
 
 ThisPart shall not apply to the carriage of passengers, mail or cargo by air for hire or reward on
 
 scheduled journeys.
 
-13. Restriction of the operation of air‐craftwithout permit
+##### 13. Restriction of the operation of air‐craftwithout permit
 
 (1) Subject to the provisions of these Regulations, it shall not be lawful for any person to use in Nigeria any aircraft for the provision of any air service except under, and in accordance with the conditions of, a permit or a provisional permit.
 
@@ -4748,17 +4748,17 @@ scheduled journeys.
 
 (3) Nothing in this regulation shall affect the right of any person to use in Nigeria an aircraft registered in a State (other than Nigeria) which is for the time being a party to the Convention on Civil Aviation signed at Chicago on 7 December, 1944, for the sole purpose of the carriage of passengers, none of whom are taken on or discharged from the aircraft in Nigeria or the carriage of cargo or mail, none of which is taken on or discharged from the aircraft in Nigeria.
 
-14. Power of the Minister to grant a permit
+##### 14. Power of the Minister to grant a permit
 
 (1) The Minister may grant to any person applying therefore, a permit to use in Nigeria such aircraft for the provision of such air services (other than services such as are referred to in paragraph (1) of regulation 4 of these Regulations), for such period and on such conditions as may be specified respectively in the permit.
 
 (2) The Minister may if he thinks fit, pending the determination of an application for a permit, grant to the applicant a provisional permit to use in Nigeria such aircraft, for the provision of such air services (being services of a kind to which the application relates and in respect of which a permit can be granted under paragraph (1) of this regulation), subject to such conditions as may be specified respectively in the provisional permit; and any provisional permit so granted shall remain in force until the application is determined but, on such determination, shall come to an end.
 
-15. Application of the Third Schedule
+##### 15. Application of the Third Schedule
 
 Theprovisions set out in the Third Schedule to these Regulations shall have effect in relation to an application for permits.
 
-16. Revocation or suspension of permits
+##### 16. Revocation or suspension of permits
 
 (1) The Minister may revoke or suspend any permit if‐
 
@@ -4770,15 +4770,15 @@ Theprovisions set out in the Third Schedule to these Regulations shall have effe
 
 (2) The expression "officer" in this regulation means a director, general manager, secretary or other similar officer and includes any person who purports to act in any such capacity.
 
-### PART IV
+#### PART IV
 
 General provisions
 
-17. Condition of licences or permits
+##### 17. Condition of licences or permits
 
 Itshall be a condition of every licence or permit that the requirements of any law or instrument having the force of law, for the time being in force in Nigeria, relating to air navigation or air transport shall be complied with at all times during the currency of the licence or permit in connection with all journeys made under the licence or permit.
 
-18. Licence or permit not to be transferred
+##### 18. Licence or permit not to be transferred
 
 A licence or permit shall not be capable of being transferred or assigned:
 
@@ -4788,19 +4788,19 @@ thebusiness of the holder of a licence or permit, the person for the time being 
 
 licenceor permit in respect of the services authorised by the existing licence or permit, be entitled to provide the air services authorised by the existing licence or permit subject to the conditions thereof, until the application is determined.
 
-19. Publication of applications
+##### 19. Publication of applications
 
 (1) Subject to the provisions of this regulation, the Minister shall cause to be published in the Gazette a notice giving such particulars of any application for a licence or permit received by him as he may consider necessary, and specifying a date, not less than 28 days after the publication of the notice, by which any representations or objections may be made to the Minister, in the manner provided by regulation 20 of these Regulations, with respect to the application by any interested person and the Minister shall not proceed to determine any application until after the date so specified in relation thereto.
 
 (2) If an application is made to the Minister for a licence or permit to remain in force for a period not exceeding thirty days and it appears to the Minister that it is in the public interest that such application should be determined with expedition the Minister may proceed to determine the application notwithstanding that paragraph (1) of this regulation has not been complied with; and in any such case the provisions of the said paragraph (1) shall not apply in relation to such application.
 
-20. Objections
+##### 20. Objections
 
 (1) Every representation or objection with regard to an application for a licence or a permit shall be in writing and must be signed by the objector, or, if the representation or objection is made by any corporate body it shall be signed by any person duly authorised in that behalf by such body.
 
 (2) Every representation or objection shall state the specific grounds on which it is based and shall specify any conditions which it is desired should be attached to the licence or permit if granted.
 
-21. Matters to be considered before the granting of licence or permit
+##### 21. Matters to be considered before the granting of licence or permit
 
 TheMinister shall, in determining any application for a licence or a permit, have regard generally to the desirability of co‐ordinating and developing air services with the object of ensuring the most effective service to the public while avoiding uneconomic overlapping of services and to the interests of the
 
@@ -4824,11 +4824,11 @@ public,including those of persons requiring or likely to require air services as
 
 (i) and there shall be taken into consideration objections or representations duly made in accordance with the provisions of these Regulations, provided that the Minister shall not be required to consider any objection or representation which in his view is frivolous or vexatious.
 
-22. Attachment of conditions
+##### 22. Attachment of conditions
 
 TheMinister may attach such conditions to any licence or permit as he thinks fit having regard to the nature and circumstances of the applications in respect of which the permit is granted and may vary, suspend or add to any such conditions so attached from time to time by notice in writing to the holder of such licence or permit.
 
-23. Holder of licence to make return
+##### 23. Holder of licence to make return
 
 Withoutprejudice to the generality of regulation 22 of these Regulations, the conditions which may be attached to any licence or permit shall include‐
 
@@ -4836,13 +4836,13 @@ Withoutprejudice to the generality of regulation 22 of these Regulations, the co
 
 (b) conditions as to the fares, freight or other charges to be charged by the holder of the licence or permit in respect of any air service provided thereunder.
 
-24. No right to continuance of benefits of licence or permit
+##### 24. No right to continuance of benefits of licence or permit
 
 Nothingin these Regulations shall confer upon the holder of a licence or permit or upon any other person any right to the continuance of any benefits arising from the provisions of these Regulations or from any licence or permit granted thereunder or from any conditions attached to any such licence or
 
 permit.
 
-25. Fees payable for a licence or permit
+##### 25. Fees payable for a licence or permit
 
 (1) Upon the grant of any licence or permit the person to whom the same is granted shall pay to the Minister, on the day on which the licence or permit is expressed to take effect, a fee of twenty naira in respect of each year or part of a year of the period for which the licence or permit is expressed to remain in force.
 
@@ -4850,19 +4850,19 @@ permit.
 
 (3) No refund of any fee paid in respect of the grant of a licence or permit or a provisional licence or permit shall be made on the surrender of the licence or permit or otherwise, save where a licence or permit is surrendered before its normal date of expiry upon the grant of a new licence or permit, in substitution for the surrendered licence or permit, authorising a service over the same route, in which case there shall be refunded the sum of twenty naira for each full year of the unexpired period of the licence or permit but the holder shall in addition to the normal fee for the new licence or permit pay an additional fee of four naira.
 
-26. Reference to include provisional licence
+##### 26. Reference to include provisional licence
 
 Anyreference in regulations 17, 22, 23 or 24 of these Regulations to a licence or a permit shall unless the context otherwise requires be construed as including a reference to a provisional licence or a provisional permit, as the case may be.
 
-27. Offences by officers of the body corporate
+##### 27. Offences by officers of the body corporate
 
 Where an offence against these Regulations has been committed by a body corporate, every person who, at the time of the commission of the offence was a director, general manager, secretary or other similar officer of the body corporate, or was purporting to act in any such capacity, shall be deemed to be guilty of that offence, unless he proves that the offence was committed without his consent or connivance and that he exercised all such diligence to prevent the commission of the offence as he ought to have exercised having regard to the nature of his functions in that capacity and to all the
 
 circumstances.
 
-SCHEDULES
+#### Schedules
 
-FIRST SCHEDULE
+#### First Schedule
 
 1. Applicationsfor licences shall be made in writing to the Minister and shall be addressed to‐ The Minister, Ministry of Aviation, Abuja.
 
@@ -4902,7 +4902,7 @@ Providedthat an application for a licence may, in the discretion of the Minister
 
 5. On receipt of the application, the Minister shall be entitled to request the applicant to supply such further information as he may reasonably require; and the applicant shall supply the Minister with any further information so requested by him.
 
-SECOND SCHEDULE
+#### Second Schedule
 
 Publication of decisions
 
@@ -4936,7 +4936,7 @@ Publication of decisions
 
 (v) the grounds on which the licence is revoked or suspended.
 
-THIRD SCHEDULE
+#### Third Schedule
 
 Applications for permits
 
@@ -4958,9 +4958,9 @@ Applications for permits
 
 3. On receipt of the application, the Minister shall be entitled to request the applicant to supply such further information as he may reasonably require, and the applicant shall supply the Minister with any further information so requested by him.
 
-CIVIL AVIATION (FEES) REGULATIONS
+### CIVIL AVIATION (FEES) REGULATIONS
 
-ARRANGEMENTOF REGULATIONS
+#### Arrangement of Regulations
 
 REGULATION
 
@@ -4992,21 +4992,21 @@ REGULATION
 
 14. Power to amend fees.
 
-SCHEDULES
+##### Schedules
 
-FIRST SCHEDULE
+##### First Schedule
 
 Landing fees
 
-SECOND SCHEDULE
+##### Second Schedule
 
 Airports
 
-THIRD SCHEDULE
+##### Third Schedule
 
 Accommodation fees
 
-FOURTH SCHEDULE
+##### Fourth Schedule
 
 Fees for certificates, licences, etc.
 
@@ -5014,13 +5014,13 @@ CIVIL AVIATION (FEES) REGULATIONS
 
 underRegulation 78 of the Civil Aviation (Air Navigation) Regulations
 
-[Commencement.][1st December, 1965]
+[Commencement.] [1st December, 1965]
 
-1. Short title
+#### 1. Short title
 
 TheseRegulations may be cited as the Civil Aviation (Fees) Regulations.
 
-2. Interpretation
+#### 2. Interpretation
 
 (1) In these Regulations‐
 
@@ -5048,21 +5048,21 @@ aircraftin the opinion of the Minister conforms;
 
 [Cap. I23.]
 
-3. Aircraft landing fee
+#### 3. Aircraft landing fee
 
 Subjectto the provisions of these Regulations, the fee payable in respect of any landing by an aircraft shall be the standard landing fee.
 
-4. Helicopter landing fee
+#### 4. Helicopter landing fee
 
 The fee payable in respect of a landing by a helicopter shall be one half of the standard landing fee
 
 applicableto it.
 
-5. Passengers' fees for services
+#### 5. Passengers' fees for services
 
 Anypassenger leaving a Government airport on an international flight shall pay a charge of five naira in respect of services provided at such airport.
 
-6. Powers of Minister
+#### 6. Powers of Minister
 
 (1) The Minister may‐
 
@@ -5082,7 +5082,7 @@ Anypassenger leaving a Government airport on an international flight shall pay a
 
 other than public transport or aerial work.
 
-7. Exemption from landing fee
+#### 7. Exemption from landing fee
 
 (1) Subject to the provisions of this regulation, no landing fee shall be payable in respect of a landing by an aircraft at an airport (in this paragraph referred to as "the Government airport") at the end of a flight in respect of which all the following conditions were satisfied‐
 
@@ -5100,7 +5100,7 @@ other than public transport or aerial work.
 
 (b) the aircraft has not during the aforesaid period of one hour landed at any place other than the Government airport.
 
-8. Fees for night landing
+#### 8. Fees for night landing
 
 Thereshall be payable in respect of a night landing, in addition to any other fee payable under these Regulations in respect of the landing, the following fee‐
 
@@ -5108,7 +5108,7 @@ Thereshall be payable in respect of a night landing, in addition to any other fe
 
 (b) in any other case, a fee equal to one half of the standard landing fee applicable to the aircraft.
 
-9. Minister's power of exemption
+#### 9. Minister's power of exemption
 
 TheMinister may in his discretion and subject to such conditions or limitations as he thinks fit, exempt from payment of any or all landing fees any of the following classes of aircraft or any aircraft of any such
 
@@ -5124,15 +5124,15 @@ class‐
 
 (e) aircraft belonging to or employed in the service of any other state or of any person or body entitled to diplomatic privileges.
 
-10. Fees for services rendered on landing
+#### 10. Fees for services rendered on landing
 
 Thelanding fees provided for in these Regulations shall in the case of an airport for the time being designated as a customs airport, pursuant regulations 66 of the Air Navigation Regulations, include the use of facilities for the inward and outward clearance by customs, aircraft, passengers and passengers' baggage, and for immigration and health facilities.
 
-11. No reduction of fees
+#### 11. No reduction of fees
 
 Notwithstandinganything to the contrary contained in these Regulations, no reduction of landing fees shall be made by reason of the unavailability of any airport, air route facility, airway facility, or other facility whatsoever.
 
-12. Housing and parking fees
+#### 12. Housing and parking fees
 
 (1) There shall be payable in respect of the accommodation of an aircraft at a Government airport, a fee determined in accordance with the Third Schedule to these Regulations by reference to the space occupied by the aircraft, such fee being, for each hour or part of an hour that the aircraft is accommodated in a hangar, the fee specified in the said Schedule as the housing fee, and, for each hour or part of an hour that the aircraft is accommodated otherwise than in a hangar, the fees specified therein as the parking fee:
 
@@ -5144,13 +5144,13 @@ Providedthat, if the period between the arrival of an aircraft at a Government a
 
 (3) The person in charge of a Government airport, or any person authorised by him for the purpose may, for reasons of safety or for any other reason which, in his absolute discretion, he may consider good and sufficient for the proper conduct and use of the airport, at any time order any aircraft on the airport to be housed in a hangar, and thereupon the fee payable in respect of the accommodation of the aircraft in a hangar shall become payable.
 
-13. Licensing fees
+#### 13. Licensing fees
 
 Theprovisions of the Fourth Schedule to these Regulations shall have effect with respect to the fees to be paid in connection with the certificates, licences, and other documents, and with examinations, tests, inspections, investigations, permissions and approvals, required by or for the purposes of the Air Navigation Regulations or any regulations made thereunder.
 
 [Fourth Schedule.]
 
-14. Power to amend fees
+#### 14. Power to amend fees
 
 TheMinister may at any time by notice in the Federal Gazette, amend any of the fees specified in the
 
@@ -5158,9 +5158,9 @@ First,Third and Fourth Schedules hereto.
 
 [First,Third and Fourth Schedules.]
 
-SCHEDULES
+#### Schedules
 
-FIRST SCHEDULE
+#### First Schedule
 
 Table of Landing Fees
 
@@ -5180,7 +5180,7 @@ Exceeding88,000 lbs. (40,000 kgs) N1.40 kobo for each 2,200 lbs
 
 (1,000kgs) or part thereof
 
-SECOND SCHEDULE
+#### Second Schedule
 
 Lagos
 
@@ -5188,7 +5188,7 @@ Kano
 
 Port Harcourt
 
-THIRD SCHEDULE
+#### Third Schedule
 
 Accommodation Fees
 
@@ -5220,7 +5220,7 @@ Andwhere the space occupied exceeds 4,000 sq. ft. in respect of each additional
 
 _____________________
 
-FOURTH SCHEDULE
+#### Fourth Schedule
 
 Fees for certificates, licences, etc.
 
@@ -5734,11 +5734,11 @@ Thefees to be paid for an application for the approval of‐
 
 The fee to be paid for an official medical examination for the purposes of the Air Navigation Regulations 1965 or any regulations made thereunder shall, unless otherwise provided, be N200.
 
-CIVIL AVIATION (AIRCRAFT PERFORMANCE) REGULATIONS
+### CIVIL AVIATION (AIRCRAFT PERFORMANCE) REGULATIONS
 
 [L.N.10 of 1966.]
 
-ARRANGEMENTOF REGULATIONS
+#### Arrangement of Regulations
 
 REGULATION
 
@@ -5766,13 +5766,13 @@ CIVIL AVIATION (AIRCRAFT PERFORMANCE) REGULATIONS
 
 underregulation 24 (1) of the Civil Aviation
 
-[Commencement.][1st December, 1965]
+[Commencement.] [1st December, 1965]
 
-1. Short title
+#### 1. Short title
 
 TheseRegulations may be cited as the Civil Aviation (Aircraft Performance) Regulations.
 
-2. Interpretation
+#### 2. Interpretation
 
 (1) In these Regulations, unless the context otherwise requires‐
 
@@ -5824,7 +5824,7 @@ Providedthat, if, in the case of an aeroplane in respect of which there is in fo
 
 (6) Nothing in these Regulations shall apply to any aircraft flying solely for the purpose of training persons to perform duties in aircraft. Weight and performance of public transport aeroplanes having no performance group classification in their certificates of airworthiness
 
-3. Aircraft with no performance group classification
+#### 3. Aircraft with no performance group classification
 
 (1) With reference to regulation 24 of the Air Navigation Regulations, an
 
@@ -5840,7 +5840,7 @@ aeroplane registered in Nigeria in respect of which there is in force under thes
 
 (c)conditions 10 to 17 apply to all aeroplanes to which this regulation applies, of which the specified maximum total weight authorised does not exceed 12,500 lbs., and which comply with condition 1 (a) or condition 1 (b) or with both these conditions.
 
-4. Condition as to weight of aircraft with no performance group classification
+#### 4. Condition as to weight of aircraft with no performance group classification
 
 Theconditions referred to in regulation 3 of these Regulations are as follows‐
 
@@ -6012,11 +6012,11 @@ Aeroplanes classified as aeroplanes of performance group A in
 
 their certificates of airworthiness
 
-5. Aircraft of performance group A
+#### 5. Aircraft of performance group A
 
 Withreference to regulation 24 of the Air Navigation Regulations, an aeroplane registered in Nigeria in respect of which there is in force under those Regulations a certificate of airworthiness in which the aeroplane is designated as being of performance group A, shall not fly for the purpose of public transport unless the weight of the aeroplane at the commencement of the take‐off run is such that the conditions set out in regulation 6 of these Regulations are satisfied.
 
-6. Condition as to weight of aircraft with performance group A
+#### 6. Condition as to weight of aircraft with performance group A
 
 Theconditions referred to in regulation 5 are as follows‐
 
@@ -6080,11 +6080,11 @@ Providedthat if an alternate aerodrome is designated in the flight plan, the spe
 
 Weight and performance of public transport aeroplanes classified as aeroplanes of performance group C or of performance group D in their certificates of airworthiness
 
-7. Aircraft of performance groups C and D
+#### 7. Aircraft of performance groups C and D
 
 Withreference to regulation 24 of the Air Navigation Regulations, an aeroplane registered in Nigeria in respect of which there is in force under those Regulations a certificate of airworthiness in which the aeroplane is designated as being of performance group C or performance group D, shall not fly for the purpose of public transport unless the weight of the aeroplane at the commencement of the take‐off run is such that the conditions set out in regulation 8 of these Regulations are satisfied.
 
-8. Conditions as to weight of aircraft of performance groups C and D
+#### 8. Conditions as to weight of aircraft of performance groups C and D
 
 Theconditions referred to in regulation 7 of these Regulations are as follows‐
 
@@ -6150,11 +6150,11 @@ Aeroplanes classified as aeroplanes of performance group X in their
 
 certificates of airworthiness
 
-9. Aircraft of performance group X
+#### 9. Aircraft of performance group X
 
 Withreference to regulation 24 of the Air Navigation Regulations, an aeroplane in respect of which there is in force under those Regulations a certificate of airworthiness in which the aeroplane is designated as being of performance group X, shall not fly for the purpose of public transport unless the weight of the aeroplane at the commencement of take‐off is such that the conditions set out in regulation 10 are satisfied.
 
-10. Condition as to weight of aircraft of performance group X
+#### 10. Condition as to weight of aircraft of performance group X
 
 Theconditions referred to in regulation 9 of these Regulations are as follows‐
 
@@ -6220,7 +6220,7 @@ CIVIL AVIATION (BIRTHS, DEATHS AND MISSING PERSONS)
 
 REGULATIONS
 
-ARRANGEMENTOF REGULATIONS
+#### Arrangement of Regulations
 
 REGULATION
 
@@ -6240,25 +6240,25 @@ REGULATION
 
 8. Rectification of errors.
 
-SCHEDULES
+##### Schedules
 
-FIRST SCHEDULE
+##### First Schedule
 
 Form of notification of a birth
 
-SECOND SCHEDULE
+##### Second Schedule
 
 Form of a notification of a death
 
-THIRD SCHEDULE
+##### Third Schedule
 
 Record of births
 
-FOURTH SCHEDULE
+##### Fourth Schedule
 
 Record of deaths
 
-FIFTH SCHEDULE
+##### Fifth Schedule
 
 Record of missing persons
 
@@ -6266,13 +6266,13 @@ CIVIL AVIATION (BIRTHS, DEATHS AND MISSING PERSONS)
 
 REGULATIONS
 
-[Commencement.][1st December, 1965]
+[Commencement.] [1st December, 1965]
 
-1. Short title
+#### 1. Short title
 
 TheseRegulations may be cited as the Civil Aviation (Births, Deaths and Missing Persons) Regulations.
 
-2. Interpretation
+#### 2. Interpretation
 
 (1) In these Regulations unless the content otherwise requires‐
 
@@ -6290,7 +6290,7 @@ TheseRegulations may be cited as the Civil Aviation (Births, Deaths and Missing 
 
 [Cap. 123.]
 
-3. Returns relating to births and deaths by owners of aircraft
+#### 3. Returns relating to births and deaths by owners of aircraft
 
 (1) The owner of an aircraft registered in Nigeria shall, as soon as is practicable but not later than six months after the occurrence in any part of the world of a birth or death in the aircraft, or a traveller in the aircraft who is killed on the journey in consequence of an accident, transmit to the Minister a return of such birth or death in the form, in accordance with the instructions, and containing the particulars prescribed in the First Schedule to these Regulations (in the case of a birth) or the Second Schedule to these Regulations (in the case of a death):
 
@@ -6304,7 +6304,7 @@ Providedthat if all such particulars are not known to the person in command of a
 
 (3) Where an aircraft has been bona fide demised, let or hired out for a period exceeding fourteen days to any other person by the owner thereof, and no pilot, commander, navigator or operative member of the crew of the aircraft is in the employment of the owner, the provisions of this regulation shall have effect as though for references to the owner there were substituted references to the person to whom the aircraft has been so demised, let, or hired out.
 
-4. Records to be kept by Minister
+#### 4. Records to be kept by Minister
 
 TheMinister shall keep‐
 
@@ -6320,11 +6320,11 @@ TheMinister shall keep‐
 
 [Fifth Schedule.]
 
-5. Transmission of copies of entries to appropriate registrar
+#### 5. Transmission of copies of entries to appropriate registrar
 
 TheMinister shall within seven days of the completion of an entry in any record kept in his Ministry pursuant to the provisions of these Regulations cause a certified copy of such entry to be transmitted to the appropriate registrar.
 
-6. Determination of appropriate registrar
+#### 6. Determination of appropriate registrar
 
 For the purpose of these Regulations, the appropriate registrar shall be ascertained as follows‐
 
@@ -6334,17 +6334,17 @@ For the purpose of these Regulations, the appropriate registrar shall be ascerta
 
 (c) in every other case, a certified copy of an entry in the record of births, deaths, or missing persons shall be sent to whichever registrar may be thought appropriate.
 
-7. Saving for father of illegitimate child
+#### 7. Saving for father of illegitimate child
 
 In the case of the birth of an illegitimate child, the name of any person as father of such child shall not be entered in any return or record of particulars of the birth of such child unless the mother of the child and the person acknowledging himself to be the father of the child shall have signed a completed form of return as informants.
 
-8. Rectification of error
+#### 8. Rectification of error
 
 (1) If the Minister is satisfied that there is an error or omission in any entry made in the record of births, deaths or missing persons kept by him pursuant to regulation 4 of these Regulations, he may, in accordance with evidence of the true facts relating to the entry, rectify it in such manner as may appear to him appropriate.
 
 (2) Within seven days after the correction of any entry in his records in accordance with this regulation, the Minister shall cause a certified copy of such corrected entry to be transmitted to the appropriate registrar.
 
-FIRST SCHEDULE
+#### First Schedule
 
 (Form of notification of a birth)
 
@@ -6392,7 +6392,7 @@ Notes
 
 Exceptin the circumstances mentioned at (e) above only one person (usually the mother or father) should act as informant.
 
-SECOND SCHEDULE
+#### Second Schedule
 
 (Form of notification of a death)
 
@@ -6458,7 +6458,7 @@ In the case of children under the age of sixteen years, the words "son of' or "d
 
 (h) The informant's full names, relationship (if any) to deceased, and full postal address should be stated.
 
-THIRD SCHEDULE
+#### Third Schedule
 
 Record of births in aircraft registered in Nigeria
 
@@ -6490,7 +6490,7 @@ Record of births in aircraft registered in Nigeria
 
 ________________________
 
-FOURTH SCHEDULE
+#### Fourth Schedule
 
 Recordof death in aircraft registered in Nigeria
 
@@ -6522,7 +6522,7 @@ Recordof death in aircraft registered in Nigeria
 
 ________________________
 
-FIFTH SCHEDULE
+#### Fifth Schedule
 
 Persons missing and believed to have died in consequence of accident to aircraft registered in Nigeria
 
@@ -6554,19 +6554,19 @@ ____________________
 
 CIVIL AVIATION RULES OF THE AIR AND AIR TRAFFIC CONTROL
 
-ARRANGEMENTOF RULES
+#### Arrangement of Rules
 
 RULE
 
 1.Short title.
 
-### PART I
+##### PART I
 
 Interpretation
 
 2. Interpretation.
 
-### PART II
+##### PART II
 
 General
 
@@ -6582,7 +6582,7 @@ General
 
 8. Practice instrument approaches.
 
-### PART III
+##### PART III
 
 Lights and other signals to be shown by aircraft
 
@@ -6602,7 +6602,7 @@ Lights and other signals to be shown by aircraft
 
 16. Airships.
 
-### PART IV
+##### PART IV
 
 General flight rules
 
@@ -6620,13 +6620,13 @@ General flight rules
 
 23. Choice of VRF or IFR.
 
-### PART V
+##### PART V
 
 Visual Flight Rules
 
 24.Visual Flight Rules.
 
-### PART VI
+##### PART VI
 
 Instrument Flight Rules
 
@@ -6642,7 +6642,7 @@ Instrument Flight Rules
 
 30. Communication failure.
 
-### PART VII
+##### PART VII
 
 Aerodrome traffic rules
 
@@ -6662,7 +6662,7 @@ Aerodrome traffic rules
 
 38. Commander's duty at Unit.
 
-### PART VIII
+##### PART VIII
 
 Aerodrome signals and markings visual and aural signals
 
@@ -6684,7 +6684,7 @@ Aerodrome signals and markings visual and aural signals
 
 47. Warning signals to aircraft in flight.
 
-### PART IX
+##### PART IX
 
 Ground lighting
 
@@ -6702,7 +6702,7 @@ Ground lighting
 
 54. Obstruction lights.
 
-### PART X
+##### PART X
 
 Air traffic control
 
@@ -6712,7 +6712,7 @@ Air traffic control
 
 57. Prohibition of unlicenced air traffic controllers and student air traffic controllers.
 
-### PART XI
+##### PART XI
 
 Flight over an area in which search and visual operations would be difficult
 
@@ -6722,17 +6722,17 @@ CIVIL AVIATION RULES OF THE AIR AND AIR TRAFFIC CONTROL
 
 underregulation 56 (1) of the Civil Aviation (Air Navigation) Regulations
 
-[Commencement.][1st December, 1965]
+[Commencement.] [1st December, 1965]
 
-1. Short title
+#### 1. Short title
 
 TheseRules may be cited as the Civil Aviation Rules of the Air and Air Traffic Control.
 
-### PART I
+#### PART I
 
-Interpretation
+##### Interpretation
 
-2. Interpretation
+##### 2. Interpretation
 
 (1) In these Rules, unless the context otherwise requires‐
 
@@ -6774,11 +6774,11 @@ Rules;
 
 [Cap. I23.]
 
-### PART II
+#### PART II
 
 General
 
-3. Application of Rules to aircraft
+##### 3. Application of Rules to aircraft
 
 TheseRules, in so far as they are applicable in relation to aircraft, shall, subject to the provisions of rule 31 of these Rules, apply in relation to
 
@@ -6786,17 +6786,17 @@ TheseRules, in so far as they are applicable in relation to aircraft, shall, sub
 
 (b) all aircraft registered in Nigeria, wherever they may be.
 
-4. Misuse of signals and markings
+##### 4. Misuse of signals and markings
 
 (1) A signal or marking to which a meaning is given by these Rules or which is required by these Rules to be used in circumstances or for a purpose therein specified, shall not be used except with that meaning, or for that purpose.
 
 (2) A person in an aircraft or on an aerodrome or at any place at which an aircraft is taking off or landing shall not make any signal which may be confused with a signal specified in these Rules, and, except with lawful authority, shall not make any signal which he knows or ought reasonably to know to be a signal in use for signalling to or from any naval, military or air force aircraft.
 
-5. Reporting hazardous conditions
+##### 5. Reporting hazardous conditions
 
 Thecommander of an aircraft shall, on meeting with hazardous conditions in the course of a flight, or as soon as possible thereafter, send to the appropriate air traffic control unit by the quickest means available information containing such particulars of the hazardous conditions as may be pertinent to the safety of other aircraft.
 
-6. Low flying
+##### 6. Low flying
 
 (1) Subject to the provisions of paragraphs (6) and (7) of this rule, an aircraft other than a helicopter shall not fly over any congested area of a city, town or settlement below‐
 
@@ -6848,7 +6848,7 @@ Providedthat in the case of practising approaches to landing as aforesaid such p
 
 (8) Nothing in this rule shall apply to any captive balloon or kite.
 
-7. Simulated instrument flight
+##### 7. Simulated instrument flight
 
 (1) An aircraft shall not be flown in simulated instrument flight conditions unless‐
 
@@ -6862,7 +6862,7 @@ Providedthat in the case of practising approaches to landing as aforesaid such p
 
 "simulated instrument flight" means a flight during which mechanical or optical devices are used in order to reduce the field of vision or the range of visibility from the cockpit of the aircraft.
 
-8. Practice instrument approaches
+##### 8. Practice instrument approaches
 
 WithinNigeria an aircraft shall not carry out instrument approach practise when flying in visual meteorological conditions unless‐
 
@@ -6870,11 +6870,11 @@ WithinNigeria an aircraft shall not carry out instrument approach practise when 
 
 (b) if the flight is not being carried out in simulated instrument flight conditions, a competent observer is carried in such a position in the aircraft that he has an adequate field of vision and can readily communicate with the pilot flying the aircraft.
 
-### PART III
+#### PART III
 
-Lights and other signals to be shown by aircraft
+##### Lights and other signals to be shown by aircraft
 
-9. Lights and other signals to be shown by aircraft
+##### 9. Lights and other signals to be shown by aircraft
 
 (1) For the purposes of this Part of these Rules, the horizontal plane of a light shown by an aircraft means the plane which would be the horizontal plane passing through the source of that light, if the aircraft were in level flight.
 
@@ -6884,7 +6884,7 @@ Lights and other signals to be shown by aircraft
 
 (4) Where in these Rules a light is required to show in all directions, the lamps giving such light shall be so constructed and fitted that, so far as is reasonably practicable, the light is visible from any point in the horizontal plane and on any vertical plane passing through the source of that light.
 
-10. Display of lights of aircraft
+##### 10. Display of lights of aircraft
 
 (1) By night an aircraft shall display such of the lights specified in these Rules as may be appropriate to the circumstances of the case, and shall not display any other lights which might obscure or otherwise impair the visibility of, or be mistaken for, such lights:
 
@@ -6892,11 +6892,11 @@ Providedthat nothing in this paragraph shall prevent the display of an anti‐co
 
 (2) A flying machine on a land aerodrome in Nigeria at which aircraft normally land or take off at night shall, unless it is stationary on a part of the aerodrome set aside for the embarkation or disembarkation of passengers, the loading or unloading of cargo or the maintenance or parking of aircraft, display by night the lights which it would be required to display if it were flying, or the lights specified in rule 12 (2) (a) or 12 (2) (c) of these Rules.
 
-11. Failure of navigation lights
+##### 11. Failure of navigation lights
 
 If in Nigeria, in the event of the failure of any light which is required by these Rules to be displayed in flight, the light cannot be immediately repaired or replaced, the aircraft shall land as soon as in the opinion of the commander of the aircraft it can safely do so, unless authorised by the appropriate air traffic control unit to continue its flight.
 
-12. Flying machines
+##### 12. Flying machines
 
 (1) A flying machine when flying at night shall display lights as follows‐
 
@@ -6940,15 +6940,15 @@ If in Nigeria, in the event of the failure of any light which is required by the
 
 (3) If the lamp showing either the red or the green light specified in paragraph (2) (a) of this rule is fitted more than six feet from the wing tip, a lamp may, notwithstanding the provisions of rule 9 (1) of these Rules, be fitted at the wing tip to indicate its position, showing a steady light of the same colour through the same angle.
 
-13. Gliders
+##### 13. Gliders
 
 A glider, while flying at night, shall display either a steady red light of at least five candles, showing in all directions, or lights in accordance with paragraphs (2) and (3) of rule 12 of these Rules.
 
-14. Free balloons
+##### 14. Free balloons
 
 A free balloon, while flying at night, shall display a steady red light of at least five candles, showing in all directions, suspended not less than fifteen feet and not more than thirty feet below the basket, or if there is no basket, below the lowest part of the balloon.
 
-15. Captive balloons and kites
+##### 15. Captive balloons and kites
 
 (1) A captive balloon or kite, while flying at night at a height exceeding 200 feet above the surface, shall display lights as follows‐
 
@@ -6970,7 +6970,7 @@ A free balloon, while flying at night, shall display a steady red light of at le
 
 (b) intervals of not more than 300 feet measured from the lowest part of the kite, streamers of not less than 32 inches long and one foot wide at their widest part and marked with alternate bands of red and white four inches wide.
 
-16. Airships
+##### 16. Airships
 
 (1) Except as provided in paragraph (2) of this rule, an airship, while flying at night, shall display the following steady lights‐
 
@@ -7010,17 +7010,17 @@ Providedthat an airship, while picking up its moorings, notwithstanding that it 
 
 (b) an airship shall be deemed to be making ways when it is not moored and is in motion relative to the air.
 
-### PART IV
+#### PART IV
 
 General flight rules
 
-17. Weather reports and forecasts
+##### 17. Weather reports and forecasts
 
 (1) Immediately before an aircraft flies, the commander of the aircraft shall examine the current reports and forecasts of the weather conditions on the proposed flight path, being reports and forecasts which it is reasonably practicable for him to obtain, in order to determine whether instrument meteorological conditions prevail or are likely to prevail during any part of the flight.
 
 (2) An aircraft which is unable to communicate by radio with an air traffic control unit at the aerodrome of destination shall not begin a flight to an aerodrome within a control zone if the information which it is reasonably practicable for the commander of the aircraft to obtain indicates that it will arrive at that aerodrome when the ground visibility is less than five nautical miles or the cloud ceiling is less than 1,500 feet, unless the commander of the aircraft has obtained from an air traffic control unit at that aerodrome permission to enter the aerodrome traffic zone.
 
-18. Rules for avoiding aerial collisions
+##### 18. Rules for avoiding aerial collisions
 
 (1) General‐
 
@@ -7066,7 +7066,7 @@ Provided that‐
 
 (b) when the commander of an aircraft is aware that another aircraft is making an emergency landing, he shall give way to that aircraft, and at night, notwithstanding that he may have received permission to land, shall not attempt to land until he has received further permission to do so.
 
-19. Aerobatic manoeuvres
+##### 19. Aerobatic manoeuvres
 
 Anaircraft shall not carry out any aerobatic manoeuvre‐
 
@@ -7074,17 +7074,17 @@ Anaircraft shall not carry out any aerobatic manoeuvre‐
 
 (b) within controlled airspace without the consent of the appropriate air traffic control unit.
 
-20. Right‐hand traffic rule
+##### 20. Right‐hand traffic rule
 
 Anaircraft which is flying within Nigeria in sight of the ground and following a road, railway, canal or coastline, or any other line of landmarks, shall keep such line of landmarks on its left.
 
-21. Notification of arrival
+##### 21. Notification of arrival
 
 (1) The commander of an aircraft entering or leaving Nigeria on any flight for which a flight plan has been submitted shall take all reasonable steps to ensure upon landing that notice of the arrival of the aircraft is given to the aerodrome of departure.
 
 (2) The commander of an aircraft who has caused notice of its intended arrival at any aerodrome to be given to the air traffic control unit or other authority at that aerodrome shall be informed as quickly as possible of any change of intended destination and any estimated delay in arrival of 45 minutes or more.
 
-22. Flight in notified airspace
+##### 22. Flight in notified airspace
 
 Inrelation to flight in visual meteorological conditions in controlled airspace notified for the purposes of this rule, the commander of an aircraft shall comply with rules 28, 29, and 30 of these Rules as if the
 
@@ -7092,7 +7092,7 @@ flightswere IFR flights:
 
 Providedthat the commander of the aircraft shall not elect to continue the flight in compliance with the Visual Flight Rules for the purposes of paragraph (3) of rule 28 of these Rules.
 
-23. Choice of VRF or IFR
+##### 23. Choice of VRF or IFR
 
 Subjectto the provisions of rule 21 of these Rules, an aircraft shall always be flown in accordance with the Visual Flight Rules or the Instrument Flight Rules:
 
@@ -7100,11 +7100,11 @@ Providedthat in Nigeria an aircraft flying at night shall be flown in accordance
 
 provisoto paragraph (b) of rule 24 of these Rules.
 
-### PART V
+#### PART V
 
-Visual Flight Rules
+##### Visual Flight Rules
 
-24. Visual Flight Rules
+##### 24. Visual Flight Rules
 
 (1) The Visual Flight Rules shall be as follows‐
 
@@ -7118,11 +7118,11 @@ Providedthat in a control zone, in the case of a special VFR flight, the aircraf
 
 (2) For the purpose of this rule, "special VFR flight" means a flight made in instrument meteorological conditions or at night or in controlled air space notified for the purposes of rule 21 of these Rules, in respect of which the appropriate air traffic control unit has given permission for the flight to be made in accordance with special instructions given by that unit instead of in accordance with the Instrument Flight Rules.
 
-### PART VI
+#### PART VI
 
-Instrument Flight Rules
+##### Instrument Flight Rules
 
-25. Instrument Flight Rules
+##### 25. Instrument Flight Rules
 
 TheInstrument Flight Rules shall be as follows‐
 
@@ -7130,11 +7130,11 @@ TheInstrument Flight Rules shall be as follows‐
 
 (b) Withincontrolled airspace. In relation to flights within controlled airspace, rules 26, 28, 29 and 30 of these Rules shall apply.
 
-26. Minimum height
+##### 26. Minimum height
 
 Withoutprejudice to the provisions of rule 6 of these Rules, in order to comply with the Instrument Flight Rules an aircraft shall not fly at a height of less than 1,000 feet above the highest obstacle within a distance of five nautical miles of the aircraft unless flying on a route notified for the purposes of this rule or otherwise authorised by the competent authority or unless it is necessary to do so in order to take off or land.
 
-27. Quadrant rule
+##### 27. Quadrant rule
 
 Inorder to comply with the Instrument Flight Rules an aircraft, when in level flight above 3,000 feet above mean sea level outside controlled airspace, shall be flown at a level appropriate to its magnetic track, in accordance with the appropriate table set forth in this rule; and the level of flight shall be measured by an altimeter set according to the system notified, or in the case of flight over a country other than Nigeria, otherwise published by the competent authority, in relation to the area over which the aircraft is flying:
 
@@ -7168,7 +7168,7 @@ Lessthan 90° ………………………………….. 29,000 feet or higher le
 
 270°but less than 360°……………………. 32,000 feet or higher levels at intervals of 4,000 feet
 
-28. Flight plan and air traffic control clearance
+##### 28. Flight plan and air traffic control clearance
 
 (1) In order to comply with the Instrument Flight Rules, before an aircraft either takes off from a point within any controlled airspace or enters any controlled airspace, the commander of the aircraft shall cause a flight plan to be communicated to the appropriate air traffic control unit and shall obtain an air traffic control clearance based on such flight plan.
 
@@ -7184,11 +7184,11 @@ Providedthat if an emergency arises which requires an immediate deviation from a
 
 (4) The commander of the aircraft after it has flown in controlled airspace shall, unless he has requested the appropriate air traffic control unit to cancel his flight plan, forthwith inform that unit when the aircraft lands within or leaves the controlled airspace.
 
-29. Position reports
+##### 29. Position reports
 
 Inorder to comply with the Instrument Flight Rules, the commander of an aircraft in IFR flight who flies in or is intending to enter controlled airspace, shall report to the appropriate air traffic control unit, the time, and the position and altitude of the aircraft at such reporting points or at such intervals of time as may be notified for this purpose or as may be directed by the air traffic control unit.
 
-30. Communication failure
+##### 30. Communication failure
 
 Inorder to comply with the Instrument Flight Rules, the commander of an aircraft flying in controlled airspace who is unable to establish or maintain two‐way communication with the appropriate air traffic control unit, shall‐
 
@@ -7210,15 +7210,15 @@ Inorder to comply with the Instrument Flight Rules, the commander of an aircraft
 
 (ii) select a suitable area in which to descend through cloud, and land at an aerodrome there.
 
-### PART VII
+#### PART VII
 
 Aerodrome traffic rules
 
-31. Application of aerodrome traffic rules
+##### 31. Application of aerodrome traffic rules
 
 TheRules in this Part of these Rules which are expressed to apply to flying machines shall also be observed, so far as is practicable, in relation to all other aircraft.
 
-32. Visual signals
+##### 32. Visual signals
 
 Thecommander of a flying machine on, or in the traffic zone of an aerodrome, shall observe such visual signals as may be displayed at, or directed to him from, the aerodrome by the authority of the person in
 
@@ -7226,7 +7226,7 @@ chargeof the aerodrome and shall obey any instructions which may be given to him
 
 Providedthat he shall not be required to obey the signals referred to in rule 45 of these Rules (marshalling signals) if in his opinion it is inadvisable to do so in the interests of safety.
 
-33. Access to and movement on the manoeuvring area and other parts of the aerodrome used by aircraft
+##### 33. Access to and movement on the manoeuvring area and other parts of the aerodrome used by aircraft
 
 (1) A person or vehicle shall not go on to any part of an aerodrome provided for the use of aircraft and under the control of the person in charge of the aerodrome without the permission of the person in charge of the aerodrome, and except in accordance with any conditions subject to which that permission may have been granted.
 
@@ -7234,7 +7234,7 @@ Providedthat he shall not be required to obey the signals referred to in rule 45
 
 (3) Any permission granted for the purposes of this rule, may be granted either in respect of persons or vehicles generally, or in respect of any particular person or vehicle or any class of person or vehicle.
 
-34. Right of way on the ground
+##### 34. Right of way on the ground
 
 (1) This rule shall apply to‐
 
@@ -7264,7 +7264,7 @@ Providedthat he shall not be required to obey the signals referred to in rule 45
 
 (b) keep to the left when passing another vehicle which is approaching head‐on or approximately so.
 
-35. Dropping of tow ropes, etc.
+##### 35. Dropping of tow ropes, etc.
 
 Towropes, banners or similar articles towed by aircraft shall not be dropped from aircraft except at an aerodrome and‐
 
@@ -7272,7 +7272,7 @@ Towropes, banners or similar articles towed by aircraft shall not be dropped fro
 
 (b) in the area designated by the marking described in paragraph (7) of rule 42 of these Rules, and the ropes, banners, or similar articles shall be dropped when the aircraft is flying in the direction appropriate for landing.
 
-36. Aerodromes not having air traffic control units
+##### 36. Aerodromes not having air traffic control units
 
 (1) (a) An aircraft shall not fly within a zone which the commander of the aircraft knows or ought reasonably to know to be the aerodrome traffic zone of an aerodrome where no air traffic control unit is for the time being notified as being on watch, except for the purpose of taking off or landing at that aerodrome or observing the signals in the signals area with a view to landing there, unless he has the permission of the person in charge of the aerodrome.
 
@@ -7296,7 +7296,7 @@ Towropes, banners or similar articles towed by aircraft shall not be dropped fro
 
 (4) A flying machine, after landing, shall move clear of the landing area in use as soon as it is possible to do so.
 
-37. Aerodromes having air traffic control units
+##### 37. Aerodromes having air traffic control units
 
 (1) An aircraft shall not fly within a zone which the commander of the aircraft knows or ought reasonably to know to be the aerodrome traffic zone of an aerodrome where an air traffic control unit is for the time being notified as being on watch, except for the purpose of taking off or landing at that aerodrome, or observing the signals in the signals area with a view to landing there, unless he has the permission of the appropriate air traffic control unit.
 
@@ -7308,21 +7308,21 @@ Towropes, banners or similar articles towed by aircraft shall not be dropped fro
 
 (c) comply with the provisions of paragraphs 1 (b), (2), (3) and (4) of rule 3 of these Rules as if the aerodrome did not have an air traffic control unit, unless he has permission of the air traffic control unit at the aerodrome, or has been instructed by that unit, to do otherwise.
 
-38. Commander's duty at unit
+##### 38. Commander's duty at unit
 
 Withoutprejudice to the provisions of rules 21 and 28 of these Rules, the commander of an aircraft shall, immediately upon arrival at, or prior to departure from, an aerodrome within Nigeria having an air traffic control unit, ensure that such unit is informed of the flight which he has just made or which he is about to undertake.
 
-### PART VIII
+#### PART VIII
 
 Aerodrome signals and markings visual and aural signals
 
-39. Aerodrome signals and markings: visual and aural signals: general
+##### 39. Aerodrome signals and markings: visual and aural signals: general
 
 (1) Whenever any signal specified in this Part of these Rules is given or displayed, or whenever any marking so specified is displayed by any person in an aircraft, or at an aerodrome, or at any other place which is being used by aircraft for landing or take‐off, it shall, when given or displayed in Nigeria, have the meaning assigned to it in this Part of these Rules.
 
 (2) All dimensions specified in this Part of these Rules shall be subject to a tolerance of ten per cent, plus or minus.
 
-40. Signals in the signals area
+##### 40. Signals in the signals area
 
 (1) When any signal specified and illustrated in the following paragraphs of this rule is displayed, it shall be placed in a signals area, which shall be a square visible in all directions bordered by a white strip one foot wide the internal sides measuring forty feet.
 
@@ -7346,7 +7346,7 @@ Aerodrome signals and markings visual and aural signals
 
 (11) A white double cross as illustrated by Fig. 10 in this paragraph, signifies that glider flying is in progress.
 
-41. Markings for paved runways and taxiways
+##### 41. Markings for paved runways and taxiways
 
 (1) Two or more white crosses, as illustrated by Fig. 11 in this paragraph, displayed on a runway or taxiway, with the arms of the crosses at an angle of 45° to the centre line of the runway, at intervals of not more than 1,000 feet, signify that the section of runway or taxiway marked by them is unfit for the movement of aircraft.
 
@@ -7354,7 +7354,7 @@ Aerodrome signals and markings visual and aural signals
 
 (3) Orange and white markers, as illustrated by Fig. 13, spaced not more than 150 feet apart, signify the boundary of that part of a paved runway, taxiway or apron which is unfit for the movement of aircraft.
 
-42. Markings on unpaved manoeuvring areas
+##### 42. Markings on unpaved manoeuvring areas
 
 (1) Markers with orange and white stripes of an equal width of not less than one and a half feet, with an orange stripe at each end, as illustrated by Fig. 14 in this paragraph, alternating with flags not less than two feet square showing equal orange and white triangular areas, indicate the boundary of an area unfit for the movement of aircraft and one or more white crosses as specified in paragraph (1) of rule 41 of
 
@@ -7376,7 +7376,7 @@ these Rules indicate the said area, but the distance between any two successive 
 
 (9) A white landing T as specified in paragraph (2) of rule 40 of these Rules placed at the left‐hand side of the runway when viewed from the direction of landing, indicates the runway to be used, and at an aerodrome with no runway it indicates the direction for take‐off and landing.
 
-43. Signals visible from the ground
+##### 43. Signals visible from the ground
 
 (1) A black ball, two feet in diameter, suspended from a mast, signifies that the directions of take‐off and landing are not necessarily the same.
 
@@ -7390,15 +7390,15 @@ these Rules indicate the said area, but the distance between any two successive 
 
 (6) A rectangular green flag of not less than two feet square flown from a mast indicates that right‐hand circuit is in force.
 
-44. Lights and pyrotechnic signals for control of aerodrome traffic
+##### 44. Lights and pyrotechnic signals for control of aerodrome traffic
 
 Eachsignal described in the first column of Table A, when directed from an aerodrome to an aircraft or to a vehicle, or from an aircraft, shall have the meanings respectively appearing in the second, third and fourth columns of that Table opposite the description of the signal.
 
-45. Marshalling signals
+##### 45. Marshalling signals
 
 Each of the signals for the guidance of aircraft manoeuvring on the ground, described in the first column of Table B, shall, in Nigeria have the meaning set forth in the second column of that Table opposite the description of the signal; and by day any such signals shall be given by hand or by circular bats and by night by torches or illuminated wands.
 
-46. Distress, urgency and safety signals
+##### 46. Distress, urgency and safety signals
 
 (1) The following signals, given either together or separately before the sending of a message, signify that an aircraft is threatened by grave and imminent danger and requests immediate assistance‐
 
@@ -7450,7 +7450,7 @@ in such a manner as to be clearly distinguished from the flashing navigation lig
 
 (b) by visual or sound signalling other than radiotelephony ‐ the signal TTT (‐‐‐).
 
-47. Warning signals to aircraft in flight
+##### 47. Warning signals to aircraft in flight
 
 InNigeria the following signals shall respectively have the following meanings
 
@@ -7460,11 +7460,11 @@ InNigeria the following signals shall respectively have the following meanings
 
 (b) by day or night, a series of projectiles discharged at intervals of ten seconds, each showing on bursting green lights or stars, indicates that the aircraft is required to land at the nearest aerodrome in accordance with the provisions of regulation 63 of the Air Navigation Regulations.
 
-### PART IX
+#### PART IX
 
 Ground lighting
 
-48. Minimum ground lighting
+##### 48. Minimum ground lighting
 
 (1) The person in charge of an area to which this rule applies shall cause the lighting specified in rules 49 to 54 inclusive, of these Rules to be in operation whenever a flying machine or glider, flying for the purpose of the public transport of passengers, is taking off or landing at that area by night and during such period before or after the take‐off or landing as may be necessary to ensure the safety of the aircraft:
 
@@ -7480,7 +7480,7 @@ Providedthat, if the area is intended for use only by helicopters, there may be 
 
 (3) This rule shall apply to any place, whether or not an aerodrome, intended to be used for the taking off, landing of aircraft or the manoeuvring of aircraft on the ground, but shall not apply to any Government aerodrome or to any aerodrome licensed for use by night.
 
-49. Approach lighting
+##### 49. Approach lighting
 
 Thelighting required by rule 48 of these Rules shall include lighting to give approach guidance to the runway or landing area intended to be used, which lighting shall consist of either‐
 
@@ -7490,7 +7490,7 @@ Thelighting required by rule 48 of these Rules shall include lighting to give ap
 
 Providedthat if the lights specified in paragraph (1) (b) of rule 50 of these Rules are in operation, the lights specified in sub‐paragraph (b) of this paragraph shall also be in operation, and not the lights specified in sub‐paragraph (a) of this paragraph.
 
-50. Landing area lights
+##### 50. Landing area lights
 
 (1) Where a runway is not provided, the lighting required by rule 48 of these Rules shall include either‐
 
@@ -7502,7 +7502,7 @@ Providedthat if the lights specified in paragraph (1) (b) of rule 50 of these Ru
 
 (3) The lights required by this rule shall have an intensity of not less than 50 candles.
 
-51. Guidance lights on the manoeuvring area and other parts of the aerodrome used by aircraft
+##### 51. Guidance lights on the manoeuvring area and other parts of the aerodrome used by aircraft
 
 Thelighting required by rule 48 of these Rules shall include either‐
 
@@ -7510,11 +7510,11 @@ Thelighting required by rule 48 of these Rules shall include either‐
 
 (b) when aircraft manoeuvring on the ground are not confined to taxiways, white lights visible from all directions above the horizontal and of an intensity of not less than 10 candles at 5° above the horizontal, spaced at intervals not exceeding 300 feet along the boundary of that part of the aerodrome provided for the use of aircraft and under the control of the person in charge of the aerodrome and intended for use by night.
 
-52. Areas unfit for use
+##### 52. Areas unfit for use
 
 Thelighting required by rule 48 of these Rules shall include red lights visible from all directions above the horizontal, sufficient to mark adequately any area unfit for the movement of aircraft at night.
 
-53. Landing direction indicator
+##### 53. Landing direction indicator
 
 Whereneither the lighting specified in paragraph (1) (a) of rule 49 of these Rules nor that specified in paragraph (1) (b) of rule 50 of these Rules is provided, the lighting required by rule 47 of these Rules shall include‐
 
@@ -7522,7 +7522,7 @@ Whereneither the lighting specified in paragraph (1) (a) of rule 49 of these Rul
 
 (b) a landing T of the dimensions so specified, consisting of white lights, visible from all directions above the horizontal, of an intensity of not less than five nor more than twenty candles placed either in the signals area or between fifty and 100 feet to the left as seen from the direction of approach of the runway at the approach end thereof.
 
-54. Obstruction lights
+##### 54. Obstruction lights
 
 (1) The lighting required by rule 48 of these Rules shall include the lighting of all obstructions within the area in accordance with the provisions of this Rule.
 
@@ -7558,17 +7558,17 @@ Providedthat a frangible object not more than three feet in height above the gro
 
 (c) any obstruction or part of an obstruction which, by reason of the lighting of other obstructions, is not likely to endanger aircraft in flight.
 
-### PART X
+#### PART X
 
 Air traffic control
 
-55. Provisions of air traffic control services
+##### 55. Provisions of air traffic control services
 
 (1) At every aerodrome (other than a Government aerodrome) which is provided with means of twoway radio communication with aircraft and is either situated in a control zone or is an aerodrome in respect of which the Minister has given a direction to the proprietor or person in charge of the aerodrome requiring air traffic control service to be provided there, the person in charge of the aerodrome shall cause air traffic control service to be provided at all times when the aerodrome is open for the take‐off and landing of aircraft.
 
 (2) At every aerodrome (other than a Government aerodrome) which is provided with means of twoway radio communication with aircraft and with equipment for providing holding aid, let‐down aid, or approach aid by radio or radar, the person in charge of the aerodrome shall inform the Minister in advance of any period during which any of the said equipment will be in operation for the purpose of providing holding aid, let‐down aid or approach aid and, without prejudice to paragraph (1) of this rule, cause air traffic control service to be provided at all times when the said equipment is notified as being in operation for any of those purposes.
 
-56. Licensing of air traffic controllers and student air traffic controllers
+##### 56. Licensing of air traffic controllers and student air traffic controllers
 
 (1) The Minister may grant a licence to any person to act as an air traffic controller, or as a student air traffic controller, upon his being satisfied that the applicant is a fit and proper person to hold the licence and is qualified by reason of his knowledge, experience, competence, skill and physical fitness so to act, and for that purpose the applicant shall furnish such evidence and undergo such examinations and tests (including in particular medical examinations) as the Minister may require of him:
 
@@ -7582,15 +7582,15 @@ Providedthat the Minister shall not grant a licence to act as an air traffic con
 
 (5) Subject to the provisions of regulation 54 of the Air Navigation Regulations, a licence as an air traffic controller or as a student air traffic controller shall remain in force for a period of twelve months and may be renewed by the Minister, from time to time, upon his being satisfied that the applicant is a fit and proper person and is qualified as aforesaid.
 
-57. Prohibition of unlicenced air traffic controllers and student air traffic controllers
+##### 57. Prohibition of unlicenced air traffic controllers and student air traffic controllers
 
 A person shall not provide any type of air traffic control service at any aerodrome at which air traffic control service is required to be provided by or under rule 55 of these Rules unless he does so under the direction of the Minister or is the holder of a valid air traffic controller's licence granted under rule 56 of these Rules authorising him to provide that type of service at that aerodrome, or is the holder of a student air traffic controller's licence and is supervised in accordance with paragraph (3) of that rule.
 
-### PART XI
+#### PART XI
 
-Flight over an area in which search and rescue operations would be difficult
+##### Flight over an area in which search and rescue operations would be difficult
 
-58. Flight over an area in which search and rescue operations would be difficult
+##### 58. Flight over an area in which search and rescue operations would be difficult
 
 (1) The following provisions of this paragraph shall have effect in relation to public transport aircraft‐
 
@@ -7600,9 +7600,9 @@ Flight over an area in which search and rescue operations would be difficult
 
 (2) Before commencing a flight over an area notified for the purpose of this rule as an area in which search and rescue operations would be difficult, a person in command of an aircraft, other than a public transport aircraft, may submit or cause to be submitted to the appropriate air traffic control unit a flight notification containing such particulars as may be required by that air traffic control unit; and if a flight notification is so submitted, the person in command of such aircraft shall comply with the requirements specified in paragraph (1) (b) of this rule as if the aircraft were a public transport aircraft.
 
-CIVIL AVIATION (INVESTIGATION OF ACCIDENTS) REGULATIONS
+### CIVIL AVIATION (INVESTIGATION OF ACCIDENTS) REGULATIONS
 
-ARRANGEMENTOF REGULATIONS
+#### Arrangement of Regulations
 
 REGULATION
 
@@ -7654,15 +7654,15 @@ CIVIL AVIATION (INVESTIGATION OF ACCIDENTS) REGULATIONS
 
 undersection 2
 
-[Commencement.][1st December, 1965]
+[Commencement.] [1st December, 1965]
 
-1. Short title
+#### 1. Short title
 
 TheseRegulations may be cited as the Civil Aviation (Investigation of Accidents) Regulations.
 
 Interpretation and application of Regulations
 
-2. Interpretation
+#### 2. Interpretation
 
 (1) In these Regulations, unless the context otherwise requires‐
 
@@ -7686,13 +7686,13 @@ Interpretation and application of Regulations
 
 [Cap.123.]
 
-3. Application of these Regulations
+#### 3. Application of these Regulations
 
 TheseRegulations relate to civil aviation only and shall apply to accidents arising out of or in the course of air navigation which occur to any civil aircraft in or over Nigeria, or elsewhere to civil aircraft registered in Nigeria.
 
-Notification of accidents
+#### Notification of accidents
 
-4. Notification of accidents
+#### 4. Notification of accidents
 
 Anaccident shall be notified in accordance with the provisions of regulation 5 of these Regulations if, between the time when any person boards an aircraft with the intention of flight and such time as all persons have disembarked therefrom
 
@@ -7700,7 +7700,7 @@ Anaccident shall be notified in accordance with the provisions of regulation 5 o
 
 (b) the aircraft receives substantial damage.
 
-5. Particulars of accident to be notified
+#### 5. Particulars of accident to be notified
 
 (1) Where an accident occurs of which notification is required to be given under regulation 4 of these Regulations, the person in command of the aircraft involved at the time of the accident, or if he be killed or incapacitated, then the owner, operator, hirer or other person on whose behalf he was in command of the aircraft, as the case may be, shall forthwith send notice thereof to the Minister by the quickest means of communications available and in the case of an accident occurring in or over Nigeria shall also notify forthwith the nearest police authorities of the accident and of the place where it occurred.
 
@@ -7730,9 +7730,9 @@ Anaccident shall be notified in accordance with the provisions of regulation 5 o
 
 (3) Where an accident to which these Regulations apply occurs, whether in or over Nigeria or elsewhere, the owner, operator or hirer of the aircraft shall, if so required by notice in writing from the Minister, send to the Minister within such time as may be specified in the notice, such information with respect thereto in such form as the Minister may require.
 
-Access to and removal of damaged aircraft
+#### Access to and removal of damaged aircraft
 
-6. Access to and removal of damaged aircraft
+#### 6. Access to and removal of damaged aircraft
 
 (1) Where an accident occurs in or over Nigeria of which notification is required to be given under regulation 4 of these Regulations, no person other than an authorised person shall have access to the aircraft involved in the accident and the aircraft shall not, except under the authority of the Minister, be removed or otherwise interfered with:
 
@@ -7746,9 +7746,9 @@ Provided that‐
 
 (2) In this regulation, the expression "authorised person" meansany person authorised by the Minister either generally or specially to have access to any aircraft involved in an accident and includes any police officer or any officer of the Nigeria Customs Service.
 
-Appointment and functions of Inspectors of Accidents
+#### Appointment and functions of Inspectors of Accidents
 
-7. Appointment and functions of Inspectors of Accidents
+#### 7. Appointment and functions of Inspectors of Accidents
 
 (1) For the purpose of carrying out investigation into the causes and circumstances of accidents to which these Regulations apply, the Minister shall appoint persons as Inspectors of Accidents, one of whom shall be appointed by him as the Chief Inspector of Accidents.
 
@@ -7756,7 +7756,7 @@ Appointment and functions of Inspectors of Accidents
 
 (3) Public notice that such investigation is taking place shall be given in such manner as the Minister may think fit and shall state that any person who may desire to make representation concerning the circumstances or causes of the accident may do so in writing within a time to be specified in the notice.
 
-8. Provisions relating to investigation by Inspector of Accidents
+#### 8. Provisions relating to investigation by Inspector of Accidents
 
 (1) With respect to any Inspector's investigation, the following provisions of this regulation shall have effect.
 
@@ -7786,7 +7786,7 @@ Appointment and functions of Inspectors of Accidents
 
 (8) Every person summoned by the Inspector as a witness in accordance with this regulation shall be allowed such expenses as the Minister may from time to time determine.
 
-9. Report of investigation by Inspectors
+#### 9. Report of investigation by Inspectors
 
 (1) Upon the completion of an investigation, the Chief Inspector of Accidents, or such other Inspector as may be authorised by the Minister, shall make a report to the Minister.
 
@@ -7794,9 +7794,9 @@ Appointment and functions of Inspectors of Accidents
 
 (3) The Minister may cause the whole or any part of such report to be made public in such manner as he thinks fit.
 
-Public inquiry
+#### Public inquiry
 
-10. Public inquiry
+#### 10. Public inquiry
 
 (1) Where it appears to the Minister that it is expedient to hold a public inquiry into the causes and circumstances of an accident to which these Regulations apply, he may direct that a public inquiry be held by a Commissioner appointed by the Chief Justice of Nigeria; and in any such case any Inspector's investigation relating to the accident shall be discontinued.
 
@@ -7856,9 +7856,9 @@ Providedthat, in the case of any party to the proceeding or of any person in the
 
 (23) The service of any notice, summons or other document may be proved by the oath or affidavit of the person by whom it was served.
 
-Rehearing of public inquiries
+#### Rehearing of public inquiries
 
-11. Rehearing of public inquiries
+#### 11. Rehearing of public inquiries
 
 (1) The Minister may, in any case where a public inquiry has been held, direct a rehearing of the inquiry, either generally or as to any part thereof, and shall do so if‐
 
@@ -7872,13 +7872,13 @@ Rehearing of public inquiries
 
 General
 
-12. Accreditedrepresentatives of other states may investigate
+#### 12. Accreditedrepresentatives of other states may investigate
 
 Wherean Inspector's investigation or a public inquiry relates to an accident which has occurred in or over Nigeria to an aircraft registered in any country other than Nigeria, an accredited representative of the country in which the aircraft is registered, or of any country which has, on request, furnished
 
 informationin connection with the accident, may take part in the investigation or in the inquiry as the case may be; he may be accompanied by such technical and other advisers as may be considered necessary by the authorities of the country by which he is appointed.
 
-13. Penalties
+#### 13. Penalties
 
 Anyperson who‐
 
@@ -7888,7 +7888,7 @@ Anyperson who‐
 
 (c) without reasonable excuse (proof whereof shall lie on him) fails to comply with any of the provisions of regulations 4, 5 and 6 of these Regulations, shall be guilty of an offence and liable on conviction to a fine not exceeding one hundred naira or to imprisonment for a term not exceeding three months: Provided that every witness shall, in respect of any evidence written by him for or given by him before an Inspector of Accidents, be entitled to the same privileges to which he would have been entitled if giving evidence before a court of justice.
 
-14. Savings
+#### 14. Savings
 
 (1) Nothing in these Regulations shall limit the powers of any authority under the Merchant Shipping Act.
 
@@ -7896,11 +7896,11 @@ Anyperson who‐
 
 (2) Nothing in these Regulations shall limit the power of the Minister under the Act of cancelling, suspending or endorsing any licence, certificate or other document.
 
-CIVIL AVIATION (AIR NAVIGATION) REGULATIONS
+### CIVIL AVIATION (AIR NAVIGATION) REGULATIONS
 
-ARRANGEMENTOF REGULATIONS
+#### Arrangement of Regulations
 
-### PART I
+##### PART I
 
 Registration and marking of aircraft
 
@@ -7912,7 +7912,7 @@ REGULATION
 
 3. Nationality and registration marks.
 
-### PART II
+##### PART II
 
 Airworthiness and equipment of aircraft
 
@@ -7936,7 +7936,7 @@ Airworthiness and equipment of aircraft
 
 13. Access and inspection for airworthiness purposes.
 
-### PART III
+##### PART III
 
 Aircraft crew and licensing
 
@@ -7954,7 +7954,7 @@ Aircraft crew and licensing
 
 20. Minimum age of a glider pilot.
 
-### PART IV
+##### PART IV
 
 Operation of aircraft
 
@@ -8002,7 +8002,7 @@ Operation of aircraft
 
 42. Stowaways.
 
-### PART V
+##### PART V
 
 Fatigue of flight crew
 
@@ -8022,7 +8022,7 @@ Fatigue of flight crew
 
 50. Provision for particular cases.
 
-### PART VI
+##### PART VI
 
 Documents
 
@@ -8036,7 +8036,7 @@ Documents
 
 55. Offences in relation to documents.
 
-### PART VII
+##### PART VII
 
 Control of air traffic
 
@@ -8046,7 +8046,7 @@ Control of air traffic
 
 58. Balloons, kites and airships.
 
-### PART VIII
+##### PART VIII
 
 Air routes and airways, aerodromes, lights and other facilities
 
@@ -8078,7 +8078,7 @@ Air routes and airways, aerodromes, lights and other facilities
 
 72. Dangerous lights.
 
-### PART IX
+##### PART IX
 
 General
 
@@ -8112,71 +8112,71 @@ General
 
 87. Short title.
 
-SCHEDULES
+##### Schedules
 
-FIRST SCHEDULE
+##### First Schedule
 
-### PART A
+##### PART A
 
 Table of general classification of air craft
 
-### PART B
+##### PART B
 
 Nationality and registration marks of aircraft registered in Nigeria
 
-SECOND SCHEDULE
+##### Second Schedule
 
 A and B Conditions
 
-THIRD SCHEDULE
+##### Third Schedule
 
 Categories of aircraft
 
-FOURTH SCHEDULE
+##### Fourth Schedule
 
 Maintenance engineers: privileges of licences
 
-FIFTH SCHEDULE
+##### Fifth Schedule
 
 Aircraft equipment
 
-SIXTH SCHEDULE
+##### Sixth Schedule
 
 Radio apparatus to be carried in aircraft
 
-SEVENTH SCHEDULE
+##### Seventh Schedule
 
 Aircraft, engine and propeller log books
 
-EIGHTH SCHEDULE
+##### Eighth Schedule
 
 Areas specified in connection with the carriage of flight navigators as members of the flight crew of public transport aircraft
 
-NINTH SCHEDULE
+##### Ninth Schedule
 
 Flight crew of aircraft: licences and ratings
 
-TENTH SCHEDULE
+##### Tenth Schedule
 
 Public transport ‐ operational requirements
 
-ELEVENTH SCHEDULE
+##### Eleventh Schedule
 
 Documents to be carried by aircraft
 
-TWELFTH SCHEDULE
+##### Twelfth Schedule
 
 Weather minima
 
-THIRTEENTH SCHEDULE
+##### Thirteenth Schedule
 
 Customs airports
 
-FOURTEENTH SCHEDULE
+##### Fourteenth Schedule
 
 Aerodrome permit
 
-FIFTEENTH SCHEDULE
+##### Fifteenth Schedule
 
 Penalties
 
@@ -8186,13 +8186,13 @@ CIVIL AVIATION (AIR NAVIGATION) REGULATIONS
 
 undersection 1
 
-[Commencement.][1st December, 1965]
+[Commencement.] [1st December, 1965]
 
-### PART I
+#### PART I
 
 Registration and marking of aircraft
 
-1. Aircraft to be registered
+##### 1. Aircraft to be registered
 
 (1) Subject to the provisions of paragraph (2) of this regulation, an aircraft shall not fly over Nigeria unless it is registered in‐
 
@@ -8224,9 +8224,9 @@ Registration and marking of aircraft
 
 (4) If an aircraft flies over Nigeria in contravention of paragraph (1) of this regulation in such manner or circumstances that if the aircraft had been registered in Nigeria an offence against these Regulations would have been committed, the like offence shall be deemed to have been committed in respect of that aircraft.
 
-Registration of aircraft in Nigeria
+##### Registration of aircraft in Nigeria
 
-2. Registration of aircraft in Nigeria
+##### 2. Registration of aircraft in Nigeria
 
 (1) The Minister shall be the authority for the registration of aircraft in Nigeria.
 
@@ -8290,9 +8290,9 @@ aircraft.
 
 (15) Nothing in this regulation shall require the Minister to cancel the registration of an aircraft if in his opinion it would be inexpedient in the public interest to do so.
 
-Nationality and registration marks
+##### Nationality and registration marks
 
-3. Nationality and registration marks
+##### 3. Nationality and registration marks
 
 (1) An aircraft (other than an aircraft permitted by or under these Regulations to fly without being registered) shall not fly unless it bears painted thereon or affixed thereto, in the manner required by the law of the country in which it is registered, the nationality and registration marks required by that law.
 
@@ -8306,11 +8306,11 @@ Nationality and registration marks
 
 (b) that the aircraft is a state aircraft of a particular country if it is not in fact such an aircraft, unless the appropriate authority of that country has sanctioned the bearing of such marks.
 
-### PART II
+#### PART II
 
 Airworthiness and equipment of aircraft
 
-4. Certificate of airworthiness to be in force
+##### 4. Certificate of airworthiness to be in force
 
 (1) An aircraft shall not fly unless there is in force in respect thereof, a certificate of airworthiness duly issued or rendered valid under the law of the country in which the aircraft is registered, and any conditions subject to which the certificate was issued or rendered valid are complied with:
 
@@ -8328,7 +8328,7 @@ Providedthat the foregoing prohibition shall not apply to flights, beginning and
 
 (2) In the case of an aircraft registered in Nigeria, the certificate of airworthiness referred to in paragraph (1) of this regulation shall be a certificate issued or rendered valid in accordance with the provisions of regulation 5 of these Regulations.
 
-5. Issue, renewal and validation of certificates of airworthiness
+##### 5. Issue, renewal and validation of certificates of airworthiness
 
 (1) The Minister may issue, in respect of any aircraft, a certificate of airworthiness if he is satisfied that the aircraft is fit to fly having regard to‐
 
@@ -8364,7 +8364,7 @@ Providedthat if the Minister has issued a certificate of airworthiness in respec
 
 (11) The Minister shall cause such record to be produced for examination upon request being made therefore at any reasonable time by any person having, in the opinion of the Minister, reasonable grounds for requiring to examine it.
 
-6. Certificate of maintenance
+##### 6. Certificate of maintenance
 
 (1) An aircraft registered in Nigeria shall not fly for the purpose of public transport or dropping or projecting any material for agricultural, public health or similar purposes unless‐
 
@@ -8408,7 +8408,7 @@ Providedthat in the case of a number of consecutive flights beginning and ending
 
 (8) Subject to the provisions of regulation 53 of these Regulations, every certificate of maintenance shall be preserved by the operator of the aircraft for a period of two years following the expiry of the period of validity of the certificate and for such further period as the Minister may require in any particular case.
 
-7. Inspection, overhaul, repair, replacement and modification
+##### 7. Inspection, overhaul, repair, replacement and modification
 
 (1) An aircraft registered in Nigeria, being an aircraft in respect of which a certificate of airworthiness issued or rendered valid under these Regulations is in force, shall not fly if any part of the aircraft or of such of its equipment as is necessary for the airworthiness of the aircraft has been overhauled, repaired, replaced or modified or has been inspected as provided in paragraph (7) (b) of regulation 5 of these Regulations, unless there is in force a certificate of compliance issued in accordance with this regulation and relating to the overhaul, repair, replacement, modification or inspection, as the case may be:
 
@@ -8448,7 +8448,7 @@ Providedthat if a repair or replacement of a part of an aircraft or its equipmen
 
 (5) Subject to the provisions of regulation 53 of these Regulations, if the aircraft to which a certificate of compliance relates is a public transport aircraft or any aerial work aircraft, the certificate of compliance shall be preserved by the operator of the aircraft for the period of time for which he is required to preserve the log book relating to the same part of the aircraft or to the same equipment or apparatus, as the case may be. In the case of any other aircraft, the certificate shall be preserved by the operator of the aircraft for a period of two years.
 
-8. Licensing of aircraft maintenance engineers
+##### 8. Licensing of aircraft maintenance engineers
 
 (1) The Minister may grant to any person a licence to act for the purposes of these Regulations as an aircraft maintenance engineer, or an aircraft radio maintenance engineer, of one of the categories specified in the Fourth Schedule to these Regulations, upon his being satisfied that the applicant is a fit and proper person to hold the licence and is qualified by his knowledge and experience to do so, and for that purpose the applicant shall furnish such evidence and undergo such examinations and tests as the Minister may require of him. The Minister may include a rating in the licence limiting the licence to particular types of aircraft or equipment.
 
@@ -8464,7 +8464,7 @@ Providedthat if a repair or replacement of a part of an aircraft or its equipmen
 
 (5) Upon receiving a licence granted under this regulation, the holder shall forthwith sign his name thereon in ink with his ordinary signature.
 
-9. Equipment of aircraft
+##### 9. Equipment of aircraft
 
 (1) An aircraft shall not fly unless it is so equipped as to comply with the law of the country in which it is registered, and to enable lights and markings to be displayed, and signals to be made, in accordance
 
@@ -8486,7 +8486,7 @@ with these Regulations and any regulations made thereunder.
 
 [Fifth Schedule.]
 
-10. Radio equipment of aircraft
+##### 10. Radio equipment of aircraft
 
 (1) An aircraft shall not fly unless it is so equipped with radio apparatus as to comply with the law of the country in which the aircraft is registered and to enable communications to be made, and the aircraft to be navigated, in accordance with the provisions of these Regulations and any other regulations made thereunder.
 
@@ -8500,7 +8500,7 @@ with these Regulations and any regulations made thereunder.
 
 (5) All radio apparatus installed in an aircraft registered in Nigeria (whether or not in compliance with these Regulations or any regulations made thereunder) shall be of a type approved by the Minister in relation to the purpose for which it is to be used, and shall, except in the case of a glider which is permitted by paragraph (1) of regulation 1 of these Regulations to fly unregistered, be installed in a manner approved by the Minister. Neither the apparatus nor the manner in which it is installed shall be modified except with the approval of the Minister.
 
-11. Aircraft, engine and propeller log books to be kept
+##### 11. Aircraft, engine and propeller log books to be kept
 
 (1) In addition to any other log books required by or of under these Regulations, the following log books shall be kept be in respect of every public transport aircraft and aerial work aircraft registered in Nigeria‐
 
@@ -8522,7 +8522,7 @@ The log books shall include the particulars respectively specified in the Sevent
 
 (5) Subject to the provisions of regulation 53 of these Regulations, every log book shall be preserved by the operator of the aircraft until a date two years after the aircraft, the engine or the variable pitch propeller, as the case may be, has been destroyed or has been permanently withdrawn from use.
 
-12. Aircraft weight schedule
+##### 12. Aircraft weight schedule
 
 (1) Every flying machine and glider in respect of which a certificate of airworthiness issued or rendered valid under these Regulations is in force shall be weighed, and the position of its centre of gravity determined, at such time and in such manner as the Minister may require in the case of that aircraft.
 
@@ -8530,15 +8530,15 @@ The log books shall include the particulars respectively specified in the Sevent
 
 (3) Subject to the provisions of regulation 53 of these Regulations, the weight schedule shall be preserved by the operator of the aircraft until the expiry of a period of six months following the next occasion on which the aircraft is weighted for the purposes of this regulation.
 
-13. Access and inspection for airworthiness purposes
+##### 13. Access and inspection for airworthiness purposes
 
 TheMinister may cause such inspections, investigations, tests, experiments and flight trials to be made as he deems necessary for the purposes of this Part of these Regulations, and any person authorised to do so in writing by the Minister may at any reasonable time inspect any part of, or material intended to be incorporated in or used in the manufacture of any part of an aircraft or its equipment or any documents relating thereto and may for that purpose go upon any aerodrome or aircraft factory.
 
-### PART III
+#### PART III
 
 Aircraft crew and licensing
 
-14. Composition of crew of aircraft
+##### 14. Composition of crew of aircraft
 
 (1) An aircraft shall not fly unless it carries a flight crew of the number and description required by the law of the country in which it is registered.
 
@@ -8574,7 +8574,7 @@ Over150 passengers 4 persons
 
 (b) The Minister may give a direction to the operator of any aircraft registered in Nigeria requiring him to include among the crew thereof whenever the aircraft is flying for the purpose of public transport at least one such person as aforesaid, notwithstanding that the aircraft may be carrying fewer than twenty passengers.
 
-15. Members of flight crew shall hold licences
+##### 15. Members of flight crew shall hold licences
 
 (1) Subject to the provisions of this regulation, a person shall not act as a member of the flight crew of an aircraft registered in Nigeria unless he is the holder of an appropriate licence granted or rendered valid under these Regulations:
 
@@ -8618,7 +8618,7 @@ Providedthat a person may, within Nigeria, act as a flight radiotelephony operat
 
 (7) This regulation shall not apply to a person (other than a flight radio operator) by reason of his acting as a member of the flight crew of a glider which is not flying for the purpose of public transport or aerial work.
 
-16. Grant and renewal of licences to members of flight crew
+##### 16. Grant and renewal of licences to members of flight crew
 
 (1) The Minister may grant licences subject to such conditions as he thinks fit of any of the following classes‐
 
@@ -8694,11 +8694,11 @@ Providedthat, on any application being made for such renewal, the applicant may 
 
 (10) Nothing in these Regulations shall be taken to prohibit the holder of a commercial pilot's, senior commercial pilot's or airline transport pilot's licence (flying machines) from acting as pilot in command of a flying machine carrying passenger by night by reason of the lack of a night rating in his licence.
 
-17. Validation of licences granted outside Nigeria
+##### 17. Validation of licences granted outside Nigeria
 
 TheMinister may issue a certificate of validation rendering valid for the purpose of these Regulations any licence of a member of the flight crew of an aircraft granted under the law of any country other than Nigeria. A certificate of validation may be issued subject to such conditions and for such period as the Minister thinks fit.
 
-18. Personal flying log book
+##### 18. Personal flying log book
 
 Everymember of a flight crew of an aircraft registered in Nigeria and every person who engages in flying for the purpose of qualifying for the grant or renewal of a licence under these Regulations or undergoing tests or receiving instruction in flying for admission into any of the naval, military or air forces, shall keep a personal flying log book in which the following particulars shall be recorded‐
 
@@ -8720,7 +8720,7 @@ Everymember of a flight crew of an aircraft registered in Nigeria and every pers
 
 (v) particulars of any test or examination undertaken whilst in flight.
 
-19. Instruction in flying
+##### 19. Instruction in flying
 
 (1) A person shall not give any instruction in flying to any person flying or about to fly a flying machine for the purpose of becoming qualified for
 
@@ -8750,15 +8750,15 @@ Providedthat sub‐paragraph(iii) of this paragraph shall not apply if the aircr
 
 (2) For the purpose of this regulation, payment shall be deemed to be made for instruction if any reward is given or promised by any person to any other person in consideration of the flight being made or of the instruction being given or if the instruction is given by a person employed for reward, primarily for the purpose of giving such instruction.
 
-20. Minimum age of a glider pilot
+##### 20. Minimum age of a glider pilot
 
 A person under the age of sixteen years shall not act as the pilot in command of a glider.
 
-### PART IV
+#### PART IV
 
 Operation of aircraft
 
-21. Operations manual
+##### 21. Operations manual
 
 (1) This regulation shall apply to public transport aircraft registered in Nigeria except aircraft used for the time being solely for flights not intended to exceed sixty minutes in duration, which are either‐
 
@@ -8790,7 +8790,7 @@ required.
 
 [Fifth Schedule.]
 
-22. Responsibilities of a public transport operator
+##### 22. Responsibilities of a public transport operator
 
 (1) The operator of an aircraft registered in Nigeria shall not permit the aircraft to fly for the purpose of public transport without first‐
 
@@ -8806,7 +8806,7 @@ Providedthat the operator of the aircraft shall not be required to satisfy himse
 
 [Part B.]
 
-23. Loading of public transport aircraft
+##### 23. Loading of public transport aircraft
 
 (1) The operator of an aircraft registered in Nigeria shall not cause or permit it to be loaded for a flight for the purpose of public transport or any load to be suspended therefrom except under the supervision of a person whom he has caused to be furnished with written instructions as to the distribution and securing of the load so as to ensure that‐
 
@@ -8868,7 +8868,7 @@ Infantsunder 2 years of age ……………………………………………�
 
 (c) The commander of the aircraft shall, if in his opinion it is necessary to do so in the interests of safety of the aircraft, require any or all of the passengers or crew to be actually weighed for the purpose of the entry to be made in the load sheet.
 
-24. Operating conditions for public transport aircraft
+##### 24. Operating conditions for public transport aircraft
 
 (1) An aircraft registered in Nigeria shall not fly for the purpose of public transport, except for the sole purpose of training persons to perform duties in aircraft, unless such requirements as may be prescribed in respect of its weight and related performance are complied with.
 
@@ -8886,13 +8886,13 @@ Infantsunder 2 years of age ……………………………………………�
 
 (5) Without prejudice to the provisions of paragraph (4) of this regulation, an aeroplane in respect of which there is in force under these Regulations a certificate of airworthiness designating the aeroplane as being of performance group X, shall not fly over water for the purpose of public transport so as to be more than sixty minutes' flying time from the nearest shore, unless the aeroplane has more than two power units. For the purposes of this paragraph, flying time shall be calculated at normal cruising speed with one power unit inoperative.
 
-25. Weather condition for aircraft not registered in Nigeria
+##### 25. Weather condition for aircraft not registered in Nigeria
 
 (1) An aircraft registered in a country other than Nigeria shall not fly for the purpose of public transport unless the operator thereof shall have furnished to the Minister such particulars as he may, from time to time, have required relating to the weather conditions specified by the operator in relation to aerodromes in Nigeria for the purpose of limiting their use by the aircraft for take‐off or landing, including any instructions given by the operator in relation to such weather conditions.
 
 (2) The aircraft shall not begin or end a flight at an aerodrome in Nigeria in weather conditions less favourable than those so specified in relation to that aerodrome, or in contravention of the instructions referred to in paragraph (1) of this regulation.
 
-26. Pre‐flight action by commander of aircraft
+##### 26. Pre‐flight action by commander of aircraft
 
 Thecommander of an aircraft registered in Nigeria shall satisfy himself before the aircraft takes off−
 
@@ -8912,7 +8912,7 @@ Thecommander of an aircraft registered in Nigeria shall satisfy himself before t
 
 (h) that any pre‐flight check system established by theoperator and set forth in the operations manual or elsewhere, has been complied with by each member of the crew of the aircraft.
 
-27. Pilots to remain at controls
+##### 27. Pilots to remain at controls
 
 (1) The commander of an aircraft registered in Nigeria, being a flying machine or glider, shall cause one pilot to remain at the controls at all times while the aircraft is in flight.
 
@@ -8920,7 +8920,7 @@ Thecommander of an aircraft registered in Nigeria shall satisfy himself before t
 
 (3) Each pilot at the controls shall be secured in his seat by either a safety belt or a safety harness except that during take‐off and landing a safety harness shall be used if it is required by regulation 9 of these Regulations to be provided.
 
-28. Duties of commander of aircraft for transporting passengers
+##### 28. Duties of commander of aircraft for transporting passengers
 
 (1) This regulation applies to flights for the purpose of the public transports of passengers by aircraft registered in Nigeria.
 
@@ -8948,7 +8948,7 @@ Providedthat in relation to lifejackets, this requirement may, except in the cas
 
 (iii) during any time exceeding thirty minutes when the aircraft is flying at an altitude exceeding 10,000 feet, but not exceeding 13,000 feet above mean sea level, and at all times when the aircraft is flying at any altitude exceeding 13,000 feet above mean sea level, oxygen is used by all the crew of the aircraft.
 
-29. Operation of radio in aircraft
+##### 29. Operation of radio in aircraft
 
 (1) The radio station in an aircraft shall not be operated, whether or not the aircraft is in flight, except in accordance with the conditions of the licence issued in respect of that station under the law of the country in which the aircraft is registered, and by a person duly licensed or otherwise permitted to operate the radio station under that law.
 
@@ -8994,7 +8994,7 @@ Providedthat a telecommunication log book shall not be required to be kept in re
 
 (7) In any flying machine registered in Nigeria which is engaged on a flight for the purpose of public transport, the pilot and the flight engineer (if any) shall not make use of a hand‐held microphone (whether for the purpose of radio communication or of intercommunication within the aircraft) whilst the aircraft is flying in controlled airspace at an altitude less than 15,000 feet above mean sea level or is taking off or landing.
 
-30. Towing of gliders
+##### 30. Towing of gliders
 
 (1) An aircraft in flight shall not tow a glider unless the certificate of airworthiness issued or rendered valid in respect of the towing aircraft under the law of the country in which that aircraft is registered includes an express provision that it may be used for that purpose.
 
@@ -9010,7 +9010,7 @@ Providedthat a telecommunication log book shall not be required to be kept in re
 
 (4) The glider shall be attached to the towing aircraft by means of the tow rope before the aircraft takes off.
 
-31. Towing picking up and raising of persons and articles
+##### 31. Towing picking up and raising of persons and articles
 
 (1) Subject to the provisions of this regulation, an aircraft in flight shall not, by means external to the aircraft, tow any articles, other than a glider, or pick up or raise any person, animal or article, unless the certificate of airworthiness issued or rendered valid in respect of that aircraft under the law of the country in which the aircraft is registered includes an express provision that it may be used for that purpose.
 
@@ -9032,7 +9032,7 @@ Providedthat a telecommunication log book shall not be required to be kept in re
 
 (d) be taken to permit the towing or picking up of a glider or otherwise than in accordance with regulation 30 of these Regulations.
 
-32. Dropping of persons and articles
+##### 32. Dropping of persons and articles
 
 (1) Articles and animals (whether or not attached to a parachute) shall not be dropped, or permitted to drop, from an aircraft in flight so as to endanger persons or property.
 
@@ -9054,7 +9054,7 @@ Providedthat this paragraph shall not apply to the descent of persons by parachu
 
 (4) Nothing in this regulation shall prohibit the lowering of any person, animal or article from the helicopter to the surface, if the certificate of airworthiness issued or rendered valid in respect of the helicopter under the law of the country in which it is registered includes an express provision that it may be used for that purpose.
 
-33. Carriage of munitions of war prohibited
+##### 33. Carriage of munitions of war prohibited
 
 (1) An aircraft shall not carry any munitions of war.
 
@@ -9062,7 +9062,7 @@ Providedthat this paragraph shall not apply to the descent of persons by parachu
 
 (3) For the purpose of this regulation, "munitions of war" means such weapons and ammunition as are designed for use in warfare.
 
-34. Carriage of dangerous goods
+##### 34. Carriage of dangerous goods
 
 (1) Dangerous goods shall not be carried in an aircraft except as follows‐
 
@@ -9086,7 +9086,7 @@ Theoperator of the aircraft shall, before the flight begins, inform the commande
 
 (4) The provisions of this regulation shall be additional to and not in derogation from the provisions of regulation 33 of these Regulations.
 
-35. Method of carriage of persons
+##### 35. Method of carriage of persons
 
 A person shall not be in or on any part of an aircraft which is not a part designed for the accommodation of persons, and in particular a person shall not be on the wings or under‐carriage of an aircraft. A person shall not be in or on any object, other than a glider or flying machine, towed by or attached to an aircraft in flight:
 
@@ -9096,7 +9096,7 @@ Providedthat a person may have temporary access to‐
 
 (b) any part of an aircraft in which cargo or stores are carried, being a part which is designated to enable a person to have access thereto while the aircraft is in flight.
 
-36. Exits and break‐in markings
+##### 36. Exits and break‐in markings
 
 (1) This regulation shall apply to every public transport aircraft registered in Nigeria.
 
@@ -9124,41 +9124,41 @@ Providedthat an exit may be obstructed by cargo if it is an exit which, in accor
 
 (c) be kept at all times clean and unobscured.
 
-Imperilling safety of aircraft
+##### Imperilling safety of aircraft
 
-37. Imperilling safety of aircraft
+##### 37. Imperilling safety of aircraft
 
 A person shall not wilfully or negligently act in a manner likely to endanger an aircraft or any person therein.
 
-38. Imperilling safety of any person or property
+##### 38. Imperilling safety of any person or property
 
 A person shall not wilfully or negligently cause or permit an aircraft to endanger any person or property.
 
-39. Drunkenness in aircraft
+##### 39. Drunkenness in aircraft
 
 (1) A person shall not enter any aircraft when drunk or be drunk in any aircraft.
 
 (2) A person shall not, when acting as a member of the crew of any aircraft or being carried in any aircraft for the purpose of so acting, be under the influence of drink or a drug to such an extent as to impair his capacity so to act.
 
-40. Smoking in aircraft
+##### 40. Smoking in aircraft
 
 (1) Notices indicating when smoking is prohibited shall be exhibited in every aircraft registered in Nigeria so as to be visible from each passenger seat therein.
 
 (2) A person shall not smoke in any compartment of an aircraft registered in Nigeria at a time when smoking is prohibited in that compartment by a notice to that effect exhibited by or on behalf of the commander of the aircraft.
 
-41. Authority of commander of aircraft
+##### 41. Authority of commander of aircraft
 
 Everyperson in an aircraft registered in Nigeria shall obey all lawful commands which the commander of that aircraft may give for the purpose of securing the safety of the aircraft and of persons or property carried therein, or the safety, efficiency or regularity of air navigation.
 
-42. Stowaways
+##### 42. Stowaways
 
 A person shall not secrete himself for the purpose of being carried in an aircraft without the consent of either the operator or the commander thereof or of any other person entitled to give consent to his being carried in the aircraft.
 
-### PART V
+#### PART V
 
 Fatigue of flight crew
 
-43. Application,interpretation and modification of Part V
+##### 43. Application,interpretation and modification of Part V
 
 (1) Regulations 44 to 48, inclusive, of these Regulations shall apply in relation to an aircraft if, but only if, it is an aircraft registered in Nigeria which is either‐
 
@@ -9204,7 +9204,7 @@ Itshall be the duty of every operator of an aircraft to which this regulation ap
 
 safety thereof.
 
-45. Limits on flying time, duty periods and rest periods
+##### 45. Limits on flying time, duty periods and rest periods
 
 (1) Without prejudice to the provisions of regulation 44 of these Regulations, and for the purposes of securing that the requirements of those provisions are complied with, every operator of an aircraft to which this regulation applies, shall establish for every person flying in that aircraft as a member of the flight crew thereof‐
 
@@ -9242,7 +9242,7 @@ do so by a person authorised in that behalf by the Minister, furnish that person
 
 (8) In this regulation, the expression "flying duty period" inrelation to any person, means the time, reckoned from the beginning of each duty period of that person, in the course of which he is permitted to make any flight to which this regulation applies and after expiration of which he is not in the course of the same duty period, to make any such flight.
 
-46. Maximum flying duty periods for pilots and flight engineers
+##### 46. Maximum flying duty periods for pilots and flight engineers
 
 (1) Without prejudice to the provisions of regulation 44 of these Regulations, a person shall not fly in an aircraft to which this regulation applies as a pilot or flight engineer thereof in the course of any duty period of that person after more than the specified time has elapsed since the beginning of that duty period.
 
@@ -9274,7 +9274,7 @@ Providedthat the foregoing provisions of this sub‐paragraph shall have effect 
 
 (iii) each of the flight engineers has, during the duty period in the course of which that flight is made and before the end of that flight, been afforded opportunities of resting for a reasonable time.
 
-47. Minimum rest periods for flight crew
+##### 47. Minimum rest periods for flight crew
 
 Withoutprejudice to the provisions of regulation 44 of these Regulations, a person shall not fly in an aircraft to which this regulation applies as a member of the flight crew thereof, unless immediately before the duty period in the course of which he makes that flight he had a sufficient rest period that is to say, a rest period of a length not less than the minimum length specified in the first column of the Table set out at the end of this regulation and therein set opposite to the length specified in the second
 
@@ -9352,7 +9352,7 @@ Minimum length of sufficient rest period Length of immediately preceding duty pe
 
 (3) Subject to the provisions of regulation 53 of these Regulations, the operator of the aircraft shall preserve the records referred to in paragraph (1) of this regulation for a period of at least twelve months after the end of the flight, duty period or rest period to which they relate.
 
-49. Maximum flight times for flight crew
+##### 49. Maximum flight times for flight crew
 
 (1) A person shall not fly in any aircraft registered in Nigeria as a member of the flight crew thereof at any time on any day after the aggregate of all his flight times (whether arising from flight in an aircraft to which this regulation applies or in any other aircraft) during the period of 28 consecutive days expiring at the end of that day, amounts to 110 hours.
 
@@ -9362,7 +9362,7 @@ Minimum length of sufficient rest period Length of immediately preceding duty pe
 
 (4) A person shall not fly any helicopter registered in Nigeria as a member of the flight crew thereof at any time on any day after the aggregate of all his flight times during the period of 28 consecutive days expiring at the end of that day amounts to 100 hours, so however that this paragraph shall not apply to a flight made in an aircraft which is not such an aircraft as is described in paragraph (1) of regulation 43.
 
-50. Provision for particular cases
+##### 50. Provision for particular cases
 
 (1) Notwithstanding anything contained in regulations 46, 47 and 49 of these Regulations (in these Regulations referred to as "the relevant Regulations"), a person shall be deemed not to have contravened any of the provisions of those Regulations by reason of a flight made at any time by that person or by another person if the first‐mentioned person proves‐
 
@@ -9380,11 +9380,11 @@ Minimum length of sufficient rest period Length of immediately preceding duty pe
 
 (3) Where the commander or any other person makes a flight in an aircraft which he or that other person is permitted to make under paragraph (2) of this regulation, a report in writing that he or that other person has made that flight, giving full particulars of the circumstances in which it was made and the reasons why the commander made that flight, or, as the case may be, authorised that other person to do so, shall be made as soon as is reasonably practicable by the commander to the operator of the aircraft and in any event by the operator to the Minister; and the operator and the commander shall furnish any authorised person with such further information in his possession relating to the flight and to the circumstances in which it was made as that person may require.
 
-### PART VI
+#### PART VI
 
 Documents
 
-51. Documents to be carried
+##### 51. Documents to be carried
 
 (1) An aircraft shall not fly unless it carries the documents which it is required to carry under the law of the country in which it is registered.
 
@@ -9394,7 +9394,7 @@ Documents
 
 Providedthat, if the flight is intended to begin and end at the same aerodrome and does not include passage over the territory of any country other than Nigeria, the documents may be kept at that aerodrome instead of being carried in the aircraft.
 
-52. Production of documents
+##### 52. Production of documents
 
 (1) The commander of an aircraft shall, within a reasonable time after being requested to do so by an authorised person, cause to be produced to that person‐
 
@@ -9422,7 +9422,7 @@ Providedthat, if the flight is intended to begin and end at the same aerodrome a
 
 (4) Every person required by regulation 18 of these Regulations to keep a personal flying log book shall cause it to be produced within a reasonable time to an authorised person after being requested to do so by him within two years after the date of the last entry therein.
 
-53. Preservation of documents, etc.
+##### 53. Preservation of documents, etc.
 
 A person required by these Regulations to preserve any document by reason of his being the operator of the aircraft shall, if he ceases to be the operator of the aircraft, continue to preserve the documents as if he had not ceased to be the operator, and in the event of his death the duty to preserve the document shall fall upon his personal representative:
 
@@ -9434,7 +9434,7 @@ Providedthat if‐
 
 (c) any person in respect of whom a record has been kept by him in accordance with regulation 48 of these Regulations, becomes a member of the flight crew of a public transport aircraft registered in Nigeria and operated by another person, he or his personal representative shall deliver those records to that other person upon demand, and it shall be the duty of that other person to deal with the document delivered to him as if he were the first‐mentioned operator.
 
-54. Revocation, suspension and variation of certificates, etc.
+##### 54. Revocation, suspension and variation of certificates, etc.
 
 (1) The Minister may, if he thinks fit, provisionally suspend any certificate, licence, approval, permission, exemption or other document issued or granted under these Regulations, pending investigation of the case and the Minister may, on sufficient ground being shown to his satisfaction after due enquiry, revoke, suspend or vary any such certificate, licence, approval, permission, exemption or other document.
 
@@ -9442,7 +9442,7 @@ Providedthat if‐
 
 (3) The breach of any condition subject to which any certificate, licence, approval, permission, exemption or other document, other than a licence issued in respect of an aerodrome, has been granted or issued under these Regulations, shall render the document invalid during the continuance of the breach.
 
-55. Offences in relation to documents
+##### 55. Offences in relation to documents
 
 (1) A person shall not with intent to deceive‐
 
@@ -9464,11 +9464,11 @@ Providedthat if‐
 
 (6) A person shall not issue any such certificate as aforesaid unless he has satisfied himself that all statements in the certificate are correct.
 
-### PART VII
+#### PART VII
 
 Control of air traffic
 
-56. Rules of the Air and Air Traffic Control
+##### 56. Rules of the Air and Air Traffic Control
 
 (1) The Minister may make rules (in these Regulations referred to as "the Rules of the Air and Air Traffic Control") prescribing‐
 
@@ -9496,7 +9496,7 @@ Control of air traffic
 
 (6) The Minister may, for the purpose of promoting the safety of aircraft, make regulations as to special signals and other communications to be made by or on an aircraft, as to the course on which and the height at which an aircraft shall fly and as to any other precautions to be observed in relation to the navigation and control of aircraft which the Minister may consider expedient for the purpose aforesaid, and no aircraft shall fly in contravention of any such regulations.
 
-57. Power to prohibit or restrict flying
+##### 57. Power to prohibit or restrict flying
 
 (1) Where the Minister deems it necessary in the public interest to restrict or prohibit flying over any area of Nigeria or along any route therein by reason of‐
 
@@ -9510,7 +9510,7 @@ Control of air traffic
 
 (2) If the commander of an aircraft becomes aware that the aircraft is flying in contravention of any such regulations which have been made for any of the reasons referred to in paragraph (1) (c) of this regulation, he shall forthwith cause a signal of distress to be made by radio or by one of the prescribed visual signals, and shall (unless otherwise instructed by the appropriate air traffic control unit or by a commissioned officer of the naval, military or air forces), cause the aircraft to land at the aerodrome, being an aerodrome suitable for that purpose, which it can reach by flying to the least possible extent over the area to which the regulations relate. The aircraft shall not begin to descend while over such area.
 
-58. Balloons, kites and airships
+##### 58. Balloons, kites and airships
 
 (1) Within Nigeria‐
 
@@ -9526,11 +9526,11 @@ Control of air traffic
 
 (2) A captive balloon, when in flight, shall be securely moored, and shall not be left unattended unless it is fitted with a device which ensures its automatic deflation if it breaks free of its moorings.
 
-### PART VIII
+#### PART VIII
 
 Air routes and airways, aerodromes, lights and other facilities
 
-59. Designation of air routes and airways
+##### 59. Designation of air routes and airways
 
 (1) The Minister may designate as an air route a defined airspace identified, to the extent necessary, for the application of flight rules and forming a route between two points.
 
@@ -9556,13 +9556,13 @@ Providedthat the Minister may waive the foregoing requirements in the case of an
 
 (4) The Minister may give written notice to the licensee of an aerodrome licensed under this regulation specifying the charges, or the maximum charges, which may be made for the use of the aerodrome (including the making of landings thereat) and for any services or facilities performed or provided at the aerodrome to or for or in connection with aircraft and such notice may also specify the conditions to be observed in relation to those charges and the performance or provision of those services or facilities; and the licensee shall not cause or permit any charges to be made in contravention of any notice so given to him and shall cause particulars of any notice so given to him to be kept exhibited at the aerodrome in such a place and manner as to be readily available for the information of any person affected thereby.
 
-62. Places authorised as aerodromes
+##### 62. Places authorised as aerodromes
 
 Subjectto the provisions of these Regulations, the Minister may, by specific or general description, authorise the use of any place as an aerodrome for the purposes of the landing and taking off of such classes or types of aircraft engaged in such classes of operations and subject to such conditions as the
 
 Ministerspecifies in the instrument of authorisation.
 
-63. Use of aerodromes
+##### 63. Use of aerodromes
 
 (1) Subject to the provisions of these Regulations, an aircraft shall not land at or take off from any place in Nigeria other than‐
 
@@ -9576,15 +9576,15 @@ Ministerspecifies in the instrument of authorisation.
 
 (3) The prohibitions contained in paragraphs (1) and (2) of this regulation shall not apply in relation to a landing due to accident, stress of weather or other unavoidable cause, but the next subsequent departure from the place at which the landing due to any such cause has been made, shall not be made without the consent of the Minister.
 
-64. Power to give directions
+##### 64. Power to give directions
 
 TheMinister may, in relation to any aerodrome or air route or airway or air route facility or airway facility, issue such directions as he considers necessary to ensure the safety of aircraft or compliance with any standards or recommended practices or procedures adopted from time to time in pursuance of the Chicago Convention.
 
-65. Rights of Government aircraft
+##### 65. Rights of Government aircraft
 
 Notwithstandinganything contained in these Regulations, all aircraft belonging to or employed in the service of the Government of the Federation of Nigeria shall have access at all times to any Government or licensed aerodome.
 
-66. Customs airports
+##### 66. Customs airports
 
 (1) The aerodromes at the places named in the first column of the Thirteenth Schedule to these Regulations are aerodromes where facilities for the purposes of enactments relating to customs, health and immigration are available at all times. The aerodromes at the places named in the second column of the said Schedule are aerodromes where such facilities as are mentioned above are available during the hours of 0730 to 1530 every Monday to Friday, but any aircraft wishing to land at or depart from any of the said aerodromes outside those hours shall give at least 48 hours' prior notice of such landing or departure to the customs, health and immigration authorities at the place where the aerodrome is situated. The aerodrome mentioned in the third column of the said Schedule is one where such facilities as are aforementioned would not normally be available but any aircraft wishing to land at or depart from that aerodrome for the purpose of such enactments shall give at least 48 hours' prior notice of such landing or departure to the customs, health and immigration authorities at the place where the aerodrome is situated.
 
@@ -9604,7 +9604,7 @@ Notwithstandinganything contained in these Regulations, all aircraft belonging t
 
 Theperson in charge of any aerodrome in Nigeria which is open to public use by aircraft registered in Nigeria (whether or not the aerodrome is a licensed airport) shall cause the aerodrome, and all air navigation facilities provided thereat or in connection therewith, to be available for use by aircraft registered in other Contracting States on the same terms and conditions as for use by aircraft registered in Nigeria.
 
-68. Noise and vibration on aerodromes
+##### 68. Noise and vibration on aerodromes
 
 (1) With reference to subsection (1) of section 10 of the Act, the conditions under which noise and vibration may be caused by aircraft (including military aircraft) on Government airports, licensed aerodromes or on aerodromes at which the manufacture, repair or maintenance of aircraft is carried out by persons carrying on business as manufacturers or repairers of aircraft, shall be as follows, that is to say, that whether in the course of the manufacture of the aircraft or otherwise‐
 
@@ -9622,7 +9622,7 @@ Theperson in charge of any aerodrome in Nigeria which is open to public use by a
 
 (2) Subsection (2) of section 10 of the Act shall apply to any aerodrome to which paragraph (1) of this regulation applies.
 
-69. Trading within Government aerodromes
+##### 69. Trading within Government aerodromes
 
 (1)Subject to the provisions of this regulation, a person shall not, within a Government aerodrome, either personally or by his servant or agent, or as the servant or agent of another person‐
 
@@ -9642,7 +9642,7 @@ Theperson in charge of any aerodrome in Nigeria which is open to public use by a
 
 (d) the doing of any act or thing in such parts of any Government aerodrome (not being an aerodrome which is under the control of the Minister) as are not made available for civil aviation purposes.
 
-70. Authority to trade
+##### 70. Authority to trade
 
 (1) The Minister may, by writing under his hand, grant to a person an authority to do, either personally or by his servants or agents or both, any act or thing which apart from such authority would be prohibited by regulation 69 of these Regulations.
 
@@ -9662,7 +9662,7 @@ Theperson in charge of any aerodrome in Nigeria which is open to public use by a
 
 (4) An authority under this regulation to sell or supply intoxicating liquor shall not absolve the holder of the authority from complying with any laws relating to the sale of intoxicating liquor which are applicable at the place where the aerodrome is situated.
 
-71. Aeronautical lights and other facilities
+##### 71. Aeronautical lights and other facilities
 
 (1) A person shall not establish or maintain within Nigeria any aeronautical light or air route or airway facility except with the permission of the Minister and in accordance with any conditions subject to which the permission may be granted.
 
@@ -9672,7 +9672,7 @@ Theperson in charge of any aerodrome in Nigeria which is open to public use by a
 
 (4) A person shall not wilfully or negligently injure or interfere with any aeronautical light or air route or airway facility established and maintained by, or with the permission of, the Minister.
 
-72. Dangerous lights
+##### 72. Dangerous lights
 
 (1) A person shall not in Nigeria exhibit at or in the neighbourhood of an aerodrome or in the neighbourhood of an air route or airway facility any light which is liable to endanger the safety of aircraft, whether by reason of glare or by causing confusion with or preventing clear reception of any aeronautical light or air route or airway facility established and maintained by or with the permission of the Minister.
 
@@ -9684,11 +9684,11 @@ Theperson in charge of any aerodrome in Nigeria which is open to public use by a
 
 (5) In the case of a light which is or may be visible from any waters within the area of a lighthouse authority, the powers of the Minister under this regulation shall not be exercised except with the consent of that authority.
 
-### PART IX
+#### PART IX
 
 General
 
-73. Prohibited areas
+##### 73. Prohibited areas
 
 (1) The Minister may by proclamation declare any specifically defined area in Nigeria to be a prohibited area.
 
@@ -9696,7 +9696,7 @@ General
 
 area.
 
-74. Power to prevent aircraft flying
+##### 74. Power to prevent aircraft flying
 
 (1) If it appears to the Minister or an authorised person that any aircraft is intended or likely to be flown‐
 
@@ -9708,7 +9708,7 @@ area.
 
 (2) For the purposes of paragraph (1) of this regulation, the Minister or any authorised person may enter upon and inspect any aircraft.
 
-75. Right of access to aerodromes and other places
+##### 75. Right of access to aerodromes and other places
 
 (1) The Minister and any authorised person shall have the right of access at all reasonable times‐
 
@@ -9726,21 +9726,21 @@ Providedthat, subject to paragraph (2) of this regulation, access to a Governmen
 
 Providedthat an aerodrome permit issued under this paragraph shall not entitle the holder thereof to enter any customs bonded warehouse.
 
-76. Obstruction of persons
+##### 76. Obstruction of persons
 
 A person shall not wilfully obstruct or impede any person acting in the exercise of his powers or the performance of his duties under these Regulations.
 
-77. Enforcement of directions
+##### 77. Enforcement of directions
 
 Anyperson who fails to comply with any direction given to him by the Minister or by any authorized person under any provision of these Regulations or any regulations made thereunder, shall be deemed for the purposes of these Regulations to have contravened that provision.
 
-78. Fees
+##### 78. Fees
 
 (1) The Minister may prescribe the fees to be paid in respect of the issue, validation, renewal, extension or variation of any certificate, licence or other document (including the issue of a copy thereof) or the undergoing of any examination, test, inspection or investigation or the grant of any permission or approval required by, or for the purpose of these Regulations or any regulations made thereunder, and may also prescribe the conditions of use, including the charges to be made for the use of any Government aero dome by aircraft (including military aircraft).
 
 (2) The Minister may also prescribe charges to be paid in respect of services provided at any Government aerodrome.
 
-79. Penalties
+##### 79. Penalties
 
 (1) If any provision of these Regulations or any other regulation made thereunder is contravened in relation to an aircraft, the operator of that aircraft and the commander thereof, if the operator or, as the case may be, the commander, is not the person who contravened that provision shall (without prejudice to the liability of any other person under these Regulations for that contravention) be deemed for the purposes of the following provisions of this regulation to have contravened that provision unless he proves that the contravention occurred without his consent or connivance and that he exercised all due diligence to prevent the contravention.
 
@@ -9758,7 +9758,7 @@ Anyperson who fails to comply with any direction given to him by the Minister or
 
 [PartB. Fifteenth Schedule.]
 
-80. Extra‐territorial effect of the Regulations
+##### 80. Extra‐territorial effect of the Regulations
 
 Exceptwhere the context otherwise requires, the provisions of these Regulations‐
 
@@ -9770,11 +9770,11 @@ Exceptwhere the context otherwise requires, the provisions of these Regulations�
 
 (d) in so far as they prohibit, require or regulate as aforesaid the doing of anything in relation to any aircraft registered in Nigeria by other persons, shall, where such persons are Nigerian citizens, apply to them wherever they may be.
 
-81. Power to make Regulations
+##### 81. Power to make Regulations
 
 TheMinister may make regulations for prescribing anything which, under the provisions of these Regulations is to be prescribed.
 
-82. Application of Regulations
+##### 82. Application of Regulations
 
 (1) Subject to the following provisions of this regulation, the provision of these Regulations shall apply to or in relation to aircraft belonging to or exclusively employed in the service of the Federal or State Governments, not being military aircraft, as they apply to or in relation to other aircraft which are registered in Nigeria or are capable of being so registered and for the purposes of such application, the authority for the time being responsible on behalf of such Government for the management of the aircraft, shall be deemed to be the operator of the aircraft:
 
@@ -9784,11 +9784,11 @@ Providedthat nothing in this regulation shall render liable to any penalty, any 
 
 (3) Where a military aircraft is flown by a civilian pilot and is not commanded by a person who is acting in the course of his duty as a member of any of the naval, military or air forces, the following provisions of these Regulations shall apply on the occasion of that flight, that is to say regulations 37, 38, 39, 57 and 73 and in addition, regulation 56 (so far as applicable) shall apply.
 
-83. Exemption
+##### 83. Exemption
 
 TheMinister may exempt from any of the provisions of these Regulations or any other regulation made thereunder any aircraft or persons or classes or types of aircraft or persons, either absolutely or subject to such conditions as he thinks fit.
 
-84. Interpretation
+##### 84. Interpretation
 
 (1) In these Regulations, unless the context otherwise requires‐
 
@@ -9962,11 +9962,11 @@ Providedthat notwithstanding that an aircraft may be flying for the purpose of p
 
 [Cap. 123.]
 
-85. Saving
+##### 85. Saving
 
 Subjectto the provisions of regulations 65 and 67 of these Regulations, nothing in these Regulations or any regulations made thereunder shall confer any right to land in any place as against the owner of the land or other persons interested therein.
 
-86. Small aircraft
+##### 86. Small aircraft
 
 Theprovisions of these Regulations, other than regulations 38 and 58 thereof, shall not apply to‐
 
@@ -9976,19 +9976,19 @@ Theprovisions of these Regulations, other than regulations 38 and 58 thereof, sh
 
 (c) any other aircraft weighing not more than 11 lb. without its fuel.
 
-87. Short title
+##### 87. Short title
 
 TheseRegulations may be cited as the Civil Aviation (Air Navigation) Regulations.
 
-FIRST SCHEDULE
+#### First Schedule
 
-### PART A
+##### PART A
 
 [Regulation2 (6), 19 (1) and 84 (8).]
 
 Table of general classification of aircraft
 
-### PART B
+##### PART B
 
 [Regulation3 (2).]
 
@@ -10042,7 +10042,7 @@ III Width and spacing of marks.
 
 fireproof metal plate affixed in a prominent position to the fuselage or car or basket as the case may be, and near the main entrance to the aircraft.
 
-SECOND SCHEDULE
+#### Second Schedule
 
 [Regulations1 (1), (2) (b) (ii), 4 (1) (d), 31 (5) (c) and 55 (5).]
 
@@ -10090,7 +10090,7 @@ B CONDITIONS‐
 
 (6) The aircraft shall not fly over any congested area of a city, town, or settlement except to the extent that it is necessary to do so in order to take off from or land at a Government aerodrome, a licensed aerodrome or in accordance with normal aviation practice, or at a place approved by the Minister under condition (1).
 
-THIRD SCHEDULE
+#### Third Schedule
 
 1. Categories of Aircraft‐
 
@@ -10116,7 +10116,7 @@ PrivateCategory: Any purpose other than public transport or aerial work.
 
 SpecialCategory: Any other purpose specified in the certificate of airworthiness but not including the carriage of passengers unless expressly permitted.
 
-FOURTH SCHEDULE
+#### Fourth Schedule
 
 Maintenance Engineers: privileges of licences
 
@@ -10170,7 +10170,7 @@ Aircraftradio maintenance engineers ‐ Category A (Radio) In relation to aircra
 
 Aircraftradio maintenance engineers ‐ Category B (Radio) Certificates of compliance in respect of inspections, overhauls, repairs, replacements and modifications of any aircraft radio apparatus approved under these Regulations.
 
-FIFTH SCHEDULE
+#### Fifth Schedule
 
 Aircraft equipment
 
@@ -10350,7 +10350,7 @@ fresh water capable of being produced by means of the equipment specified in ite
 
 (v) For every four, or proportion of four, dinghies ‐ one dinghy radio transmitter.
 
-### PART I
+##### PART I
 
 Scale K
 
@@ -10364,11 +10364,9 @@ Scale K
 
 (b) a supply of oxygen sufficient for continuous use by all persons on board for the whole time during which the flying machine flies at an altitude exceeding 13,000 feet above mean sea level, together with suitable and sufficient apparatus to enable such persons to use the oxygen.
 
-### Part II
+##### Part II
 
-i.
-
-Column 1
+i. Column 1
 
 Column 2
 
@@ -10464,7 +10462,7 @@ A radar set capable of giving warning to the pilot in command of the aircraft of
 
 _____________________________
 
-SIXTH SCHEDULE
+#### Sixth Schedule
 
 Radio apparatus to be carried in aircraft
 
@@ -10576,7 +10574,7 @@ In this sub‐paragraph,
 
 ______________________________________
 
-SEVENTH SCHEDULE
+#### Seventh Schedule
 
 Aircraft, engine and propeller log books
 
@@ -10642,7 +10640,7 @@ Thefollowing entries shall be included in the variable pitch propeller log book�
 
 _________________________________
 
-EIGHTH SCHEDULE
+#### Eighth Schedule
 
 Areas specified in connection with the carriage of flight navigators as members of the flight crew of public transport aircraft
 
@@ -10840,11 +10838,11 @@ Allthat area enclosed by rhumb lines joining successively the following points�
 
 ________________________________
 
-NINTH SCHEDULE
+#### Ninth Schedule
 
 Flight crew of aircraft: licence and ratings
 
-### PART A‐LICENCES
+##### PART A ‐LICENCES
 
 Minimum age, period of validity, privileges
 
@@ -11074,7 +11072,7 @@ The holder of the licence shall be entitled to operate radio‐telegraphy and ra
 
 Operator's licence.
 
-### PART B‐RATINGS
+##### PART B ‐RATINGS
 
 1. The following ratings may be included in a pilot's licence (other than a student pilot's licence) granted
 
@@ -11122,11 +11120,11 @@ solo flight" means a flight on which the pilot of the aircraft is not accompanie
 
 __________________________________
 
-TENTH SCHEDULE
+#### Tenth Schedule
 
 Public transport ‐ operational requirements
 
-### PART A ‐ OPERATIONS MANUAL
+##### PART A ‐ OPERATIONS MANUAL
 
 Information and instructions relating to the following matters shall be included in the operations manual referred to in paragraph (2) of regulation 21 of these Regulations‐
 
@@ -11162,7 +11160,7 @@ weather conditions for take‐off and landing;
 
 Provided that in relation to any flight which is not one of a series of flights between the same two places it shall be sufficient if, to the extent that it is not practicable to comply with paragraphs (x), (xii) and (xiii) of this Schedule the manual contains such information and instructions as will enable the equivalent data to be ascertained before take‐off.
 
-### PART B‐CREW TRAINING AND TESTS
+##### PART B ‐CREW TRAINING AND TESTS
 
 1. The training, experience, practice and periodical tests required under paragraph (2) of regulation 22 of these Regulations in the case of members of the crew of an aircraft engaged on a flight for the purpose of public transport shall be as follows‐
 
@@ -11294,7 +11292,7 @@ For the purposes of this Schedule‐
 
 ____________________________________
 
-TWELFTH SCHEDULE
+#### Twelfth Schedule
 
 Minimum weather conditions for take‐off, approach to landing and landing by public transport aircraft registered in Nigeria
 
@@ -11348,7 +11346,7 @@ Providedthat, in respect of aerodromes to be used only on a flight which is not 
 
 ____________________________________
 
-THIRTEENTH SCHEDULE
+#### Thirteenth Schedule
 
 LagosSokoto Maiduguri
 
@@ -11356,7 +11354,7 @@ Kano Calabar
 
 ___________________________________________
 
-FOURTEENTH SCHEDULE
+#### Fourteenth Schedule
 
 Aerodrome permit
 
@@ -11392,11 +11390,11 @@ Signatureof holder………………………………………………..
 
 __________________________________
 
-FIFTEENTH SCHEDULE
+#### Fifteenth Schedule
 
 Penalties
 
-### PART A‐PROVISIONS REFERRED TO IN PARAGRAPH (5) OF REGULATION 79
+##### PART A ‐PROVISIONS REFERRED TO IN PARAGRAPH (5) OF REGULATION 79
 
 Regulation1 Regulation 29 (except paragraph (2))
 
@@ -11416,7 +11414,7 @@ Regulation21 Regulation 67
 
 Paragraph(5) of regulation 23 Paragraph (1) of regulation 72
 
-### PART B‐PROVISIONS R EFERREDTO IN PARAGRAPH (6) OF REGULATION 79
+##### PART B ‐PROVISIONS R EFERREDTO IN PARAGRAPH (6) OF REGULATION 79
 
 Regulation4 Paragraph (2) of regulation 40
 

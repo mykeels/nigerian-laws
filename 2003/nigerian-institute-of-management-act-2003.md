@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to establish the Nigerian Institute of Management; and for related matters.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Establishment of the Nigerian Institute of Management, Governing Council and its Duties
 
@@ -66,7 +66,7 @@ ARRANGEMENT OF SECTIONS
 
 22. Citation.
 
-SCHEDULES
+### Schedules
 
 FirstSchedule Supplementary Provisions relating to the Council
 
@@ -80,9 +80,9 @@ An Act to establish the Nigerian Institute of Management; and for related matter
 
 [19thJune, 2003] [Commencement.]
 
-### Part I - Establishment of the Nigerian Institute of Management, Governing Council and its Duties
+## Part I - Establishment of the Nigerian Institute of Management, Governing Council and its Duties
 
-1. Establishment of the Nigerian Institute of Management and its duties
+### 1. Establishment of the Nigerian Institute of Management and its duties
 
 (1) There shall be established a body to be known
 
@@ -144,7 +144,7 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (11) Corporate members, firm, company, association, institution or other corporate or incorporated body may at the discretion of the Council, be admitted as a corporate member and admission as a corporate member shall not confer professional membership of the Institute on any member of the company or organisation.
 
-2. Election of the Principal Officers of the Institute
+### 2. Election of the Principal Officers of the Institute
 
 (1) The principal officers of the Institute shall be the President, Deputy President and a National Treasurer who shall be financial members in the grades of Associates, Members and Fellows of the Institute, to be elected annually at the first Council meeting after the annual general meeting and hold the same office for not more than two years continuously.
 
@@ -154,7 +154,7 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (4) If the President or the Deputy President or the National Treasurer ceases to be a member of the Institute, he shall cease to hold any of the offices designated under this section.
 
-3. Governing Council and its membership
+### 3. Governing Council and its membership
 
 (1) There shall be, as the governing body of the Institute, a Council charged with the administration and general management of the Institute.
 
@@ -188,15 +188,15 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (3) The provisions of the First Schedule to this Act shall have effect with respect to the qualifications and tenure of office of members of the Council and the other matters therein mentioned.
 
-4. Appointment of Board of Fellows
+### 4. Appointment of Board of Fellows
 
 (1) There shall be appointed annually by the Council, a Board of Fellows, to co-ordinate the activities of fellows of the Institute and to recommend to the Council on yearly basis admission of members to the fellowship and companionship grades.
 
 (2) The Board of Fellows shall consist of persons who have been duly elected as Fellows of the Institute.
 
-### Part II - Financial Provisions
+## Part II - Financial Provisions
 
-5. Funds of the Institute
+### 5. Funds of the Institute
 
 (1) The Council shall establish and maintain a fund, the management and control of which shall be in the hands of the Council and into which shall be paid—
 
@@ -222,9 +222,9 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (6) The auditor appointed for the purposes of this section, shall not be a member of the Council.
 
-### Part III - The Registrar
+## Part III - The Registrar
 
-6. Appointment and duties of the Registrar and preparation of the Register
+### 6. Appointment and duties of the Registrar and preparation of the Register
 
 (1) It shall be the duty of the Council to appoint a fit person to be the Registrar for the purposes of this Act.
 
@@ -262,7 +262,7 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (b) upon the expiration of that period sends in the like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the Register and the Council may direct the Registrar to restore to the appropriate part of the Register any particulars removed there from under this subsection.
 
-7. Publication of Registers and list of corrections
+### 7. Publication of Registers and list of corrections
 
 (1) The Registrar shall—
 
@@ -276,9 +276,9 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (3) Where in accordance with subsection (2) of this section, a person is, in any proceeding, shown to have been, or not to have been registered at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be, or not to be, so registered.
 
-### Part IV - Registration
+## Part IV - Registration
 
-8. Registration of professional management practitioners
+### 8. Registration of professional management practitioners
 
 (1) Subject to rules made under section 7 of this Act, a person shall be entitled to be enrolled or registered as a management practitioner if—
 
@@ -300,7 +300,7 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 .
 
-9. Approval of qualifications, etc.
+### 9. Approval of qualifications, etc.
 
 (1) The Council may approve any institution for the purposes of this Act, and may for those purposes approve—
 
@@ -324,7 +324,7 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (b) not later than seven days before its publication, send a copy of the instrument to the Minister.
 
-10. Supervision of instruction and examinations leading to approved qualifications
+### 10. Supervision of instruction and examinations leading to approved qualifications
 
 (1) It shall be the duty of the members of the Council to keep themselves informed of the nature of—
 
@@ -342,9 +342,9 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (3) On receiving a report made in pursuance of this section, the Council may, if it thinks fit, and shall if so required by the Institute, send a copy of the report to the person appearing to the Council to be in charge of the Institution or responsible for examination to which the report relates requesting that person to make observation on the report to the Council within such period as maybe specified in the request, not being less than one month beginning with the date of the request.
 
-### Part V - Professional Discipline
+## Part V - Professional Discipline
 
-11. Establishment of Professional Management Disciplinary Tribunal and Professional Management Investigating Panel
+### 11. Establishment of Professional Management Disciplinary Tribunal and Professional Management Investigating Panel
 
 (1) There is established a tribunal to be known as the Professional Management Disciplinary Tribunal (in this Act hereafter referred to as “the Tribunal”), which shall be charged with the duty of considering and determining any case referred to it by the Panel established by subsection (3) of this section, and any other case of which the Tribunal has cognisance under this Act.
 
@@ -364,7 +364,7 @@ Provided they satisfy all the criteria as stipulated by the Council, from time t
 
 (6) The Council may make rules or by-laws not contained in this Act as to acts which constitute professional misconduct.
 
-12. Penalties for unprofessional conducts, etc.
+### 12. Penalties for unprofessional conducts, etc.
 
 (1) Where—
 
@@ -398,7 +398,7 @@ decisionwhich has been deferred or further deferred unless he was present as a m
 
 (7) A person whose name is removed from the Register in pursuance of a direction of the Tribunal under this section shall not be entitled to be registered again except in pursuance of a direction in that behalf given by the Tribunal on the application of that person; and a direction under this section for the removal of a person’s name from the register may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction.
 
-### Part VI - Miscellaneous and General
+## Part VI - Miscellaneous and General
 
 13. Application of this Act to enrolled persons At the commencement of this Act, any person not a member of the former institute who, but for this Act, would have been qualified to apply for and obtain membership of the profession may, within the period of three months beginning with the date of commencement of this Act, apply for membership of the Institute in such manner as may be prescribed by rules made by the Council and if approved, he shall be enrolled or registered, as the case may be, according to his qualifications.
 
@@ -410,7 +410,7 @@ decisionwhich has been deferred or further deferred unless he was present as a m
 
 (c) he renders any other service which may by rules or by-laws made by the Council designated as service constituting practice as a professional management practitioner.
 
-15. Rules as to practising fees, etc.
+### 15. Rules as to practising fees, etc.
 
 (1) The Council may make rules for—
 
@@ -438,13 +438,13 @@ decisionwhich has been deferred or further deferred unless he was present as a m
 
 (d) engage in the production and sale of materials, books and journals arising from its research and consultancy activities.
 
-18. Regulations and rules
+### 18. Regulations and rules
 
 (1) Any regulation made under this Act shall be published in the print media as soon as possible.
 
 (2) Rules made for the purposes of this Act shall be subject to confirmation by the Institute at its next annual general meeting or at any special meeting of the Institute convened for the purpose, and if then annulled shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rules.
 
-19. Transfer to the Institute of certain property etc.
+### 19. Transfer to the Institute of certain property etc.
 
 (1) On the commencement of this Act—
 
@@ -456,7 +456,7 @@ decisionwhich has been deferred or further deferred unless he was present as a m
 
 (2) The provisions of the Second Schedule to this Act shall have effect with respect to, and to matters arising from, the transfer by this section to the Institute of the property of the former institute, and with respect to the other matters mentioned in that Schedule.
 
-20. Offences
+### 20. Offences
 
 (1) If any person for the purposes of procuring the registration of any name, qualification or other matter—
 
@@ -484,7 +484,7 @@ Providedthat, in the case of a person falling within section 4 of this Act—
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-21. Interpretation
+### 21. Interpretation
 
 In this Act—
 
@@ -510,11 +510,11 @@ In this Act—
 
 “Tribunal”has the meaning assigned to it by section 11 of this Act.
 
-22. Citation
+### 22. Citation
 
 This Act may be cited as the Nigerian Institute of Management (Establishment) Act, 2003.
 
-SCHEDULES
+## Schedules
 
 FirstSchedule - [Section 3 (3).]
 
@@ -684,7 +684,7 @@ No business shall be transacted at any general meeting until there is a quorum o
 
 10. A person shall not by reason only of his membership of the Institute be required to disclose any interest relating solely to the audit of the accounts of the Institute.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section19 (2).]
 
@@ -724,7 +724,7 @@ Transferof Property
 
 (6) All regulations, rules and similar instruments made for the purposes of the former Institute which were in force immediately before the commencement of this Act, shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect, with any necessary modifications, as if duly made for the corresponding purposes of the Institute.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section11 (5).]
 
@@ -790,7 +790,7 @@ Miscellaneous
 
 NIGERIANINSTITUTE OF MANAGEMENT ACT
 
-SUBSIDIARYLEGISLATION
+## Subsidiarylegislation
 
 No Subsidiary Legislation
 

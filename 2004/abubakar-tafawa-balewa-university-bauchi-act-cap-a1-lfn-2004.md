@@ -4,7 +4,7 @@ CAP. A1 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-## ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Incorporationand objects of the Abubakar Tafawa BalewaUniversity, Bauchi.
 
@@ -72,7 +72,7 @@ MiscellaneousandGeneral
 
 29. Shorttitle.
 
-## SCHEDULES
+### Schedules
 
 First Schedule Principal Officers of the University
 
@@ -80,13 +80,13 @@ Second Schedule Transitional provisions as to propertyand functions, etc.
 
 Third Schedule Abubakar Tafawa Balewa University, Bauchi Statute No. 1
 
-# ABUBAKAR TAFAWA BALEWA UNIVERISTY, BAUCHI ACT
+## ABUBAKAR TAFAWA BALEWA UNIVERISTY, BAUCHI ACT
 
 An Act to establish the Abubakar Tafawa Balewa University, Bauchi and for matters connected there with.
 
 [Commencement.] [1st January, 1988]
 
-1. Incorporation and objects of the Abubakar Tafawa Balewa University, Bauchi
+## 1. Incorporation and objects of the Abubakar Tafawa Balewa University, Bauchi
 
 (1) There is hereby established a University of Technology tobe known as the Abubakar Tafawa Balewa University, Bauchi (in this Act referred to as "the University").
 
@@ -110,7 +110,7 @@ An Act to establish the Abubakar Tafawa Balewa University, Bauchi and for matter
 
 (h) to undertake any other activitiesappropriate for a university of technology of thehighest standard.
 
-2. Constitution and principal officers ofthe University
+## 2. Constitution and principal officers ofthe University
 
 (1) The University shall consist of-
 
@@ -138,7 +138,7 @@ An Act to establish the Abubakar Tafawa Balewa University, Bauchi and for matter
 
 (3) Provisions shall be made by Statute withrespect to the constitution of the Council, theSenate, Congregation and Convocation.
 
-3. Powers of the University and its exercise
+## 3. Powers of the University and its exercise
 
 (1) For the carrying out of its objects asspecified in section 1 of this Act, the Universityshall have power-
 
@@ -180,7 +180,7 @@ An Act to establish the Abubakar Tafawa Balewa University, Bauchi and for matter
 
 (3) The power of the University to establishfurther campuses and colleges within theUniversity shall be exercisable by Statute and nototherwise.
 
-4. Functions of the Chancellor
+## 4. Functions of the Chancellor
 
 (1) The Chancellor shall, in relation to theUniversity, take precedence before all othermembers of the University and when he is presentshall preside at all meetings of Convocation heldfor conferring degrees.
 
@@ -188,11 +188,11 @@ An Act to establish the Abubakar Tafawa Balewa University, Bauchi and for matter
 
 (3) The Chancellor shall exercise such otherpowers and perform such other duties as may beconferred or imposed on him by this Act or byStatute.
 
-5. Functions of the Pro-Chancellor
+## 5. Functions of the Pro-Chancellor
 
 The Pro-Chancellor shall, in relationto the University, take precedence before allother members of the University, except theChancellor and except the Vice-Chancellor whenacting as Chairman of the Congregation orConvocation and the Pro-Chancellor shall, when heis present, be the chairman at all meetings of theCouncil.
 
-6. Composition of the Council
+## 6. Composition of the Council
 
 The Council of the University shallconsist of-
 
@@ -212,7 +212,7 @@ The Council of the University shallconsist of-
 
 (h) one person appointed by Convocationfrom among its members.
 
-7. Functions of the Council and its Financeand General Purposes Committee
+## 7. Functions of the Council and its Financeand General Purposes Committee
 
 (1) Subject to the provisions of this Actrelating to the Visitor, the Council shall be thegoverning body of the University and shall becharged with the general control andsuperintendence of the policy, finances andproperty of the University.
 
@@ -234,7 +234,7 @@ The Council of the University shallconsist of-
 
 (10) Any request made under subsection (9) ofthis section, shall specify the business to beconsidered at the meeting and no business not sospecified shall be transacted at that meeting.
 
-8. Functions of the Senate
+## 8. Functions of the Senate
 
 (1) Subject to section 7 of this Act andsubsections (3) and (4) of this section and to theprovisions of this Act relating to the Visitor, itshall be the general function of the Senate toorganise and control the teaching by theUniversity, the admission of students where noother enactment provides to the contrary and thediscipline of students; and to promote research atthe University.
 
@@ -266,7 +266,7 @@ The Council of the University shallconsist of-
 
 (7) Subject to this Act and the Statutesthereto, the Senate may delegate any of itsfunctions to the college, schools or departmentboards in order to cut down the time usually spentby the Senate on such matters and the decisions ofthe college, schools or department boards shallthen come before the Senate for information,noting or ratification.
 
-9. Functions of the Vice-Chancellor
+## 9. Functions of the Vice-Chancellor
 
 (1) The Vice-Chancellor shall, in relation tothe University, take precedence before all othermembers of the University, except the Pro-Chancellor, andany other person for the time being acting asChairman of the Council.
 
@@ -274,7 +274,7 @@ The Council of the University shallconsist of-
 
 Transfers of Property, etc., toeach University
 
-10. Transfer of property
+## 10. Transfer of property
 
 (1) All property held by or on behalf of theProvisional Council of the University shall, byvirtue of this subsection and without furtherassurance, vest in the University and be held byit for the purpose of the University.
 
@@ -284,7 +284,7 @@ Transfers of Property, etc., toeach University
 
 Statutes of the University
 
-11. Power of the University to make Statutes
+## 11. Power of the University to make Statutes
 
 (1) Subject to this Act, the University maymake Statutes for any of the following purposes,that is-
 
@@ -304,7 +304,7 @@ Statutes of the University
 
 (4) The power to make Statutes conferred bythis section shall not be invalidated or limitedin any way by reason of the inclusion or omissionof any matter in or from the Statute contained inthe Third Schedule to this Act or any subsequentStatute.
 
-12. Mode of exercising power to make Statutes
+## 12. Mode of exercising power to make Statutes
 
 (1) The power of the University to makeStatutes shall be exercised in accordance with theprovisions of this section and not otherwise.
 
@@ -338,11 +338,11 @@ the matter may be referred to theVisitor, who shall take such advice and make su
 
 (8) Nothing in subsection (7) of this sectionshall affect any power of a court of competentjurisdiction to determine whether any provision ofa Statute is wholly or partly void as being ultravires or as being inconsistent with theConstitution of the Federal Republic of Nigeria,1999.
 
-13. Proof of Statutes
+## 13. Proof of Statutes
 
 A Statute may be proved in any courtby the production of a copy thereof bearing orhaving affixed to it a certificate purporting tobe signed by the Vice-Chancellor or the Registrarto the effect that the copy is a true copy of aStatute of the University.
 
-14. Visitor
+## 14. Visitor
 
 (1) The President shall be the Visitor of theUniversity.
 
@@ -350,13 +350,13 @@ A Statute may be proved in any courtby the production of a copy thereof bearing 
 
 (3) It shall be the duty of the bodies andpersons comprising the University to makeavailable to the Visitor and to any other personconducting a visitation in pursuance of thissection, such facilities and assistance as he orthey may reasonably require for the purposes of avisitation.
 
-15. Removal of certain members of Council
+## 15. Removal of certain members of Council
 
 (1) If it appears to the Council that a memberof the Council (other than the Pro- Chancellor orthe Vice-Chancellor) should be removed from officeon the ground of misconduct or inability toperform the functions of his office or employment,the Council shall make a recommendation to thateffect through the Minister to the President andif the President after making such enquiries ifany, as he may consider appropriate, approves therecommendation, he may direct the removal of theperson in question from office.
 
 (2) It shall be the duty of the Minister to usehis best endeavours to cause a copy of theinstrument embodying a direction under subsection(1) of this section to be served as soon asreasonably practicable on the person to whom itrelates.
 
-16. Removal and discipline ofacademic, administrative and professional staff
+## 16. Removal and discipline ofacademic, administrative and professional staff
 
 (1) If it appears to the Council that there arereasons for believing that any person employed asa member of the academic, administrative orprofessional staff of the University, other thanthe Vice-Chancellor, should be removed from hisoffice or employment on the ground of misconductor of inability to perform the functions of hisoffice or employment, the Council shall-
 
@@ -402,9 +402,9 @@ and if the Council, after consideringthe report of the investigating committee, 
 
 (b) prevent the Council from makingregulations for the discipline of other categoriesof workers of the University as may be prescribed.
 
-Procedure for Staff Discipline
+## Procedure for Staff Discipline
 
-17. Procedure for staff discipline
+## 17. Procedure for staff discipline
 
 (1) Where it is alleged that a member of staffis guilty of misconduct or should for any otherreason be disciplined, the Vice-Chancellor orSenate shall set up an Investigation Panel todetermine whether or not a prima facie casehas been established against the staff.
 
@@ -416,13 +416,13 @@ Procedure for Staff Discipline
 
 (5) The report and recommendation of the StaffDisciplinary Committee shall be forwarded to theCouncil for consideration and decision.
 
-18. Appointment of external examiners
+## 18. Appointment of external examiners
 
 (1) There shall be for the University suchnumber of external examiners as may be prescribedby the Senate.
 
 (2) The external examiners shall be appointedfor such examinations and on such terms andconditions as the University may deem fit.
 
-19. Removal of examiners
+## 19. Removal of examiners
 
 (1) If, on the recommendation of the Senate, itappears to the Vice-Chancellor that a personappointed as an examiner for any examination ofthe University ought to be removed from his officeor appointment, then except in such cases as maybe prescribed, the Vice-Chancellor may, afteraffording the examiner an opportunity of makingrepresentations in person on the matter to theVice-Chancellor, remove the examiner from theoffice or appointment by an instrument in writingsigned by the Vice-Chancellor.
 
@@ -430,7 +430,7 @@ Procedure for Staff Discipline
 
 (3) It shall be the duty of the Vice-Chancelloron signing an instrument of removal in pursuanceof this section, to use his best endeavours tocause a copy of the instrument to be served assoon as reasonably practicable on the person towhom it relates.
 
-20. Discipline of students
+## 20. Discipline of students
 
 (1) Subject to the provisions of this section,where it appears to the Vice-Chancellor that anystudent of the University has been guilty ofmisconduct, the Vice-Chancellor may, inconsultation with the Senate and, withoutprejudice to any other disciplinary powerconferred on him by Statute or Regulations,direct-
 
@@ -460,23 +460,23 @@ Procedure for Staff Discipline
 
 Miscellaneous and General
 
-21. Exclusion of discrimination on account ofrace, religion, etc.
+## 21. Exclusion of discrimination on account ofrace, religion, etc.
 
 (1) No person shall be required to satisfy therequirements as to any of the following matters,that is to say, race (including ethnic grounding),sex, place of birth or family origin, or religiousor political persuasion, as a condition ofbecoming or continuing to be a student at theUniversity, the holder of any degree of theUniversity or of any appointment or employment atthe University or a member of any body establishedby virtue of this Act; and no person shall besubjected to any disadvantage or accorded anyadvantage in relation to the University, byreference to any of those matters.
 
 (2) Nothing in subsection (1) of this sectionshall be construed as preventing the Universityfrom imposing any disability or restriction on anyof the aforementioned persons where such personwilfully refuses or fails on grounds of religiousbelief to undertake any duty generally anduniformly imposed on all such persons or any groupof them, and which duty, having regard to itsnature and the special circumstance pertainingthereto, is in the opinion of the Universityreasonably justifiable in the national interest.
 
-22. Restriction on disposal of land by theUniversity
+## 22. Restriction on disposal of land by theUniversity
 
 Without prejudice to the provisionsof the Land Use Act, the University shall notdispose of or charge any land or an interest inany land (including any land transferred to theUniversity by this Act) except with the priorwritten consent either general or special, of thePresident:
 
 Provided that, such consent shall notbe required in the case of any lease or tenancy ata rack-rent for a term not exceeding twenty-oneyears or any lease or tenancy to a member of theUniversity for residential purposes.
 
-23. Quorum and procedure of bodiesestablished by this Act
+## 23. Quorum and procedure of bodiesestablished by this Act
 
 Except as may be otherwise providedby Statute or by Regulations, the quorum andprocedure of any body of persons established bythis Act shall be as determined by that body.
 
-24. Appointment of committees, etc.
+## 24. Appointment of committees, etc.
 
 (1) Any body of persons established by this Actshall, without prejudice to the generality of thepowers of that body, have power to appointcommittees, which need not consist exclusively ofmembers of that body, and to authorise a committeeestablished by it-
 
@@ -498,13 +498,13 @@ and may direct whether or notco-opted members (if any) shall be entitled tovote 
 
 (5) The Pro-Chancellor and the Vice-Chancellorshall be members of every committee of which themembers are wholly or partly appointed by theCouncil (other than a committee appointed toinquire into the conduct of the officer inquestion); and the Vice- Chancellor shall be amember of every committee of which the members arewholly or partly appointed by the Senate.
 
-25. Retiring age of academic staff of theUniversity
+## 25. Retiring age of academic staff of theUniversity
 
 (1) Notwithstanding anything to the contrary inthe Pensions Act, the compulsory retiring age ofan academic staff of the University shall besixty-five years.
 
 (2) A law or rule requiring a person to retirefrom the public service after serving forthirty-five years shall not apply to an academicstaff of the University.
 
-26. Special provisions relating to pension ofprofessors
+## 26. Special provisions relating to pension ofprofessors
 
 A person who retires as a professorhaving served-
 
@@ -584,9 +584,11 @@ shall be entitled to pension at arate equivalent to his last annual salary and s
 
 This Act may be cited as the AbubakarTafawa Balewa University, Bauchi Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE[Section 2 (2).]
+## First Schedule
+
+[Section 2 (2).]
 
 Principal Officers of theUniversity
 
@@ -718,7 +720,9 @@ who shall be appointed by the Councilon the recommendation of the Selection Boar
 
 (2) Without prejudice to paragraph 6 of thisSchedule, a person who has ceased to hold officeso mentioned otherwise than by removal formisconduct shall be eligible for re- appointmentto that office.
 
-SECOND SCHEDULE[Section 10(2).]
+## Second Schedule
+
+[Section 10(2).]
 
 Transitional Provisions as toProperty and Functions, etc.
 
@@ -760,11 +764,13 @@ Without prejudice to the generalityof subsection (1) of section 10 of this Act-
 
 5. Any person who was a member of the staff ofthe University as established or was otherwiseemployed by the Provisional Council shall becomethe holder of an appointment at the Universitywith the status, designation and functions whichcorrespond as nearly as may be to those whichappertained to him as a member of that staff or assuch an employee.
 
-THIRD SCHEDULE[Section 11 (3).]
+## Third Schedule
+
+[Section 11 (3).]
 
 Abubakar Tafawa Balewa University,Bauchi Statute No. I
 
-ARRANGEMENT OF ARTICLES
+## Arrangement of Articles
 
 ARTICLES
 
@@ -800,7 +806,7 @@ ARTICLES
 
 16. Short title.
 
-1. The Council
+## 1. The Council
 
 (1) The composition of the Council shall be asprovided in section 6 of this Act.
 
@@ -818,7 +824,7 @@ ARTICLES
 
 (8) Where the Council desires to obtain advicewith respect to any particular matter, it mayco-opt not more than two persons for that purpose;and the persons co-opted may take part in thedeliberations of the Council at any meeting butshall not be entitled to vote.
 
-2. The Finance and General PurposesCommittee
+## 2. The Finance and General PurposesCommittee
 
 (1) The Finance and General Purposes Committeeof the Council shall consist of-
 
@@ -836,7 +842,7 @@ ARTICLES
 
 (3) Subject to any directions given by theCouncil, the Committee may regulate its ownprocedure.
 
-3. The Senate
+## 3. The Senate
 
 (1) The Senate shall consist of-
 
@@ -876,7 +882,7 @@ ARTICLES
 
 (10) In this article, “total number ofnon-elected members” means in respect of anyyear, such number as may be certified by theVice-Chancellor on the 30th April ofthat year to be the number of persons holdingoffice as members of the Senate on that dayotherwise than as elected members.
 
-4. Congregation
+## 4. Congregation
 
 (1) Congregationshallconsist of-
 
@@ -910,7 +916,7 @@ ARTICLES
 
 (6) Congregation shall be entitled to expressby resolution or otherwise its opinion on allmatters affecting the interest and welfare of theUniversity and shall have such other functions inaddition to the function of electing a member ofthe Council, as may be provided by Statute orRegulations.
 
-5. Convocation
+## 5. Convocation
 
 (1) Convocation shall consist of-
 
@@ -940,11 +946,11 @@ ARTICLES
 
 (9) Convocation shall have such otherfunctions, in addition to the function ofappointing a member of the Council, as may beprovided by Statute or Regulations.
 
-6. Divisionof schools
+## 6. Divisionof schools
 
 Each school shall be divided intosuch number of branches as may be prescribed.
 
-7. School boards
+## 7. School boards
 
 (1) There shall be established in respect ofeach school a Board of Studies, which, subject tothe provisions of this Statute, and to thedirections of the Vice-Chancellor, shall-
 
@@ -970,7 +976,7 @@ Each school shall be divided intosuch number of branches as may be prescribed.
 
 (3) The quorum of the Board shall be sixmembers or one-quarter, (whichever is greater), ofthe members for the time being of the Board; andsubject to the provisions of this Statute and toany provision made by Regulations in that behalf,the Board may regulate its own procedure.
 
-8. Dean of a school
+## 8. Dean of a school
 
 (1) The Board of each school shall at a meetingin the last term of any academic year in which theterm of office of the dean expires nominate one ofits members, being one of the professors assignedto that teaching unit, for appointment by theSenate as Dean of the school.
 
@@ -988,27 +994,27 @@ Each school shall be divided intosuch number of branches as may be prescribed.
 
 (8) In this article, "good cause" hasthe same meaning as in section 16 (3) of this Act.
 
-9. Deputy Dean of a school
+## 9. Deputy Dean of a school
 
 (1) There shall be a Deputy Dean of a schoolwho shall be appointed by the Senate on therecommendation of the Dean.
 
 (2) The Deputy Dean shall be appointed for twoyears in the first instance and may bere-appointed for a further period of two yearsafter which he shall not be entitled tore-appointment until after two years.
 
-10. Appointments and Promotions Committee
+## 10. Appointments and Promotions Committee
 
 (1) There shall be an Appointments andPromotions Committee of the Council which shallultimately be responsible for all appointments,promotions and discipline of all categories ofsenior staff in the University.
 
 (2) The Committee shall operate where necessarythrough the Senate or Selection Board of ad-hocCommittees and its recommendations shall besubject to the approval of Council.
 
-11. Selection of certain principal officers
+## 11. Selection of certain principal officers
 
 The provisions of paragraph 6 of theFirst Schedule to this Act are applicable.
 
-12. Creation of academic posts
+## 12. Creation of academic posts
 
 Recommendations for the creation ofposts other than those mentioned in article II ofthis Statute shall be made by the Senate to theCouncil through the Finance and General PurposesCommittee.
 
-13. Appointment of academic staff
+## 13. Appointment of academic staff
 
 (1) Subject to this Act and Statutes, thefilling of vacancies in academic posts (includingnewly created ones) shall be the responsibility ofthe Senate.
 
@@ -1044,21 +1050,21 @@ Recommendations for the creation ofposts other than those mentioned in article I
 
 (6) Boards ofSelection may interview candidates directly orconsider the reports of specialist interviewingpanels and shall in addition, inthe case of professorships, associateprofessorships, readership or equivalent posts,consider the reports of external assessorsrelevant to the area in which the appointment isbeing considered.
 
-14. Appointment of Administrative andProfessional staff
+## 14. Appointment of Administrative andProfessional staff
 
 (1) The administrative and professional staff other than principal officers,shall be appointed by the Council or on its behalfby the Vice – Chancellor or the Registrar inaccordance with the delegation of any powers madeby the Council in that behalf.
 
 (2) In the case of administrative staff whohave close and important contacts with academicstaff, there shall be Senate participation in theprocess of selection.
 
-15. Interpretation
+## 15. Interpretation
 
 In this Statue, the expression “theAct” means the Abubakar Tafawa BalewaUniversity, Bauchi Act and any word or expressiondefined in the Act has the same meaning in thisStatute.
 
-16. Shorttitle
+## 16. Shorttitle
 
 This Statute may be cited as theAbubakar Tafawa Balewa University, Bauchi Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

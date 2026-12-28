@@ -4,7 +4,7 @@ CAP. H2 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -86,17 +86,17 @@ Miscellaneous
 
 29. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Board
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary provisions relating to the Disciplinary Committee and the Investigating Panel
 
-THIRD SCHEDULE
+### Third Schedule
 
 Accepted minimum qualification for the purpose of registration on the register established under this Act
 
@@ -108,11 +108,11 @@ An Act to establish a Board for the control and practice of the profession of he
 
 [11th December, 1989] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the Health Records Officers Registration Board of Nigeria, etc.
+### Establishment of the Health Records Officers Registration Board of Nigeria, etc.
 
-1. Establishment of the Health Records Officers Registration Board of Nigeria
+### 1. Establishment of the Health Records Officers Registration Board of Nigeria
 
 (1) There is hereby established for health records officers a body to be known as the Health Records Officers Registration Board of Nigeria (in this Act referred to as "the Board").
 
@@ -126,7 +126,7 @@ Establishment of the Health Records Officers Registration Board of Nigeria, etc.
 
 (d) performing such other functions conferred on the Board by this Act.
 
-2. Membership of the Board
+### 2. Membership of the Board
 
 (1) The Board shall comprise the following members, that is-
 
@@ -152,7 +152,7 @@ Establishment of the Health Records Officers Registration Board of Nigeria, etc.
 
 [First Schedule.]
 
-3. Fund of the Board
+### 3. Fund of the Board
 
 (1) The Board shall establish and maintain a fund into which shall be paid-
 
@@ -168,17 +168,17 @@ Establishment of the Health Records Officers Registration Board of Nigeria, etc.
 
 (c) such reasonable travelling and subsistence allowances of members of the Board in respect of the time spent on the business of the Board as the Board may, with the approval of the Minister, determine.
 
-4. Annual estimates, accounts and audit
+### 4. Annual estimates, accounts and audit
 
 (1) It shall be the duty of the Board to prepare and submit to the Minister not later than the 31st day of August of the year in which this subsection comes into force (so however that the Minister may, if he considers it necessary, extend the period), and of each subsequent year, an estimate of its income and expenditure during the next succeeding year.
 
 (2) The Board shall keep proper accounts in respect of each year and proper records in relation to those accounts and shall cause its accounts to be audited within six months after the end of each year to which the accounts relate.
 
-5. Control of the Board by the Minister
+### 5. Control of the Board by the Minister
 
 The Minister may give to the Board directions of a general character or relating generally to a particular matter (but not to any individual person or case) with regard to the exercise by the Board of its functions under this Act and it shall be the duty of the Board to comply with the directions.
 
-6. Registrar and other employees of the Board
+### 6. Registrar and other employees of the Board
 
 (1) The Board shall appoint a fit and proper person who is duly registered to be the registrar for the purposes of this Act.
 
@@ -190,11 +190,11 @@ The Minister may give to the Board directions of a general character or relating
 
 (5) The Registrar and other employees of the Board shall hold office on such conditions as the Board may, with the approval of the Minister, determine.
 
-### PART II
+## PART II
 
 Registration and related matters
 
-7. Preparation and maintenance of register
+### 7. Preparation and maintenance of register
 
 (1) It shall be the duty of the Registrar to prepare and maintain, in accordance with rules made by the Board under this section, a register of the names, addresses, approved qualifications and of such other particulars as may be specified, of all persons, who are entitled in accordance with provisions of this Act to be registered as health records officers and who apply in the specified manner to be so registered.
 
@@ -224,7 +224,7 @@ Registration and related matters
 
 (b) upon the expiration of that period sends in like manner to the person in question a second letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person from the register; but the Board may direct the Registrar to restore to the register any particulars removed there- from under this subsection.
 
-8. Publication of register and lists of corrections
+### 8. Publication of register and lists of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -236,7 +236,7 @@ Registration and related matters
 
 (2) A document purporting to be a print of an edition of a register published under this section by authority of the Registrar in the current year or documents purported to be prints of an edition of a register so published in the current year, shall (without prejudice to any other mode of proof) be admissible in any proceedings as evidence that any person specified in the document, or the documents read together as being registered, is so registered and that any person not so specified is not so registered.
 
-9. Registration as health records officer
+### 9. Registration as health records officer
 
 (1) Subject to section 27 of this Act and to rules made under section 7 (2) thereof, a person shall be entitled to be registered under this Act and being so registered to receive a registration certificate if-
 
@@ -274,7 +274,7 @@ Registration and related matters
 
 (5) Subject as aforesaid, a person shall be entitled to be temporarily registered under this Act in cases specified in section 10 of this Act.
 
-10. Temporary registration
+### 10. Temporary registration
 
 (1) Where a person satisfies the Board-
 
@@ -298,27 +298,27 @@ Registration and related matters
 
 (6) The Registrar, as directed, from time to time, by the Board, shall remove from the register the name of any person ceasing to be entitled to the benefit of this section.
 
-11. Certificate invalid if given by unregistered person
+### 11. Certificate invalid if given by unregistered person
 
 A certificate required by any written law from any class of persons for whom a register is maintained under this Act shall not be valid unless the person signing it is registered in accordance with this Act.
 
-12. Appointment not to be held by unregistered person
+### 12. Appointment not to be held by unregistered person
 
 (1) Subject to the provisions of this Act, no person, not being registered as a health records officer, shall be entitled to hold any appointment in the civil service of the Federation or of a State or in any public or private establishment, body or institution, if the holding of such appointment involves the performance by him in Nigeria of any act pertaining to the profession.
 
 (2) Nothing in this section or in any other provisions of this Part of this Act shall pre- vent a person from holding any appointment referred to in subsection (1) of this section while he is undergoing training for the purpose of becoming qualified for registration under this Act and the training is done under the supervision of persons who are registered in accordance with this Act.
 
-13. Prohibition of falsely professing to be a registered person
+### 13. Prohibition of falsely professing to be a registered person
 
 Any person, not being registered on any register maintained under section 7 of this Act, who holds himself out to be so registered or uses any name, title, description or symbol calculated to lead any person to infer that he is so registered or is a member of the profession, shall be guilty of an offence and liable on conviction for a first offence to a fine of not less than N100 nor more than N200 or to imprisonment for a term of six months or to both such fine and imprisonment, and on conviction for a second or any subsequent offence to imprisonment for a term of not less than one year nor more than three years.
 
-14. Recovery of fees
+### 14. Recovery of fees
 
 (1) Subject to the provisions of this Act, a registered health records officer shall be entitled to recover his fees for professional services by action in any court of competent jurisdiction.
 
 (2) No fees shall be recoverable by legal proceedings in respect of any act pertaining to the profession of a registered person when performed by a person who is prohibited from performing such act.
 
-15. Securing registration through fraudulent means
+### 15. Securing registration through fraudulent means
 
 (1) If any person for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -336,15 +336,15 @@ Any person, not being registered on any register maintained under section 7 of t
 
 (4) Where an offence under this Part of this Act which has been committed by a body corporate is proved to have been committed with the connivance of or is attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he, as well as the body corporate shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-16. Burden of proof of registration
+### 16. Burden of proof of registration
 
 In any criminal proceedings against any person upon a charge of having performed an act which constitutes an offence if performed by an unregistered person, the person charged shall be deemed to be unregistered, unless he proves the contrary.
 
-### PART III
+## PART III
 
 Training
 
-17. Approval of courses
+### 17. Approval of courses
 
 (1) Subject to subsection (2) of this section, the Board may approve for the purpose of section 7 of this Act-
 
@@ -372,7 +372,7 @@ Training
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-18. Supervision of instruction and examinations leading to approved qualification
+### 18. Supervision of instruction and examinations leading to approved qualification
 
 (1) The Board shall keep itself informed of the instruction given at approved institutions to persons attending approved course of training; and the examinations as a result of which approved qualifications are granted.
 
@@ -388,13 +388,13 @@ Training
 
 (4) On receipt of a report in pursuance of this section, the Board shall as soon as may be send a copy of the report to the person appearing to the Board to be in charge of the institution or responsible for the examinations to which the report relates requesting that person to make representations to the Board within such time as may be specified in the request, not being more than one month beginning with the date of the request.
 
-19. Power of the Board to consider matters relating to training
+### 19. Power of the Board to consider matters relating to training
 
 (1) The Board may report to the Minister and seek his approval upon all matters relating to the professional and technical training and other qualifications required for admission to the profession under this Act and the conditions of practice after registration.
 
 (2) The Minister may require the Board to advise him on any matter referred to in subsection (1) of this section.
 
-20. Certificate of experience
+### 20. Certificate of experience
 
 (1) A person who, after obtaining an approved qualification, satisfies the conditions mentioned in subsection (2) of this section shall be entitled to receive free of charge a certificate of experience in the prescribed form from the person in charge of the institution mentioned in that subsection.
 
@@ -416,11 +416,11 @@ Training
 
 (5) Regulations may provide for the issue of certificates of experience in respect of employment and institutions outsideNigeria.
 
-### PART IV
+## PART IV
 
 Professional discipline
 
-21. Establishment of the Disciplinary Committee and Investigating Panel
+### 21. Establishment of the Disciplinary Committee and Investigating Panel
 
 (1) There shall be established a body to be known as the Health Records Officers Disciplinary Committee (in this Act referred to as "the Disciplinary Committee") which shall be charged with the duty of considering and determining any case referred to it by the panel established by the following provisions of this Act.
 
@@ -438,7 +438,7 @@ Professional discipline
 
 [Second Schedule.]
 
-22. Proceedings of the Disciplinary Committee
+### 22. Proceedings of the Disciplinary Committee
 
 (1) The chairman shall preside at every meeting of the Disciplinary Commi ttee.
 
@@ -448,7 +448,7 @@ Professional discipline
 
 (4) At all meetings of the Disciplinary Committee each member shall have one vote and, in the event of an equality of votes, the chairman shall have, in addition to a deliberative vote, a casting vote.
 
-23. Penalties for unprofessional conduct
+### 23. Penalties for unprofessional conduct
 
 (1) Where-
 
@@ -480,7 +480,7 @@ Professional discipline
 
 (5) A certificate under the hand of the chairman that any costs have been ordered to be paid by a person under this section shall be conclusive evidence thereof.
 
-24. Restoration of registration
+### 24. Restoration of registration
 
 (1) Where the name of a person has been struck off from the register in pursuance of a direction given under section 23 of this Act, the Disciplinary Committee may, if it thinks fit, at any time direct the restoration of the person's name to the register.
 
@@ -488,7 +488,7 @@ Professional discipline
 
 (3) There shall be payable to the Board by any person on the restoration of his name to a register in pursuance of a direction given under this section the like fees as would be payable by that person on first becoming registered in that register.
 
-25. Striking off entries from the register on the grounds of fraud or error
+### 25. Striking off entries from the register on the grounds of fraud or error
 
 (1) If it is proved to the satisfaction of the Disciplinary Committee that any entry made in a register has been fraudulently or incorrectly made, the Disciplinary Committee may direct that the entry shall be struck off from the register.
 
@@ -496,7 +496,7 @@ Professional discipline
 
 (3) Any reference in this Act to the striking off from or the restoration to a register of the name of a person shall be construed as including a reference to the striking off from or the restoration to the register of any other registerable particulars relating to that person.
 
-26. Appeal to the Federal High Court
+### 26. Appeal to the Federal High Court
 
 (1) Where the Disciplinary Committee-
 
@@ -520,11 +520,11 @@ Professional discipline
 
 (d) make such other order as to costs or otherwise, as may, to it, seem just, but no proceedings before the Disciplinary Committee shall be set aside by reason only of informality in those proceedings which did not embarrass or prejudice the appellant.
 
-### PART V
+## PART V
 
 Miscellaneous
 
-27. Regulations
+### 27. Regulations
 
 Any power to make regulations, rules or orders conferred by this Act shall include-
 
@@ -532,7 +532,7 @@ Any power to make regulations, rules or orders conferred by this Act shall inclu
 
 (b) power to make different provisions for different circumstances.
 
-28. Interpretation
+### 28. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -556,13 +556,13 @@ In this Act, unless the context otherwise requires-
 
 "Student" means a person receiving basic training in an approved training school for the purpose of the profession covered by this Act.
 
-29. Short title
+### 29. Short title
 
 This Act may be cited as the Health Records Officers (Registration, etc.) Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 2 (3).]
 
@@ -624,7 +624,7 @@ Miscellaneous
 
 (2) Any contract or instrument which if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed by a person generally or specially authorised by the Board to act for that purpose.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 21 (5).]
 
@@ -682,7 +682,7 @@ Miscellaneous
 
 10. Any expense of the Disciplinary Committee or the Investigating Panel shall be defrayed by the Board.
 
-THIRD SCHEDULE
+## Third Schedule
 
 Sections 9 (1) (c) and 9 (4).]
 
@@ -704,7 +704,7 @@ Health Records Management
 
 HEALTH RECORDS OFFICERS (REGISTRATION, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

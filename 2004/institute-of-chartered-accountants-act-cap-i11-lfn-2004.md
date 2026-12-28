@@ -4,7 +4,7 @@ CAP. I11 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 The Institute of Chartered Accountants of Nigeria
 
@@ -56,17 +56,17 @@ Miscellaneous and general
 
 20. Short title.
 
-SCHEDULE
+### Schedule
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Transitional provisions as to property, etc.
 
-THIRD SCHEDULE
+### Third Schedule
 
 Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel
 
@@ -78,7 +78,7 @@ An Act to regulate the profession of accountancy and for matters connected there
 
 The Institute of Chartered Accountants of Nigeria
 
-1. Establishment of Institute of Chartered Accountants of Nigeria
+## 1. Establishment of Institute of Chartered Accountants of Nigeria
 
 (1) There shall be established a body to be known as the Institute of Chartered Accountants of Nigeria (in this Act referred to as "the Institute") which shall be a body corporate under that name and be charged with the general duty of-
 
@@ -112,7 +112,7 @@ The Institute of Chartered Accountants of Nigeria
 
 (6) Where a person is enrolled or registered, as the case may be, in the Institute, he shall be entitled to the use of such letters after his name as may be authorised by the Council according as he is a fellow, an associate or a registered accountant, and shall, when enrolled or registered, as the case may be, receive a certificate in such form as the Council may approve for the purpose.
 
-2. Election of president and vice-president of the Institute
+## 2. Election of president and vice-president of the Institute
 
 (1) There shall be a president and a vice-president of the Institute who, subject to the provisions of section 5 and of the Second Schedule to this Act, shall be elected by the Council under this Act and hold office each for a term of one year from the date of election, and the president shall be chairman at meetings of the Institute, so however that, in the event of the death, incapacity or inability for any reason of the president, the vice-president shall act in his stead for the unexpired portion of the term of office, or as the case may require, and references in this Act to the president shall be construed accordingly.
 
@@ -122,7 +122,7 @@ The Institute of Chartered Accountants of Nigeria
 
 (3) If the president or the vice-president ceases to be a member of the Institute he shall cease to hold any of the offices designated under this section.
 
-3. Council of Institute and membership, etc.
+## 3. Council of Institute and membership, etc.
 
 (1) There shall be as the governing body of the Institute, a Council charged with the administration and general management of the Institute, and the Council shall consist of a total of twenty persons, being fellows or associate members, as follows-
 
@@ -140,7 +140,7 @@ The Institute of Chartered Accountants of Nigeria
 
 (3) Regulations made by the Council with the approval of the Minister may provide for increasing or reducing the membership of the Council and may make such amendment to subsection (1) of this section and paragraph 1 of the First Schedule to this Act as the Minister considers expedient for the purposes of or in consequence of the increase or reduction.
 
-4. Financial provisions
+## 4. Financial provisions
 
 (1) The Council shall establish and maintain a fund, the management and control of which shall be in the hands of the Council, and into which shall be paid all moneys received by the Council including moneys held by the Association of Accountants in Nigeria incorporated under the Companies and Allied Matters Act (and in this Act hereafter referred to as "the Association") on its ceasing to exist as provided in the next succeeding section, and shall be paid thereout accounts and other liabilities incurred by or on behalf of the Institute under this Act.
 
@@ -154,7 +154,7 @@ The Institute of Chartered Accountants of Nigeria
 
 (5) An auditor appointed for the purposes of this section shall not be a member of the Council.
 
-5. Transfer to Institute of certain property, etc.
+## 5. Transfer to Institute of certain property, etc.
 
 (1) On the appointed day-
 
@@ -170,7 +170,7 @@ The Institute of Chartered Accountants of Nigeria
 
 The register
 
-6. Appointment of registrar, etc., and preparation of the register
+## 6. Appointment of registrar, etc., and preparation of the register
 
 (1) It shall be the duty of the Council to appoint a fit person to be the registrar for the purposes of this Act, and such other persons as the Institute may, from time to time, think necessary.
 
@@ -206,7 +206,7 @@ The register
 
 (b) upon the expiration of that period sends in the like manner to the person in question a similar request and receives no reply to that letter within three months from the date of posting it, the registrar may remove the particulars relating to the person in question from the register; and the Council may direct the registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
-7. Publication of register and lists of corrections
+## 7. Publication of register and lists of corrections
 
 (1) It shall be the duty of the registrar-
 
@@ -222,7 +222,7 @@ The register
 
 Registration
 
-8. Registration of accountants
+## 8. Registration of accountants
 
 (1) Subject to section 12 of this Act and to rules made under section 6 of this Act a person shall be entitled to be enrolled as a chartered accountant if-
 
@@ -250,7 +250,7 @@ Registration
 
 (6) The Council shall, from time to time, publish in the Federal Gazette particulars of qualifications for the time being accepted as aforesaid.
 
-9. Approval of qualifications, etc.
+## 9. Approval of qualifications, etc.
 
 (1) The Council shall approve any institution for the purposes of this Act, and may for those purposes approve-
 
@@ -274,7 +274,7 @@ Registration
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-10. Supervision of instructions and examinations leading to approved qualifications
+## 10. Supervision of instructions and examinations leading to approved qualifications
 
 (1) It shall be the duty of the members of the Council of the Institute to keep them informed of the nature of-
 
@@ -298,7 +298,7 @@ Registration
 
 (6) The Council may make rules inconsistent with this Act as to acts which constitute professional misconduct.
 
-12. Penalties for unprofessional conduct, etc.
+## 12. Penalties for unprofessional conduct, etc.
 
 (1) Where-
 
@@ -332,11 +332,11 @@ Registration
 
 Miscellaneous and general
 
-13. Application of Act to un-enrolled persons
+## 13. Application of Act to un-enrolled persons
 
 Any person not being a member of the Association who, but for this Act, would have been qualified to apply for and obtain membership of the Association may within the period of three months beginning with the appointed day apply for membership of the Institute in such manner as may be prescribed by rules made by the Council and it approved, he shall be enrolled or registered, as the case may be, according to his qualifications.
 
-14. When persons are deemed to practise as accountants
+## 14. When persons are deemed to practise as accountants
 
 (1) Subject to subsection (2) of this section, a person shall be deemed to practise as an accountant if, in consideration of remuneration received or to be received, and whether by himself or in partnership with any other person-
 
@@ -350,7 +350,7 @@ Any person not being a member of the Association who, but for this Act, would ha
 
 (2) Nothing in this section shall be construed so as to apply to persons who, while in the employment of any government or person, are required under the terms or in the course of such employment, to perform the duties of an accountant or any of them.
 
-15. Rules as to articles, practicing fees, etc.
+## 15. Rules as to articles, practicing fees, etc.
 
 (1) The Council may make rules-
 
@@ -376,7 +376,7 @@ Any person not being a member of the Association who, but for this Act, would ha
 
 (3) Rules when made shall, if the chairman of the Council so directs, be published in the Federal Gazette.
 
-16. Provisions of library facilities, etc.
+## 16. Provisions of library facilities, etc.
 
 The Institute shall-
 
@@ -384,13 +384,13 @@ The Institute shall-
 
 (b) encourage research into accountancy and accountancy methods and allied subjects to the extent that the Council may, from time to time, consider necessary.
 
-17. Regulations and rules
+## 17. Regulations and rules
 
 (1) Any regulations made under this Act shall be published in the Federal Gazette as soon as may be after they are made; and the Minister shall lay a copy of any such regulations before each House of the National Assembly as soon as may be after they are so published.
 
 (2) Rules made for the purposes of this Act shall be subject to confirmation by the Institute at its next annual general meeting or at any special meeting of the Institute convened for the purpose, and if then annulled shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rules.
 
-18. Offences
+## 18. Offences
 
 (1) If any person for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -422,7 +422,7 @@ Provided that, in the case of a person falling within section 13 of this Act-
 
 [Cap. C23.]
 
-19. Interpretation
+## 19. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -458,11 +458,11 @@ In this Act, unless the context otherwise requires-
 
 "Tribunal" has the meaning assigned to it by section 11 of this Act.
 
-20. Short title
+## 20. Short title
 
 This Act may be cited as the Institute of Chartered Accountants of Nigeria Act.
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 3 (2).]
 
@@ -544,7 +544,7 @@ Miscellaneous
 
 11. A person shall not by reason only of his membership of the Institute be required to disclose any interest relating solely to the audit of the accounts of the Institute.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 5 (2).]
 
@@ -586,7 +586,7 @@ Transfer of functions, etc.
 
 (6) All regulations, rules and similar instruments made for the purposes of the Association and in force immediately before the appointed day shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect, with any necessary modifications, as if duly made for the corresponding purposes of the Institute.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section II (5).]
 
@@ -652,7 +652,7 @@ Miscellaneous
 
 INSTITUTE OF CHARTERED ACCOUNTANTS OF NIGERIA ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

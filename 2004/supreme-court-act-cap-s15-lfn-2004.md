@@ -4,155 +4,91 @@ CAP. S15 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of sections
+## Arrangement of Sections
 
-1.
+1. Short title.
 
-Short title.
-
-2.
-
-Interpretation.
+2. Interpretation.
 
 ### Part I
 
 General
 
-3.
+3. Number of Justices and tenure of office of Justices.
 
-Number of Justices and tenure of office of Justices.
+4. Precedence of Justices.
 
-4.
+5. Salaries and allowances of Justices of the Supreme Court.
 
-Precedence of Justices.
+6. Officers of Supreme Court.
 
-5.
+7. Seal of Supreme Court.
 
-Salaries and allowances of Justices of the Supreme Court.
+8. Process of Supreme Court.
 
-6.
+9. Practice and procedure.
 
-Officers of Supreme Court.
+10. Number of Justices of the Supreme Court.
 
-7.
+11. Powers of single Justice of the Supreme Court.
 
-Seal of Supreme Court.
+12. Reserved judgments
 
-8.
+13. Trial with assessors.
 
-Process of Supreme Court.
+14. Costs.
 
-9.
+15. Right of audience.
 
-Practice and procedure.
-
-10.
-
-Number of Justices of the Supreme Court.
-
-11.
-
-Powers of single Justice of the Supreme Court.
-
-12.
-
-Reserved judgments
-
-13.
-
-Trial with assessors.
-
-14.
-
-Costs.
-
-15.
-
-Right of audience.
-
-16.
-
-Jurisdiction to hear appeals in certain matters.
+16. Jurisdiction to hear appeals in certain matters.
 
 ### Part II
 
 Original Jurisdiction
 
-17.
+17. Provisions applying to exercise of original jurisdiction.
 
-Provisions applying to exercise of original jurisdiction.
+18. Witnesses in causes heard in original jurisdiction.
 
-18.
+19. Power of transfer in certain cases.
 
-Witnesses in causes heard in original jurisdiction.
-
-19.
-
-Power of transfer in certain cases.
-
-20.
-
-Proceedings between the Federation and States.
+20. Proceedings between the Federation and States.
 
 ### Part III
 
 Appeals in Civil cases
 
-21.
+21. Application of Part III.
 
-Application of Part III.
+22. General power of the Supreme Court.
 
-22.
+23. Wrong ruling as to sufficiency of stamp.
 
-General power of the Supreme Court.
-
-23.
-
-Wrong ruling as to sufficiency of stamp.
-
-24.
-
-Stay of execution.
+24. Stay of execution.
 
 ### Part V
 
 Appeals in Criminal cases from the Court of Appeal
 
-25.
+25. Application of Part V.
 
-Application of Part V.
-
-26.
-
-Determination of an appeal.
+26. Determination of an appeal.
 
 ### Part VI
 
 Procedure
 
-27.
+27. Time for appealing.
 
-Time for appealing.
+28. Legal assistance to appellant.
 
-28.
+29. Supplemental powers of court.
 
-Legal assistance to appellant.
+30. Right of appellant to be present.
 
-29.
+31. Admission of appellant to bail, and date of sentence.
 
-Supplemental powers of court.
-
-30.
-
-Right of appellant to be present.
-
-31.
-
-Admission of appellant to bail, and date of sentence.
-
-32.
-
-Procedure with respect to frivolous appeals on questions of law.
+32. Procedure with respect to frivolous appeals on questions of law.
 
 ### Part VII
 
@@ -200,7 +136,7 @@ Constitution;
 
 "Verdict" includes the decision of a Judge or court as to whether or not the accused person is guilty in cases where such decision rests with the Judge or court.
 
-### Part I
+## Part I
 
 General
 
@@ -256,7 +192,7 @@ Provided that-
 
 "State matters" means a matter other than a matter included in the Exclusive Legislative List or the Concurrent Legislative List.
 
-### Part II
+## Part II
 
 Original jurisdiction
 
@@ -292,7 +228,7 @@ Original jurisdiction
 
 (b) in the case of a State be brought in the name of the Attorney-General of the State.
 
-### Part III
+## Part III
 
 Appeals in Civil cases
 
@@ -308,7 +244,7 @@ Appeals in Civil cases
 
 24. An appeal under this Part shall not operate as a stay of execution, but the Supreme Court may order a stay of execution either unconditionally or upon the performance of such conditions as may be imposed in accordance with rules of court.
 
-### Part V
+## Part V
 
 Appeals in criminal cases from the court of appeal
 
@@ -316,7 +252,7 @@ Appeals in criminal cases from the court of appeal
 
 26. On the hearing of an appeal under this Part, the Supreme Court may exercise any power that could have been exercised by the Court of Appeal or may order the case to be retried by a court of competent jurisdiction.
 
-### Part VI
+## Part VI
 
 Procedure
 
@@ -364,7 +300,7 @@ Provided that the Court may direct that he be brought before the Court in any ca
 
 32. If it appears to the Registrar that any notice of an appeal against a conviction purporting to be on a ground of appeal which involves a question of law alone, does not show any substantial ground of appeal, the Registrar may refer the appeal to any Justice of the Supreme Court and such Justice may if he is of the same opinion, direct the Registrar to refer the appeal to the Supreme Court for summary determination, and, when the case is so referred, the Court may, if it considers that the appeal is frivolous or vexatious, and can be determined without adjourning the same for a full hearing, dismiss the appeal summarily, without calling on any person to attend the hearing or to appear for the Government thereon.
 
-### Part VII
+## Part VII
 
 Miscellaneous and repeals
 

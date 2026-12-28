@@ -4,7 +4,7 @@ CAP. C47 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Forfeitedgoods to be destroyed.
 
@@ -22,7 +22,7 @@ An Act to make special provisions with respect to the disposal of goods forfeite
 
 COMMENCEMENT [5th May, 1977]
 
-1. Forfeitedgoods to be destroyed
+## 1. Forfeitedgoods to be destroyed
 
 (1) Goods forfeited for smuggling under the Customs and Excise Management Act shall no longer be sold to the public, whether by auction or otherwise howsoever, but shall be disposed of in the manner provided in this section.
 
@@ -36,7 +36,7 @@ COMMENCEMENT [5th May, 1977]
 
 (d) one other person appointed by the Minister.
 
-2. Disposal of unclaimed goods in Government warehouse
+## 2. Disposal of unclaimed goods in Government warehouse
 
 (1) Where in respect of goods deposited in a Government warehouse under or by virtue of any of the provisions of the Customs and Excise Management Act any duty chargeable thereon and any other charges in respect thereof are not paid within the time prescribed under the applicable provisions of the Customs and Excise Management Act, the goods so deposited shall no longer be sold, whether by auction or otherwise howsoever, but shall be disposed of in accordance with this section.
 
@@ -44,7 +44,7 @@ COMMENCEMENT [5th May, 1977]
 
 (3) The reference in subsection (2) of this section to departments of the Government of the Federation or of a State shall be construed as including a reference to any body, whether corporate or unincorporate, directly established by an enactment and any company in respect of which the Government of the Federation or of a State has controlling or substantial interest.
 
-3. Possession of smuggled goods to be an offence.
+## 3. Possession of smuggled goods to be an offence.
 
 (1) If any person is found anywhere in Nigeria in possession of any goods to which this section applies, he shall be guilty of an offence unless he proves-
 
@@ -60,19 +60,19 @@ COMMENCEMENT [5th May, 1977]
 
 (3) A person guilty of an offence under this section shall on conviction be sentenced to imprisonment for one year without the option of a fine.
 
-4. Interpretation
+## 4. Interpretation
 
 (1) Expressions used in this Act have the same meaning as in the Customs and Excise Management Act.
 
 (2) This Act shall be construed as one with the Customs and Excise Management Act so however, that where there is any conflict between the provision of the Customs and Excise Management Act and those of this Act, the provisions of this Act shall prevail.
 
-5. Short title
+## 5. Short title
 
 This Act may be cited as the Customs and Excise (Special Penal and Other Provisions) Act.
 
 CUSTOMS AND EXCISE (SPECIAL PENAL AND OTHER PROVISIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

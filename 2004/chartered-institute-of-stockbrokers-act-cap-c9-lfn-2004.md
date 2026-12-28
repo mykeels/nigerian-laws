@@ -4,7 +4,7 @@ CAP. C9 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Chartered Institute of Stockbrokers.
 
@@ -44,17 +44,17 @@ ARRANGEMENTOF SECTIONS
 
 19. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementaryprovisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementaryprovisions relating to the Disciplinary Tribunal and the Investigative Panel of the Tribunal
 
-THIRD SCHEDULE
+### Third Schedule
 
 Transitionalprovisions as to assets and liabilities
 
@@ -64,7 +64,7 @@ An Act to establish the Chartered Institute of Stockbrokers to regulate the acti
 
 [Commencement.] [2nd August, 1992]
 
-1. Establishment of the Chartered Institute of Stockbrokers
+## 1. Establishment of the Chartered Institute of Stockbrokers
 
 (1) There is hereby established a body to be known as the Chartered Institute of Stockbrokers (in this Act referred to as "the Institute") which shall be a body corporate under that name and be charged with the general duty of-
 
@@ -116,7 +116,7 @@ An Act to establish the Chartered Institute of Stockbrokers to regulate the acti
 
 (6) An honorary fellow or an honorary member of the Institute shall be a person admitted as such by a resolution of the Council.
 
-2. Election of President and Vice-Presidents of the Institute
+## 2. Election of President and Vice-Presidents of the Institute
 
 (1) There shall be for the Institute a President and two Vice-Presidents who shall be fellows of the Institute, to be elected by the Council and hold office each for a term of two years from the date of election.
 
@@ -126,7 +126,7 @@ An Act to establish the Chartered Institute of Stockbrokers to regulate the acti
 
 (4) If the President or Vice-President ceases to be a member of the Institute he shall ipso facto cease to hold any of the offices designated under this section.
 
-3. Governing Council of the Institute and membership, etc.
+## 3. Governing Council of the Institute and membership, etc.
 
 (1) There is hereby established for the Institute a Governing Council of the Institute, (in this Act referred to as the "Council") which shall be charged with responsibility for the administration and general management of the Institute.
 
@@ -160,7 +160,7 @@ An Act to establish the Chartered Institute of Stockbrokers to regulate the acti
 
 [First Schedule.]
 
-4. Fund of the Council
+## 4. Fund of the Council
 
 (1) The Council shall establish and maintain a fund for the Institute.
 
@@ -186,7 +186,7 @@ An Act to establish the Chartered Institute of Stockbrokers to regulate the acti
 
 (7) The auditor, appointed for the purposes of this section, shall not be a member of the Institute.
 
-5. Appointment of Registrar, etc., and preparation of register
+## 5. Appointment of Registrar, etc., and preparation of register
 
 (1) It shall be the duty of the Council to appoint a fit and proper person, who shall be a member of the Institute, to be the Registrar for the purposes of this Act, and such other persons as the Institute may, from time to time, think necessary.
 
@@ -224,7 +224,7 @@ An Act to establish the Chartered Institute of Stockbrokers to regulate the acti
 
 Providedthat the Council may, for any reason which seems to it sufficient, direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
-6. Publication of register and list of corrections
+## 6. Publication of register and list of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -238,7 +238,7 @@ Providedthat the Council may, for any reason which seems to it sufficient, direc
 
 (3) Where in accordance with subsection (2) of this section, a person is in any proceedings shown to have been or not to have been registered at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be or not to be so registered.
 
-7. Registration of chartered members of the profession
+## 7. Registration of chartered members of the profession
 
 (1) Subject to section 13 of this Act and to rules made under section 5 of this Act, a person shall be entitled to be registered as a member of the profession if-
 
@@ -262,7 +262,7 @@ Providedthat the Council may, for any reason which seems to it sufficient, direc
 
 (5) The Council shall, from time to time, publish in the Gazette particulars of qualifications for the time being acceptable for registration by the Institute.
 
-8. Approval of qualifications, etc.
+## 8. Approval of qualifications, etc.
 
 (1) The Council may approve any qualification for the purposes of this Act and may for those purposes approve-
 
@@ -286,7 +286,7 @@ Providedthat the Council may, for any reason which seems to it sufficient, direc
 
 (b) not later than seven days before its publication, send a copy of the instrument to the Minister.
 
-9. Supervision of instructions, etc.
+## 9. Supervision of instructions, etc.
 
 (1) The Council shall, subject to the provisions of section 11 of this Act, keep itself informed of the nature of-
 
@@ -304,7 +304,7 @@ Providedthat the Council may, for any reason which seems to it sufficient, direc
 
 (3) On receiving a report made in pursuance of this section, the Council may, if it thinks fit and shall, if so required by the Institute, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates; requesting that person to make observations or report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-10. Establishment of Disciplinary Tribunal and Investigating Panel
+## 10. Establishment of Disciplinary Tribunal and Investigating Panel
 
 (1) There shall be a tribunal to be known as the Chartered Institute of Stockbrokers Disciplinary Tribunal (in this Act referred to as "the Tribunal"), which shall be charged with the duty of considering and determining any case referred to it by the Investigating Panel established under subsection (3) of this section, and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
@@ -326,7 +326,7 @@ Providedthat the Council may, for any reason which seems to it sufficient, direc
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-11. Penalties for unprofessional conduct
+## 11. Penalties for unprofessional conduct
 
 (1) Where-
 
@@ -360,13 +360,13 @@ Providedthat the Council may, for any reason which seems to it sufficient, direc
 
 (10) A direction under this section for the removal of a person's name from the register, may prohibit an application under subsection (9) of this section by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) or as may be specified in the direction.
 
-12. Application of Act to un-enrolled persons
+## 12. Application of Act to un-enrolled persons
 
 (1) Any person not being a member of the Incorporated Institute who, but for this Act, would have been qualified to apply for and obtain membership of the Incorporated Institute may, within a period of three months from the commencement of this Act, apply for the membership of the Institute in such a manner as may be prescribed by the Council.
 
 (2) Where an application under subsection (1) of this section is approved by the Council, the applicant shall be registered, as the case may be, according to his qualification.
 
-13. Rules as to articles, etc.
+## 13. Rules as to articles, etc.
 
 (1) The Council may make rules for-
 
@@ -388,7 +388,7 @@ Providedthat the Council may, for any reason which seems to it sufficient, direc
 
 (3) Rules when made shall, if the chairman of the Council so directs, be published in the Gazette.
 
-14. Provision of library
+## 14. Provision of library
 
 The Institute shall-
 
@@ -396,11 +396,11 @@ The Institute shall-
 
 (b) encourage research into stockbroking methods and allied subjects to the extent that the Council may, from time to time, determine.
 
-15. Regulations and rules
+## 15. Regulations and rules
 
 Rules made for the purposes of this Act shall be subject to confirmation by the Institute at its next annual meeting or at any special meeting of the Institute convened for the purpose, and if then annulled shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rules.
 
-16. Offences and penalties
+## 16. Offences and penalties
 
 (1) If any person, for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -426,7 +426,7 @@ Rules made for the purposes of this Act shall be subject to confirmation by the 
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-17. Transfer to the Institute of certain assets and liabilities
+## 17. Transfer to the Institute of certain assets and liabilities
 
 (1) On the commencement of this Act-
 
@@ -440,7 +440,7 @@ Rules made for the purposes of this Act shall be subject to confirmation by the 
 
 [Third Schedule.]
 
-18. Interpretation
+## 18. Interpretation
 
 "Council"means the Council established as the governing body of the Institute under section 3 of this Act;
 
@@ -462,13 +462,13 @@ Rules made for the purposes of this Act shall be subject to confirmation by the 
 
 "Tribunal"has the meaning assigned thereto by section 10 of this Act.
 
-19. Short title
+## 19. Short title
 
 This Act may be cited as the Chartered Institute of Stockbrokers Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 3 (3).]
 
@@ -544,7 +544,7 @@ Miscellaneous
 
 10. Any member of the Institute or of the Council, and any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council on behalf of the Institute, or on behalf of the Council or a committee thereof, shall forthwith disclose his interest to the President of the Institute or to the Council, as the case may be, and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 10 (5).]
 
@@ -608,7 +608,7 @@ Miscellaneous
 
 11. Any expenses of the Tribunal or the Panel shall be defrayed by the Institute.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 17 (2).]
 
@@ -632,7 +632,7 @@ Transfer of assets and liabilities
 
 2. At the commencement of this Act, any person holding any paid appointment in the Incorporated Institute shall hold a corresponding appointment in the Institute on the same terms and conditions as to tenure and otherwise but shall not be entitled to receive remuneration both from the Incorporated Institute and from the Institute in respect of the same period of service.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

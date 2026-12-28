@@ -4,499 +4,269 @@ CAP. M7 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-### Part I: Jurisdiction
+## Part I : Jurisdiction
 
-1.
+1. Institution of matrimonial cause proceedings only under this Act.
 
-Institution of matrimonial cause proceedings only under this Act.
+2. Jurisdiction in matrimonial causes.
 
-2.
+3. Void marriages and prohibited degrees of consanguinity.
 
-Jurisdiction in matrimonial causes.
+4. Marriage of persons within prohibited degrees of affinity.
 
-3.
+5. Voidable marriages.
 
-Void marriages and prohibited degrees of consanguinity.
+6. Validity, etc. of certain marriages not affected.
 
-4.
+7. Special provisions as to wife's domicile.
 
-Marriage of persons within prohibited degrees of affinity.
+8. Law to be applied.
 
-5.
+9. Staying and transferring of proceedings.
 
-Voidable marriages.
+10. Courts to aid one another.
 
-6.
-
-Validity, etc. of certain marriages not affected.
-
-7.
-
-Special provisions as to wife's domicile.
-
-8.
-
-Law to be applied.
-
-9.
-
-Staying and transferring of proceedings.
-
-10.
-
-Courts to aid one another.
-
-### Part II: Matrimonial Relief
+## Part II : Matrimonial Relief
 
 Reconciliation
 
-11.
+11. Reconciliation.
 
-Reconciliation.
+12. Hearing when reconciliation fails.
 
-12.
+13. Statements, etc. made in course of attempt to effect reconciliation.
 
-Hearing when reconciliation fails.
-
-13.
-
-Statements, etc. made in course of attempt to effect reconciliation.
-
-14.
-
-Marriage conciliator to take oath of secrecy.
+14. Marriage conciliator to take oath of secrecy.
 
 Dissolution of marriage
 
-15.
+15. Ground for dissolution of marriage.
 
-Ground for dissolution of marriage.
+16. Provisions supplementary to section 15.
 
-16.
+17. Additional provisions to encourage reconciliation.
 
-Provisions supplementary to section 15.
+18. Constructive desertion.
 
-17.
+19. Refusal to resume cohabitation.
 
-Additional provisions to encourage reconciliation.
+20. Desertion continuing after insanity
 
-18.
+21. Restriction on finding of non-consummation.
 
-Constructive desertion.
+22. Aggregation of concurrent sentences in reckoning imprisonment.
 
-19.
+23. Restriction on finding of non-maintenance.
 
-Refusal to resume cohabitation.
+24. Restriction on finding of insanity.
 
-20.
+25. Power to refuse to make decree without maintenance, etc. in proper case.
 
-Desertion continuing after insanity
+26. Condonation and connivance.
 
-21.
+27. Collusion.
 
-Restriction on finding of non-consummation.
+28. Discretionary bars.
 
-22.
+29. No dissolution where petition for nullity before court.
 
-Aggregation of concurrent sentences in reckoning imprisonment.
+30. Petition within two years of marriage.
 
-23.
+31. Claim for damages.
 
-Restriction on finding of non-maintenance.
+32. Joinder of adulterers, etc.
 
-24.
-
-Restriction on finding of insanity.
-
-25.
-
-Power to refuse to make decree without maintenance, etc. in proper case.
-
-26.
-
-Condonation and connivance.
-
-27.
-
-Collusion.
-
-28.
-
-Discretionary bars.
-
-29.
-
-No dissolution where petition for nullity before court.
-
-30.
-
-Petition within two years of marriage.
-
-31.
-
-Claim for damages.
-
-32.
-
-Joinder of adulterers, etc.
-
-33.
-
-Effect of dissolution of marriage.
+33. Effect of dissolution of marriage.
 
 Nullity of marriage
 
-34.
+34. Ground for decree of nullity of marriage.
 
-Ground for decree of nullity of marriage.
+35. Who may institute proceedings.
 
-35.
+36. Incapacity to consummate marriage.
 
-Who may institute proceedings.
+37. Restrictions on certain grounds.
 
-36.
-
-Incapacity to consummate marriage.
-
-37.
-
-Restrictions on certain grounds.
-
-38.
-
-Effect of decree of nullity of a voidable marriage.
+38. Effect of decree of nullity of a voidable marriage.
 
 Judicial separation
 
-39.
+39. Grounds for judicial separation.
 
-Grounds for judicial separation.
+40. Application to judicial separation of sundry sections of this Part.
 
-40.
+41. Effect of decree of judicial separation.
 
-Application to judicial separation of sundry sections of this Part.
+42. Effect on rights to sue, devolution of property, etc.
 
-41.
+43. Exercise of joint powers not affected.
 
-Effect of decree of judicial separation.
+44. Decree of judicial separation not to bar subsequent proceedings for dissolution of marriage.
 
-42.
+45. Discharge of decree of judicial separation on resumption of cohabitation.
 
-Effect on rights to sue, devolution of property, etc.
-
-43.
-
-Exercise of joint powers not affected.
-
-44.
-
-Decree of judicial separation not to bar subsequent proceedings for dissolution of marriage.
-
-45.
-
-Discharge of decree of judicial separation on resumption of cohabitation.
-
-46.
-
-Application of sections 41 to 45 to certain decrees.
+46. Application of sections 41 to 45 to certain decrees.
 
 Restitution of conjugal rights
 
-47.
+47. Ground for decree of restitution of conjugal rights.
 
-Ground for decree of restitution of conjugal rights.
+48. Agreement for separation.
 
-48.
+49. Sincerity of petitioner.
 
-Agreement for separation.
+50. Notice as to home.
 
-49.
-
-Sincerity of petitioner.
-
-50.
-
-Notice as to home.
-
-51.
-
-Enforcement of decree.
+51. Enforcement of decree.
 
 Jactitation of marriage
 
-52.
-
-Ground for decree of activation of marriage, and discretion of court.
+52. Ground for decree of activation of marriage, and discretion of court.
 
 General
 
-53.
+53. Facts, etc. occurring before commencement of Act or outside Nigeria.
 
-Facts, etc. occurring before commencement of Act or outside Nigeria.
+54. Institution of proceedings.
 
-54.
+55. Duty of court.
 
-Institution of proceedings.
+56. Decree nisi in first instance.
 
-55.
+57. Decree absolute where children under sixteen years, etc.
 
-Duty of court.
+58. When decree becomes absolute.
 
-56.
+59. Certificate as to decree absolute.
 
-Decree nisi in first instance.
+60. Rescission of decree nisi where parties are reconciled, etc.
 
-57.
+61. Rescission of decree nisi on ground of miscarriage of justice.
 
-Decree absolute where children under sixteen years, etc.
+## Part III : Intervention
 
-58.
+62. Intervention by Attorney- General on request from court.
 
-When decree becomes absolute.
+63. Intervention of Attorney-General in other cases.
 
-59.
+64. Delegation by Attorney - General.
 
-Certificate as to decree absolute.
+65. Intervention by other persons.
 
-60.
+66. Rescission of decree nisi in consequence of intervention.
 
-Rescission of decree nisi where parties are reconciled, etc.
+67. When proceedings finally dispose of.
 
-61.
+68. Procedure on intervention.
 
-Rescission of decree nisi on ground of miscarriage of justice.
+## Part IV : Maintenance, Custody and Settlement
 
-### Part III: Intervention
+69. Interpretation of "marriage", etc. in the application of this Part.
 
-62.
+70. Powers of court in maintenance proceedings.
 
-Intervention by Attorney- General on request from court.
+71. Powers of court in custody, etc. proceedings.
 
-63.
+72. Power of court in proceedings with respect to settlement of property.
 
-Intervention of Attorney-General in other cases.
+73. General powers of court.
 
-64.
+74. Execution of deeds, etc. by order of court.
 
-Delegation by Attorney - General.
+75. Power of court to make orders on dismissal of petition.
 
-65.
+## Part V : Appeals
 
-Intervention by other persons.
+76. General right of appeal.
 
-66.
+77. Appeals with leave.
 
-Rescission of decree nisi in consequence of intervention.
+78. Appeal from court of summary jurisdiction.
 
-67.
+79. Appellate jurisdiction and powers.
 
-When proceedings finally dispose of.
+## Part VI : Recognition of Decrees
 
-68.
+80. Effect of decrees.
 
-Procedure on intervention.
+81. Recognition of other decrees.
 
-### Part IV: Maintenance, Custody and Settlement
+## Part VII : Evidence
 
-69.
+82. Standard of proof.
 
-Interpretation of "marriage", etc. in the application of this Part.
+83. Evidence of husbands and wives.
 
-70.
+84. Evidence of non-access.
 
-Powers of court in maintenance proceedings.
+85. Evidence as to adultery.
 
-71.
+86. Proof of marriage, etc.
 
-Powers of court in custody, etc. proceedings.
+87. Evidence of rape, etc.
 
-72.
+## Part VIII : Enforcement of decrees
 
-Power of court in proceedings with respect to settlement of property.
+88. Attachment.
 
-73.
+89. Enforcement of decrees by other High Courts.
 
-General powers of court.
+90. Recovery of moneys as judgment dealt.
 
-74.
+91. Summary enforcement of orders for maintenance.
 
-Execution of deeds, etc. by order of court.
+92. Enforcement of maintenance orders by attachment of earnings.
 
-75.
+93. Enforcement by other means.
 
-Power of court to make orders on dismissal of petition.
+94. Enforcement of existing decrees.
 
-### Part V: Appeals
+95. Power to make rules of court for purposes of this Part.
 
-76.
+## Part IX : Transitional Provisions
 
-General right of appeal.
+96. Definitions.
 
-77.
+97. Pending proceedings generally.
 
-Appeals with leave.
+98. Continuance of proceedings for dissolution or nullity of marriage, or judicial separation.
 
-78.
+99. Application of this Act to pending proceedings for dissolution or nullity of marriage, or judicial separation.
 
-Appeal from court of summary jurisdiction.
+100. Continuance of other pending proceedings.
 
-79.
+101. Special revisions as to pending appeals or existing rights to appear.
 
-Appellate jurisdiction and powers.
+102. Decrees of restitution of conjugal rights under previous law.
 
-### Part VI: Recognition of Decrees
+## Part X : Miscellaneous
 
-80.
+103. Hearings to be in open court.
 
-Effect of decrees.
+104. Proceedings to be heard by judge alone.
 
-81.
+105. Transactions intended to defeat claims.
 
-Recognition of other decrees.
+106. Service of process.
 
-### Part VII: Evidence
+107. Position of clergy as to re- marriage.
 
-82.
+108. Restriction on publication of evidence.
 
-Standard of proof.
+109. Injunctions.
 
-83.
+110. Costs.
 
-Evidence of husbands and wives.
+111. Frivolous or vexatious proceedings.
 
-84.
+112. Rules of court.
 
-Evidence of non-access.
+113. Savings for sundry domestic and foreign decrees, etc.
 
-85.
+114. Interpretation.
 
-Evidence as to adultery.
-
-86.
-
-Proof of marriage, etc.
-
-87.
-
-Evidence of rape, etc.
-
-### Part VIII: Enforcement of decrees
-
-88.
-
-Attachment.
-
-89.
-
-Enforcement of decrees by other High Courts.
-
-90.
-
-Recovery of moneys as judgment dealt.
-
-91.
-
-Summary enforcement of orders for maintenance.
-
-92.
-
-Enforcement of maintenance orders by attachment of earnings.
-
-93.
-
-Enforcement by other means.
-
-94.
-
-Enforcement of existing decrees.
-
-95.
-
-Power to make rules of court for purposes of this Part.
-
-### Part IX: Transitional Provisions
-
-96.
-
-Definitions.
-
-97.
-
-Pending proceedings generally.
-
-98.
-
-Continuance of proceedings for dissolution or nullity of marriage, or judicial separation.
-
-99.
-
-Application of this Act to pending proceedings for dissolution or nullity of marriage, or judicial separation.
-
-100.
-
-Continuance of other pending proceedings.
-
-101.
-
-Special revisions as to pending appeals or existing rights to appear.
-
-102.
-
-Decrees of restitution of conjugal rights under previous law.
-
-### Part X: Miscellaneous
-
-103.
-
-Hearings to be in open court.
-
-104.
-
-Proceedings to be heard by judge alone.
-
-105.
-
-Transactions intended to defeat claims.
-
-106.
-
-Service of process.
-
-107.
-
-Position of clergy as to re- marriage.
-
-108.
-
-Restriction on publication of evidence.
-
-109.
-
-Injunctions.
-
-110.
-
-Costs.
-
-111.
-
-Frivolous or vexatious proceedings.
-
-112.
-
-Rules of court.
-
-113.
-
-Savings for sundry domestic and foreign decrees, etc.
-
-114.
-
-Interpretation.
-
-115.
-
-Short title.
+115. Short title.
 
 First Schedule: Prohibited Degrees of Consanguinity and Affinity
 
@@ -516,7 +286,7 @@ CITATION
 
 17th day of March, 1970
 
-### Part I: Jurisdiction
+## Part I : Jurisdiction
 
 1. (1) After the commencement of this Act, a matrimonial cause shall not be instituted otherwise than under this Act.
 
@@ -646,7 +416,7 @@ may be instituted under this Act only by a person domiciled in Nigeria.
 
 10. All courts having jurisdiction under this Act shall severally act in aid of and be auxiliary to one another in all matters under this Act.
 
-### Part II: Matrimonial Relief
+## Part II : Matrimonial Relief
 
 Reconciliation
 
@@ -980,7 +750,7 @@ General
 
 61. Where a decree nisi has been made but has not become absolute, the court by which the decree was made may, on the application of a party to the proceedings, if it is satisfied that there has been a miscarriage of justice by reason of fraud, perjury, suppression of evidence or any other circumstance, rescind the decree and, if it thinks fit, order that the proceedings be reheard.
 
-### Part III: Intervention
+## Part III : Intervention
 
 62. In any proceedings under this Act where the court requests him to do so, the Attorney-General of the Federation may intervene in, and contest or argue any question arising in, the proceedings.
 
@@ -1002,7 +772,7 @@ General
 
 68. A person intervening under this Part or Part 11 of this Act shall be deemed to be a party in the proceedings with all the rights, duties and liabilities of a party.
 
-### Part IV: Maintenance, Custody and Settlements
+## Part IV : Maintenance, Custody and Settlements
 
 69. In this Part of this Act,-
 
@@ -1114,7 +884,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 (4) In this section, "principal relief" means relief of a kind referred to in paragraph (a) or (b) of the definition of matrimonial cause" in section 114(l) of this Act.
 
-### Part V: Appeals
+## Part V : Appeals
 
 76. (1) Subject to section 77 of this Act, an appeal shall lie as of right from a decision of the High Court of a State in the exercise of its jurisdiction under this Act to the Court of Appeal and thence to the Supreme Court.
 
@@ -1148,7 +918,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 (c) subject to this Part, shall otherwise have the same powers as it has in its ordinary appellate jurisdiction in civil proceedings.
 
-### Part VI: Recognition of Decrees
+## Part VI : Recognition of Decrees
 
 80. Where a decree is made under this Act it shall have effect in all States of the Federation.
 
@@ -1178,7 +948,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 (9) In this section, "foreign country" means a country, or part of a country, outside the Federation.
 
-### Part VII: Evidence
+## Part VII : Evidence
 
 82. (1) For the purposes of this Act, a matter of fact shall be taken to be proved if it is established to the reasonable satisfaction of the court.
 
@@ -1208,7 +978,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 (2) In proceedings under this Act a certificate of the conviction of a person for a crime or offence, on a date specified in the certificate, by a court of a State of the Federation, being a certificate purporting to be signed by the registrar or other appropriate officer of that court, shall be evidence of the fact and date of the conviction and, if the certificate shows that a sentence of imprisonment was imposed, of the fact that that sentence was imposed.
 
-### Part VIII: Enforcement of decrees
+## Part VIII : Enforcement of decrees
 
 88. (1) Subject to rules of court, a court having jurisdiction under this Act may enforce by attachment or other process an order made by it under this Act for payment of maintenance or costs or in respect of the custody of, or access, to children.
 
@@ -1242,7 +1012,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 95. Section 112 of this Act shall include power to make rules of court for the purposes of this Part and shall apply in relation to any such rules.
 
-### Part IX: Transitional provisions
+## Part IX : Transitional provisions
 
 96. In this Part of this Act-
 
@@ -1304,7 +1074,7 @@ the court may, if it considers that it is desirable to do so, make an order unde
 
 (3) For the purposes of proceedings brought by virtue of this section (other than proceedings under subsection (2) of this section), the requirements of a decree of restitution of conjugal rights made before the commencement of this Act shall, notwithstanding that any time limited by law for compliance with those requirements has expired, be deemed to have continued so long as the decree did not, by order of a competent court, cease to have effect.
 
-### Part X: Miscellaneous
+## Part X : Miscellaneous
 
 103. (1) Except to the extent to which rules of court make provision for proceedings or part of proceedings to be heard in chambers, the jurisdiction of a court under this Act shall, subject to the next succeeding subsection, be exercised in open court.
 
@@ -1468,9 +1238,9 @@ Decree" (not being a Act having effect as an enactment made by the Federal Gover
 
 115. This Act may be cited as the Matrimonial Causes Act.
 
-Schedules
+## Schedules
 
-First Schedule
+## First Schedule
 
 Section 3
 
@@ -1552,13 +1322,13 @@ Daughter-s daughter's husband
 
 For the purposes of this Schedule, it is immaterial whether the relationship is of the whole blood or half-blood, or whether it is traced through, or to any person of illegitimate birth.
 
-Second Schedule
+## Second Schedule
 
 Oath or Affirmation by Marriage Conciliator
 
 1. A.B., do swear by Almighty God (or solemnly and sincerely affirm and declare) that I will not disclose to any person any communication or admission made to me in my capacity as a marriage conciliator except in so far as it is necessary for me to do so for the proper discharge of my function as a marriage conciliator.
 
-Third Schedule
+## Third Schedule
 
 Enforcement of Orders for Maintenance
 

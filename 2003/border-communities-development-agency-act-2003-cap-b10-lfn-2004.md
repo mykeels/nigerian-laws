@@ -6,7 +6,7 @@ CAP. B10 L.F.N. 2004
 
 [Consolidated with the Border Communities Development Agency (Establishment, Etc.,) (Amendment) Act, 2006]
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to establish the Border Communities Development Agency and to provide for among other things:
 
@@ -16,9 +16,9 @@ An Act to establish the Border Communities Development Agency and to provide for
 
 (c) the removal from office of members of the Board and the Executive Secretary of the Agency should the need to do so arises at any time before the expiration of their tenure.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-## PART I
+### PART I
 
 Establishment of the Border Communities Development Agency, etc.
 
@@ -26,13 +26,13 @@ Establishment of the Border Communities Development Agency, etc.
 
 2. Establishment of the Governing Board of the Agency.
 
-## PART II - Functions and Powers of the Agency
+### PART II - Functions and Powers of the Agency
 
 3. Functions and powers of the Agency.
 
 4. Offices and premises of the Agency.
 
-## PART III - Staff of the Agency
+### PART III - Staff of the Agency
 
 5. Appointment of the Executive Secretary of the Agency.
 
@@ -42,7 +42,7 @@ Establishment of the Border Communities Development Agency, etc.
 
 8. Pensions.
 
-## PART IV - Financial Provisions
+### PART IV - Financial Provisions
 
 9. Funds of the Agency.
 
@@ -54,7 +54,7 @@ Establishment of the Border Communities Development Agency, etc.
 
 14. Annual reports.
 
-## PART V - Legal Proceedings
+### PART V - Legal Proceedings
 
 15. Limitation of suits against officers of the Agency.
 
@@ -78,13 +78,13 @@ Establishment of the Border Communities Development Agency, etc.
 
 25. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Offices of the Agency
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary Provisions relating to the Board, etc.
 
@@ -100,7 +100,7 @@ An Act to establish the Border Communities Development Agency; and for related m
 
 ## PART I - Establishment of the Border Communities Development Agency, etc.
 
-1. Establishment of the Border Communities Development Agency
+### 1. Establishment of the Border Communities Development Agency
 
 (1) There is established an agency to be known as the Border Communities Development Agency (in this Act referred to as "the Agency").
 
@@ -114,7 +114,7 @@ An Act to establish the Border Communities Development Agency; and for related m
 
 [First Schedule.]
 
-2. Establishment of the Governing Board of the Agency
+### 2. Establishment of the Governing Board of the Agency
 
 (1) There is established for the Agency a governing board which shall provide the general policy guidelines for the day-to-day administration of the Agency and shall comprise−
 
@@ -224,7 +224,7 @@ e. in the case of a person in possession of professional qualifications, having 
 
 ## PART II - Functions and Powers of the Agency
 
-3. Functions and powers of the Agency
+### 3. Functions and powers of the Agency
 
 (1) The Agency shall−
 
@@ -254,7 +254,7 @@ e. in the case of a person in possession of professional qualifications, having 
 
 (l) do such other things which it deems expedient in the performance of its functions under this Act.
 
-4. Offices and premises of the Agency
+### 4. Offices and premises of the Agency
 
 For the purposes of providing offices and premises necessary for the performance of its functions under this Act, the Agency may subject to the Land Use Act, take lease of any interest in land or other property and may sell or dispose of such interest held by it.
 
@@ -262,7 +262,7 @@ For the purposes of providing offices and premises necessary for the performance
 
 ## PART II - Staff of the Agency
 
-5. Appointment of the Executive Secretary of the Agency
+### 5. Appointment of the Executive Secretary of the Agency
 
 (1) There shall be for the Agency, an Executive Secretary who shall be a member of, and Secretary to the Board and shall be appointed by the President of the Federal Republic of Nigeria.
 
@@ -286,7 +286,7 @@ Removal of Executive Secretary from office by the President
 
 [2006 No. 38, s. 4 (b).]
 
-6. Other staff of the Agency
+### 6. Other staff of the Agency
 
 (1) The Board shall appoint, for the Agency, such officers and other employees as it may, from time to time deem necessary for the purpose of the Agency.
 
@@ -296,7 +296,7 @@ Removal of Executive Secretary from office by the President
 
 (4) Subjectto the provisions of this section, the Secretary shall hold office on such terms as to emoluments and otherwise as may be specified in his letter of appointment.
 
-7. Appointment of Heads of Departments of the Agency
+### 7. Appointment of Heads of Departments of the Agency
 
 (1) TheCommission may appoint Heads of Departments for the Agency who shall be professionals in border issues and such other persons to be officers and employees of the Agency to assist the Secretary in the exercise of the functions of the Agency under this Act.
 
@@ -304,7 +304,7 @@ Removal of Executive Secretary from office by the President
 
 (3) Notwithstanding the provisions of subsection (1) of this section, the Heads of Departments or any of the officers and employees of the Agency may be appointed by the Agency by way of transfer or secondment from any of the Public Service in the Federation.
 
-8. Pensions
+### 8. Pensions
 
 (1) Service in the Agency shall be approved service for the purpose of the Pension Act and accordingly, employees of the Agency shall be entitled to pensions, gratuities and other retirement benefits as are prescribed under the Pensions Act.
 
@@ -314,7 +314,7 @@ Removal of Executive Secretary from office by the President
 
 ## PART IV - Financial Provisions
 
-9. Funds of the Agency
+### 9. Funds of the Agency
 
 (1) TheAgency shall establish and maintain a fund into which shall be paid and credited−
 
@@ -448,7 +448,7 @@ This Act may be cited as the Border Communities Development Agency (Establishmen
 
 ____________________________________________________________________
 
-SCHEDULES
+## Schedules
 
 FIRST EDULESCH - [Section 1 (3).]
 
@@ -488,7 +488,7 @@ The fixing of the seal of the Agency shall be authenticated by the signature of 
 
 BORDER COMMUNITIES DEVELOPMENT AGENCY (ESTABLISHMENT, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. C40 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Power of Chief Justice and Chief Judges to order release of persons detained in certain cases.
 
@@ -18,7 +18,7 @@ An Act to empower the Chief Justice of Nigeria and the Chief Judge of a State to
 
 COMMENCEMENT[8th March,1977]
 
-1. Power of Chief Justice and Chief Judges to order release of persons detained in certain cases
+## 1. Power of Chief Justice and Chief Judges to order release of persons detained in certain cases
 
 (1) Where, in respect of any person detained in any prison in Nigeria, not being a person detained in execution of a sentence of a court or tribunal duly constituted by law, the Chief Justice of Nigeria or the Chief Judge of a State is satisfied that the-
 
@@ -28,13 +28,13 @@ COMMENCEMENT[8th March,1977]
 
 (2) In this section "prison" has the same meaning as in the Prisons Act.
 
-2. Short title
+## 2. Short title
 
 This Act may be cited as the Criminal Justice (Release from Custody) (Special Provisions) Act.
 
 CRIMINALJUSTICE (RELEASE FROM CUSTODY) (SPECIAL PROVISIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 NoSubsidiary Legislation
 

@@ -6,13 +6,13 @@ Act No. 32 of 2007
 
 ______________________________________________
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 ThisAct repeals the Nigeria Pilgrim Act, 1989 Cap 346, Laws of the Federation, 1990 and establishes the Nigerian Christian Pilgrim Commission (Establishment) Act, 2007 with the responsibility for coordinating, supervising, licensing, regulating and performing oversight function over the affairs of Christian pilgrims nationwide.
 
 ______________________________________________
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the National Christian Pilgrim Commission.
 
@@ -66,13 +66,13 @@ COMMENCEMENT [28th of May 2007]
 
 ENACTEDby the National Assembly of the Federal Republic of Nigeria-
 
-Establishmentof the National Christian Pilgrim Commission.
+## Establishmentof the National Christian Pilgrim Commission.
 
 1.-(1)There is established a body to be known as the “Nigerian Christian Pilgrim Commission" which shall be a body corporate with perpetual succession and a common seal.
 
 (2) The Commission may sue and be sued in its corporate name, hold, acquire and dispose of any property, movable or immovable.
 
-Compositionof the Commission.
+## Compositionof the Commission.
 
 2.-(1) The commission shall consist of-
 
@@ -104,7 +104,7 @@ Compositionof the Commission.
 
 (5) The supplementary provision contained in the Schedule to this Act may be applied to the proceedings of the Commission and its organs.
 
-Functionsof the Commission.
+## Functionsof the Commission.
 
 3. The Commission shall -
 
@@ -130,7 +130,7 @@ Functionsof the Commission.
 
 (i) do such other things that are conducive or incidental to the discharge of the foregoing functions provided that this subsection shall not be interpreted to be conferring any additional functions on the Commission.
 
-Tenureof office of members of the Commission.
+## Tenureof office of members of the Commission.
 
 4.(1) The Chairman and members of the Commission shall hold office for a term of five years, renewable for a further and final term of five years;
 
@@ -150,13 +150,13 @@ Tenureof office of members of the Commission.
 
 (d) he is guilty of serious misconduct in relation-to his duties.
 
-5. Cessation of membership.
+## 5. Cessation of membership.
 
-PilgrimSavings Scheme.
+## PilgrimSavings Scheme.
 
 6. The Commission may regulate/supervise the establishment of Pilgrim Savings Scheme by those who want to adopt the approach, and the Commission may set up a Board of Trustees, for the savings schemes, comprising of persons of high integrity who are not members of the Commission.
 
-Secretaryof the Commission.
+## Secretaryof the Commission.
 
 7.-(1) There shall be an Administrative/Accounting Officer of the Commission to be known as the Secretary not below the rank of Director equivalent in the Federal Civil Service.
 
@@ -166,21 +166,21 @@ Secretaryof the Commission.
 
 (4) Subject to the provisions of this section, the Secretary shall hold office on such term as to emoluments and otherwise the National Income Salaries and Wages Commission may determine.
 
-Otheremployees of the Commission.
+## Otheremployees of the Commission.
 
 8. The Commission may appoint such other persons to be employees of the Commission as the Commission may determine, to assist the Secretary in the discharge of the functions under this Act.
 
-Remunerationand tenure of employees.
+## Remunerationand tenure of employees.
 
 9. The Commission shall determine the remuneration and allowances of employees in consultation with National Income, Salaries and Wages Commission.
 
-Pensions
+## Pensions
 
 10.(1) Service in the Commission shall be approved service for the purpose of the Pensions Act and, accordingly, officers and other persons employed in the Commission shall in respect of their service in the Commission be entitled to pensions, gratuities and other retirement benefits as are prescribed there under, so that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of pensions and gratuity in respect of that office.
 
 (2) For the purpose of the application of the provisions of the Pensions Act, any power exercisable there under by a Minister or other authority of the Federal Government (not being power to make regulations under Section 23 thereof) is hereby vested in and shall be exercised by the Commission and not by any other person or authority.
 
-Financial Provisions.
+## Financial Provisions.
 
 11.-(1) The funds of the Commission shall consist of -
 

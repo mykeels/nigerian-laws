@@ -4,7 +4,7 @@ CAP. O2 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Dissolution of the Council of Obafemi Awolowo University.
 
@@ -20,7 +20,7 @@ ARRANGEMENT OF SECTIONS
 
 7. Short title.
 
-SCHEDULE
+### Schedule
 
 Obafemi Awolowo University Law
 
@@ -38,15 +38,15 @@ An Act to effect a take-over of Obafemi Awolowo University by the Federal Govern
 
 2. Establishment of Provisional Council for the University. [Omitted: See 1993 No. 11.]
 
-3. Powers of the Provisional Council.
+## 3. Powers of the Provisional Council.
 
 [Omitted: See 1993 No. 11.]
 
-4. Power to amend the Law
+## 4. Power to amend the Law
 
 The President may by order amend any provision of the Law
 
-5. Modification of certain provisions of the Law
+## 5. Modification of certain provisions of the Law
 
 (1) Until other provisions are made in that behalf by the Federal Government-
 
@@ -56,7 +56,7 @@ The President may by order amend any provision of the Law
 
 (2) Section 6 (1) of the Law is hereby repealed and all the provisions of the Law shall be construed subject to this Act.
 
-6. Interpretation
+## 6. Interpretation
 
 In this Act-
 
@@ -68,15 +68,17 @@ In this Act-
 
 "the University" means Obafemi Awolowo University.
 
-7. Short title
+## 7. Short title
 
 This Act may be cited as Obaferni Awolowo University (Transitional Provisions) Act.
 
-SCHEDULE [Section 1 (2).]
+## Schedule
+
+[Section 1 (2).]
 
 OBAFEMI AWOLOWO UNIVERSITY LAW
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 SECTION
 
@@ -86,7 +88,7 @@ SECTION
 
 2. Interpretation.
 
-### PART II: Establishment, incorporationand functions of the University
+### PART II : Establishment, incorporationand functions of the University
 
 3. Establishment and Incorporation of the University.
 
@@ -100,7 +102,7 @@ SECTION
 
 8. Common seal.
 
-### PART III: The officers. constituent bodies and other authorities of the University
+### PART III : The officers. constituent bodies and other authorities of the University
 
 9. Chancellor.
 
@@ -134,7 +136,7 @@ SECTION
 
 24. Graduates Association.
 
-### PART IV: Statutes, ordinances and regulations
+### PART IV : Statutes, ordinances and regulations
 
 25. Statutes.
 
@@ -146,7 +148,7 @@ SECTION
 
 29. Conflict of provisions.
 
-### PART V: Residence and discipline
+### PART V : Residence and discipline
 
 30. General powers of the Council in relation to discipline and order.
 
@@ -162,7 +164,7 @@ SECTION
 
 36. Protection of the University's estate.
 
-### PART VI: Financial provisions 37. Finance and General Purposes Committee.
+### PART VI : Financial provisions 37. Finance and General Purposes Committee.
 
 38. Bank accounts.
 
@@ -182,7 +184,7 @@ SECTION
 
 46. Special provisions relating to professors.
 
-### PART VII: General provisions
+### PART VII : General provisions
 
 47. Execution and issue of instruments.
 
@@ -210,7 +212,7 @@ SECTION
 
 59. Statutes, Ordinances and Regulations exempted from interpretation statutes.
 
-### PART VIII: Transitional provisions
+### PART VIII : Transitional provisions
 
 60. Continuation of existing Council and Senate until replaced.
 
@@ -226,13 +228,13 @@ SECTION
 
 67. Repeal of Law No. 6 of 1961.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 The First Chancellor, Pro-Chancellor and Vice-Chancellor of the University
 
-SECOND SCHEDULE
+### Second Schedule
 
 The Statutes of the University
 
@@ -242,15 +244,15 @@ A Law to provide for the establishment, incorporation, constitution and function
 
 [11thJune,1970] [Commencement.]
 
-### PART I
+## PART I
 
 Preliminary
 
-1. Short title
+### 1. Short title
 
 This Law may be cited as the Obafemi Awolowo University Law.
 
-2. Interpretation
+### 2. Interpretation
 
 In this Law, unless the context otherwise requires-
 
@@ -300,17 +302,17 @@ In this Law, unless the context otherwise requires-
 
 "the University" means Obafemi Awolowo University, Ife established and incorporated by section 3 of this Law.
 
-### PART II
+## PART II
 
 Establishment, incorporation and functions of the University
 
-3. Establishment and incorporation of the University
+### 3. Establishment and incorporation of the University
 
 (1) As from the appointed day, the university for which the Provisional Council was established by the University of Ife (Provisional Council) Law, 1961, shall be deemed to have been established in accordance with the provisions of this Law, as a university which shall continue to be known as "Obafemi Awolowo University, Ife".
 
 (2) The University shall be a body corporate with perpetual succession and a common seal and shall have power to sue and be sued in its corporate name and to acquire, hold and dispose of movable and immovable property for the purposes of its functions under this Law.
 
-4. Objects of the University
+### 4. Objects of the University
 
 The objects of the University shall be-
 
@@ -322,7 +324,7 @@ The objects of the University shall be-
 
 (d) to undertake any other activities appropriate for a university.
 
-5. Functions of the University
+### 5. Functions of the University
 
 (1) The University shall be both a teaching and examining body and, subject to the provisions of the Law, shall have the following functions-
 
@@ -378,13 +380,13 @@ The objects of the University shall be-
 
 (2) The powers conferred upon the University by subsection (1) of this section shall not necessarily have to be exercised by the officers, authorities and person mentioned in Statute 2 as comprising the University acting together on anyone occasion, and any such powers may be exercised by any of those officers, authorities, persons or others where provision enabling any of them so to do is made in or by virtue of this Law.
 
-6. The Visitor and his functions
+### 6. The Visitor and his functions
 
 (1) The Visitor may from time to time conduct a visitation of the University in person, or after consultation with the Chancellor, direct that the same shall be conducted by such person or persons as he may appoint in that behalf, for the purpose of advising on the effective fulfilment of the objects and the due exercise of the functions of the University as prescribed by law.
 
 (2) It shall be the duty of all officers, members, authorities, employees of and persons otherwise connected with the University to make available to the Visitor, and to any other person or persons conducting a visitation in pursuance of this section, such facilities and assistance as he or they may reasonably require for the visitation.
 
-7. Prohibition of discrimination on grounds of race, creed, class, religion, etc.
+### 7. Prohibition of discrimination on grounds of race, creed, class, religion, etc.
 
 (1) Membership of the University shall be open to all persons of either sex and of whatever race, ethnic group or place of origin, religion, political or other opinion, nationality or class; and no test of religious or other belief or profession shall be adopted or imposed in order to entitle any person to be admitted to such membership or to be awarded any degree, certificate or other academic distinction of the University.
 
@@ -392,37 +394,37 @@ The objects of the University shall be-
 
 (3) Nothing in this section shall preclude the appointment of a member of a particular religious body to be minister of religion to members of that body who are employees or students of or otherwise connected with the University.
 
-8. Common seal
+### 8. Common seal
 
 (1) The common seal of the University shall be kept in such custody as the Council may direct and shall not be used except by resolution of the Council or in such other manner as may be prescribed by statute.
 
 (2) The common seal of the University shall be officially and judicially noticed.
 
-### PART III
+## PART III
 
 The officers, constituent bodies and other authorities of the University
 
-9. Chancellor
+### 9. Chancellor
 
 There shall be a Chancellor of the University who shall be the head of the University and shall in relation to the University take precedence before all other members thereof, and when he is present, he shall preside at all meetings of Convocation and other assemblies of the University.
 
-10. Pro-Chancellor
+### 10. Pro-Chancellor
 
 There shall be a Pro-Chancellor of the University who shall, in relation to the University, take precedence before all other members of the University except the Chancellor and except the Vice-Chancellor when acting as Chairman of Convocation or the Deputy Vice-Chancellor when so acting, and the Pro-Chancellor shall, when he is present, be the chairman of all meetings of the Council.
 
-11. Vice-Chancellor
+### 11. Vice-Chancellor
 
 There shall be a Vice-Chancellor of the University, who shall be the principal academic and executive officer of the University and ex-officio chairman of the Senate, and who shall in the absence of the Chancellor confer degrees and other academic titles and distinctions of the University.
 
-12. Deputy Vice-Chancellor
+### 12. Deputy Vice-Chancellor
 
 There shall be a Deputy Vice-Chancellor of the University who shall assist the Vice-Chancellor in the discharge of his functions as prescribed by law and shall, subject to the Statutes, in the absence of the Vice-Chancellor exercise and perform such of the functions of the Vice-Chancellor as the Vice-Chancellor or if the Vice-Chancellor should be incapacitated, the Council, may delegate to him.
 
-13. Other officers
+### 13. Other officers
 
 There shall be such other officers of the University as the Council may, from time to time, desire fit to appoint.
 
-14. Appointments and tenure of office
+### 14. Appointments and tenure of office
 
 (1) Subject to the provisions of this Law, provisions may be made by Statutes with regard to the appointment and tenure of office of the Chancellor, Pro-Chancellor, Vice-Chancellor, Deputy Vice-Chancellor and other officers of the University, and any other matters relating thereto.
 
@@ -430,7 +432,7 @@ There shall be such other officers of the University as the Council may, from ti
 
 [First Schedule.]
 
-15. Establishment and functions of the Council
+### 15. Establishment and functions of the Council
 
 (1) There is hereby established for the University a council to be known as the Council of the Obafemi Awolowo University, the constitution and procedure of which shall, subject to the provisions of this Law, be in accordance with such provisions as may be made by statute in that behalf.
 
@@ -494,7 +496,7 @@ Provided that-
 
 (b) the Council shall not so delegate its powers to participate in the making, amending or revocation of statutes or to make, amend or revoke ordinances.
 
-16. Composition of the Council
+### 16. Composition of the Council
 
 The Council of the University shall consist of -
 
@@ -514,7 +516,7 @@ The Council of the University shall consist of -
 
 (h) one person appointed by Convocation from among its members.
 
-17. Establishment and functions of the Senate
+### 17. Establishment and functions of the Senate
 
 (1) There is hereby established for the University a Senate, the constitution and procedure of which shall, subject to the provisions of this Law, be in accordance with such provisions as may be made by statute in that behalf.
 
@@ -582,19 +584,19 @@ Provided that-
 
 (b) the Senate shall not delegate its powers to participate in the making amendment or revocation of statutes or ordinances or to make, amend or revoke regulations, or to award degrees, diplomas, certificates, fellowships, scholarships, studentships, exhibitions, bursaries, medals, prizes, and other similar titles or distinctions.
 
-18. Deprivation of degrees, diplomas, etc., and withdrawal of fellowships, studentships, etc.
+### 18. Deprivation of degrees, diplomas, etc., and withdrawal of fellowships, studentships, etc.
 
 (1) Subject to a right of appeal from the decision of the Senate to the Council, the Senate shall have power to deprive any person of any degree, diplomas, certificate, fellowship, scholarship, studentship, bursary, medal, prize or other academic title, distinction or award whatsoever conferred upon or granted to him by the University, if after such inquiry as the Senate may deem necessary, the Senate is satisfied that he has been guilty of scandalous or other dishonourable conduct in obtaining the same.
 
 (2) Where the Senate is satisfied that on academic grounds, it is necessary so to do, the Senate may, as the circumstances may require, withdraw or direct the withdrawal of any fellowship, scholarship, studentship, bursary or other academic award whatsoever granted to any student or other person by the University.
 
-19. Faculties
+### 19. Faculties
 
 (1) There shall be in the University such faculties as may be established by or under the provisions of the Law and each faculty shall be constituted in such manner as may be prescribed by statute.
 
 (2) The functions of such faculties shall be such as may be prescribed by statutes, ordinances or regulations.
 
-20. Institutes
+### 20. Institutes
 
 (1) There shall be in the University such institutes and other units of learning and research as are deemed desirable for the organisation and carrying out of the academic work of the University.
 
@@ -604,25 +606,25 @@ Provided that-
 
 For the avoidance of doubt, it is hereby declared that the Council, after considering the recommendation of the Senate in that behalf, shall have power to establish or reform any faculty, institute and other units of learning and research established under the provisions of this Law, to alter the name of any such faculty, institute or other unit of learning and research and to discontinue the same as may from time to time be considered desirable.
 
-22. Congregation
+### 22. Congregation
 
 There shall be a Congregation of the University the constitution, functions and procedure of which shall, subject to the provisions of this Law, be such as may be prescribed by statutes or ordinances.
 
-23. Convocation
+### 23. Convocation
 
 (1) There shall be a Convocation of the University which shall be an assembly of the University convened for the purpose of conferring degrees and other academic titles and distinctions of the University.
 
 (2) The procedure of Convocation shall, subject to any such provisions as may be made by statutes, be prescribed by the Senate.
 
-24. Graduates Association
+### 24. Graduates Association
 
 There shall be a Graduates Association of the University the constitution, functions and procedure of which shall, subject to the provisions of this Law, be such as may be prescribed by ordinances.
 
-### PART VI
+## PART VI
 
 Statutes, ordinances and regulations
 
-25. Statutes
+### 25. Statutes
 
 (1) Subject to the provisions of this Law, statutes may be made to prescribe or regulate any or all of the following matters-
 
@@ -644,7 +646,7 @@ Statutes, ordinances and regulations
 
 (3) The power to make statutes shall not be limited by or with reference to, the first or any subsequent statutes or to the subject matters thereof.
 
-26. Mode of exercising power to make, amend or revoke statutes
+### 26. Mode of exercising power to make, amend or revoke statutes
 
 (1) Statutes shall be made, amended or revoked by the Council and the Senate with the assent of the Chancellor.
 
@@ -660,7 +662,7 @@ Statutes, ordinances and regulations
 
 (4) A statute may be proved in any court by the production of a copy thereof purporting to be signed and certified as true by the Vice-Chancellor, the Deputy Vice-Chancellor or the Registrar.
 
-27. Ordinances
+### 27. Ordinances
 
 (1) Subject to the provisions of this Law and of the Statutes, the Council, either acting in accordance with the recommendation of, or after consultation with, the Senate, may from time to time make ordinances for the purpose of-
 
@@ -676,7 +678,7 @@ Statutes, ordinances and regulations
 
 (3) Every ordinance shall take effect as from the day on which it is made by resolution of the Council or from such other date as may be specified in the ordinance.
 
-28. Regulations
+### 28. Regulations
 
 (1) Subject to the provisions of this Law, the Statutes and Ordinances, the Senate may from time to time make regulations for the purpose of exercising any function conferred or imposed upon the Senate by this Law, or prescribing or regulating any matter which may be authorised or required by this law to be prescribed or regulated by regulation.
 
@@ -694,15 +696,15 @@ Statutes, ordinances and regulations
 
 then in respect of paragraph (a), the provisions of the law; in respect of paragraph (b), the provisions of the law or the statute; and in respect of paragraph (c), the provisions of this Law, the statute or the ordinance, as the case may be, shall prevail and such statute, ordinance or regulation as mentioned respectively in those paragraph, shall, to the extent of the inconsistency, be void.
 
-### PART V
+## PART V
 
 Residence and discipline
 
-30. General powers of the Council in relation to discipline and order
+### 30. General powers of the Council in relation to discipline and order
 
 Subject to the provisions of this Law, the Statutes, Ordinances and Regulations, the Council shall have power to deal with all matters relating to the maintenance of discipline and order in the University in such manner as the Council may deem appropriate and whether or not such matters are referred to the Council by the Vice-Chancellor.
 
-31. Removal of officers and staff
+### 31. Removal of officers and staff
 
 (1) The Council may remove from office the Vice-Chancellor, the Deputy Vice-Chancellor, and other officer, of the University (excluding the Chancellor and the Pro-Chancellor), any member of the academic staff or any member of the administrative staff, subject to any such provisions as may be made by statutes or ordinances in that behalf.
 
@@ -718,11 +720,11 @@ may be removed from office in accordance with the terms of his contract of servi
 
 (3) Any other staff may be removed from office in accordance with the terms of his contract of service or in exercise of powers of disciplinary control conferred in that behalf in or by virtue of this Law.
 
-32. Functions of Vice-Chancellor
+### 32. Functions of Vice-Chancellor
 
 The Vice-Chancellor shall exercise such functions as may be conferred or imposed upon him by this Law, the Statutes, Ordinances and Regulations, and shall, subject to the provisions of this Law, exercise general supervision over discipline in the University (including in particular the exercise of disciplinary control over students) in such manner as the Vice-Chancellor may deem appropriate.
 
-33. Discipline of students
+### 33. Discipline of students
 
 (1) Subject to the provisions of this section, where it appears to the Vice-Chancellor that any student of the University has been guilty of misbehaviour, the Vice-Chancellor may, without prejudice to the exercise of any other disciplinary powers conferred on him by this Law, the Statutes, Ordinances or Regulations, direct-
 
@@ -748,13 +750,13 @@ The Vice-Chancellor shall exercise such functions as may be conferred or imposed
 
 "misbehaviour" shall mean any such act or omission as the Vice-Chancellor may from time to time so designate.
 
-34. Powers of Council to suspend students, University activities, etc.
+### 34. Powers of Council to suspend students, University activities, etc.
 
 Notwithstanding anything contained in section 31 or 32, the Council shall have power to discipline any student, class of students, or all students of the University in such manner, whether by way of rustication, expulsion or otherwise, and to suspend the academic and other activities of the University or any part thereof for such period as the Council may deem appropriate, where in the opinion of the Council good order and discipline in the University has been or is likely to be prejudiced by any act or omission on the part of such student or students and the Council is satisfied that the situation so created has not been or cannot be dealt with effectively or at all by the exercise of any other powers to discipline students conferred by the foregoing provisions of this Part:
 
 Provided that the Council may suspend the academic and other activities of the University or any part thereof only where the Council, after considering a report in that behalf from the Senate, is satisfied that in the circumstances prevailing at the material time the same cannot continue to be carried on effectively or in the overall interest of the University.
 
-35. Residence of staff and students
+### 35. Residence of staff and students
 
 (1) The Council may require that any member of the academic staff or the administrative staff shall live within the University precincts in accommodation provided for the purpose.
 
@@ -762,13 +764,13 @@ Provided that the Council may suspend the academic and other activities of the U
 
 (3) The Vice-Chancellor may require that any student shall live outside the University within such radius from the University as shall from time to time be prescribed by ordinance or regulation.
 
-36. Protection of the University's estate
+### 36. Protection of the University's estate
 
 (1) The Vice-Chancellor shall have responsibility for ensuring that peace and order are maintained within the precincts of the University's estate and it shall be lawful for the Vice-Chancellor to take such action at all times as he may deem necessary or expedient to maintain peace, protect property and promote and protect the safety and welfare of the students and staff resident within the estate.
 
 (2) Provision may be made by ordinance for the purpose of any of the matters mentioned in subsection (1) of this section.
 
-### PART VI
+## PART VI
 
 Financial provisions
 
@@ -778,11 +780,11 @@ Financial provisions
 
 (2) The constitution of the Finance and General Purposes Committee and its functions shall be such as may be prescribed by statute.
 
-38. Bank accounts
+### 38. Bank accounts
 
 The Council shall arrange that all moneys received on account of the University shall be paid into such bank as may be approved by the Council to the credit of one or other of the accounts of the University to be opened with such bank or banks in accordance with the directions of the Council.
 
-39. Financial year, accounts, etc.
+### 39. Financial year, accounts, etc.
 
 (1) The Council shall fix the financial year for the purpose of the accounts of the University.
 
@@ -790,7 +792,7 @@ The Council shall arrange that all moneys received on account of the University 
 
 (3) The accounts of the University for the preceding financial year, including an annual statement thereof, shall be prepared in such form and shall contain such information as the Council may from lime to time direct.
 
-40. Annual estimates
+### 40. Annual estimates
 
 (1) The estimates of income and expenditure for a financial year shall be presented by the Vice-Chancellor to the Council and may be approved by the Council before the beginning of that financial year:
 
@@ -806,7 +808,7 @@ Provided that the Vice-Chancellor may during any financial year present and the 
 
 (3) All property, money or funds donated for any specific purposes shall be applied and administered in accordance with the purposes for which they are donated and shall be accounted for separately.
 
-42. General fund of the University
+### 42. General fund of the University
 
 (1) There shall be a general fund of the University which shall consist of the following-
 
@@ -824,17 +826,17 @@ Provided that the Vice-Chancellor may during any financial year present and the 
 
 (2) The general fund shall be applied for the purposes of the University.
 
-43. Audit
+### 43. Audit
 
 (1) The Council shall cause the accounts of the University to be audited by auditors appointed by the Council as soon as may be after the end of each financial year or for any such other period as the Council may require.
 
 (2) The appointment and other matters relative to the auditors, their continuance in office and their functions, as the case may be, shall, subject to the provisions of this section, be prescribed by statute.
 
-44. Retirement benefits, superannuation, etc.
+### 44. Retirement benefits, superannuation, etc.
 
 Provision may be made by statute for the contribution by the University to any superannuation fund or other similar scheme or for the establishment of any other retirement benefits scheme for the benefit of the members of its staff.
 
-45. Retiring age of academic staff of the University
+### 45. Retiring age of academic staff of the University
 
 (1) Notwithstanding anything to the contrary in the Pensions Act, the compulsory retiring age of an academic staff of a University shall be 65 years.
 
@@ -850,21 +852,21 @@ shall be entitled to pension at a rate equivalent to his last annual salary and 
 
 [1993 No. Il.]
 
-### PART VII
+## PART VII
 
 General provisions
 
-47. Execution and issue of instruments
+### 47. Execution and issue of instruments
 
 (1) Any contract or instrument which, if entered into or executed into or executed by a person not being a body corporate, would not require to be under seal, may be entered into or executed without being sealed on behalf of the University by any person generally or specially authorised by the University for that purpose.
 
 (2) Any document purporting to be one duly executed or issued under the seal of the University or on behalf of the University shall, unless the contrary is proved, be deemed to be a document so executed or issued, as the case may be.
 
-48. Service of notices, etc.
+### 48. Service of notices, etc.
 
 Service upon the University of any notice, order or other document may be effected by delivering the same or by sending it by registered post addressed to the secretary of the Council.
 
-49. Restriction of suits and execution
+### 49. Restriction of suits and execution
 
 (1) No suit shall be commenced against the University until at least three months after written notice of intention to commence the same shall have been served on the University by the intending plaintiff or his agent; and such notice shall clearly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief which he claims.
 
@@ -872,15 +874,15 @@ Service upon the University of any notice, order or other document may be effect
 
 (3) In any suit against the University, no execution or attachment or process in the nature thereof shall be issued against the University, but any sums of money which may by the judgment of the court be awarded against the University shall, subject to any directions given by the court where notice of appeal has been given by the University in respect of the said judgment, be paid by the University from its general fund.
 
-50. Disputes as to appointments, elections, etc.
+### 50. Disputes as to appointments, elections, etc.
 
 If any question arises whether any person has been duly appointed, elected, selected, nominated or co-opted as, or whether any person is entitled to be, a member of the University or a member of any authority or other body of the University, the question shall be referred to the Council whose decision thereon shall be final.
 
-51. Vacancy or defect in appointment, etc., not to invalidate proceedings
+### 51. Vacancy or defect in appointment, etc., not to invalidate proceedings
 
 No resolution or proceeding of any authority or other body or the University established by or in pursuance of any provisions of this Law shall be invalidated merely by reason of the existence of a vacancy or of vacancies in the membership of such authority or body or by reason of any defect in the appointment, election, selection, nomination or co-option of a member thereof or by reason that any person not entitled to do so took part in the proceedings.
 
-52. Committees generally
+### 52. Committees generally
 
 (1) The Council, the Senate, the board of any faculty and any body of persons established by or in pursuance of the provisions of this Law may respectively establish such committees for the purposes of their respective functions as they may think fit.
 
@@ -890,7 +892,7 @@ No resolution or proceeding of any authority or other body or the University est
 
 (4) Except as may otherwise by provided by statutes, ordinances or regulations, the quorum and procedure of any committee shall be such as may be determined by the body establishing the committee.
 
-53. Resignation and reappointments, etc.
+### 53. Resignation and reappointments, etc.
 
 (1) Any person who has been or is deemed to have been appointed, elected, nominated or otherwise selected to any office established by or in pursuance of any provisions of this Law, may resign from that office by writing under his hand addressed to the person or authority by whom he was or its deemed to have been appointed, elected, nominated or otherwise selected.
 
@@ -898,11 +900,11 @@ No resolution or proceeding of any authority or other body or the University est
 
 (3) Any person who has resigned his office shall, if not disqualified, be entitled to be re-appointed, re-elected, re-nominated or otherwise re-selected to the same.
 
-54. Members of authorities and bodies to declare personal interests
+### 54. Members of authorities and bodies to declare personal interests
 
 Any member of any authority or other body of the University established by or in pursuance of any provisions in this Law who has a personal interest in any matter proposed to be considered by that authority or body shall forthwith disclose such interest to the authority or body and shall not vote or otherwise participate in any decision on any question relating to that matter.
 
-55. Preliminary investigation in respect of land required by the University
+### 55. Preliminary investigation in respect of land required by the University
 
 (1) Whenever it appears to the University that any land in the State is likely to be required for its purposes, the University may, by its servants and agents, together with all necessary workmen, enter upon any such land and-
 
@@ -922,7 +924,7 @@ Provided that no such agent, servant or workman shall enter any land (except wit
 
 (3) In the case of any dispute as to the amount of any compensation payable under this section the amount may be determined by the High Court or a magistrate's court having jurisdiction in respect of the place where the land is situated.
 
-56. Compulsory acquisition of land
+### 56. Compulsory acquisition of land
 
 (1) Whenever there is any hindrance to acquisition by the University of any land required for its purpose, including any failure by the University to reach agreement as to the amount to be paid in respect of the acquisition, the President, upon the application of the University and after such inquiry as he may think fit, may declare that the land is required for the purpose of the University.
 
@@ -938,11 +940,11 @@ In this section-
 
 "the appropriate authority" means the authority having power under the Land Use Act to acquire land for public purposes of the Federation.
 
-57. Exemption from stamp duties and registration fees
+### 57. Exemption from stamp duties and registration fees
 
 Stamp duties and registration fees under the provisions of the Stamp Duties Act shall not be payable in respect of any transfer of any property, rights or liabilities to the University.
 
-58. Power to make proposals for amendment of Law
+### 58. Power to make proposals for amendment of Law
 
 (1) The Council may at any time make to the Government of the State proposals for amendments in this Law by a special resolution passed in that behalf.
 
@@ -950,15 +952,15 @@ Stamp duties and registration fees under the provisions of the Stamp Duties Act 
 
 Provided that the resolution be passed at each meeting by a majority of not less than three fourths of the members present and voting.
 
-59. Statutes, ordinances and regulations exempted from interpretation statutes
+### 59. Statutes, ordinances and regulations exempted from interpretation statutes
 
 Nothing in the interpretation laws shall have effect with reference to the making and operation of statutes, ordinances and regulations made in pursuance of this Law, but the powers conferred by this Law to make statutes, ordinances and regulations are, for the avoidance of doubt, hereby declared to include powers to amend, revoke and replace the same.
 
-### PART VIII
+## PART VIII
 
 Transitional provisions
 
-60. Continuation of existing Council and Senate until replaced
+### 60. Continuation of existing Council and Senate until replaced
 
 The Provisional Council and the Senate established by the University of Ife (Provisional Council) Law, 1961 and in being immediately before the appointed day, shall as from the appointed day, be deemed to be the Council and the Senate of the University respectively until they are replaced in office by a new Council and a new Senate constituted in accordance with such provisions as may be made in that behalf in or by virtue of this law.
 
@@ -1008,7 +1010,9 @@ All graduates and students of the University as it existed immediately before th
 
 The University of Ife (Provisional Council) Law, 1961, is hereby repealed.
 
-FIRST SCHEDULE [(Section 14 (2).) ]
+## First Schedule
+
+[(Section 14 (2).) ]
 
 The First Chancellor, Pro-Chancellor and Vice-Chancellor of the University
 
@@ -1024,7 +1028,7 @@ Vice Chancellor
 
 Hezekiah Adedunmola Oluwasanmi, BA, MA, PhD
 
-SECOND SCHEDULE
+## Second Schedule
 
 (Section 42 (2).)
 
@@ -1832,7 +1836,7 @@ Service of notices and documents
 
 2. Where a notice or other document is sent by post, service thereof shall be deemed to have been properly effected by properly addressing and posting a letter containing the notice or other document, and shall be deemed to have been effected at the time at which the letter would in the ordinary course be delivered.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

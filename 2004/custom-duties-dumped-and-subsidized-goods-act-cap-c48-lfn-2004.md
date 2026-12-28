@@ -4,7 +4,7 @@ CAP. C48 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -36,11 +36,11 @@ An Act to authorise the imposition of duties of customs where goods have been du
 
 [16th October, 1958] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Customs Duties (Dumped and Subsidized Goods) Act.
 
-2. Interpretation
+## 2. Interpretation
 
 (1) In this Act-
 
@@ -58,7 +58,7 @@ This Act may be cited as the Customs Duties (Dumped and Subsidized Goods) Act.
 
 (2) In this Act, references to the country from which goods are exported to Nigeria shall be references to the country from which they were consigned to Nigeria and goods, which in the course of consignment from any country to Nigeria pass through or are transshipped in any third country, shall not on that account be regarded for the purposes of this Act as having been exported from that third country.
 
-3. Cases where duties may be imposed
+## 3. Cases where duties may be imposed
 
 (1 ) Where it appears to the President that-
 
@@ -86,7 +86,7 @@ Provided that where the President is not satisfied that the effect of the dumpin
 
 (b) the giving of favourable treatment to producers or exporters in the course of administering any governmental control over the exchange of currencies where such treatment has the effect of assisting a reduction of the prices of goods offered for export, but do not include the application of restrictions or charges on the export of materials from any country so as to favour producers in that country who use those materials in goods produced by them.
 
-4. Orders imposing duties
+## 4. Orders imposing duties
 
 (1) The power which the President may exercise under this Act is a power by order, to impose on goods of a description specified in the order, a duty of customs chargeable on the import of the goods into Nigeria at a rate specified in the order.
 
@@ -104,7 +104,7 @@ Provided that where the President is not satisfied that the effect of the dumpin
 
 (4) Any duty chargeable under this Act on any goods shall be chargeable in addition to any other duty of customs for the time being chargeable thereon and the charge of duty under this Act shall not affect liability to customs duty chargeable under any other Act or the amount of any such duty.
 
-5. Relief in respect of anti-dumping duties
+## 5. Relief in respect of anti-dumping duties
 
 (1) Where it appears to the President that relief under this section should be available as respects a duty imposed by an order under this Act (being an order made to afford protection against dumping) he may, if he thinks fit, in that or a subsequent order under this Act apply the provisions of this section in relation to the duty.
 
@@ -124,13 +124,13 @@ Provided that where the President is not satisfied that the effect of the dumpin
 
 the amount of any duty remitted or repaid under this section on the application shall be recoverable as a debt due to the Government and if the statement was made or the document was produced knowingly or recklessly, that person shall be liable to a fine of two hundred naira or imprisonment for three months or to both such fine and imprisonment
 
-6. Drawback, etc., of duties
+## 6. Drawback, etc., of duties
 
 (1) The President may by order provide for the allowance of drawback in respect of all or any duties under this Act on the export of goods, in such circumstances and subject to such conditions, as he may specify.
 
 (2) The drawback may be in respect of duty paid on the goods or in respect of duty paid in materials used in the manufacture of the goods and the rate of the drawback may be determined in such manner and by reference to such matter as the President may specify.
 
-7. Power to require information from importers
+## 7. Power to require information from importers
 
 (1) The Director of Customs and Excise may require the importer of any goods to state such facts concerning the goods and their history as he may think necessary to determine whether the goods are goods originating in a country specified in an order under this Act or are goods exported from any country, and to furnish them in such form as he may require with proof of any statements so made; and if such proof is not furnished to his satisfaction or the required facts are not stated, the goods shall be deemed for the purpose of this Act to have originated in, or, as the case may be, to have been exported from, such country as he may determine:
 
@@ -138,7 +138,7 @@ Provided that the Director shall require proof of the country in which goods ori
 
 (2) Where an order under this Act limits the description of goods in respect of which duty is chargeable under this Act or the case in which duty is so chargeable so that the question whether any and if so, what duty is chargeable on the goods, depends on other matters besides the country in which the goods originated or from which they were exported, the Director may also require the importer to state such facts as he may think necessary to determine that question so far as regards those other matters and to furnish them in such form as he may require with proof of any statements so made, and if such proof is not furnished to his satisfaction or the required facts are not stated, those facts shall be deemed for the purposes of duty under this Act to be such as he may determine.
 
-8. Ascertainment of export price
+## 8. Ascertainment of export price
 
 (1) In relation to goods imported into Nigeria, the export price from the country in which the goods originated or from which they were exported shall be determined as provided for in this section.
 
@@ -146,7 +146,7 @@ Provided that the Director shall require proof of the country in which goods ori
 
 (3) If subsection (2) of this section does not apply, the Minister shall determine the export price by reference to such sale of the goods (or of any goods in which the first-mentioned goods were incorporated) as he may select with such adjustments as may appear to him to be proper.
 
-9. Ascertainment of fair market price
+## 9. Ascertainment of fair market price
 
 (1) The fair market price of any goods in a country shall for the purposes of this Act be determined as provided for in this section.
 
@@ -156,7 +156,7 @@ Provided that the Director shall require proof of the country in which goods ori
 
 (4) No account shall be taken under this section of any application of restrictions or charges on the export of materials from any country so as to favour producers in that country who use those materials in goods produced by them.
 
-10. Construction of references to country of origin, etc.
+## 10. Construction of references to country of origin, etc.
 
 (1) Goods shall be regarded for the purposes of this Act as having originated in a country-
 
@@ -178,13 +178,13 @@ Provided that the Director shall require proof of the country in which goods ori
 
 (c) the manner in which the cost of different stages of production is to be ascertained.
 
-11. Confirmation of order by resolution of each House of the National Assembly
+## 11. Confirmation of order by resolution of each House of the National Assembly
 
 Any order made by the President in accordance with section 4, 5 or 6 of this Act shall be laid before each House of the National Assembly at the first available opportunity thereafter and each House of the National Assembly may by resolution amend or revoke such order without prejudice to anything lawfully done under such order prior to any such amendment or revocation.
 
 CUSTOMSDUTIES (DUMPED AND SUBSIDISED GOODS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

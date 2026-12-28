@@ -4,7 +4,7 @@ CAP. U6 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Establishment, Constitution and Functions of the University and its constituent bodies, etc.
 
@@ -52,21 +52,21 @@ Miscellaneous and general
 
 19. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Principal Officers of the University
 
-SECOND SCHEDULE
+### Second Schedule
 
 Constituent bodies of the University
 
-THIRD SCHEDULE
+### Third Schedule
 
 Organisation of faculties
 
-FOURTH SCHEDULE
+### Fourth Schedule
 
 Transitional provisions as to property, ete.
 
@@ -82,7 +82,7 @@ An Act to establish the University of Ibadan; to transfer to the University the 
 
 Establishment, Constitution and Functions of the University and its constituent bodies, etc.
 
-1. Establishment and general purposes of the University
+## 1. Establishment and general purposes of the University
 
 (1) There is hereby established, as the successor of the University College, Ibadan, a university which shall be a body corporate by the name of the University of Ibadan (in this Act referred to as "the University") and shall be constituted in accordance with the provisions of this Act.
 
@@ -92,7 +92,7 @@ Establishment, Constitution and Functions of the University and its constituent 
 
 (b) to make those facilities available on proper terms to such persons as are equipped to benefit from the use of the facilities.
 
-2. Constitution of the University
+## 2. Constitution of the University
 
 (1) The University shall consist of-
 
@@ -114,13 +114,13 @@ Establishment, Constitution and Functions of the University and its constituent 
 
 (2) The First Schedule to this Act shall have effect with respect to the principal officers of the University therein mentioned; and subject to section 4 of this Act, the Second Schedule to this Act shall have effect with respect to the bodies referred to in the foregoing subsection.
 
-3. Functions of the Chancellor and Pro-Chancellor
+## 3. Functions of the Chancellor and Pro-Chancellor
 
 (1) The Chancellor shall, in relation to the University, take precedence before all other members of the University, and when he is present shall preside at all meetings of Congregation held for conferring degrees and at all meetings of Convocation.
 
 (2) The Pro-Chancellor shall, in relation to the University, take precedence before all other members of the University except the Chancellor and except the Vice-Chancellor when acting as chairman of Congregation or Convocation and except the deputy Vice- Chancellor when so acting and the Pro-Chancellor shall when he is present be the chairman at all meetings of the Council.
 
-4. Composition of the Council
+## 4. Composition of the Council
 
 The Council of the University shall consist of-
 
@@ -140,7 +140,7 @@ The Council of the University shall consist of-
 
 (h) one person appointed by Convocation from among its members.
 
-5. Functions of the Council
+## 5. Functions of the Council
 
 (1) Subject to the provisions of this Act relating to the Visitor, the Council shall be the governing body of the University and shall have the general management of the affairs of the University and in particular the control of the property and expenditure of the University.
 
@@ -174,7 +174,7 @@ The Council of the University shall consist of-
 
 (9) The council shall prepare and submit to the President, not later than the thirty-first day of January in each year, a report in such form as the President may direct on the activities of the university during the period of twelve months ending with the preceding thirty-first day of December, and shall include in the report a copy of the last accounts audited in accordance with subsection (8) of this section and a copy of the auditor's report on the accounts; and the President shall cause a copy of each report made to him in pursuance of this subsection to be laid before each House of the National Assembly.
 
-6. Functions of the Senate
+## 6. Functions of the Senate
 
 (1) Subject to the last foregoing section and the provisions of this Act relating to the Visitor, it shall be the general function of the senate to organise and control the teaching at the University and the admission and discipline of students and to promote research at the University.
 
@@ -206,7 +206,7 @@ The Council of the University shall consist of-
 
 (5) Any department established for the University and designated by regulations as a faculty of the University shall be organised in accordance with the provisions of the Third Schedule to this Act.
 
-7. Functions of the Vice-Chancellor
+## 7. Functions of the Vice-Chancellor
 
 (1) The Vice-Chancellor shall, in relation to the University, take precedence before all other members of the university except the Chancellor and, subject to section 3 of this Act, except the Pro-Chancellor and any other person for the time being acting as chairman of the Council.
 
@@ -214,7 +214,7 @@ The Council of the University shall consist of-
 
 Transfer to the University of the property, etc., of University College, Ibadan
 
-8. Transfer to University of College property, etc.
+## 8. Transfer to University of College property, etc.
 
 (1) On the appointed day-
 
@@ -228,7 +228,7 @@ Transfer to the University of the property, etc., of University College, Ibadan
 
 Supervision and discipline
 
-9. The Visitor
+## 9. The Visitor
 
 (1) The President shall be the Visitor of the University, and shall as often as circumstances may require not being less than once every tine years, conduct a visitation of the University or direct that a visitation of the University shall be conducted by such person and in respect of any of the affairs of the University as may be specified in the direction.
 
@@ -238,7 +238,7 @@ Supervision and discipline
 
 (b) to give effect to any instructions consistent with the provisions of this Act which may be given by the visitor in consequence of a visitation.
 
-10. Removal of Pro-Chancellor and other officers, etc.
+## 10. Removal of Pro-Chancellor and other officers, etc.
 
 (1) If it appears to the Council that the Pro-Chancellor or a member of the Council (other than the Vice-Chancellor or the deputy Vice-Chancellor) should be removed from office on the ground of misconduct or inability to perform the functions of this office, the Council shall make a recommendation to that effect to the President; and if the President, after making such enquiries (if any) as he considers appropriate, approves the recommendation he may, by an instrument in writing signed by him, remove the person in question from office.
 
@@ -266,7 +266,7 @@ Supervision and discipline
 
 (7) Nothing in subsection (2) or (5) of this section shall apply to employments of such descriptions as may be prescribed.
 
-11. Discipline of students
+## 11. Discipline of students
 
 (1) Where it appears to the Vice-Chancellor that any student at the University has been guilty of misconduct, the Vice-Chancellor may, without prejudice to any other disciplinary powers conferred on him by regulations, direct that-
 
@@ -288,15 +288,15 @@ Supervision and discipline
 
 Miscellaneous and general
 
-12. Exclusion of discrimination on account of race, religion, etc.
+## 12. Exclusion of discrimination on account of race, religion, etc.
 
 No persons shall be required to satisfy requirements as to any of the following matters, that is to say, race (including ethnic grouping), sex, place of birth or of family origin, or religious or political persuasion, as a condition of becoming or continuing to be a student at the University, the holder of any degree of the University or of any appointment or employment at the University, or a member of any body established by virtue of this Act; and no person shall be subjected to any disadvantage or accorded any advantage, in relation to the University, by reference to any of those matters.
 
-13. Compulsory acquisition of land
+## 13. Compulsory acquisition of land
 
 For the purposes of the Land Use Act (which provides for the compulsory acquisition of land for public purposes) the purposes of the University shall be public purposes of the Federation.
 
-14. Appointment of committees, etc.
+## 14. Appointment of committees, etc.
 
 (1) Any body of persons established by this Act, shall, without prejudice to the generality of the powers of that body, have power to appoint committees consisting of members of that body and, to authorise a committee established by it to exercise, on its behalf, such of its functions as it may determine.
 
@@ -312,13 +312,13 @@ For the purposes of the Land Use Act (which provides for the compulsory acquisit
 
 (5) The Pro-Chancellor and the Vice-Chancellor shall be members of every committee of which the members are wholly or partly appointed by the Council (other than a committee appointed to inquire into the conduct of the officer in question); and the Vice-Chancellor shall be a member of every committee of which the members are wholly or partly appointed by the Senate.
 
-15. Retiring age of academic staff of the University
+## 15. Retiring age of academic staff of the University
 
 (1) Notwithstanding anything to the contrary in the Pensions Act, the compulsory retiring age of an academic staff of a University shall be 65 years.
 
 (2) A law or rule requiring a person to retire from the public service after serving for 35 years, shall not apply to an academic staff of the University.
 
-16. Special provisions relating to pension of professors
+## 16. Special provisions relating to pension of professors
 
 A person who retires as a professor having served-
 
@@ -326,7 +326,7 @@ A person who retires as a professor having served-
 
 (b) who during the period of service was absent from the University only on approved national or University assignments, shall be entitled to pension at a rate equivalent to his last annual salary and such allowances, as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
 
-17. Miscellaneous administrative provisions
+## 17. Miscellaneous administrative provisions
 
 (1) The seal of the University shall be such as may be determined by the Council and approved by the Chancellor; and the fixing of the seal of the University shall be authenticated by the signature of the Chancellor or the Pro-Chancellor or the Vice-Chancellor or such other person as may be provided by statute.
 
@@ -344,7 +344,7 @@ A person who retires as a professor having served-
 
 (8) Any notice or other instrument authorised or required to be served by virtue of this Act may, without prejudice to any other mode of service, be served by post.
 
-18. Interpretation
+## 18. Interpretation
 
 (1) In this Act, unless the context otherwise requires, the following expressions shall have the meanings hereby assigned to them respectively, that is to say-
 
@@ -382,13 +382,13 @@ A person who retires as a professor having served-
 
 (2) References in this Act to any other enactment are references to that enactment as amended by or under any subsequent enactment.
 
-19. Short title
+## 19. Short title
 
 This Act may be cited as the University of Ibadan Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 Principal Officers of the University
 
@@ -518,7 +518,7 @@ Resignation and reappointment
 
 (2) Subject to paragraphs 4 and S of this Schedule, a person who has ceased to hold an office so mentioned otherwise than by removal for misconduct shall be eligible for reappointment to that office.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Constituent bodies of the University
 
@@ -642,7 +642,7 @@ Convocation
 
 11. Convocation shall have such functions, in addition to the function of appointing a member of the Council, as may be provided by statute.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 6.]
 
@@ -674,7 +674,7 @@ The Dean of the faculty
 
 (3) It shall be a function of the Dean to present to Congregation for the conferment of degrees, persons who have qualified for degrees of the University at examinations held in the branches of learning for which responsibility is allocated to the faculty.
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 [Section 8.]
 
@@ -722,7 +722,7 @@ COLLEGE OF MEDICINE OF THE UNIVERSITY OF lBADAN STATUTE
 
 University of lbadan Statute No. 2*
 
-ARRANGEMENT OF PARAGRAPHS
+## Arrangement of Paragraphs
 
 PARAGRAPH
 
@@ -764,7 +764,7 @@ University of lbadan Statute No. 2* [under section 5 (3)
 
 [Note: *University of Ibadan Statute No. I published as L.N. 69 of 1968 is already, incorporated in the First Schedule.]
 
-College of Medicine
+## College of Medicine
 
 1. (1) There is hereby established as an integral part of the University, a college to be known as the College of Medicine of the University of Ibadan (hereinafter in this Statute referred to as "the College") which shall be a body corporate with perpetual succession and a common seal and power to sue and be sued in its corporate name.
 
@@ -786,7 +786,7 @@ College of Medicine
 
 (c) as respects its financial affairs, be self-accounting, but responsible through the Vice-Chancellor to the Council.
 
-Provost
+## Provost
 
 2. (1) There shall be a Provost of the College who shall be the Chief Executive Officer of the College and shall be responsible to the Vice-Chancellor for the day-to-day running of the College.
 
@@ -802,7 +802,7 @@ Provost
 
 (7) Without prejudice to the foregoing provisions of this paragraph, Ebenezer Oluwole Akande shall be the first Provost of the College and shall be deemed to have been appointed in accordance with the provisions of sub-paragraph (2) of this paragraph with effect from 1 August 1980 and shall vacate office in accordance with the provisions of sub-paragraph (4) of this paragraph.
 
-Deputy Provost
+## Deputy Provost
 
 3. (1) There shall be a Deputy Provost of the College who shall assist the Provost and act in his place when the office of the Provost is vacant or the Provost is for any reason (including absence from the premises of the College) unable to perform his functions as Provost.
 
@@ -818,7 +818,7 @@ Deputy Provost
 
 (7) Without prejudice to the foregoing provisions of this paragraph, Julius Babasola Familusi shall be the first Deputy Provost of the College and shall be deemed to have been appointed in accordance with the provisions of sub-paragraph (2) of this paragraph with effect from 1August 1980 and shall vacate office in accordance with the provisions of sub-paragraph (4) of this paragraph.
 
-Faculties
+## Faculties
 
 4. (1) Without prejudice to the generality of the provisions of subsection (5) of section 6 of the University of Ibadan Act, the College shall consist of faculties and institutes which shall be made up of departments and other academic units established in accordance with the procedure prescribed by the Senate for the creation of new faculties and other academic units of the University.
 
@@ -832,7 +832,7 @@ Faculties
 
 (4) A person who has held office for a continuous period of four years shall not be eligible for election as Dean during the four years immediately following the end of that period.
 
-Board of the faculty
+## Board of the faculty
 
 5. (1) There shall be established a Board for each facultr of the collage (in the statute hereinafter referred to as "the Board").
 
@@ -866,7 +866,7 @@ Board of the faculty
 
 (6) It shall be the function of the Dean to present to Congregation for conferment of degrees, persons who have qualified for the award of degrees, diplomas, certificates and other academic qualifications of the College at examinations held in the branches of learning for which responsibility is allocated to that faculty.
 
-Board of governors of the College
+## Board of governors of the College
 
 6. (1) There shall be a Court of governors of the College of Medicine (hereinafter in this Statute referred to as "the Court") which shall be subject to the overall control of the Council of the University.
 
@@ -912,7 +912,7 @@ Board of governors of the College
 
 (7) The Board may, subject to any special or general direction of the Council, regulate its own procedure.
 
-The Secretary
+## The Secretary
 
 7. (1) There shall be a Secretary to the College who shall, under the general control of the Registrar of the University, be responsible to the Provost for the day-to-day administration of the affairs (other than the financial affairs) of the College.
 
@@ -920,13 +920,13 @@ The Secretary
 
 (3) The person holding the office of the Secretary shall, by virtue of that office, be the Secretary to the Board, the Academic Board, and the Academic Staff Assembly.
 
-Financial Controller
+## Financial Controller
 
 8. (1) There shall be a Financial Controller who shall, under the general control of the University Bursar, be responsible to the Provost for the day to day administration of the financial affairs of the College.
 
 (2) The Financial Controller shall be appointed on behalf of the Council by the Board and shall hold office for such period and on such terms relating to the emoluments of his office and otherwise as may be specified in his letter of appointment.
 
-Academic Board
+## Academic Board
 
 9. (1) There shall be an Academic Board of the College which shall have control of the academic affairs of the College and shall be responsible and subject to the control of the Senate in all academic matters and shall also exercise such of the powers of the Senate (including the appointment to and promotion of academic staff up to and including the level of senior lecturer) as the Senate may from time to time delegate to it.
 
@@ -952,7 +952,7 @@ Academic Board
 
 (6) The procedure for electing members under sub-paragraph 9 (2) (f) of this article, shall be determined by the Board, and the member so elected shall hold office for a period of two years beginning with the 1st day of August in the year of his election and shall be eligible for re-election under this paragraph in the year in which his period of office expires, so however that no person shall be such a candidate if at the end of his current period of office he will have held office as an elected member of the Board for a continuous period of six years or would have so held office if he had not resigned it.
 
-Post-Graduate Institute for Medical Research and Training
+## Post-Graduate Institute for Medical Research and Training
 
 10. (1)There shall be established as a constituent part of the College, an institute to be known as the Post-Graduate Institute for Medical Research and Training which shall be charged with responsibility for-
 
@@ -1006,7 +1006,7 @@ Post-Graduate Institute for Medical Research and Training
 
 (7) The quorum for any meeting of the Board of the Institute shall be five.
 
-Academic Staff Assembly
+## Academic Staff Assembly
 
 11. (1) There shall be an Academic Staff Assembly of the College, which consists of all full-time academic staff of the College.
 
@@ -1022,13 +1022,13 @@ Academic Staff Assembly
 
 (4) The Provost shall be the chairman at all meetings of the Academic Staff Assembly when he is present, and when he is not present, the Deputy Provost, or when both are absent, one of the Deans of the faculties within the College as may be mandated by the Provost, shall be the chairman of that meeting.
 
-Representation of the College on the Council, Senate and statutory bodies of the University
+## Representation of the College on the Council, Senate and statutory bodies of the University
 
 12. (1) The Provost shall be a member of the Council, the Senate and all committees of the University of which the Vice-Chancellor and Deputy Vice-Chancellor are statutorily members.
 
 (2) All the faculties in the College shall be represented by the Deans in charge thereof in all University committees requiring the membership of Deans of faculties.
 
-Interpretation
+## Interpretation
 
 13. (1) Any word of expression used in this Statute shall have the same meaning as defined in the University of Ibadan Act.
 
@@ -1046,11 +1046,11 @@ Interpretation
 
 "Provost and Deputy Provost" mean employees of the College by that name respectively appointed under paragraph 2 and 3 of this Statute.
 
-Short title
+## Short title
 
 14. This Statute may be cited as the College of Medicine of the University of Ibadan Statute (Statute No.2).
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

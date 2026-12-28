@@ -4,7 +4,7 @@ CAP. N73 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -86,17 +86,17 @@ An Act to establish the National Secondary Education Commission with the respons
 
 [26th May, 1999] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment, etc., of the National Secondary Education Commission, etc.
+### Establishment, etc., of the National Secondary Education Commission, etc.
 
-1. Establishment, etc., of the National Secondary Education Commission
+### 1. Establishment, etc., of the National Secondary Education Commission
 
 (1) There is hereby established a body to be known as the National Secondary Education Commission (in this Act referred to as “the Commission”).
 
 (2) The Commission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Governing board of the Commission
+### 2. Governing board of the Commission
 
 (1) There is hereby established for the Commission a governing board which shall manage the affairs of the Commission and consist of—
 
@@ -124,7 +124,7 @@ Establishment, etc., of the National Secondary Education Commission, etc.
 
 [Schedule.]
 
-3. Tenure of office of members of the governing board
+### 3. Tenure of office of members of the governing board
 
 Subject to the provisions of this Act, a member of the governing board, other than an ex officio member shall hold office—
 
@@ -132,7 +132,7 @@ Subject to the provisions of this Act, a member of the governing board, other th
 
 (b) on such terms and conditions as may be specified in his letter of appointment.
 
-4. Removal from office, etc.
+### 4. Removal from office, etc.
 
 (1) Notwithstanding the provisions of section 3 of this Act, a member of the Governing Board may at any time be removed from office by the President—
 
@@ -144,15 +144,15 @@ Subject to the provisions of this Act, a member of the governing board, other th
 
 (3) Where a vacancy occurs in the membership of the board it shall be filled by the appointment of a successor to represent the same interest as and for the unexpired term of the member concerned.
 
-5. Allowances of members
+### 5. Allowances of members
 
 A member of the board shall be paid such allowances and benefits as the Federal Government may, from time to time, direct.
 
-### PART II
+## PART II
 
-Functions and powers of the Commission
+### Functions and powers of the Commission
 
-6. Functions and powers of the Commission
+### 6. Functions and powers of the Commission
 
 The Commission shall—
 
@@ -178,11 +178,11 @@ Standards and Establishment of Institutions) Act, prescribe the minimum standard
 
 (g) carrying out such other activities that are relevant and conducive to the discharge of its functions under this Act.
 
-### PART III
+## PART III
 
 Staff of the Commission
 
-7. Appointment of the Executive Secretary
+### 7. Appointment of the Executive Secretary
 
 (1) There shall be for the Commission an executive secretary who shall be appointed by the President on the recommendation of the Minister.
 
@@ -194,7 +194,7 @@ Staff of the Commission
 
 (b) on such terms and conditions as may be specified in his letter of appointment.
 
-8. Other staff of the Commission
+### 8. Other staff of the Commission
 
 (1) The Commission shall appoint such other persons as employees of the Commission as it may, from time to time, require for the effective performance of its functions under this Act.
 
@@ -202,7 +202,7 @@ Staff of the Commission
 
 (3) Notwithstanding the provisions of subsection (2) of this section, employees of the Commission may be appointed by the Commission by way of transfer or secondment from any of the public services in the Federation.
 
-9. Pensions
+### 9. Pensions
 
 (1) It is hereby declared that service in the Commission shall be approved service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in the Commission shall be entitled to pensions, gratuities and other retirement benefits as are prescribed under the Act.
 
@@ -214,11 +214,11 @@ Staff of the Commission
 
 [Cap. P4.]
 
-### PART IV
+## PART IV
 
-Establishment of the National Secondary Education Fund, etc.
+### Establishment of the National Secondary Education Fund, etc.
 
-10. Establishment of the National Secondary Education Fund
+### 10. Establishment of the National Secondary Education Fund
 
 (1) There is hereby established a fund to be known as the National Secondary Education Fund (in this Act referred to as “the National Fund”) into which shall be paid—
 
@@ -236,11 +236,11 @@ Establishment of the National Secondary Education Fund, etc.
 
 (3) Notwithstanding the provisions of subsection (2) of this section, the Commission shall not, except on the direction of the Federal Government, disburse money to a State Secondary Education Board, if it is satisfied that the money earlier disbursed was not applied by the State Secondary Education Board in accordance with the provisions of this Act.
 
-### PART V
+## PART V
 
 Establishment, functions, etc., of State Secondary Education Boards
 
-11. Establishment and composition of the State Secondary Education Board
+### 11. Establishment and composition of the State Secondary Education Board
 
 (1) There is hereby established for each State of the Federation, a State Secondary Education Board, and for the Federal Capital Territory, Abuja, a Federal Capital Territory Secondary Education Board (in this Act referred to as “the Education Board”) which shall consist of—
 
@@ -264,7 +264,7 @@ Establishment, functions, etc., of State Secondary Education Boards
 
 (ii) on such terms and conditions as may be specified in their letters of appointment.
 
-12. Functions and powers of the Education Board
+### 12. Functions and powers of the Education Board
 
 The Education Board shall be responsible for—
 
@@ -292,7 +292,7 @@ The Education Board shall be responsible for—
 
 (l) carrying out such other functions as the Commission may, from time to time, assign to it.
 
-13. Secretary and other staff of the Education Board
+### 13. Secretary and other staff of the Education Board
 
 (1) There shall be for the Education Board a secretary who shall be appointed by the Governor of the State on the recommendation of the Commissioner for Education in the State.
 
@@ -316,17 +316,17 @@ The Education Board shall be responsible for—
 
 (6) The provisions of section 9 of this Act shall apply to employees of the Board.
 
-14. Education Board to establish, etc., a separate account
+### 14. Education Board to establish, etc., a separate account
 
 (1) Each Education Board shall establish and maintain a separate account into which shall be paid and credited all payments made to it from the Federal or State Governments or any other source.
 
 (2) There shall be disbursed from the fund all expenses relating to the management of secondary education in the State.
 
-### PART VI
+## PART VI
 
 Financial provisions of the Commission
 
-15. Fund of the Commission
+### 15. Fund of the Commission
 
 (1) The Commission shall establish and maintain a fund, separate from the National Fund as to both principal and interest, from which shall be defrayed all the expenditure incurred by the Commission except such expenditure as may be incurred by it pursuant to section 10 of this Act.
 
@@ -336,7 +336,7 @@ Financial provisions of the Commission
 
 (b) all other assets accruing, from time to time, to the Commission otherwise than in pursuance of section 10 of this Act.
 
-16. Expenditure of the Commission
+### 16. Expenditure of the Commission
 
 The Commission may, from time to time, apply the proceeds of the fund established in pursuance of section 15 (1) of this Act—
 
@@ -350,21 +350,21 @@ The Commission may, from time to time, apply the proceeds of the fund establishe
 
 (e) for and in connection with all or any of its functions under this Act.
 
-17. Annual estimates and accounts
+### 17. Annual estimates and accounts
 
 (1) The Commission shall, not later than 31 October in each year, submit to the Minister an estimate of its expenditure and income (including payments to the Commission fund) during the next succeeding year.
 
 (2) The Commission shall keep proper accounts in respect of each financial year and proper records in relation to those accounts and shall cause its accounts to be audited within six months after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-18. Annual reports
+### 18. Annual reports
 
 The Commission shall prepare and submit to the President through the Minister, not later than six months after the end of each year, a report in such form as he may direct on the activities of the Commission during the immediately preceding year, and shall include in such report a copy of the audited accounts of the Commission for that year and the auditor’s report on the accounts.
 
-### PART VII
+## PART VII
 
 Miscellaneous provisions
 
-19. Power to obtain information
+### 19. Power to obtain information
 
 (1) For the purpose of carrying out the functions conferred on the Commission under this Act, the executive secretary or any other officer of the Commission authorised in that behalf—
 
@@ -376,7 +376,7 @@ Miscellaneous provisions
 
 (3) In this section, the reference to an institution is a reference to a secondary school or, as the case may be, any other institution in Nigeria recognised as such by the Commission, the Education Board, or any other authority which benefits from the National Fund.
 
-20. Interpretation
+### 20. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -398,11 +398,11 @@ In this Act, unless the context otherwise requires—
 
 “State Secondary Education Board” includes the Federal Capital Territory Secondary Education Board.
 
-21. Short title
+### 21. Short title
 
 This Act may be cited as the National Secondary Education Commission, etc., Act.
 
-Schedule
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE GOVERNING BOARD, ETC.
 
@@ -444,7 +444,7 @@ Miscellaneous
 
 NATIONAL SECONDARY EDUCATION COMMISSION, ETC., ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

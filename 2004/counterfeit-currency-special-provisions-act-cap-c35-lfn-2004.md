@@ -4,7 +4,7 @@ CAP. C35 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 Penaltiesfor aggravated currency offences
 
@@ -48,7 +48,7 @@ An Act to repeal and re-enact the Counterfeit Currency (Special Provisions) Act 
 
 Penaltiesfor aggravated currency offences
 
-1. Making or counterfeiting currency
+## 1. Making or counterfeiting currency
 
 (1) Any person who falsely makes or counterfeits any bank note resembling any bank note issued by the Central Bank of Nigeria and which is legal tender in Nigeria, shall be guilty of an offence under this Act and shall on conviction thereof be sentenced to life imprisonment.
 
@@ -56,11 +56,11 @@ Penaltiesfor aggravated currency offences
 
 (3) Any person who falsely makes or counterfeits any bank note or coin resembling any bank note or current coin which is legal tender in any country other than Nigeria, shall be guilty of an offence under this Act and on conviction thereof shall be sentenced to life imprisonment.
 
-2. Making, etc., or being in possession of implements for making or counterfeiting currency
+## 2. Making, etc., or being in possession of implements for making or counterfeiting currency
 
 Any person who, without lawful authority or excuse (the proof whereof shall lie on the person accused), knowingly makes or mends or begins or proceeds to make or mend, or buys or sells, or has in his possession any puncheon, counter-puncheon, matrix, stamp, dye, pattern or mould in or upon which there is made or impressed, or which will make or impress, or which is adapted or intended to make or impress, the figure, stamp or pattern resembling both or either of the sides of any bank note or current coin, or any part of both or either of those sides, or any machinery, implement, utensil or material used or intended to be used for the forgery of a bank note or for falsely making a current coin, whether or not the bank note or current coin be legal tender in Nigeria, is guilty of an offence under this Act and on conviction thereof shall, whether the bank note or coin is legal tender in Nigeria or in any other country, be sentenced to life imprisonment.
 
-3. Importing and exporting counterfeit currency and implements
+## 3. Importing and exporting counterfeit currency and implements
 
 (1) Any person who, without lawful authority or excuse (the proof whereof shall lie on the person accused)
 
@@ -82,13 +82,13 @@ Any person who, without lawful authority or excuse (the proof whereof shall lie 
 
 (b) as to the making or obtaining or supplying or the importation or exportation of any counterfeit bank note or current coin, whether or not such bank note or current coin be legal tender in Nigeria, is guilty of an offence under this Act and on conviction thereof shall be sentenced to life imprisonment.
 
-4. Dealings, etc., in counterfeit currency
+## 4. Dealings, etc., in counterfeit currency
 
 (1) Any person who deals in, buys or sells or exposes or offers for sale, or induces any other person to buy or sell any counterfeit bank note or current coin, knowing the same to be counterfeit bank note or current coin, is guilty of an offence under this Act and on conviction thereof shall be sentenced to life imprisonment.
 
 (2) Any person who is found to be in possession of not more than fifty counterfeit notes or fifty counterfeit current coins shall be deemed, until he proves the contrary, to have known that such bank notes or current coins are counterfeit.
 
-5. Uttering and being in possession of counterfeit currency
+## 5. Uttering and being in possession of counterfeit currency
 
 (1) Any person who-
 
@@ -104,7 +104,7 @@ Any person who, without lawful authority or excuse (the proof whereof shall lie 
 
 (4) For the purposes of this section, a person shall be deemed to have uttered a counterfeit bank note or current coin, if he has tendered any such bank note or current coin to another person as if it were genuine legal tender.
 
-6. Miscellaneous offences, etc.
+## 6. Miscellaneous offences, etc.
 
 (1) Any person who attempts to commit any of the offences prescribed under this Act is guilty of the offence and liable to be proceeded against and punished as provided in the relevant provision of this Act.
 
@@ -120,7 +120,7 @@ Any person who, without lawful authority or excuse (the proof whereof shall lie 
 
 Provisions as to arrest, discovery and seizure
 
-7. Powers of arrest, etc., and disposal of materials for counterfeiting currency
+## 7. Powers of arrest, etc., and disposal of materials for counterfeiting currency
 
 (1) Any person found committing an offence under this Act may be immediately apprehended without a warrant by any person and forthwith taken before a police officer thereafter to be dealt with according to law.
 
@@ -140,19 +140,19 @@ Provisions as to arrest, discovery and seizure
 
 (5) Any counterfeit bank note or coin or counterfeiting instrument, tool, engine or any machinery, implement, utensil or any material whatsoever seized under this section shall, if it is not required to be produced in evidence or, if it is not required after it has been so produced, be disposed of in accordance with section 10 of this Act.
 
-Trial of offences
+## Trial of offences
 
-8. Trial of offences
+## 8. Trial of offences
 
 The Federal High Court shall have exclusive jurisdiction to try offences created under this Act.
 
-9. Power to issue search warrants
+## 9. Power to issue search warrants
 
 Notwithstandingthe provisions of any other enactment conferring power to search, if a judge of the Federal High Court is satisfied that there is reasonable ground to suspect that there may be found in any building or other place whatsoever, any money or other property or any books, records, accounts, statements or information in any other form whatsoever, which, in his opinion, are or may be material to the subject matter of any trial under this Act, he may issue a warrant under his hand authorising any police officer to enter, if necessary by force, the said building or other place and every part thereof, and to search for, seize and remove any such thing as aforesaid found therein.
 
 Miscellaneousand Supplementary
 
-10. Forfeiture
+## 10. Forfeiture
 
 (1) Where any person is convicted of any offence under this Act, the Federal High Court may, either at the time of making the conviction or subsequently, make an order that any counterfeit bank note or current coin, or instrument, tool, engine or any machinery, implement, utensil or material whatsoever used or intended to be used for the false making or counterfeiting of a bank note or current coin shall be forfeited to the Federal Government.
 
@@ -160,7 +160,7 @@ Miscellaneousand Supplementary
 
 (3) The passport of any person convicted under this Act shall be forfeited to the Federal Republic of Nigeria and shall not be released to him until ten years from the date of pronouncement of the sentence imposed on such person by the Federal High Court.
 
-11. Evidence, accomplices, etc.
+## 11. Evidence, accomplices, etc.
 
 (1) Where a person is charged with an offence under this Act, the fact that a bank note or current coin produced in evidence against him is false or counterfeit may be proved by the evidence of any credible witness, and it shall not be necessary to prove that fact by the evidence of an officer of the Central Bank of Nigeria or the Nigerian Security Printing and Minting Company Limited.
 
@@ -172,7 +172,7 @@ Miscellaneousand Supplementary
 
 (5) Where a person is charged with an offence under this Act but the evidence establishes the commission of another offence under this Act, the offender shall not be entitled to acquittal but he may be convicted of that other offence and punished as provided under this Act.
 
-12. Interpretation
+## 12. Interpretation
 
 In this Act, except where the context otherwise requires-
 
@@ -180,13 +180,13 @@ In this Act, except where the context otherwise requires-
 
 "Counterfeit"in relation to a bank note or current coin of a kind which is legal tender in Nigeria, means a bank note or current coin made or issued other than by or by the authority of the Central Bank of Nigeria, and in relation to a bank note or current coin of a kind which is not legal tender in Nigeria means a bank note or current coin made or issued other than by or by the authority of the body which, under the laws of the country in which the bank note or current coin is legal tender, is authorised to make or issue such bank note or current coin.
 
-13. Short title
+## 13. Short title
 
 This Act may be cited as the Counterfeit Currency (Special Provisions) Act.
 
 COUNTERFEITCURRENCY (SPECIAL PROVISIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

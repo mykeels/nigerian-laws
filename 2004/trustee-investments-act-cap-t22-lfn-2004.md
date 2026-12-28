@@ -4,7 +4,7 @@ CAP. T22 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -16,7 +16,7 @@ ARRANGEMENT OF SECTIONS
 
 5. Power to make regulations.
 
-SCHEDULE
+### Schedule
 
 TRUSTEE INVESTMENTS ACT
 
@@ -24,11 +24,11 @@ An Act to facilitate the investment of trust and other funds in Nigeria in local
 
 [23rd May, 1957] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Trustee Investments Act.
 
-2. Securities to which the Act applies
+## 2. Securities to which the Act applies
 
 (1) This Act shall apply to-
 
@@ -64,17 +64,17 @@ This Act may be cited as the Trustee Investments Act.
 
 (c) a valuation in writing of, or of a part of, a trust fund obtained by a trustee from a person whom he reasonably believes to be competent to make it shall be conclusive as to the value of that fund or part on the date of the valuation.
 
-3. Securities in which trustee may invest
+## 3. Securities in which trustee may invest
 
 (1) Without prejudice to the enabling provisions of any other law, a trustee may, under the powers of this Act, invest in any of the securities specified or referred to in section 2 of this Act.
 
 (2) The power conferred by subsection (1) of this section shall be exercised according to the discretion of the trustee, but subject to any consent or direction required by the instrument, if any, creating the trust or by law with respect to the investment of the trust funds.
 
-4. Cessation of authorisation of investment
+## 4. Cessation of authorisation of investment
 
 A trustee shall not be liable for breach of trust by reason only of his continuing to hold an investment which has at any time ceased to be an investment authorised by the provisions of this Act.
 
-5. Power to make regulations
+## 5. Power to make regulations
 
 The Minister of the Government of the Federation responsible for finance may by regulations provide for the application of this Act, subject to such additions, alterations or omissions as may be specified by the regulations-
 
@@ -82,7 +82,7 @@ The Minister of the Government of the Federation responsible for finance may by 
 
 (b) in cases where shares are issued in place of the payment of the whole or part of any dividend, and the regulations may make different provision for different circumstances.
 
-SCHEDULE
+## Schedule
 
 [Section 2 (1) (c).]
 
@@ -94,7 +94,7 @@ SCHEDULE
 
 4. The Nigerian Railway Corporation.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

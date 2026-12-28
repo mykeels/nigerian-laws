@@ -4,7 +4,7 @@ CAP. N50 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -72,7 +72,7 @@ Financial provisions
 
 Miscellaneous
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to theCouncil, etc.
 
@@ -84,17 +84,17 @@ An Act to establish the National Institute for Nigerian Languages with the respo
 
 [30th December, 1993] [Commencement]
 
-### PART I
+## PART I
 
-Establishment of the National Institute for Nigerian Languages
+### Establishment of the National Institute for Nigerian Languages
 
-1. Establishment of the National Institute for Nigerian Languages
+### 1. Establishment of the National Institute for Nigerian Languages
 
 (1) There is hereby established a body to be known as the National Institute for Nigerian Languages (in this Act referred to as "the Institute").
 
 (2) The Institute shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Objectives of the Institute
+### 2. Objectives of the Institute
 
 The objects of the Institute shall be to-
 
@@ -108,7 +108,7 @@ The objects of the Institute shall be to-
 
 (iii) a Nigerian centre for research into Nigerian languages.
 
-3. Membership of the Governing Council of the Institute
+### 3. Membership of the Governing Council of the Institute
 
 (1) The Institute shall be governed by a Governing Council (in this Act referred to as "the Council") which shall consist of-
 
@@ -148,19 +148,19 @@ The objects of the Institute shall be to-
 
 (5) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters contained therein.
 
-4. Tenure of office of members of the Council
+### 4. Tenure of office of members of the Council
 
 (1) The chairman shall hold office for a period of three years and may be appointed by the President for a further period of three years and no more.
 
 (2) A member of the Council, other than an ex-officio member,shall hold office for three years and may be re-appointed for a further term of three years and no more.
 
-5. Remuneration of the members of the Council
+### 5. Remuneration of the members of the Council
 
 (1) The chairman and members of the Council shall be paid such emoluments as may be specified in their letter of appointment.
 
 (2) The allowances payable to members of the Council shall be in accordance with such rates as may be specified and approved by the Federal Government from time to time.
 
-6. Removal from office of a member of the Council
+### 6. Removal from office of a member of the Council
 
 (1) If it appears to the Council that the chairman or any other member of the Council should be removed from office on the grounds of misconduct or inability to perform the functions of his office, the Council shall make a recommendation to the President through the Minister.
 
@@ -168,11 +168,11 @@ The objects of the Institute shall be to-
 
 (3) Notwithstanding the provisions of subsection (I) of this section, the President may remove a member of the Council if he is satisfied that it is in the public interest to do so.
 
-### PART II
+## PART II
 
 Functions and powers
 
-7. Functions of the Institute
+### 7. Functions of the Institute
 
 The functions of the Institute shall be to-
 
@@ -214,7 +214,7 @@ The functions of the Institute shall be to-
 
 (j) carry out other activities which are necessary for the performance of its functions under this Act.
 
-8. Functions of the Council
+### 8. Functions of the Council
 
 The Council shall-
 
@@ -230,7 +230,7 @@ The Council shall-
 
 (f) perform such other duties as the President may, from time to time, assign to it.
 
-9. Powers of the Institute
+### 9. Powers of the Institute
 
 For carrying out its objectives and functions under this Act, the Institute shall have power-
 
@@ -268,7 +268,7 @@ For carrying out its objectives and functions under this Act, the Institute shal
 
 (o) to do all such other things which are incidental to the foregoing.
 
-10. Powers of the Council
+### 10. Powers of the Council
 
 Subject to the provisions of this Act, the Council shall--
 
@@ -276,7 +276,7 @@ Subject to the provisions of this Act, the Council shall--
 
 (b) do such other things as are necessary for the successful performance of its functions and those of the Institute.
 
-11. Power of the President to give directives
+### 11. Power of the President to give directives
 
 The President may give to the Institute or the Council, directives of a general nature or relating generally to matters of policy with regard to the performance by the Institute or the Council and it shall be the duty of the Institute or the Council to comply with those directives.
 
@@ -416,11 +416,11 @@ If it appears to the Council that the Executive Director should be removed from 
 
 (4) A person aggrieved by a decision of the Executive Director under subsection (3) of this section may, within a period of 21 days from the date of the receipt of the letter communicating the decision to him, address a petition to the Council to reconsider his case and the Council's decision thereon shall be final.
 
-### PART IV
+## PART IV
 
 Academic Board of the Institute
 
-24. Establishment of the Academic Board the Institute
+### 24. Establishment of the Academic Board the Institute
 
 (1) There is hereby established for the Institute, an Academic Board which shall consist of-
 
@@ -446,7 +446,7 @@ Academic Board of the Institute
 
 (4) Subject to subsections (2) and (3) of this section, the Academic Board shall regulate its own procedure.
 
-25. Functions of the Academic Board
+### 25. Functions of the Academic Board
 
 (1) The Academic Board shall-
 
@@ -464,7 +464,7 @@ Academic Board of the Institute
 
 (d) in the case of any other programme, to the recognised body responsible for supervising the programme, for information input and output.
 
-26. Congregation
+### 26. Congregation
 
 (1) Congregation shall consist of-
 
@@ -490,11 +490,11 @@ Academic Board of the Institute
 
 (5) Congregation shall be entitled to express by resolution or otherwise its opinion on all matters affecting the interest and welfare of the Institute and shall have such other functions in addition to the function of electing a member of the Council.
 
-### PART V
+## PART V
 
 Committees of the Council
 
-27. Establishment of the Finance, General Purposes and Tenders Committee and Appointments and Promotion Committee
+### 27. Establishment of the Finance, General Purposes and Tenders Committee and Appointments and Promotion Committee
 
 There shall be for the Council-s-
 
@@ -502,7 +502,7 @@ There shall be for the Council-s-
 
 (b) an Appointments and Promotion Committee.
 
-28. Composition and functions of the Finance, General Purposes and Tenders Committee
+### 28. Composition and functions of the Finance, General Purposes and Tenders Committee
 
 (1) The Finance, General Purposes and Tenders Committee shall consist of-
 
@@ -530,7 +530,7 @@ There shall be for the Council-s-
 
 (3) The Finance, General Purposes and Tenders Committee shall meet as and when necessary for the performance of its functions under this Act and shall regulate its own procedure.
 
-29. Composition and functions of the Appointments and Promotion Committee
+### 29. Composition and functions of the Appointments and Promotion Committee
 
 (1) The Appointments and Promotion Committee shall consist of-
 
@@ -556,13 +556,13 @@ There shall be for the Council-s-
 
 (3) The Appointments and Promotion Committee shall regulate its own procedure.
 
-30. Appointment of other committees
+### 30. Appointment of other committees
 
 (1) The Council may subject to its standing orders, appoint such other standing and ad hoc committees as the Council may think fit to consider and report on any matter with which the Institute is concerned.
 
 (2) Subject to the provisions of subsection (I) of this section, a committee appointed by virtue of that subsection shall be presided over by a member of the Council, and shall consist of such number of persons, not necessarily members of the Council, as the Council may determine.
 
-### PART VI
+## PART VI
 
 Financial provisions
 
@@ -614,7 +614,7 @@ Financial provisions
 
 The Council shall, not later than 31 July in each year, submit to the President a report, in such form as the President may, from time to time, direct on the activities of the Institute during the preceding year and shall include in the report the audited accounts of the Institute.
 
-### PART VII
+## PART VII
 
 Miscellaneous
 
@@ -672,7 +672,7 @@ In this Act, unless the context otherwise requires----
 
 This Act may be cited as the National Institute for Nigerian Languages Act.
 
-SCHEDULE
+## Schedule
 
 Supplementary provisions relating to the Council, etc.
 
@@ -714,7 +714,7 @@ Miscellaneous
 
 (b) shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. T18 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -32,29 +32,29 @@ An Act to authorise the borrowing of money for the purposes of the Federation by
 
 [19th March, 1959] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Treasury Bills Act.
 
-2. Interpretation
+## 2. Interpretation
 
 In this Act, "Minister" means the Minister charged with responsibility for matters relating to finance.
 
-3. Authority for Central Bank to issue treasury bills
+## 3. Authority for Central Bank to issue treasury bills
 
 (1) The Minister is hereby authorised to borrow by the issue in Nigeria of Federal Government treasury bills, and the Central Bank of Nigeria, when authorised in writing by the Minister, may for that purpose issue in Nigeria, within the terms of the authority and subject to any direction given by the Minister, such Federal Government treasury bills together with such further treasury bills as shall be required to payoff at maturity treasury bills already lawfully issued.
 
 (2) The principal sums represented by any treasury bills outstanding at anyone time under the provisions of this section shall not exceed one hundred and fifty per cent of the estimated revenue retained by the Federal Government and gross revenues of the States during the year then current.
 
-4. Authority for Minister to issue certain bills
+## 4. Authority for Minister to issue certain bills
 
 Notwithstanding the provisions of subsection (2) of section 3 of this Act, the Minister may authorise the Central Bank of Nigeria to issue additional Federal Government treasury bills for such amounts as may be required to finance the cost of manufacture, shipment, transportation and insurance of Nigeria currency notes and coins in accordance with the Central Bank of Nigeria Act.
 
-5. Charge
+## 5. Charge
 
 The principal sums represented by any treasury bills issued under the provisions of this Act and any interest thereon are hereby charged upon and shall be payable out of the Consolidated Revenue Fund of the Federation.
 
-6. Proceeds
+## 6. Proceeds
 
 The proceeds of the issue of the treasury bills issued under this Act shall be paid into the Consolidated Revenue Fund.
 
@@ -86,7 +86,7 @@ The Minister, after consultation with the Central Bank, may make regulations to 
 
 (c) such other matter as may seem to him necessary for the purpose of carrying this Act into effect.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

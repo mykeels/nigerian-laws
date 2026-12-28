@@ -4,7 +4,7 @@ CAP. C33 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -102,21 +102,21 @@ Supplementary
 
 30. Short title.
 
-SCHEDULES
+### Schedules
 
 FIRST SHEDULE
 
 Supplementary Provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Application for registration as a mining engineer or geoscientist
 
-THIRD SCHEDULE
+### Third Schedule
 
 Certificate of Registration
 
-FOURTH SCHEDULE
+### Fourth Schedule
 
 Supplementary provisions relating to the Disciplinary Committee and the Investigating Panel
 
@@ -130,11 +130,11 @@ An Act to provide for the establishment of the Council of Nigerian Mining Engine
 
 [Commencement. ]
 
-### PART I
+## PART I
 
-Establishment of the Council of Nigerian Mining Engineers and Geoscientists, etc.
+### Establishment of the Council of Nigerian Mining Engineers and Geoscientists, etc.
 
-1. Establishment of the Council of Nigerian Mining Engineers and Geoscientists, etc.
+### 1. Establishment of the Council of Nigerian Mining Engineers and Geoscientists, etc.
 
 (1) There is hereby established, for the purposes of regulating the standard of practice of mining engineers and geoscientists, a body to be known as the Council of Nigerian Mining Engineers and Geoscientists (in this Act referred to as "the Council") which shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
@@ -152,7 +152,7 @@ Establishment of the Council of Nigerian Mining Engineers and Geoscientists, etc
 
 (f) performing such other functions which in its opinion are calculated to facilitate the carrying on of its activities under this Act.
 
-2. Membership of the Council
+### 2. Membership of the Council
 
 (1) Subject to the provisions of this Act, the Council shall consist of a Chairman to be appointed by the President, on the recommendation of the Minister and the following other members, that is-
 
@@ -182,7 +182,7 @@ Establishment of the Council of Nigerian Mining Engineers and Geoscientists, etc
 
 (3) The provisions in the First Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters therein mentioned.
 
-3. Tenure of office of members
+### 3. Tenure of office of members
 
 (1) A person appointed as a member of the Council shall hold office for a term of four years and shall be eligible for re-appointment for only a further term of four years.
 
@@ -196,11 +196,11 @@ Establishment of the Council of Nigerian Mining Engineers and Geoscientists, etc
 
 (3) The Minister may by notice in writing revoke the appointment of a member if, in his opinion, it is not in the interest of the Council that the member should continue in office.
 
-### PART II
+## PART II
 
-Powers of the Council
+### Powers of the Council
 
-4. Powers of the Council
+### 4. Powers of the Council
 
 (1) The Council shall have power-
 
@@ -222,7 +222,7 @@ Powers of the Council
 
 (c) pay expenses to any member or employee of the Councilor to any other person except in accordance with scales approved by the Minister.
 
-5. Power of the Minister to give directives to the Council
+### 5. Power of the Minister to give directives to the Council
 
 (1) The Minister may give the Council directives of a general character or relating to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions and it shall be the duty of the Council to comply with the directives.
 
@@ -230,11 +230,11 @@ Powers of the Council
 
 (3) The Minister may, after considering any representations made to him in pursuance of subsection (2) of this section, give the directive either without modification or with such modifications as appear to him to be appropriate, having regard to the representations made to him in pursuance of that subsection.
 
-### PART III
+## PART III
 
 Financial Provisions
 
-6. Fund of the Council
+### 6. Fund of the Council
 
 (1) The Council shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Council.
 
@@ -244,7 +244,7 @@ Financial Provisions
 
 (b) all other moneys that may accrue to the Council under this Act.
 
-7. Accounts and Audit
+### 7. Accounts and Audit
 
 (1) The Council shall prepare and submit to the Minister, not later than 30 September of the year in which this Act comes into force and in each subsequent year thereafter, an estimate of its expenditure and income during the next succeeding year.
 
@@ -252,11 +252,11 @@ Financial Provisions
 
 (3) The Council shall prepare and submit to the Minister, not later than twelve months after its establishment and once in each year thereafter, a report on the activities of the Council during the last preceding year and shall include in the report a copy of the audited accounts of the Council for that year and of the auditor's report on the accounts.
 
-### PART IV
+## PART IV
 
 Staff of the Council
 
-8. Registrar and other employees of the Council
+### 8. Registrar and other employees of the Council
 
 (1) It shall be the duty of the Council to appoint a fit and proper person to be the Registrar for the purposes of this Act.
 
@@ -268,11 +268,11 @@ Staff of the Council
 
 (5) The Registrar and other employees of the Council shall hold office on such terms and conditions as the Council may, with the approval of the Minister, determine.
 
-### PART V
+## PART V
 
 Register, Registration, etc.
 
-9. Preparation and maintenance of the register
+### 9. Preparation and maintenance of the register
 
 (1) It shall be the duty of the Registrar to prepare and maintain, in accordance with rules made by the Council under this section, a register of the names, addresses, approved qualifications, and of such other particulars as may be specified, of all persons who are entitled, in accordance with the provisions of this Act, to be registered as mining engineers or geoscientists and who apply in the prescribed manner to be so registered.
 
@@ -306,7 +306,7 @@ Register, Registration, etc.
 
 (b) upon the expiration of that period, sends in like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the relevant part of the register; but the Council may, for any reason which seems to it to be sufficient, direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
-10. Publication of register and lists of corrections
+### 10. Publication of register and lists of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -318,7 +318,7 @@ Register, Registration, etc.
 
 (2) A document purporting to be a print of an edition of a register published under this section by authority of the Registrar in the current year, or documents purporting to be prints of an edition of a register so published in the current year, shall (without prejudice to any other mode of proof) be admissible in any proceedings as evidence that any person specified in the documents, or the documents read together, as being registered is so registered and that any person not so specified is not so registered.
 
-11. Registration of mining engineers and geoscientists
+### 11. Registration of mining engineers and geoscientists
 
 (1) Subject to section 25 and to rules made under section 9 (3) of this Act, a person shall be entitled to be fully registered as a mining engineer or geoscientist if-
 
@@ -360,7 +360,7 @@ Register, Registration, etc.
 
 (8) The Council shall cause any person registered as a mining engineer or geoscientist to be issued a certificate of registration as specified in the Third Schedule to this Act.
 
-12. Temporary registration
+### 12. Temporary registration
 
 (1) Where a person satisfies the Council-
 
@@ -382,11 +382,11 @@ Register, Registration, etc.
 
 (5) The Registrar, as directed from time to time by the Council, shall remove from the register the name of any person ceasing to be entitled to the benefit of this section.
 
-### PART VI
+## PART VI
 
 Training
 
-13. Approval of courses
+### 13. Approval of courses
 
 (1) Subject to subsection (2) of this section, the Council may approve for the purposes of section 11 of this Act-
 
@@ -414,7 +414,7 @@ Training
 
 (b) not later than seven days before its publication as aforesaid send a copy of the instrument to the Minister.
 
-14. Supervision of institution and examinations leading to approved qualifications
+### 14. Supervision of institution and examinations leading to approved qualifications
 
 (1) It shall be the duty of the Council to keep itself informed of the nature of-
 
@@ -432,21 +432,21 @@ Training
 
 (3) On receiving a report made in pursuance of this section, the Council may, if it thinks fit, and shall, if so required by the institution, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examination to which the report relates, requesting that person to make an observation on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-15. Power of the Council to consider matters relating to training
+### 15. Power of the Council to consider matters relating to training
 
 (1) The Council may, if it thinks fit, consider and report to the Minister upon all matters relating to the professional and technical training and other qualifications required for admission to the professions under this Act and the conditions of practice after registration.
 
 (2) The Minister may require the Council to advise him on any matter referred to in subsection (1) of this section.
 
-### PART VII
+## PART VII
 
 Privileges of registered persons and offences by unregistered persons
 
-16. Certificate invalid if given by unregistered person
+### 16. Certificate invalid if given by unregistered person
 
 A certificate required by any written law from any class of person for whom a register is maintained under this Act shall not be valid unless the person signing it is registered in accordance with this Act.
 
-17. Appointment not to be held by unregistered person
+### 17. Appointment not to be held by unregistered person
 
 (1) Subject to the provisions of this Act, a person who is not registered in accordance with this Act, shall not be entitled to hold any appointment in the public service of the Federation or of a State or in any public or private establishment, body or institution, if the holding of such appointment involves the performance by him in Nigeria of any act pertaining to the relevant profession for gain.
 
@@ -456,11 +456,11 @@ A certificate required by any written law from any class of person for whom a re
 
 Any person, not being registered on any register established under section 9 of this Act, who holds himself out to be so registered or uses any name, title, description or symbol calculated to lead any person to infer that he is so registered, shall be guilty of an offence and liable on conviction for a first offence to a fine of not less than one hundred naira or not more than two hundred naira or to imprisonment for a term of six months or to both such fine and imprisonment, and on conviction for a second or any subsequent offence to imprisonment for a term of not less than one year or more than three years.
 
-19. Recovery of fees
+### 19. Recovery of fees
 
 No remuneration shall be recoverable by legal proceedings in respect of any act pertaining to the profession of a registered person if it is performed by a person who is prohibited from performing such act for gain.
 
-20. Offences
+### 20. Offences
 
 (1) If any person, for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -478,15 +478,15 @@ No remuneration shall be recoverable by legal proceedings in respect of any act 
 
 (4) Where an offence under this Part of this Act which has been committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be prosecuted and punished accordingly.
 
-21. Burden of proof
+### 21. Burden of proof
 
 In any criminal proceedings against any person upon a charge of having performed an act which constitutes an offence if performed by an unregistered person, the person charged shall be deemed to be unregistered unless he proves the contrary.
 
-### PART VIII
+## PART VIII
 
 Discipline
 
-22. Establishment of the Disciplinary Committee and the Investigating Panel
+### 22. Establishment of the Disciplinary Committee and the Investigating Panel
 
 (1) There shall be established a Disciplinary Committee to be known as the Registered Mining Engineers and Geoscientists Disciplinary Committee (in this Act referred to as "the Disciplinary Committee") which shall be charged with the duty of considering and determining any case referred to it by the Investigating Panel established by the following provisions of this Act.
 
@@ -502,7 +502,7 @@ Discipline
 
 (5) The provisions of the Fourth Schedule to this Act shall, in so far as is applicable to the Disciplinary Committee and Investigating Panel respectively, have effect with respect to those bodies.
 
-23. Proceedings of the Disciplinary Committee
+### 23. Proceedings of the Disciplinary Committee
 
 (1) At any meeting of the Disciplinary Committee three members shall form a quorum.
 
@@ -512,7 +512,7 @@ Discipline
 
 (4) At all meetings of the Disciplinary Committee, each member present shall have one vote on a question proposed for decision by the Disciplinary Committee and, in the event of an equality of votes, the Chairman shall have, in addition to a deliberative vote, a casting vote.
 
-24. Penalties for unprofessional conduct
+### 24. Penalties for unprofessional conduct
 
 (1) Where-
 
@@ -544,7 +544,7 @@ Discipline
 
 (5) A certificate under the hand of the chairman that any costs have been ordered to be paid by a person under this section of this Act shall be conclusive evidence thereof.
 
-25. Restoration of names to the register
+### 25. Restoration of names to the register
 
 (1) Where the name of a person has been struck off from the register in pursuance of a direction given under section 24 of this Act, the Disciplinary Committee may, if it thinks fit, at any time direct the restoration of his name to the register.
 
@@ -552,7 +552,7 @@ Discipline
 
 (3) There shall be payable to the Council by any person on the restoration of his name to a register in pursuance of a direction given under this section, the like fees as would be payable by that person on first becoming registered on that register.
 
-26. Striking off entries from the register on grounds of fraud or error
+### 26. Striking off entries from the register on grounds of fraud or error
 
 (1) If it is proved to the satisfaction of the Disciplinary Committee that any entry made in a register has been fraudulently or incorrectly made, the Disciplinary Committee may direct that the entry shall be struck off from the register.
 
@@ -560,7 +560,7 @@ Discipline
 
 (3) Any reference in this Act to the striking off or the restoration to a register of the name of a person shall be construed as including a reference to the striking off from or the restoration to the register of any other registerable particulars relating to that person.
 
-27. Appeal to the Federal High Court
+### 27. Appeal to the Federal High Court
 
 (1) Where the Disciplinary Committee-
 
@@ -584,11 +584,11 @@ Discipline
 
 (d) make such other order as to costs or otherwise as may to it seem just, but no proceedings before the Disciplinary Committee shall be set aside by reason only of informality in those proceedings which did not embarrass or prejudice the appellant.
 
-### PART IX
+## PART IX
 
 Supplementary
 
-28. Regulations, etc.
+### 28. Regulations, etc.
 
 Any power to make regulations, rules or orders conferred under this Act shall include-
 
@@ -596,7 +596,7 @@ Any power to make regulations, rules or orders conferred under this Act shall in
 
 (b) the power to make different provisions for different circumstances.
 
-29. Interpretation
+### 29. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -618,13 +618,13 @@ In this Act, unless the context otherwise requires-
 
 "Student" means a person receiving basic training in the professions covered by this Act in an approved training school.
 
-30. Short title
+### 30. Short title
 
 This Act may be cited as the Council of Nigerian Mining Engineers and Geoscientists Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 Supplementary Provisions relating to the Council
 
@@ -672,7 +672,7 @@ Miscellaneous
 
 (2) Any contract or instrument which, if made or executed by a person not being a body corporate, would not be required to be under seal, may be made or executed on behalf of the Council by any person generally or specially authorised by the Council for that purpose.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 11 (3).]
 
@@ -698,7 +698,7 @@ I...............................................................................
 
 (full postal address)
 
-wish to be registered as a *mining engineer or geoscientist under the Act.
+wish to be registered as a \*mining engineer or geoscientist under the Act.
 
 I was born on the ...................................................... day of ............................... .20 ……………. at................................................................................................................and my nationality is ...........................................................................................by *birth or nationalisation.
 
@@ -760,13 +760,13 @@ I certify that the information given in this form is correct and represents deta
 
 Signature of applicant
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 11 (8).]
 
 Certificate of registration
 
-This certifies that ............................................................................................................of................................................................................................has been registered as a *mining engineer or geoscientist under section 11 of the Council of Nigerian Mining Engineers and Geoscientists Act and is entitled to practise as a *mining engineer or geoscientist.
+This certifies that ............................................................................................................of................................................................................................has been registered as a \*mining engineer or geoscientist under section 11 of the Council of Nigerian Mining Engineers and Geoscientists Act and is entitled to practise as a \*mining engineer or geoscientist.
 
 Date of registration...........................................................................................
 
@@ -780,7 +780,7 @@ Registrar
 
 *Delete where not applicable
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 [Section 22 (5).]
 
@@ -842,7 +842,7 @@ Miscellaneous
 
 COUNCIL OF NIGERIAN MINING ENGINEERS AND GEOSCIENTISTS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -2,7 +2,7 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act amends the National film and Video Censors Board Act, Cap. N40 Laws of the Federation of Nigeria, 200 to reduce the membership of the Governing Board and empower the Board to regulate the import and export of movies.
 

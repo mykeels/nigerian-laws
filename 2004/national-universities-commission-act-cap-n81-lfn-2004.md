@@ -4,7 +4,7 @@ CAP. N81 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 National Universities Commission
 
@@ -44,7 +44,7 @@ National Universities Commission Fund, etc.
 
 16. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to theCommission, etc.
 
@@ -54,13 +54,13 @@ NATIONAL UNIVERSITIES COMMISSION ACT An Act to set up the National Universities 
 
 National Universities Commission
 
-1. Establishment of the National Universities Commission
+## 1. Establishment of the National Universities Commission
 
 (1) There is hereby established, a body to be known as the National Universities Commission, which under that name shall be a body corporate, with perpetual succession and a common seal, and may sue and be sued in its corporate name.
 
 (2) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Commission and the other matters mentioned therein.
 
-2. Membership of the Commission
+## 2. Membership of the Commission
 
 (1) The Commission shall consist of a chairman and the following other members, that is-
 
@@ -100,7 +100,7 @@ National Universities Commission
 
 (2) The chairman and the other members of the Commission shall be appointed by the President.
 
-3. Tenure of office
+## 3. Tenure of office
 
 (1) Subject to the provisions of this Act, a person appointed to be a member of the Commission, not being a public officer, shall hold office for a period of three years from the date of his appointment and shall be eligible for reappointment for such other period as may be specified in his instrument of appointment.
 
@@ -108,7 +108,7 @@ National Universities Commission
 
 (3) Members of the Commission, not being public officers, shall be paid such remuneration and allowances as the President may determine.
 
-4. Functions of the Commission
+## 4. Functions of the Commission
 
 (1) The functions of the Commission shall be to--
 
@@ -146,7 +146,7 @@ National Universities Commission
 
 Staff of the Commission
 
-5. Executive Secretary of the Commission
+## 5. Executive Secretary of the Commission
 
 (1) There shall be appointed by the President an Executive Secretary to the Commission, who shall have appropriate qualifications.
 
@@ -156,7 +156,7 @@ Staff of the Commission
 
 (4) Subject to this section, the Executive Secretary shall hold office on such terms as to emoluments and otherwise as may be specified in his instrument of appointment.
 
-6. Staff of the Commission
+## 6. Staff of the Commission
 
 (1) The Commission may appoint a Deputy Executive Secretary and such other persons to be officers and servants of the Commission, to assist the Executive Secretary in the exercise of his functions.
 
@@ -164,7 +164,7 @@ Staff of the Commission
 
 (3) Notwithstanding the provisions of subsection (I) of this section, the Deputy Executive Secretary or any of the other officers and servants of the Commission, may be appointed by the Commission by way of transfer or secondment from any of the public services in the Federation.
 
-7. Application of Pensions Act
+## 7. Application of Pensions Act
 
 (1) The Federal Civil Service Commission may, by order published in the Federal Gazette, declarethe office of any person employed by the Commission to be a pensionable office for the purposes of the Pensions Act.
 
@@ -180,7 +180,7 @@ Staff of the Commission
 
 National Universities Commission Fund, etc.
 
-8. Establishment of the National Universities Commission Fund
+## 8. Establishment of the National Universities Commission Fund
 
 (1) There shall be established by the Commission a fund to be known as the National Universities Commission Fund.
 
@@ -192,13 +192,13 @@ National Universities Commission Fund, etc.
 
 (3) Disbursements from the Fund shall be made in accordance with rules made under section 23 of the Finance (Control and Management) Act and, without prejudice to the foregoing, rule (26) of the Public Funds of the Federation (Disbursement) Rules, shall continue in force and have effect, as if made under this subsection.
 
-9. Maintenance of separate fund by the Commission
+## 9. Maintenance of separate fund by the Commission
 
 (1) The Commission shall establish and maintain a separate fund from which there shall be defrayed all expenditure incurred by the Commission, except such expenditure as may be incurred by it pursuant to section S of this Act.
 
 (2) There shall be paid and credited to the fund established in pursuance of subsection (1) of this section, such payments as may be made to it by the Federal Government, for the running expenses of the Commission and all other assets from time to time accruing to the Commission otherwise than in pursuance of section S of this Act.
 
-10. Expenditure of the Commission
+## 10. Expenditure of the Commission
 
 The Commission may, from time to time, apply the proceeds of the fund established in pursuance of section 9 (I) of this section-
 
@@ -212,17 +212,17 @@ The Commission may, from time to time, apply the proceeds of the fund establishe
 
 (c) for and in connection with all or any of its functions under this Act.
 
-11. Annual estimates and accounts
+## 11. Annual estimates and accounts
 
 (1) The Commission shall submit to the Minister, not later than 31 October in each financial year, an estimate of its expenditure and income (including payments to the National Universities Commission Fund) during the next succeeding financial year.
 
 (2) The Commission shall keep proper accounts in respect of each financial year (and proper records in relation thereto) and shall cause its accounts to be audited as soon as may be after the end of each financial year by the Auditor-General for the Federation.
 
-12. Annual report
+## 12. Annual report
 
 The Commission shall prepare and submit to the President through the Minister, not later than 30 June in each financial year a report in such form as he may direct on the activities of the Commission during the immediately preceding financial year, and shall include in such report a copy of the audited accounts of the Commission for that year and the Auditor-General's report thereon.
 
-13. Power to obtain information
+## 13. Power to obtain information
 
 (1) For the purpose of carrying out the functions conferred on the Commission under this Act, the Executive Secretary or any other officer of the Commission authorised in that behalf-
 
@@ -234,11 +234,11 @@ The Commission shall prepare and submit to the President through the Minister, n
 
 (3) In this section, the reference to an institution is a reference to a university or any other degree-granting institution in Nigeria recognised for that purpose by the Commission.
 
-14. Regulations
+## 14. Regulations
 
 The Minister may by regulations published in the Federal Gazette prescribe anything falling to be prescribed generally for the purposes of this Act.
 
-15. Interpretation
+## 15. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -256,11 +256,13 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with responsibility for higher education.
 
-16. Short title
+## 16. Short title
 
 This Act may be cited as the National Universities Commission Act.
 
-SCHEDULE [Section I (2).]
+## Schedule
+
+[Section I (2).]
 
 Supplementary provisions relating to theCommission, ete.
 
@@ -300,7 +302,7 @@ Miscellaneous
 
 11. Any member of the Commission or a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Commission or committee shall forthwith disclose his interest to the Commission or committee and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

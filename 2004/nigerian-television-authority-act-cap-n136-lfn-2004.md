@@ -4,7 +4,7 @@ CAP. N136 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Nigerian Television Authority
 
@@ -92,7 +92,7 @@ Miscellaneous and supplementary
 
 35. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Authority
 
@@ -106,13 +106,13 @@ An Act to establish the Nigerian Television Authority to be charged with the res
 
 Nigerian Television Authority
 
-1. Establishment of the Nigerian Television Authority
+## 1. Establishment of the Nigerian Television Authority
 
 (1) There is hereby established a body to be known as the Nigerian Television Authority (in this Act referred to as "the Authority") which under that name shall be a body corporate with perpetual succession and a common seal, and may sue and be sued in its corporate name.
 
 (2) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of authority and the other matters mentioned therein.
 
-2. Membership of the Authority
+## 2. Membership of the Authority
 
 (1) The Authority shall consist of the following members to be appointed by the President on the recommendation of the Minister, that is-
 
@@ -142,7 +142,7 @@ Nigerian Television Authority
 
 (2) The President may by order published in the Federal Gazette increase or reduce or otherwise vary the composition of membership of the Authority.
 
-3. Tenure of office
+## 3. Tenure of office
 
 (1) Subject to the provisions of this Act, a person appointed to be a member of the Authority, not being a public officer, shall hold office for a period of three years from the date of his appointment and shall be eligible for reappointment for one further period of three years.
 
@@ -150,7 +150,7 @@ Nigerian Television Authority
 
 (3) Members of the Authority, not being public officers, shall be paid such remuneration and allowances as the President may determine.
 
-4. Removal from office of members of the Authority
+## 4. Removal from office of members of the Authority
 
 (1) If it appears to the Minister that a member of the Authority should be removed from office on the ground of misconduct or inability to perform the functions of his office, the Minister shall after consultation with the interests, if any, represented by that member make a recommendation to that effect to the President, and if the President approves the recommendation, the Minister may declare, in writing, the office of that member vacant.
 
@@ -160,7 +160,7 @@ Nigerian Television Authority
 
 (b) where the Authority is satisfied that the continued presence on the Authority of any member is not in the national interest or the interest of the Authority, the Authority may recommend to the Minister that the member be removed, and the Minister may declare, in writing, the office of that member vacant.
 
-5. Appointment, etc., of the Director-General and other staff of the Authority
+## 5. Appointment, etc., of the Director-General and other staff of the Authority
 
 (1) There shall be an official of the Authority to be known as the Director-General who shall be the chief executive of the Authority and shall be responsible for the execution of the policy of the Authority and of its day-to-day business.
 
@@ -174,13 +174,13 @@ Nigerian Television Authority
 
 Functions of the Authority
 
-6. General duties of the Authority
+## 6. General duties of the Authority
 
 (1) It shall be the duty of the Authority to provide as a public service in the interest of Nigeria, independent and impartial television broadcasting for general reception within Nigeria.
 
 (2) The Authority shall ensure that the services which it provides, when considered as a whole, reflect the unity of Nigeria as a Federation and at the same time give adequate expression to the culture, characteristics and affairs of each State, Zone or other part of the Federation.
 
-7. Particular functions of the Authority
+## 7. Particular functions of the Authority
 
 The functions of the Authority shall be-
 
@@ -216,7 +216,7 @@ The functions of the Authority shall be-
 
 (p) to carry out such other activities as are necessary or expedient for the full discharge of all or any of the functions conferred on it under or pursuant to this Act.
 
-8. Duty of the Authority as to programmes and publications
+## 8. Duty of the Authority as to programmes and publications
 
 (1) The Authority shall satisfy itself that the programmes broadcast by the Authority or on its behalf comply with the following requirements-
 
@@ -238,7 +238,7 @@ The functions of the Authority shall be-
 
 (3) The Authority shall secure the exclusion from any publication which may be issued by it, or on its behalf, and without prejudice to the generality of the provisions of this section, from the programmes broadcast by it or on its behalf, of all expressions of its own opinion as to the matters referred to in paragraph (d) of subsection (1) of this section, or of the opinion as to any such matters of any of its members or officers, or of the opinion as to any such matters of any director or officer or any agent of the Authority.
 
-9. Broadcasting of matters
+## 9. Broadcasting of matters
 
 Without prejudice to the generality of section 6 of this Act, the Authority shall provide such facilities as may appear to the Authority to be desirable in the public interest for the broadcasting of-
 
@@ -246,13 +246,13 @@ Without prejudice to the generality of section 6 of this Act, the Authority shal
 
 (b) matters of any kind (including religious services or ceremonies) relating to or representing the main streams of religious thought or belief in Nigeria.
 
-10. Duty to broadcast Government announcements
+## 10. Duty to broadcast Government announcements
 
 (1) The Authority shall, whenever so requested by an authorised public officer, send in a Government programme, at the Authority's own expense, any announcement which such officer may request the Authority to broadcast and shall also, whenever so requested by any such officer in whose opinion an emergency has arisen or continues, at the like expense, send as aforesaid any other matter which the officer may request the Authority to broadcast; and the Authority may in its discretion announce or refrain from announcing that such a notice has been given or has been varied or revoked.
 
 (2) In this section, "authorised public officer" means any officer in any of the public services in the Federation declared to be such by the President or, as the case may require, the Governor of a State.
 
-11. Advertisements
+## 11. Advertisements
 
 (1) Subject to the provisions of this section, the programmes broadcast by the Authority or on its behalf may be sponsored and may include advertisements and sponsored announcements broadcast in consideration of payment by persons requiring such sponsored programmes, advertisements and announcements to be broadcast.
 
@@ -262,13 +262,13 @@ Without prejudice to the generality of section 6 of this Act, the Authority shal
 
 (4) A special programme shall be broadcast if so directed by the Minister in any particular case.
 
-12. Power of the Minister to give directions to the Authority
+## 12. Power of the Minister to give directions to the Authority
 
 The Minister may give the Authority directions of a general character or relating generally to particular matters with regard to the exercise by the Authority of its functions under this Act, and it shall be the duty of the Authority to comply with such directions.
 
 Zonal Boards of the Authority
 
-13. Establishment of Zones and Zonal Boards
+## 13. Establishment of Zones and Zonal Boards
 
 (1) For the purposes of variety and better reception of its television programmes, the Authority shall divide Nigeria into six districts, each such designated as a Zone.
 
@@ -292,13 +292,13 @@ Zonal Boards of the Authority
 
 (4) The Minister, with the prior approval of the President, shall nominate one of the members of the Zonal Board approved by him to be the chairman of the Board.
 
-14. Terms of service
+## 14. Terms of service
 
 (1) A member of the Board shall hold office for a period of three years and shall be eligible for reappointment.
 
 (2) There shall be paid to members of the Board (excluding the Zonal Managing Director) out of the moneys at the disposal of the Board such remuneration and such travelling and subsistence allowances in respect of any period of time spent on the business of the Board as the President may determine.
 
-15. Functions of Zonal Boards
+## 15. Functions of Zonal Boards
 
 Subject to this Act, each Zonal Board shall be responsible for-
 
@@ -314,7 +314,7 @@ Subject to this Act, each Zonal Board shall be responsible for-
 
 (f) the performance of such other functions as the Authority may from time to time delegate to it.
 
-16. Appointment of Zonal Managing Directors
+## 16. Appointment of Zonal Managing Directors
 
 (1) There shall be for each Zone an officer of the Authority to be known as the Zonal Managing Director who shall be appointed by the Authority.
 
@@ -324,7 +324,7 @@ Subject to this Act, each Zonal Board shall be responsible for-
 
 (b) shall be the chief executive of the Zonal Board in matters within the competence of the Zonal Board and be responsible for giving effect to the decisions of the Zonal Board.
 
-17. Establishment of news department
+## 17. Establishment of news department
 
 (1) There shall be established a department of the Authority which shall be responsible for the gathering of items of news from all sources and for their editing and subsequent dissemination.
 
@@ -332,7 +332,7 @@ Subject to this Act, each Zonal Board shall be responsible for-
 
 Provisions as to land
 
-18. Power to enter on land
+## 18. Power to enter on land
 
 (1) The Authority shall have power-
 
@@ -348,7 +348,7 @@ Provisions as to land
 
 (3) If any doubt arise whether any land, tree or underwood falls within those described in subsection (2) of this section or who the persons competent to give their assent under subsection (2) of this section are, the decision of the Minister shall be final for the purposes of this section.
 
-19. Notice of entry on land
+## 19. Notice of entry on land
 
 (1) Subject to the provisions of this section, before entering on any lands for the purposes defined in section 18 of this Act, the Authority shall give notice to the occupier of the land.
 
@@ -356,19 +356,19 @@ Provisions as to land
 
 (3) Where the condition of any installation is such as to endanger life or property, the Authority may enter on the land on which it is situated for any of the purposes defined in section 18 of this Act without notice.
 
-20. Compensation for damage
+## 20. Compensation for damage
 
 (1) In the exercise of powers conferred by section 18 of this Act the Authority shall do as little damage as may be, and the Authority shall pay compensation for any damage done to any buildings, crops or economic trees.
 
 (2) In the case of dispute as to the amount of the compensation payable under this section, the amount of the compensation may be determined by a magistrate having jurisdiction in respect of the place where the land is situated.
 
-21. Restriction on alienation
+## 21. Restriction on alienation
 
 The Authority shall not,without the approval in writing of the Minister, alienate , mortgage, charge or demise any immovable property which has been vested in the Authority under or pursuant to the provisions of this Act or in respect of which a right of occupancy has been granted to it.
 
 Financial provisions
 
-22. Borrowing powers
+## 22. Borrowing powers
 
 (1) Subject to subsection (2) of this section, the Authority may, from time to time, borrow such sums as it may require in the exercise of its functions under this Act.
 
@@ -376,7 +376,7 @@ Financial provisions
 
 (3) A person lending to the Authority shall not be bound to enquire whether the borrowing is within the power of the Authority or not.
 
-23. Funds of the Authority
+## 23. Funds of the Authority
 
 The Authority shall establish a fund which shall consist of-
 
@@ -386,7 +386,7 @@ The Authority shall establish a fund which shall consist of-
 
 (c) such sums as may be collected or received by the Authority from other sources, either in the execution of its functions, or in respect of any property vested in the Authority or otherwise howsoever.
 
-24. Expenditure of the Authority
+## 24. Expenditure of the Authority
 
 The Authority may from time to time apply the proceeds of the fund established in pursuance of section 23 of this Act-
 
@@ -400,7 +400,7 @@ The Authority may from time to time apply the proceeds of the fund established i
 
 (e) for and in connection with all or any of the functions of the Authority under this Act.
 
-25. Annual estimates, accounts and audit
+## 25. Annual estimates, accounts and audit
 
 (1) The Authority shall submit to the Minister not later than 31 October in each financial year an estimate of its expenditure and income during the next succeeding financial year.
 
@@ -416,35 +416,35 @@ The Authority may from time to time apply the proceeds of the fund established i
 
 Legal proceedings
 
-26. Limitation of suits against the Authority, etc.
+## 26. Limitation of suits against the Authority, etc.
 
 (1) Notwithstanding anything in any other enactment, no suit against the Authority, a member or any staff of the Authority for any act done in pursuance or execution of any enactment or law, or of any public duties or authority, or in respect of any alleged neglect or default in the execution of such enactment or law, duties or authority, shall lie or be instituted in any court unless it is commenced within twelve months next after the act, neglect or default complained of or, in the case of a continuance of damage or injury, within twelve months next after the ceasing thereof.
 
 (2) No suit shall be commenced against the Authority before the expiration of a period of one month after written notice of intention to commence the suit shall have been served upon the authority by the intending plaintiff or his agent; and the notice shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief which he claims.
 
-27. Service of documents
+## 27. Service of documents
 
 The notice referred to in subsection (2) of section 26 of this Act and any summons, notice or other document required or authorised to be served upon the Authority under the provisions of this Act or any other enactment or law, may be served by delivering the same to the chairman or the Director-General of the Authority, or by sending it by registered post addressed to the Director-General at the principal office of the Authority or the relevant zonal office.
 
-28. Restriction on execution against the property of the Authority
+## 28. Restriction on execution against the property of the Authority
 
 In any action or suit against the Authority no execution or attachment or process in the nature thereof shall be issued against the Authority, but any sums of money which may by the judgment of the court be awarded against the Authority shall, subject to any directions given by the court where notice of appeal has been given by the Authority in respect of the said judgment, be paid by the Authority from the funds of the Authority.
 
-29. Indemnity of members and staff of the Authority
+## 29. Indemnity of members and staff of the Authority
 
 Every member, agent, auditor or staff for the time being of the Authority shall be indemnified out of the assets of the Authority against any liability incurred by him in defending any proceedings, whether civil or criminal, in which judgment is given in his favour or in which he is acquitted, if any such proceeding is brought against him in his capacity as such member, agent, auditor or staff as aforesaid.
 
 Miscellaneous and supplementary
 
-30. Annual reports
+## 30. Annual reports
 
 The Authority shall prepare and submit to the President, through the Minister, not later than 30 June in each financial year, a report in such form as he may direct on the activities of the Authority during the immediately preceding financial year, and shall include in such report a copy of the audited accounts of the Authority for that year and the auditors' report thereon.
 
-31. Regulations
+## 31. Regulations
 
 The Minister may by regulations published in the Federal Gazette prescribe anything falling to be prescribed generally for the purposes of this Act.
 
-32. Bye-laws as to conditions of service of staff
+## 32. Bye-laws as to conditions of service of staff
 
 (1) The Authority may, with the approval of the Minister, make bye-laws relating generally to the conditions of service of the officers and servants of the Authority; and without prejudice to the generality of the foregoing, such bye-laws may provide for-
 
@@ -454,7 +454,7 @@ The Minister may by regulations published in the Federal Gazette prescribe anyth
 
 (2) Bye-laws made under subsection (1) of this section, need not be published in the Federal Gazette butthe Authority shall bring them to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-33. Restricted application of the Telegraphs Act
+## 33. Restricted application of the Telegraphs Act
 
 Nothing in section 4 of the Telegraphs Act shall apply to the broadcasting services provided by the Authority in accordance with the provisions of the Act, so however that this subsection shall not exempt the Authority-
 
@@ -462,7 +462,7 @@ Nothing in section 4 of the Telegraphs Act shall apply to the broadcasting servi
 
 (b) from operating all broadcasting services provided by it in accordance with the terms, conditions and restrictions of a licence or licences granted under or pursuant to that Act or any other enactment to the Authority or to any affected authority referred to in the Second Schedule to this Act.
 
-34. Interpretation
+## 34. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -484,11 +484,13 @@ In this Act, unless the context otherwise requires-
 
 "Zonal Board" means the Nigerian Television Zonal Board established for each Zone.
 
-35. Short title
+## 35. Short title
 
 This Act may be cited as the Nigerian Television Authority Act.
 
-SCHEDULE [Section 1.]
+## Schedule
+
+[Section 1.]
 
 Supplementary provisions relating to the Authority
 

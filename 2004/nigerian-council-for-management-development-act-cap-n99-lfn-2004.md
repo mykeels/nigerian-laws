@@ -4,7 +4,7 @@ CAP. N99 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Nigerian Council for Management Development.
 
@@ -56,11 +56,11 @@ An Act to establish the Nigerian Council for Management Development with the gen
 
 [4th October, 1976] [Commencement.]
 
-1. Establishment of the Nigerian Council for Management Development
+## 1. Establishment of the Nigerian Council for Management Development
 
 There is hereby established a body to be known as the Nigerian Council for Management Development (in this Act referred to as "the Council") which shall be a body corporate with perpetual succession and a common seal.
 
-2. Functions of the Council
+## 2. Functions of the Council
 
 The functions of the Council shall be to-
 
@@ -76,7 +76,7 @@ The functions of the Council shall be to-
 
 (f) provide a forum at which representatives of both the public and private sectors and of management training institutions could exchange information and ideas on trends in management education and training.
 
-3. Membership of the Council, etc.
+## 3. Membership of the Council, etc.
 
 (1) The Council shall consist of twenty members, namely-
 
@@ -102,7 +102,7 @@ The functions of the Council shall be to-
 
 (3) Without prejudice to section 11 of the Interpretation Act (which relates to appointments), the Minister may at any time by a notice in writing remove any member from his office for reasons stated in that notice.
 
-4. Proceedings of the Council, etc.
+## 4. Proceedings of the Council, etc.
 
 (1) Subject to section 27 of the Interpretation Act (which provides for decisions of a statutory body to be taken by a majority of its members and for the chairman to have a second or casting vote), the Council may make standing orders regulating its proceedings or those of any of its committees.
 
@@ -122,21 +122,21 @@ The functions of the Council shall be to-
 
 (6) Any member of the Councilor any committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be entered into by the Council or any committee thereof shall forthwith declare his interest to the Council and shall not vote on any question relating to the contract or arrangement.
 
-5. Appointments and Establishments Committee
+## 5. Appointments and Establishments Committee
 
 The Council shall appoint an Appointments and Establishments Committee consisting of not less than six members of the Council whose functions shall be to advise the Council on matters relating to the appointment, conditions of service, advancement, promotion and determination of appointment of the staff of the Council.
 
-6. Travelling and subsistence allowances
+## 6. Travelling and subsistence allowances
 
 (1) There shall be paid to every member of the Council who is not a public officer such travelling, subsistence and other allowances in respect of any period spent on the business of the Council as the Minister may determine.
 
 (2) The travelling, subsistence and other allowances referred to in subsection (1) of this section, shall be paid out of the monies at the disposal of the Council.
 
-7. Power of Minister to give directions to the Council
+## 7. Power of Minister to give directions to the Council
 
 The Minister may give to the Council directions of a general character or relating generally to particular matters with regard to the exercise by the Council of its functions, and it shall be the duty of the Council to comply with the directions.
 
-8. Secretary and other members of staff of the Council
+## 8. Secretary and other members of staff of the Council
 
 (1) The Council shall appoint an administrative secretary to the Centre (in this Act referred to as "the secretary") who shall be an officer but not a member of the Council and who shall keep the records and conduct the correspondence of the Council and shall perform such other duties of a secretarial nature as the director of the Centre or the Council may, from time to time, direct.
 
@@ -144,7 +144,7 @@ The Minister may give to the Council directions of a general character or relati
 
 (3) The remuneration and tenure of office and conditions of service of the director and other officers and servants of the Centre shall be determined by the Minister after consultation with the Council.
 
-9. Application of Pensions Act, etc.
+## 9. Application of Pensions Act, etc.
 
 (1) The Federal Civil Service Commission may by order published in the Federal Gazette declarethe office of the director or of any person employed by the Council to be a pensionable office for the purposes of the Pensions Act.
 
@@ -158,7 +158,7 @@ The Minister may give to the Council directions of a general character or relati
 
 (4) Nothing in the foregoing provisions shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of service in that office.
 
-10. Financial provisions
+## 10. Financial provisions
 
 (1) The Council shall establish and maintain a fund from which there shall be defrayed all expenditure incurred by the Council.
 
@@ -184,21 +184,21 @@ The Minister may give to the Council directions of a general character or relati
 
 (d) requiring copies of the accounts and of the auditor's report thereon to be furnished to the President through the Minister as soon as may be after the end of the period to which the accounts relate.
 
-11. Power to accept gifts
+## 11. Power to accept gifts
 
 (1) The Council may accept gifts of land, money or other property upon such trusts and conditions, if any, as may be specified by the person making the gift.
 
 (2) The Council shall not accept any gift if the conditions attached by the person making the gift are inconsistent with the functions of the Council.
 
-12. Power to borrow
+## 12. Power to borrow
 
 The Council may, with the consent of the Minister, borrow on such terms and conditions as the Council may determine, such sums of money as the Council may require in the exercise of the functions conferred on it under this Act.
 
-13. Award of contracts
+## 13. Award of contracts
 
 The Minister shall, subject to such limitations as may be imposed by the President, stipulate conditions for the award of contracts by the Council.
 
-14. Offices and premises
+## 14. Offices and premises
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions, the Council may-
 
@@ -208,13 +208,13 @@ The Minister shall, subject to such limitations as may be imposed by the Preside
 
 (2) The Council may sell or lease any land, offices or premises held by it and no longer required for the performance of its functions.
 
-15. Compulsory acquisition of land
+## 15. Compulsory acquisition of land
 
 (1) For the purposes of the Land Use Act, the purposes of the Council shall be public purposes of the Federation within the meaning of that Act.
 
 (2) The Registrar of Deeds may, by an instrument under his hand and seal, vest in the Council any property acquired pursuant to subsection (1) of this section; and the Council shall pay into the Consolidated Revenue Fund of the Federation a sum equal to the aggregate amount of the expenses (including compensation) incurred on behalf of the Federal Government by virtue of that subsection in respect of any property vested in the Council by such an instrument.
 
-16. Council to establish Centre for Management Development
+## 16. Council to establish Centre for Management Development
 
 (1) The Council shall establish as its operational arm an agency to be known as "the Centre for Management Development" (in this Act referred to as "the Centre").
 
@@ -230,13 +230,13 @@ The Minister shall, subject to such limitations as may be imposed by the Preside
 
 (e) the sponsoring, promotion and conduct of research into all aspects of management and allied subjects in relation to the Nigerian situation.
 
-17. Director of the Centre
+## 17. Director of the Centre
 
 (1) There shall be a director of the Centre (in this Act referred to as "the director") who shall be appointed by the Minister after consultation with the Council.
 
 (2) The director shall be the chief executive of the Centre and shall be charged with the general responsibility for matters affecting the day-to-day management and operations of the Centre.
 
-18. Annual report and estimates
+## 18. Annual report and estimates
 
 (1) The Council shall prepare and submit to the Minister not later than 31 July in each financial year a report on its activities during the preceding financial year and the report shall be accompanied by a copy of the audited accounts of the Council for that period and of the auditor's report on the account.
 
@@ -244,11 +244,11 @@ The Minister shall, subject to such limitations as may be imposed by the Preside
 
 (3) The Council shall not later than I October in each financial year or as soon thereafter as the Minister may in a proper case allow, submit to the Minister for approval its estimates of revenue and expenditure in respect of the following financial year.
 
-19. Power to require institutions to furnish information
+## 19. Power to require institutions to furnish information
 
 The director may, with the approval of the Council, require the person in apparent control of any management training institution to furnish such information on any aspect of that institution's operations as appears to the director to be necessary to enable the Council to carry out any of its functions under this Act.
 
-20. Interpretation
+## 20. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -264,11 +264,11 @@ In this Act, unless the context otherwise requires-
 
 "State" means a State of the Federation.
 
-21. Short title
+## 21. Short title
 
 This Act may be cited as the Nigerian Council for Management Development Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

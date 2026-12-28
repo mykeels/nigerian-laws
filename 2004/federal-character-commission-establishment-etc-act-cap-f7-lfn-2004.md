@@ -4,7 +4,7 @@ CAP. F7 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -74,11 +74,11 @@ An Act to establish the Federal Character Commission with responsibility to prom
 
 [Commencement. ] [27th December, 1995]
 
-### PART I
+## PART I
 
 Establishment and functions, etc., of the Federal Character Commission
 
-1. Establishment of the Federal Character Commission, etc.
+### 1. Establishment of the Federal Character Commission, etc.
 
 (1) There is hereby established a body to be known as the Federal Character Commission (in this Act referred to as "the Commission").
 
@@ -94,7 +94,7 @@ Establishment and functions, etc., of the Federal Character Commission
 
 (3) The Commission shall not be subject to the direction, control or supervision of any other authority or person in the performance of its functions under this Act other than the President.
 
-2. Membership of the Commission
+### 2. Membership of the Commission
 
 (1) TheCommission shall consist of‐
 
@@ -106,7 +106,7 @@ Establishment and functions, etc., of the Federal Character Commission
 
 (2) The chairman and members of the Commission shall be appointed by the President, subject to confirmation by the Senate.
 
-3. Tenure of office
+### 3. Tenure of office
 
 (1) The chairman and members of the Commission shall hold office for a period of five years in the first instance and for a further term of five years on such terms and conditions as may be specified in their letters of appointment.
 
@@ -118,7 +118,7 @@ Establishment and functions, etc., of the Federal Character Commission
 
 (5) A member shall not while holding office hold any other office of emolument whether in the Federal or State public service.
 
-4. Functions of the Commission
+### 4. Functions of the Commission
 
 (1) Thefunctions of the Commission shall be‐
 
@@ -160,7 +160,7 @@ Establishment and functions, etc., of the Federal Character Commission
 
 (4) Notwithstanding any provision in any other law or enactment, the Commission shall ensure that every public company or corporation reflects the federal character in the appointments of its directors and senior management staff.
 
-5. Powers of the Commission
+### 5. Powers of the Commission
 
 (1) The Commission shall have power to‐
 
@@ -182,13 +182,13 @@ Establishment and functions, etc., of the Federal Character Commission
 
 (2) For the purposes of subsection (1) of this section, the Commission shall have power to take such legal action including the prosecution of any person, whether corporate or unincorporate who, being obliged to comply with the provisions of this Act, fails to do so.
 
-6. Members of the Commission disqualified from holding elective office
+### 6. Members of the Commission disqualified from holding elective office
 
 (1) Notwithstanding anything to the contrary in any law, a person who holds office as a member of the Commission under this Act shall not be qualified for any elective office or for election as a member of any legislative body.
 
 (2) Nothing shall preclude a member of the Commission from resigning his appointment as a member of the Commission at any time for the purposes of contesting for an elective office.
 
-7. Proceedings, etc., of the Commission
+### 7. Proceedings, etc., of the Commission
 
 (1) The Commission shall meet for the conduct of its business at such times, places and on such days as the chairman may appoint.
 
@@ -206,17 +206,17 @@ Establishment and functions, etc., of the Federal Character Commission
 
 (8) The validity of any proceedings of the Commission shall not be affected by any vacancy in its membership or any defect in the appointment of a member or by reason that a person not entitled to do so took part in the proceedings.
 
-8. Committees of the Commission
+### 8. Committees of the Commission
 
 (1) The Commission may appoint one or more committees to carry out on behalf of the Commission any of the Commission's functions under this Act.
 
 (2) A committee appointed by the Commission under this section shall consist of such number of persons as may be determined by the Commission.
 
-### PARTII
+## PART II
 
 Staff of the Commission
 
-9. Secretary to the Commission and other staff
+### 9. Secretary to the Commission and other staff
 
 (1) Thereshall be a secretary to the Commission who shall‐
 
@@ -236,11 +236,11 @@ Staff of the Commission
 
 (5) All employees of the Commission appointed pursuant to subsections (3) and (4) of this section, excluding such as are appointed on a temporary basis for an honorarium, shall have the same rights and obligations as the members of the public service defined by section 24 of the Pensions Act. [Cap. P4.]
 
-### PARTIII
+## PART III
 
 Financial provisions
 
-10. Fundof the Commission
+### 10. Fundof the Commission
 
 There shall be established and maintained by the Commission a fund into which shall be paid and credited‐
 
@@ -264,27 +264,27 @@ There shall be established and maintained by the Commission a fund into which sh
 
 (e) for and in connection with all or any of the functions of the Commission under this Act or any other written law.
 
-11. Powerto accept gifts
+### 11. Powerto accept gifts
 
 (1) The Commission may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Commission shall not accept any gift if the condition attached by the person or organisation making the gift are inconsistent with the functions of the Commission under this Act.
 
-12. Annualestimates, account and audit
+### 12. Annualestimates, account and audit
 
 (1) The Commission shall cause to be prepared not later than 30 September in each year an estimate of the expenditure and income of the Commission during the next succeeding year and when prepared, they shall be submitted to the President.
 
 (2) The Commission shall cause to be kept proper accounts of the Commission and proper records in relation thereto and when certified by the Commission, the accounts shall be audited by auditors appointed by the Commission from the list and in accordance with the guidelines supplied by the Auditor‐General for the Federation.
 
-13. Annualreport
+### 13. Annualreport
 
 The Commission shall not later than three months before the end of each year, submit to the President a report on the activities and the administration of the Commission during the immediately preceding year and shall include in such reports audited accounts of the Commission and the auditor's report thereon.
 
-### PART V
+## PART V
 
-Offences, etc.
+### Offences, etc.
 
-14. Offences
+### 14. Offences
 
 (1) Information supplied by the Commission shall not be made public by any person except if it is duly authorised by the chairman of the Commission.
 
@@ -308,7 +308,7 @@ is guilty of an offence under this Act.
 
 (4) Any person who is found guilty of abuse of office in the observance of any matter under this Act, is guilty of an offence.
 
-15. Penalties
+### 15. Penalties
 
 (1) Any person who commits an offence under section 14 of this Act is liable on conviction to a fine of N50,000 or to imprisonment for a term of six months or to both such fine and imprisonment.
 
@@ -316,15 +316,15 @@ is guilty of an offence under this Act.
 
 (3) Any person, or body corporate or unincorporate who is in persistent breach of the provisions of this Act is guilty of an offence and liable on conviction to a fine of N10,000 for every day the offence is committed notwithstanding the fine of N100,000 specified in subsection (1) of this section and in the case of an individual or staff of such body, to imprisonment for a term of two years without an option of a fine.
 
-16. Inconsistencies with other laws
+### 16. Inconsistencies with other laws
 
 Subject to the Constitution, where any provision of this Act is inconsistent with the provisions of any other law or enactment, the provisions of this Act shall to the extent of that inconsistency prevail.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
-17. Regulations
+### 17. Regulations
 
 (1) The Commission may make regulations generally for the purpose of this Act.
 
@@ -352,11 +352,11 @@ Miscellaneous
 
 (k) powersof the Commission to define an indigene of a State.
 
-18. Jurisdiction
+### 18. Jurisdiction
 
 The Federal High Court shall have power to try offences under this Act.
 
-19. Interpretation
+### 19. Interpretation
 
 In this Act, unless the context otherwise requires‐
 
@@ -378,7 +378,7 @@ In this Act, unless the context otherwise requires‐
 
 "secretary" means the secretary of the Commission appointed pursuant to section 9 of the Act.
 
-20. Short title
+### 20. Short title
 
 This Act may be cited as the Federal Character Commission (Establishment, etc.) Act.
 
@@ -386,11 +386,11 @@ ______________________________
 
 FEDERAL CHARACTER COMMISSION (ESTABLISHMENT, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 ____________________________
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Guiding principles and formulae for the distribution of all cadres of posts.
 

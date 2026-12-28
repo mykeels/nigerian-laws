@@ -6,7 +6,7 @@ CAP. C45 L.F.N. 2004
 
 CAP. C45 L.F.N. 2004
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act [which has been amended by the Customs and Exercise Management Act, 2003] seeks to regulate the management and collection of duties of customs and excise, and for purposes ancillary thereto
 
@@ -2316,7 +2316,7 @@ GENERAL PROVISIONS AS TO LEGAL PROCEEDINGS
 
 “Regulations” means regulations made under section 194 of this Act.
 
-FIRST SCHEDULE
+## First Schedule
 
 VALUE OF IMPORTED GOODS
 
@@ -2544,7 +2544,7 @@ VALUE OF IMPORTED GOODS
 
 (ix) they are associated in business with each other as sole agent, sole distributor or sole concessionaire, however described and fall into any of the proceeding provisions of this sub-paragraph."
 
-SECOND SCHEDULE
+## Second Schedule
 
 FORM OF WARRANT OF DISTRESS
 
@@ -2560,7 +2560,7 @@ Collector (or as the case may be)
 
 Customs and Excise Management Act
 
-THIRD SCHEDULE
+## Third Schedule
 
 PROVISIONS RELATING TO FORFEITURE
 
@@ -2656,11 +2656,11 @@ Provided that where the said amount includes any sum on account of any duty char
 
 CUSTOMS AND EXCISE MANAGEMENT ACT
 
-CHAPTER 84
+### CHAPTER 84
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 PAGE
 
@@ -2704,9 +2704,9 @@ PAGE
 
 The measurements in these Regulations are in English measurements but should be converted to the metric system of measurement when intended to be applied.
 
-BREWING REGULATIONS
+### BREWING REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
 1. Short title.
 
@@ -2860,7 +2860,7 @@ DRAWBACK (CUSTOMS) REGULATIONS - under section 137
 
 Commencement: 1st April, 1959
 
-### PART I ―GENERAL
+#### PART I ―GENERAL
 
 1. (1) These regulations may be cited as the Drawback (Customs) Regulations.
 

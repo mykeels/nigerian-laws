@@ -4,7 +4,7 @@ CAP. N96 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Nigerian College of Aviation Technology.
 
@@ -32,13 +32,13 @@ ARRANGEMENT OF SECTIONS
 
 13. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Board
 
-SECOND SCHEDULE
+### Second Schedule
 
 Transitionalprovisions as to property, etc.
 
@@ -48,7 +48,7 @@ An Act to make provision for a training organisation to be known as the Nigerian
 
 [1st December, 1965] [Commencement. ]
 
-1. Establishment of the Nigerian College of Aviation Technology
+## 1. Establishment of the Nigerian College of Aviation Technology
 
 (1) There shall be established at Zaria, a training organisation to be known as the Nigerian College of Aviation Technology (in this Act referred to as "the College") which shall be a body corporate under that name and, subject to the provisions of this Act, the College shall be charged with the general duty of providing-
 
@@ -62,11 +62,11 @@ An Act to make provision for a training organisation to be known as the Nigerian
 
 (3) The College as a body corporate shall have perpetual succession and a common seal which shall be kept in the custody of the principal of the College; and the College may hold or acquire property, movable and immovable, but shall not mortgage, charge or dispose of any property held by it over the value of NIOO without the consent in writing of the Minster.
 
-2. Power to appoint a principal for the College
+## 2. Power to appoint a principal for the College
 
 The Minster shall appoint a fit person as head of the College and its principal; and the principal shall be responsible to the Board of governors under this Act for the day-to-day administration and control of the College, and shall perform such other duties as may, from time to time, be prescribed under this Act.
 
-3. Board of governors
+## 3. Board of governors
 
 (1) There shall be a Board of governors (in this Act referred to as "the Board") as members of the College charged with responsibility for the organisation, administration and policy planning of the College, and the Board shall consist of the following members-
 
@@ -108,7 +108,7 @@ The Minster shall appoint a fit person as head of the College and its principal;
 
 (6) In this section, "staff" includes all personnel of the College other than those employed by the executing agency or by the special fund, or by any other approved foreign agency or organisation.
 
-4. Financial provisions
+## 4. Financial provisions
 
 (1) The funds of the College shall comprise-
 
@@ -124,17 +124,17 @@ The Minster shall appoint a fit person as head of the College and its principal;
 
 (3) The Board shall prepare and submit to the Minister not later than the last day of October in each and every year after the commencement of this Act an estimate of the expenditure and income during the next financial year.
 
-5. Report on the College in each year
+## 5. Report on the College in each year
 
 (1) The Board shall in every year furnish half-yearly reports to the Minister and while the special fund continues to operate in Nigeria, to both the representatives of the executing agency and of the special fund, on the activities of the College, so however, that the first of such reports shall be furnished not later than 15 July, 1965, and subsequent reports as nearly as may be on or after 15 January and 15 July in each year thereafter; and every report shall be accompanied by a copy of the audited accounts of the College, an of the report (if any) by the auditor on the accounts as audited by him.
 
 (2) Copies of the report when made shall be printed and submitted to the President.
 
-6. Travelling allowances etc. to members of the board
+## 6. Travelling allowances etc. to members of the board
 
 Members of the Board shall be paid such travelling and other allowances at such rate as the Minister may, from time to time, approve, after consultation with the Minister of the Government of the Federation charged with the responsibility for finance.
 
-7. Advisory council
+## 7. Advisory council
 
 (1) There shall be for the College an advisory council consisting of not less than ten members or more than twenty members appointed, from time to time, by the Minister from among representatives of governments, airlines and civil aviation bodies making use of the College.
 
@@ -152,17 +152,17 @@ Pensions in special cases
 
 The Federal Civil Service Commission may by order published in the Federal Gazette declarethat service with the College shall be approved service for the purposes of the Pensions Act.
 
-9. Regulations
+## 9. Regulations
 
 (1) Where any act, matter or thing falls to be prescribed under this Act, any such act, matter or thing may be prescribed by regulations made on behalf of the College by the board.
 
 (2) Regulations made under this section shall, when approved by the Minister, be published in the Federal Gazette.
 
-10. Validation of past acts, etc.
+## 10. Validation of past acts, etc.
 
 It is declared for the avoidance of doubt that where any persons have before the commencement of this Act been appointed or have purported to act under powers, however conferred, incidental to the acquisition of land for, or incidental to the erection, supervision or control of, the College hereby established, such persons shall be deemed always to have been lawfully appointed, or to have validly exercised the powers, as the case may be.
 
-11. Disposal of property of the special fund
+## 11. Disposal of property of the special fund
 
 (1) The President may, after consultation with the executing agency and of the special fund, prescribe a date not earlier than five years after the commencement of this Act for the preparation of a schedule (in this section referred to as "the transfer schedule") of the assets in Nigeria of the special fund, and the Accountant-General of the Federation shall, when so directed, and acting in collaboration with the executing agency, the special fund and the Board, prepare the transfer schedule accordingly; and the transfer schedule shall be certified to, by the persons so collaborating, and a copy shall be supplied by the principal of the College to the Minister.
 
@@ -170,7 +170,7 @@ It is declared for the avoidance of doubt that where any persons have before the
 
 (3) The provisions of the Second Schedule to this Act shall have effect with respect to any matter arising from the transfer by this section to the College of the assets in Nigeria of the special fund and with respect to the other matters mentioned in that Schedule.
 
-12. Interpretation
+## 12. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -192,13 +192,15 @@ In this Act, unless the context otherwise requires-
 
 "special fund" means the United Nations' Special Fund administered in Nigeria by the director of the special fund programmes in Nigeria.
 
-13. Short title
+## 13. Short title
 
 This Act may be cited as the Nigerian College of Aviation Technology Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 3 (5).]
+## First Schedule
+
+[Section 3 (5).]
 
 Supplementary provisions relatingto the Board
 
@@ -260,7 +262,9 @@ Miscellaneous
 
 10. A person shall not by reason only of his membership of the Board be treated as holding an office of emolument under the State.
 
-SECOND SCHEDULE [Section 10 (3).]
+## Second Schedule
+
+[Section 10 (3).]
 
 Transitional provisions as to property, etc.
 
@@ -278,7 +282,7 @@ Transitional provisions as to property, etc.
 
 4. If the law in force at the place where any property transferred by this Act is situated provides for the registration of transfers of property of the kind in question (whether by reference to an instrument of transfer or otherwise), the law shall, so far as it provides for alterations of a register (but not for avoidance of transfers, the payment of fees or any other matter), apply with the necessary modifications to the transfer of the property aforesaid; and it shall be the duty of the principal to furnish the necessary particulars of the transfer to the proper officer of the registration authority, and of that officer to register the transfer accordingly, and notwithstanding the disclosure of a trust.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

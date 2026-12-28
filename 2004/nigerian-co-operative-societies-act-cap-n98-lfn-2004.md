@@ -4,7 +4,7 @@ CAP. N98 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I -Registration of Co-operative Societies
 
@@ -144,9 +144,9 @@ ARRANGEMENT OF SECTIONS
 
 An Act to provide for the registration and operation of co-operative societies throughout the Federation and for related purposes.
 
-### PART I - Registration of Co-operative Societies
+## PART I - Registration of Co-operative Societies
 
-1. Appointment of Federal Director of Co-operatives, etc.
+### 1. Appointment of Federal Director of Co-operatives, etc.
 
 (1) The President may—
 
@@ -160,7 +160,7 @@ under this Act on any such person.
 
 (2) TheGovernor of a State may appoint a person to be the Director of Co-operatives in the State and may appoint persons to assist him, and shall by notice in the State Gazette, confer on any such person all or any of the powers of a Director under this Act.
 
-2. Societies which may be registered
+### 2. Societies which may be registered
 
 (1) A society may be registered as a co-operative society under this Act if—
 
@@ -172,7 +172,7 @@ under this Act on any such person.
 
 (3) A person appointed as a Director of Co-operatives under subsection (1) or (2) of section 1 of this Act, shall have a seal of such device as may be approved by the President, in the case of a Federal Director and by the State Governor, in the case of a State Director of Co-operatives and the impression of such seal shall be judicially noticed.
 
-3. Conditions of registration
+### 3. Conditions of registration
 
 (1) A primary society may be registered under this Act, if it consists of at least ten persons each of whom is qualified for membership under section 22 of this Act.
 
@@ -190,7 +190,7 @@ under this Act on any such person.
 
 (8) A registration fee of N100 or such other sum as may be prescribed by the Minister or Commissioner shall be paid to the Director.
 
-4. Application for registration
+### 4. Application for registration
 
 (1) An Application for registration shall be made to the Director.
 
@@ -204,7 +204,7 @@ under this Act on any such person.
 
 (4) TheDirector may make such alteration in a society’s proposed bye-laws as he may deem necessary to bring them into conformity with the provisions of this Act.
 
-5. Registration
+### 5. Registration
 
 (1) Ifthe Director is satisfied that a society has complied with the provisions of sections 3 and 4 of this Act and that its proposed bye-laws are not contrary to the provisions of this Act, he shall register the society and its bye-laws.
 
@@ -212,7 +212,7 @@ under this Act on any such person.
 
 (3) TheDirector shall within 60 days dispose of an application for registration by a society.
 
-6. Effect of registration
+### 6. Effect of registration
 
 (1) The registration of a society shall—
 
@@ -230,11 +230,11 @@ under this Act on any such person.
 
 (2) Theaffairs of a registered society shall be administered and managed by a committee appointed by the members for that purpose.
 
-7. Evidence of registration
+### 7. Evidence of registration
 
 A certificate of registration, signed, sealed and delivered by the Director shall be conclusive evidence that the society mentioned in the certificate is duly registered, unless it is proved that the registration of the society has been cancelled.
 
-8. Register of members
+### 8. Register of members
 
 A register or list of members kept by a registered society shall be prima facie evidence of the following particulars entered in it regarding—
 
@@ -242,19 +242,19 @@ A register or list of members kept by a registered society shall be prima facie 
 
 (b) the date at which the person or member ceased to be a member.
 
-9. Merit of entry in books of the society
+### 9. Merit of entry in books of the society
 
 (1) A copy of an entry in a book of a registered society regularly kept in the course of business shall, if certified in such manner as may be prescribed by regulations, be received in any legal proceeding, civil or criminal, as prima facie evidence of the existence of such entry and shall be admitted as evidence of the matters, transactions and accounts therein recorded in every case where, and to the same extent as the original entry itself is admissible.
 
 (2) Anofficer of a society shall not in any legal proceeding to which the society is not a party, be compelled to produce any of the society’s books, the contents of which can be proved under subsection (1) of this section or to appear as a witness to prove any matter, transaction or accounts recorded in the bodies, unless the court, for special reasons, so orders.
 
-10. Address of society
+### 10. Address of society
 
 A registered society shall have an address registered in accordance with this Act to which all notices and communications may be sent, and shall send to the Director notice of every change of address.
 
-### PART II - Duties and privileges of registered societies
+## PART II - Duties and privileges of registered societies
 
-11. Power of society to make bye-laws
+### 11. Power of society to make bye-laws
 
 (1) A registered society may make bye-laws for such things as are necessary or desirable for the purpose for which the society is established and the bye-laws of the society shall be presented with its application for registration as required under section 4 of this Act.
 
@@ -304,7 +304,7 @@ meetings;
 
 (4) A bye-law made under this section may empower a registered society to impose a fine upon a member of the society for breach of a bye-law, and the fine shall be recoverable by the society as a civil debt due to the society.
 
-12. Amendment of bye-laws of a registered society
+### 12. Amendment of bye-laws of a registered society
 
 (1) A registered society may, subject to this Act, amend its bye-laws, including the bye-law which describes the name of the society.
 
@@ -320,11 +320,11 @@ meetings;
 
 (7) Inthis section, “amendment” includes the making of a new bye-law and the variation or revocation of a bye-law.
 
-13. Copy of Act, regulations and bye-laws to be open for inspection
+### 13. Copy of Act, regulations and bye-laws to be open for inspection
 
 A registered society shall keep a copy of this Act and all of regulations made under it and its bye-laws and a list of its members open for inspection, free of charge, at all reasonable times at the registered address of the society.
 
-14. Contract with members
+### 14. Contract with members
 
 (1) A registered society which has as one of its objects the disposal of any article produced or obtained by the work on industry of its members whether it is the produce of agriculture, animal husbandry, forestry, fisheries, handicraft or otherwise may provide in its bye-laws or may otherwise contract with its members the following, that is—
 
@@ -342,7 +342,7 @@ A registered society shall keep a copy of this Act and all of regulations made u
 
 (b) bea ground for invalidating or avoiding any contract entered into by that person with the society, whether as principal or as surety, and any such contract shall be enforceable by or against such person notwithstanding his minority or non-age.
 
-15. Creation of charges in favour of a registered society
+### 15. Creation of charges in favour of a registered society
 
 Subject to the prior claims of the Federal or the State Government the property of the debtor and to the lien or claim of a landlord in respect of or any money recoverable as rent and in the case of immovable property, any prior registered charge thereon—
 
@@ -354,7 +354,7 @@ Subject to the prior claims of the Federal or the State Government the property 
 
 (b) anyoutstanding demand or dues payable to a registered society by a present or past member or in respect of rent, shares, loans, purchase money, or any other rights, or amount payable to such society shall be a first charge upon his interest in the immovable property of the society.
 
-16. Charge and set-off in respect of shares of members
+### 16. Charge and set-off in respect of shares of members
 
 A registered society shall have a charge—
 
@@ -362,11 +362,11 @@ A registered society shall have a charge—
 
 (b) uponany dividend, bonus or profits payable to a present or past member or to the estate of a deceased member, in respect of any debt due to the society from the present, past or deceased member and may set off any sum credited or payable to the present or past member or passed on to the estate of a deceased member in or towards payment of any debt.
 
-17. Shares or interest not liable to attachment or sale
+### 17. Shares or interest not liable to attachment or sale
 
 Subject to the provisions of section 14 of this Act, the shares or interest of a member in the capital of a registered society shall not be liable to attachment or sale under any Act or order of a court in respect of any debt or liability incurred by that member, and his assignee in insolvency or a receiver duly appointed shall be entitled to or have a claim on such share or interest.
 
-18. Transfer of interest on death of a member
+### 18. Transfer of interest on death of a member
 
 (1) Onthe death of a member, a registered society may transfer the shares or interest of the deceased member to—
 
@@ -382,7 +382,7 @@ Subject to the provisions of section 14 of this Act, the shares or interest of a
 
 (3) Alltransfers and payments lawfully made by a registered society under this Act shall be valid and effectual against any demand made upon the society by any other person.
 
-19. Deposit by or on behalf of a minor
+### 19. Deposit by or on behalf of a minor
 
 (1) A registered society may receive deposits from or for the benefits of minors and it shall be lawful for a registered society to pay such minors the interest which may become due on the deposits.
 
@@ -390,13 +390,13 @@ Subject to the provisions of section 14 of this Act, the shares or interest of a
 
 (3) Thereceipt of any minor or guardian for money paid to him under this section shall be a sufficient discharge of the liability of the society in respect of that money.
 
-20. Exemption from certain duties fees and tax
+### 20. Exemption from certain duties fees and tax
 
 (1) Allinstruments executed by or on behalf of a registered society or by any officer or member of a registered society, relating to the business or the society shall be exempted from stamp duties chargeable under the Stamp Duties Act and from registration fees payable under any law, relating to registration of instruments, for the time being in force throughout the Federation.
 
 (2) A registered society shall be exempted from payment of tax under section 26 of the Companies Income Tax Act.
 
-21. Exemption from compulsory registration of certain instruments
+### 21. Exemption from compulsory registration of certain instruments
 
 Nothing in any law, for the time being in force, relating to the registration of instruments shall apply to—
 
@@ -408,7 +408,7 @@ Nothing in any law, for the time being in force, relating to the registration of
 
 (d) a charge created in favour of a registered society by a member of that society in respect of a produce of his agriculture or his land.
 
-22. Qualification for membership of a primary society
+### 22. Qualification for membership of a primary society
 
 (1) A person shall be qualified for membership of a primary society if—
 
@@ -418,17 +418,17 @@ Nothing in any law, for the time being in force, relating to the registration of
 
 (2) TheDirector shall have power in the case of a society with limited liability, to grant exemption from the qualifications set out in subsections (1) (a) and (b) of this section.
 
-### PART III - Rights and liabilities of members
+## PART III - Rights and liabilities of members
 
-23. Members not to exercise rights till due payments made
+### 23. Members not to exercise rights till due payments made
 
 A member of a registered society shall not exercise the rights of a member unless or until he has made such payment to the society in respect of membership or has acquired such interest in the society, as may be prescribed in the bye-laws of the society.
 
-24. Restriction of membership
+### 24. Restriction of membership
 
 Except with the prior consent of the registered society concerned, no person shall be a member of more than one registered society whose primary objective is to grant loans to its members.
 
-25. Vote of members
+### 25. Vote of members
 
 A member of a registered society shall be entitled to have one vote only as a member in the conduct of the affairs of the society, provided that—
 
@@ -436,7 +436,7 @@ A member of a registered society shall be entitled to have one vote only as a me
 
 (b) inthe case of a society of which a registered society is a member, that society may have such voting power as is provided for in its bye-laws.
 
-26. Members of the Co-operative Federation
+### 26. Members of the Co-operative Federation
 
 (1) Membersof the Board of Directors of the Co-operative Federation in each State shall constitute committees, one for each aspect of the society’s activities, and the chairman of the various committees shall represent the State at the National Apex while the President of the Co-operative Federation of a State shall represent the State apex at the Co-operative Federation of Nigeria.
 
@@ -444,15 +444,15 @@ A member of a registered society shall be entitled to have one vote only as a me
 
 (3) Ifan officer is removed from office in a State secondary or primary co-operative organisation as a member of the National Apex or State Apex organisation, his membership at the National or State level shall cease forthwith.
 
-27. Restriction on interest of members of society
+### 27. Restriction on interest of members of society
 
 No member, other than a registered society, shall hold more than one fifth of the share capital of a society.
 
-28. Restriction on transfer of shares or interest
+### 28. Restriction on transfer of shares or interest
 
 The transfer or charge of the share or interest of a current, past, deceased member in the capital of a registered society shall be subject to such conditions as to maximum holding as may be prescribed under this Act.
 
-29. Liabilityof past member and estate of deceased member for the debt of the society
+### 29. Liabilityof past member and estate of deceased member for the debt of the society
 
 (1) Theliability of a past member for the debts of a registered society as they existed on the date on which he ceased to be a member shall not continue for a period of more than two years from the date he ceased to be a member.
 
@@ -460,23 +460,23 @@ The transfer or charge of the share or interest of a current, past, deceased mem
 
 (3) Ifan order to wind up a society becomes necessary and is made immediately after the period of two years stated in subsections (1) and (2) of this section, the liability of the past or deceased member shall continue until the entire liquidation process of the society is completed, provided that liability shall extend only to the debt of the society at the time of his ceasing to be a member or of his death.
 
-### PART IV - Property and funds of registered societies
+## PART IV - Property and funds of registered societies
 
-30. Restriction on loan
+### 30. Restriction on loan
 
 A registered society shall not, except as provided in section 32 of this Act grant a loan to a person, who is not a member of that society, provided that it may grant a loan to another registered society with the consent of a majority of its members.
 
-31. Power to borrow money
+### 31. Power to borrow money
 
 (1) A registered society may, subject to the majority decision or consent of the general meeting of its members, borrow, whether by way of mortgage or otherwise on such terms and conditions as the society with the consent aforesaid may determine, such sums of money as may be required for the purposes for which the society is established.
 
 (2) Theremay be attached to any decision or consent to borrow, under subsection (1) of this section, the condition that the money shall be utilised for a specific purpose or purposes.
 
-32. Transactions with non-members
+### 32. Transactions with non-members
 
 Except as provided in sections 30 and 31 of this Act, the transactions of a registered society with persons other than a member or members of the society shall be subject to such prohibitions and restriction as may be prescribed under this Act.
 
-33. Investment of funds
+### 33. Investment of funds
 
 A registered society may invest or deposit its funds—
 
@@ -486,7 +486,7 @@ A registered society may invest or deposit its funds—
 
 (c) in any other manner approved by the Committee of the society.
 
-34. Disposal of profit
+### 34. Disposal of profit
 
 (1) A registered society shall not pay a dividend or bonus or otherwise distribute any part of its net surplus except as provided under this Act and until the proposal payment or distribution has been approved by the committee of the Society.
 
@@ -498,7 +498,7 @@ A registered society may invest or deposit its funds—
 
 (5) Inthe case of a society of unlimited liability, no distribution of the net surplus shall be made without the approval of the Minister or Commissioner, as the case may be.
 
-35. Misapplication of the property of a society
+### 35. Misapplication of the property of a society
 
 A person who—
 
@@ -510,9 +510,9 @@ A person who—
 
 (b) ofthis section, to purposes other than those expressed or directed in the rules of the society and authorised by this Act, is, on the complaint of the society or of any member authorized in that behalf by the society or a committee thereof, or the Director, guilty of an offence and liable, on summary conviction, to a fine of not less than N1,000 or to imprisonment for a term of six months or to both such fine and imprisonment.
 
-### PART V - Audit, inspection and inquiry
+## PART V - Audit, inspection and inquiry
 
-36. Audit
+### 36. Audit
 
 (1) Theaccounts of a registered society shall be audited at the end of the financial year to which the accounts relate by an auditor approved in writing for that purpose by the society.
 
@@ -538,7 +538,7 @@ A person who—
 
 (7) TheDirector may give directions prescribing the returns to be submitted by a registered society to the Director and the persons by whom and the time in which such returns shall be submitted, and directions given by the Director under this subsection shall apply to all or any of the registered societies.
 
-37. Inquiry and inspection
+### 37. Inquiry and inspection
 
 (1) TheDirector may, and shall, on the application of a simple majority of the members of the committee, or of not less than one-third of the members of a registered society, hold an inquiry or direct any other person authorized by him in this behalf, by order in writing, to hold an inquiry into the constitution, working and financial state of a registered society.
 
@@ -564,9 +564,9 @@ A person who—
 
 (b) furnishesinformation knowing it to be false, contrary to the provisions of subsection (2) of this section is guilty of an offence and liable on conviction to a fine of N1,000 or imprisonment for a term of six months or to both such fine and imprisonment.
 
-### PART VI - Cancellation of registration, etc.
+## PART VI - Cancellation of registration, etc.
 
-38. Cancellation of registration of a society due to lack of membership
+### 38. Cancellation of registration of a society due to lack of membership
 
 (1) TheDirector may, by order in writing, cancel the registration of a primary society if, at any time, it is proved to his satisfaction that the number of the members of the society has been reduced to less than ten or in the case of an industrial society, to less than six and the order shall take effect from the date it is made.
 
@@ -580,11 +580,11 @@ A person who—
 
 (6) Noregistered society shall wind or be wound up except by an order of the Director or of a court.
 
-39. Effect of cancellation of registration
+### 39. Effect of cancellation of registration
 
 Where the registration of a society is cancelled by an order made under section 38 of this Act, the society shall cease to exist as a corporate body from the date on which the order take effect, (in this section referred to as “the date of dissolution”) on which the order takes effects, provided that any right, interest or power conferred on the society, under section 15, 16, 17 and 18 of this Act shall be deemed to be vested in any liquidator appointed for that society by the Director.
 
-40. Appointmentof liquidator after cancellation of registration of a society
+### 40. Appointmentof liquidator after cancellation of registration of a society
 
 (1) Wherethe registration of a society is cancelled by an order under section 38 of this Act, the Director may appoint a suitable person, subject to his direction and control, to be the liquidator of the society.
 
@@ -614,7 +614,7 @@ Where the registration of a society is cancelled by an order made under section 
 
 (l) arrange for the distribution of the assets of the society in the convenient manner when a scheme of distribution has been approved by the Director.
 
-41. Attendance of witnesses and production of documents
+### 41. Attendance of witnesses and production of documents
 
 (1) Subjectto such regulations as may be made in that behalf, a liquidator appointed under this Act shall, in so far as such powers are necessary for carrying out the purpose of section 40 of this Act have and exercise such powers as are vested in a magistrate in respect of summoning parties, enforcing the attendance of witnesses and compelling the production of documents.
 
@@ -626,7 +626,7 @@ Where the registration of a society is cancelled by an order made under section 
 
 (c) withoutreasonable excuse, disobeys any summons, requisition or order issued under section 40 of this Act, is guilty of an offence and liable on conviction to a fine of N1,000 or to imprisonment for a term of not less than six months or to both such fine and imprisonment.
 
-42. Power of Director to control liquidation
+### 42. Power of Director to control liquidation
 
 (1) A liquidator shall exercise his powers subject to the control and supervision of the Director, who may—
 
@@ -654,7 +654,7 @@ Where the registration of a society is cancelled by an order made under section 
 
 (c) withoutreasonable excuse, disobeys an order under subsection (1) of this section, is guilty of an offence and liable on conviction to a fine of not less than N1,000 or to imprisonment for a term of not less than six months or to both such fine and imprisonment.
 
-43. Enforcement of order
+### 43. Enforcement of order
 
 (1) Thedecision of an arbitrator on any matter referred to him under section 42 of this Act shall be binding upon the parties, and shall be enforceable in like manner as an order made by the Director under that section.
 
@@ -670,15 +670,15 @@ Where the registration of a society is cancelled by an order made under section 
 
 (d) providedthat the bye-laws of the society permit, to the payment of a dividend at a rate not exceeding five per cent per annum for any period for which a disposal of profits was made.
 
-45. Notice of closing of liquidation to be published in the Gazette
+### 45. Notice of closing of liquidation to be published in the Gazette
 
 (1) Whenthe liquidation of a society has been closed, notice of the closing of liquidation shall be published in the Federal or State Gazette; and no published claim against the funds of the society liquidated shall be made after two years have lapsed from the date of the publication in the Federal or State Gazette of the notice.
 
 (2) Anysurplus fund left over after meeting all the obligations of the liquidated society shall be distributed to members in accordance with the bye-laws of in the society.
 
-### PART VII - Surcharge and attachment
+## PART VII - Surcharge and attachment
 
-46. Power of Director to surcharge
+### 46. Power of Director to surcharge
 
 (1) Wherein the course of an audit of a registered society held under the provisions of section 36 of this Act or of an inquiry held under the provisions of the section 37 of this Act or of the winding up of a registered society, it appears that a person—
 
@@ -688,7 +688,7 @@ Where the registration of a society is cancelled by an order made under section 
 
 (2) Thissection shall apply notwithstanding that the act is one for which the offender may be criminally responsible.
 
-47. Attachment of property
+### 47. Attachment of property
 
 (1) Whenthe Director is satisfied that a person, with intent to defraud or delay the execution of an order which may be made against him under section 46 (1) or 49 (1) of this Act or under any decision given in a dispute referred to the Director or an arbitrator under the bye-laws or regulations of the society—
 
@@ -698,13 +698,13 @@ Where the registration of a society is cancelled by an order made under section 
 
 (2) A person who, without reasonable excuse, fails to comply with the provisions of subsection (1) of this section is guilty an offence and liable on conviction to a fine of N1,000 or to imprisonment for a term of six months or to both such fine and imprisonment.
 
-48. Appeal to Minister or Commissioner
+### 48. Appeal to Minister or Commissioner
 
 A person aggrieved by an order of the Director made under section 46 or 47 of this Act may appeal to the Minister or Commissioner, as the case may be, within 30 days from the date of the order and the decision of the Minister or the Commissioner shall be conclusive.
 
-### PART VIII - Disputes
+## PART VIII - Disputes
 
-49. Settlement of disputes
+### 49. Settlement of disputes
 
 (1) If a dispute touching the business of a registered society arises—
 
@@ -730,7 +730,7 @@ A person aggrieved by an order of the Director made under section 46 or 47 of th
 
 (6) A party aggrieved by a decision of the Director or of the arbitrator made under the provision of subsection (4) or (5) of this section may appeal to the Minister or the Commissioner, as the case may be, within 30 days from the date of the decision and the decision of the Minister or the Commissioner shall be final and conclusive.
 
-50. Case to be stated on question of law
+### 50. Case to be stated on question of law
 
 (1) Notwithstanding the provisions of section 49 of this Act—
 
@@ -742,9 +742,9 @@ A person aggrieved by an order of the Director made under section 46 or 47 of th
 
 (3) A decision made by the Director under subsection 3 (a) of section 49 of this Act or under subsection (2) of this section shall, except as otherwise provided in subsection (6) of that section be final.
 
-### PART IX - Division and amalgamation
+## PART IX - Division and amalgamation
 
-51. Division of society
+### 51. Division of society
 
 (1) A registered society may at a meeting of its general body, specially called for the purpose, of which at least fourteen days notice shall be given to the members, resolve to split into two or more societies.
 
@@ -772,7 +772,7 @@ A person aggrieved by an order of the Director made under section 46 or 47 of th
 
 (11) The registration of the new societies shall operate to vest the assets and liabilities of the original society in the manner specified in the preliminary resolution as confirmed under subsection (7) of this section.
 
-52. Amalgamation of societies
+### 52. Amalgamation of societies
 
 (1) Twoor more registered societies may, at a general meeting of each society specially called for the purpose, of which at least fourteen days notice shall be given to their respective members, pass a resolution (in this section referred to as “preliminary resolution”) to amalgamate into one society.
 
@@ -798,9 +798,9 @@ A person aggrieved by an order of the Director made under section 46 or 47 of th
 
 (10) The registration of the new society shall operate to vest in it all the assets and liabilities of the original societies.
 
-### PART X - Miscellaneous
+## PART X - Miscellaneous
 
-53. Recovery of sums due to Government
+### 53. Recovery of sums due to Government
 
 (1) A sum due from a registered society from an officer or from a present or past member of a registered society to the Government under section 40 of this Act may be recovered in the manner provided for the recovery of debts to the Government under the law for the time being in force.
 
@@ -810,13 +810,13 @@ A person aggrieved by an order of the Director made under section 46 or 47 of th
 
 (b) in the case of an unlimited liability society, from the members.
 
-54. Prohibition of the use of the word “Co-operative”
+### 54. Prohibition of the use of the word “Co-operative”
 
 (1) Noperson, other than a registered society, shall trade or carry on business under any name or title of which the word “Co-operative” is part without the sanction of the Director.
 
 (2) A person who contravenes the provisions of this section is guilty of an offence and liable on conviction to a fine not exceeding N50 and in the case of a continuing offence to a further fine not exceeding N5 for each day during which the offence continues.
 
-55. Restriction on the application of certain enactments
+### 55. Restriction on the application of certain enactments
 
 (1) Theprovisions of the Money Lender’s Law of a State shall not apply to a society registered under this Act.
 
@@ -826,7 +826,7 @@ A person aggrieved by an order of the Director made under section 46 or 47 of th
 
 (4) Theprovisions of the Companies and Allied Matters Act and the Trade Unions Act shall not apply to a registered society.
 
-56. Power to make regulations
+### 56. Power to make regulations
 
 (1) TheMinister or the Commissioner responsible for matters relating to co-operative societies may make all such regulations as may be necessary for the purpose of carrying out or giving effect to the provisions of this Act.
 
@@ -878,7 +878,7 @@ A person aggrieved by an order of the Director made under section 46 or 47 of th
 
 (2) Inany case where the Director is satisfied that a substantial number of members of a registered society are unacquainted with the English language, he shall cause regulations made under this Act to be translated into a language with which the members are acquainted, and made known in such manner as is customary for the community concerned.
 
-57. Interpretation
+### 57. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -924,13 +924,13 @@ manufacturing, making, servicing or assembling of industrial goods and whose mem
 
 “secondary society” means a registered society established to facilitate the operations of registered societies in accordance with co-operative principles and includes a central financing society.
 
-58. Short title
+### 58. Short title
 
 This Act may be cited as the Nigerian Co-operative Societies Act.
 
 NIGERIAN CO-OPERATIVE SOCIETIES ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

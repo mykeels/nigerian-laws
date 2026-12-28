@@ -4,47 +4,27 @@ CAP. L10 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of sections
+## Arrangement of Sections
 
-1
+1. Establishment and functions of the Council of Legal Education.
 
-Establishment and functions of the Council of Legal Education.
+2. Composition etc. of the Council.
 
-2
+3. Additional function of the Council.
 
-Composition etc. of the Council.
+4. Power of Minister to give directions to the Council.
 
-3
+5. Qualifying Certificates.
 
-Additional function of the Council.
+6. Staff.
 
-4
+7. Application of the Pensions Act, etc.
 
-Power of Minister to give directions to the Council.
+8. Expenses.
 
-5
+9. Disposal of fees collected by the Council.
 
-Qualifying Certificates.
-
-6
-
-Staff.
-
-7
-
-Application of the Pensions Act, etc.
-
-8
-
-Expenses.
-
-9
-
-Disposal of fees collected by the Council.
-
-10
-
-Short title and repeal, etc.
+10. Short title and repeal, etc.
 
 Legal Education (Consolidation, etc.) Act
 

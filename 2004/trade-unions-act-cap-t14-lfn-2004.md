@@ -4,11 +4,11 @@ CAP. T14 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to make Provisions with respect to the formation, registration and organization of trade unions, federations of trade unions and the Central Labour Organization.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I — TRADE UNIONS
 
@@ -140,15 +140,15 @@ Change of name, amalgamation, and alteration of rules of trade unions
 
 56. Short title.
 
-FIRST SCHEDULE
+### First Schedule
 
 MATTERS TO BE PROVIDED FOR IN RULES OF TRADE UNIONS
 
-SECOND SCHEDULE
+### Second Schedule
 
 REPEALS
 
-THIRD SCHEDULE
+### Third Schedule
 
 LIST OF REGISTERED AND RECOGNISED TRADE UNIONS
 
@@ -160,11 +160,11 @@ L.N. 62 of 1973
 
 Commencement (1st November, 1973)
 
-### PART I — TRADE UNIONS
+## PART I — TRADE UNIONS
 
 Registration of trade combinations as Trade Unions
 
-1. Meaning of “trade union” in this Act.
+### 1. Meaning of “trade union” in this Act.
 
 (1) In this Act-
 
@@ -182,7 +182,7 @@ Registration of trade combinations as Trade Unions
 
 (d) any agreement imposing restrictions in connection with the sale of the goodwill of a business.
 
-2. Unregistered trade union prohibited from functioning.
+### 2. Unregistered trade union prohibited from functioning.
 
 (1) A trade union shall not perform any act in furtherance of the purposes for which it has been formed unless it has been registered under this Act:
 
@@ -198,7 +198,7 @@ Provided that nothing in this subsection shall prevent a trade union from taking
 
 (b) any member thereof who, not being an official thereof, took any active part in the performance of that act, shall be guilty of an offence against this Act.
 
-3. Application for registration of trade union
+### 3. Application for registration of trade union
 
 (1) An application for the registration of a trade union shall be made to the Registrar in the prescribed from and shall be signed-
 
@@ -230,7 +230,7 @@ Provided that nothing in this subsection shall prevent a trade union from taking
 
 (b) if he registered a trade union, shall at the time register its rules.
 
-5. Procedure on receipt of application for registration.
+### 5. Procedure on receipt of application for registration.
 
 (1) Where an application for the registration of a trade union is received by the Registrar, the following provisions of this section shall apply:
 
@@ -260,7 +260,7 @@ shall, subject to subsection (2) of this section, and to section 6 of this Act, 
 
 (7) Notwithstanding anything to the contrary contained in this Act, the Registrar, shall on the coming into effect of this section of this Act, register the trade unions specified in Part A and Part C of the Third Schedule to this Act; and on such registration the said trade unions shall have all the powers and duties of a trade union registered under this Act.
 
-6. Registrations as regards names of trade unions.
+### 6. Registrations as regards names of trade unions.
 
 (1) A trade unions shall not be registered under a name identical with that of any existing trade union or so nearly resembling the name of any existing trade union as to be likely to deceive the members or the public.
 
@@ -324,7 +324,7 @@ any official or member of the trade union may, within the period of thirty days 
 
 (9) Notwithstanding anything to the contrary contained in this section, the Minister may due to overriding public interest, revoke the certificate of registration of any trade union specified in Part A of the Third Schedule to this Act.
 
-8. Proceedings on appeal against refusal or cancellation of registration.
+### 8. Proceedings on appeal against refusal or cancellation of registration.
 
 (1) On an appeal under section 5(5) or 7(3) of this Act the appropriate court in question may make such order as it thinks proper; and without prejudice to the generality of the foregoing provision, in any proceedings on such an appeal-
 
@@ -332,7 +332,7 @@ any official or member of the trade union may, within the period of thirty days 
 
 (b) the costs of and incident thereto, including the costs of and incident to any proceedings before the Registrar, shall be in the discretion of the court.
 
-9. Compulsory dissolution of trade union in certain circumstances
+### 9. Compulsory dissolution of trade union in certain circumstances
 
 (1) Where-
 
@@ -354,7 +354,7 @@ determination thereof the Registrar’s refusal is confirmed, on the date of tha
 
 (3) If a trade union which is required to be dissolved by subsection (1) of this section, within a particular period is not dissolved within that period, the union and every official thereof shall be liable on summary conviction to a fine of N10 for each day on which the union remains undissolved after the end of that period.
 
-10.Voluntary dissolution of trade union
+### 10. Voluntary dissolution of trade union
 
 (1) Where a trade union is voluntarily dissolved in accordance with its rules, there shall be delivered to the Registrar not more than thirty days after the date on which the union ceases to exist—
 
@@ -370,7 +370,7 @@ immediately before the dissolution was an official of the union stating that the
 
 Generalprovisions affecting trade unions
 
-11. Members of armed forces, police, etc., prohibited from forming or joining trade union
+### 11. Members of armed forces, police, etc., prohibited from forming or joining trade union
 
 (1) This section applies in relation to the following establishments, that is to say—
 
@@ -400,7 +400,7 @@ order specify.
 
 (3) As from the date of commencement of this Act, every trade union, which was in existence or which would have continued to be in existence as from that date but for the provisions of this Act, shall cease to exist and the certificate of registration of such trade union shall, within thirty days of the coming into operation of this Act, be surrendered by the trade union to the Registrar, who shall take such steps in relation to the distribution of the assets of the trade union as he deems necessary or in accordance with its rules.
 
-12. Membership of trade union not to be restricted on discriminatory grounds
+### 12. Membership of trade union not to be restricted on discriminatory grounds
 
 (1) A person who is otherwise eligible for membership of a particular trade union shall not be refused admission to membership of that union by reason only that he is of a particular community, tribe, place of origin, religion or political opinion.
 
@@ -414,7 +414,7 @@ contravention of subsection (1) of this section, the union and every official th
 
 [2005No. 17.]
 
-13. Persons convicted of certain offences disqualified from holding office in a trade union
+### 13. Persons convicted of certain offences disqualified from holding office in a trade union
 
 (1) Subject to the provisions of this section, a person who has been convicted of any of the offences mentioned in subsection (3) of this section, shall be disqualified from holding office as an official of a trade union during the whole of the period of disqualification applicable to him in accordance with subsection (4) of this section:
 
@@ -456,7 +456,7 @@ without such an appeal having been brought; or
 
 (3) Any person who contravenes subsection (1) of this section shall be guilty of an offence against this Act.
 
-15.Trade union dues not to be applied for political purposes
+### 15. Trade union dues not to be applied for political purposes
 
 (1) Unless the rules of a trade union otherwise provide, in so far as the funds of a trade union represent payments which the members are required to make under the rules, whether by way of subscriptions, dues or otherwise, those funds shall not be applied (whether directly, or through any other union, association or body, or in any other indirect manner) to the furtherance of any political objective.
 
@@ -482,7 +482,7 @@ Nigeria a political office to which he has been elected;
 
 political literature or political documents of any kind, unless the main purpose of the meeting or distribution is to further the regulation of the terms and conditions of employment of workers.
 
-16.Trade union funds not to be used for certain proceedings
+### 16. Trade union funds not to be used for certain proceedings
 
 (1) No person shall apply the funds of a trade union, whether directly or through any trade union, association or body, for the purpose of any legal proceedings relating to his election or appointment into any office in the trade union.
 
@@ -490,7 +490,7 @@ political literature or political documents of any kind, unless the main purpose
 
 (1) of this section shall be guilty of an offence against this Act and liable on conviction to a fine of N5,000.
 
-17. Deductions from wages of union members
+### 17. Deductions from wages of union members
 
 Uponthe registration and recognition of any of the trade unions specified in the Third Schedule to this Act, the employer shall—
 
@@ -530,7 +530,7 @@ Minister; or
 
 Bargaining Agreement between the workers union and the employer.
 
-19.Injunction to restrain misapplication of funds of trade union
+### 19. Injunction to restrain misapplication of funds of trade union
 
 (1) Without prejudice to the right of any person having a sufficient interest in the relief sought to apply for an injunction to restrain any unauthorised or unlawful application of the funds of a trade union, an injunction restraining any such application of the funds of the trade union may be granted by the appropriate High Court upon the application of the Attorney-General of the Federation or of the Registrar, or of any five or more members of the union.
 
@@ -542,7 +542,7 @@ Bargaining Agreement between the workers union and the employer.
 
 (2) A person of or above the age of sixteen but under the age of 21 may be a member of a trade union unless the rules of the union provide otherwise, and subject to subsection (1) of this section, and to the rules of the union, may enjoy all the rights of a member and may effectually sign any agreement or other document and give any receipt which may be required to be signed or given by the rules of the union for the purpose of this Act or the Regulations.
 
-21.Registered office of trade union
+### 21. Registered office of trade union
 
 (1) Every trade union shall have a registered office to which all communications and notices may be addressed.
 
@@ -552,7 +552,7 @@ Bargaining Agreement between the workers union and the employer.
 
 (4) If any trade union continues for more than thirty days without having a registered office, the trade union and every official thereof shall be liable on summary conviction to a fine of N10 for every day during which, after the end of the thirty days, it continued as aforesaid.
 
-22.Copies of rules to be sold on demand
+### 22. Copies of rules to be sold on demand
 
 (1) A trade union shall, on being so requested by any person, deliver or send to him a copy of the rules of the union subject to payment therefor of a sum not exceeding fifty kobo.
 
@@ -562,7 +562,7 @@ Bargaining Agreement between the workers union and the employer.
 
 Benefitsof registration
 
-23. Trade unions not unlawful as such
+### 23. Trade unions not unlawful as such
 
 (1) The purposes of a trade union shall not, by reason only that they are in restraint of trade, be unlawful so as to render void or voidable any agreement or trust relating to the union; but nothing in this subsection shall enable any court to entertain any legal proceedings instituted for the purpose of directly enforcing any agreement mentioned in subsection (2) of this section, or of recovering damages for any breach of any agreement so mentioned.
 
@@ -614,13 +614,13 @@ and if an application for the registration of the union is finally refused (with
 
 being cancelled under section 7 of this Act the said provisions shall apply only during the period of the three months beginning with the date of the cancellation.
 
-24.Prohibitions of actions in tort against trade unions
+### 24. Prohibitions of actions in tort against trade unions
 
 (1) An action against a trade union (whether of workers or employers) in respect of any tortious act alleged to have been committed by or on behalf of the trade union in contemplation of or in furtherance of a trade dispute shall not be entertained by any court in Nigeria.
 
 (2) Subsection (1) of this section applies both to an action against a trade union in its registered name and to an action against one or more person as representatives of a trade union.
 
-25.Recognition of registered trade union obligatory
+### 25. Recognition of registered trade union obligatory
 
 (1) For the purposes of collective bargaining all registered Unions in the employment of an employer shall constitute an electoral college to elect members who will represent them in negotiations with the employer.
 
@@ -630,7 +630,7 @@ being cancelled under section 7 of this Act the said provisions shall apply only
 
 [2005No. 17.]
 
-26. Right of member to nominate recipients of sums payable on death
+### 26. Right of member to nominate recipients of sums payable on death
 
 (1) Subject to the provisions of this section, a member of a trade union may, as regards any money payable by the union on his death, nominate any person (except one who is disqualified under subsection (4) of this section) as the person to whom that money is to be paid on the death of the nominator; and on receiving satisfactory proof of the death of a nominator, the union shall pay to the nominee so much of the amount due by reason of the death of the nominator as is covered by the nomination.
 
@@ -662,7 +662,7 @@ Providedthat a person who is the husband, wife, father, mother, child, brother, 
 
 Changeof name, merger, and alteration of rules of trade unions
 
-27.Change of name of trade union
+### 27. Change of name of trade union
 
 (1) Subject to this section, a trade union may change its name if, but only if, not less than two-thirds of all its members have in a secret ballot voted in favour of the proposed change; but a change of name shall not take effect until it is registered.
 
@@ -726,11 +726,11 @@ regulating the terms and conditions of employment of workers.
 
 (3) An alteration of the rules of a trade union shall, if the rules of the union so provide, come into effect on a date later than the date of which the alteration is registered, but shall otherwise come into effect on the date on which the alteration is registered.
 
-### PART II
+## PART II
 
 Federationsof Trade Unions
 
-30.Formation of Federation of Trade Unions
+### 30. Formation of Federation of Trade Unions
 
 (1) Subject to this section, two or more trade unions whose members are employed in the same trade, occupation or industry, or in substantially similar trades, occupations or industries, may form a Federation of Trade Unions, but shall not do so unless, in the case of each of the unions concerned—
 
@@ -772,7 +772,7 @@ secretary thereof that the requirements of subsection (1) of this section have b
 
 (6) Any person who purports to do any act on behalf of a proposed Federation of Trade Unions before that federation is registered shall be guilty of an offence against this Act.
 
-31.Admission of further trade unions to membership of registered federation
+### 31. Admission of further trade unions to membership of registered federation
 
 (1) Subject to this section, a trade union may become a member of a registered Federation of Trade Unions, whether or not members of the trade union wishing to join the registered Federation of Trade Unions are employed in trades, occupations or industries which are similar to the trades, occupations or industries of the trade unions which formed the registered federation which the trade union seeks to join;
 
@@ -870,7 +870,7 @@ Trade Disputes Act, Cap. T8, Laws of the Federation of Nigeria, 2004.
 
 (e) sections 27 and 29.
 
-33. No person to hold office in more than one Federation of Trade Unions at the same time
+### 33. No person to hold office in more than one Federation of Trade Unions at the same time
 
 (1) No person shall be an official of more than one Federation of Trade Unions at the same time:
 
@@ -882,7 +882,7 @@ Providedthat nothing in this subsection, shall prevent a person who is an offici
 
 (2) Any person who contravenes subsection (1) of this section shall be guilty of an offence against this Act.
 
-### PART III
+## PART III
 
 Federationof Trade Unions
 
@@ -994,11 +994,11 @@ trade union or Federation of Trade Unions proposing to become a member of that O
 
 union, means that trade union or, in the case of a joining body which is a Federation of Trade Unions, means a trade union which is a member of that federation.
 
-### PART IV
+## PART IV
 
 Accountsand returns of registered bodies
 
-37.Annual returns
+### 37. Annual returns
 
 (1) Every registered body shall send to the Registrar before 1 June in each year an annual return in the prescribed form which shall be made out to such date as may be prescribed and shall be certified as correct by the duly appointed auditor.
 
@@ -1038,7 +1038,7 @@ return is made out, and a list of all changes in the officials of the body which
 
 (6) If a registered body fails to comply with subsection (4) of this section, the body and every official thereof who knowingly caused or permitted the failure shall be liable on summary conviction to a fine of N10 for each offence.
 
-38.Duty of treasurer and other officials to render accounts
+### 38. Duty of treasurer and other officials to render accounts
 
 (1) The treasurer of a registered body, whenever he is required to do so by the rules of the body, or on being specially directed to do so by the committee of management, shall prepare a full and accurate account showing—
 
@@ -1062,19 +1062,19 @@ account submitted by him was made out; and
 
 (8) The foregoing provisions of this section shall, so far as capable of so applying, apply to every other official of a registered body as they apply to the treasurer thereof; and references, in those provisions to the treasurer of such body shall be construed accordingly.
 
-39.Copies of audited accounts to be sent to the Registrar
+### 39. Copies of audited accounts to be sent to the Registrar
 
 (1) Where an audited account is submitted to the members of a registered body or to the committee of management thereof as required by section 38 (2) of this Act, the body shall send a copy of the audited account to the Registrar within one month after the date on which it is so submitted.
 
 (2) If a registered body contravenes subsection (1) of this section, the body and every official thereof who knowingly caused or permitted the contravention shall be guilty of an offence against this Act.
 
-40.Power of Registrar to call for accounts at any time
+### 40. Power of Registrar to call for accounts at any time
 
 (1) Without prejudice to the foregoing provisions of this Part of this Act, the Registrar may at any time call upon the treasurer, the committee of management or any other official of a registered body to prepare and submit to him within a period of thirty days from the date of the call letter detailed accounts of the funds of the body in respect of any particular period; and any accounts submitted under this section shall show in detail such information as the Registrar may direct, and shall, if the Registrar so directs, be audited by the duly appointed auditor before being submitted to the Registrar.
 
 (2) If any person whose duty it is under subsection (1) of this section to prepare or assist in preparing any accounts called for under that subsection, or to audit or submit to the Registrar any such accounts, fails to do so without reasonable excuse (proof of which shall lie on him), he shall be guilty of an offence against this Act.
 
-41.Investigation of unsatisfactory accounts by Registrar
+### 41. Investigation of unsatisfactory accounts by Registrar
 
 (1) If any account sent or submitted to the Registrar under section 39 or 40 of this Act is in his opinion unsatisfactory in that he is unable to satisfy himself as regards any question which affects or is likely to affect the accuracy of the account, and in particular any question as to any of the matters mentioned in subsection (2) of this section, the Registrar may, in his discretion either—
 
@@ -1138,7 +1138,7 @@ registered body concerned at all reasonable times.
 
 (5) Where any account is examined or audited by an auditor by virtue of a direction under subsection (1) (a) or (b) of this section, the cost of the examination or audit, as certified by the Registrar, shall be paid by the registered body concerned and, if not so paid, may be recovered from that body as if it were a simple contract debt due to the Registrar.
 
-42. Power of Registrar to institute proceedings on behalf of registered body in certain circumstances
+### 42. Power of Registrar to institute proceedings on behalf of registered body in certain circumstances
 
 (1) Where, as a result of any examination of any account carried out by the Registrar under section 41 of this Act or any examination or audit of any account carried out by an auditor by virtue of that section, it appears to the Registrar—
 
@@ -1156,11 +1156,11 @@ proceedings for that offence; or
 
 (2) In any civil proceedings instituted by the Registrar by virtue of subsection (1) of this section, the court shall have the same power to make an order for the payment of costs to or by the Registrar as if he were a party to the proceedings.
 
-### PART V
+## PART V
 
 Miscellaneousand general provisions
 
-43.Peaceful picketing
+### 43. Peaceful picketing
 
 (1) It shall be lawful for one or more persons, acting on their own behalf or on behalf of a trade union or registered Federation of Trade Unions or of an individual employer or firm in contemplation or furtherance of a trade dispute, to attend at or near a house or place where a person resides or works or carries on business or happens to be, if they so attend merely for the purpose of peacefully obtaining or communicating information or of peacefully persuading any person to work or abstain from working.
 
@@ -1170,7 +1170,7 @@ Miscellaneousand general provisions
 
 (2) Accordingly, the doing of anything declared by subsection (1) of this section to be lawful shall not constitute an offence under any law in force in Nigeria or any part thereof, and in particular shall not constitute an offence under section 366 of the Criminal Code or any corresponding enactment in force in any part of Nigeria.
 
-44. Certain acts not actionable in tort if in contemplation or furtherance of trade dispute
+### 44. Certain acts not actionable in tort if in contemplation or furtherance of trade dispute
 
 (1) An act done by a person in contemplation or furtherance of a trade dispute shall not be actionable in tort on any one or more of the following grounds only, that is to say—
 
@@ -1204,7 +1204,7 @@ TheCompanies and Allied Matters Act shall not apply to any trade union or to any
 
 (3) Anything which is required or authorised to be done by or to the Registrar under this Act or under the Regulations may be done by or to any Assistant Registrar of Trade Unions whom he may authorise (whether specifically or generally) for the purpose.
 
-47.Certain matters to be notified in Gazette
+### 47. Certain matters to be notified in Gazette
 
 Withoutprejudice to any of the requirements of this Act or the Regulations, it shall be the duty of the Registrar to cause notice of the following matters to be published in the Federal Gazette, namely—
 
@@ -1222,7 +1222,7 @@ of any registered body;
 
 (f) the dissolution of any body which is or has been registered.
 
-48.Penalty for issuing false copies of rules of registered body
+### 48. Penalty for issuing false copies of rules of registered body
 
 (1) If any person with intent to mislead or defraud supplies or lends to any member or prospective member of a registered body a copy of any rules or any alteration or amendment of any rules other than those actually in force at the time, on the false pretence—
 
@@ -1246,15 +1246,15 @@ being a or Federation of Trade Unions, includes an individual acting on behalf o
 
 (4) A person guilty of an offence against this section shall be liable on summary conviction to a fine of N200 or to imprisonment for a term of six months.
 
-49.Penalty for including false information in any document sent to Registrar
+### 49. Penalty for including false information in any document sent to Registrar
 
 Ifany person in any application, return, notice, certificate, statutory declaration or other document required to be made, sent or given to the Registrar under or for the purposes of this Act or the Regulations, makes any statement which he knows to be false in a material particular, or recklessly makes any statement which is false in a material particular, he shall be guilty of an offence and be liable on summary conviction to a fine of N200 or to imprisonment for a term of six months.
 
-50.General penalty for offences against this Act
+### 50. General penalty for offences against this Act
 
 Everyperson or body declared by any provision of this Act to be guilty of an offence against this Act shall, if no other penalty for that offence is prescribed in this Act, be liable on summary conviction to a fine of N50.
 
-51. Jurisdiction
+### 51. Jurisdiction
 
 (1) Every offence against this Act alleged to have been committed—
 
@@ -1272,11 +1272,11 @@ body and the official are guilty of the same offence, may be prosecuted summaril
 
 (3) The foregoing provisions of this section are without prejudice to any jurisdiction exercisable by any court apart from this section.
 
-52.Validity of Act not to be enquired into, etc.
+### 52. Validity of Act not to be enquired into, etc.
 
 Noquestion as to the validity of any action taken by any person or authority in pursuance of this Act shall be entertained by any court other than the appropriate court having the jurisdiction to entertain such matters.
 
-53. Regulations
+### 53. Regulations
 
 (1) The Minister may make such Regulations as appear to him to be necessary or expedient for carrying this Act into effect, and in particular for prescribing anything required or authorised by this Act to be prescribed.
 
@@ -1300,7 +1300,7 @@ the Federation of Trade Unions and any trade union.
 
 (3) Regulations under this section may make different provision for different circumstances, and in particular may make special provision with respect to future Federations of Trade Unions which may come into existence and the Federation of Trade Unions which is in existence at the commencement of this section.
 
-54. Interpretation
+### 54. Interpretation
 
 Inthis Act, unless the content otherwise requires, the following expressions have the meanings hereby respectively assigned to them, that is to say—
 
@@ -1336,19 +1336,19 @@ Inthis Act, unless the content otherwise requires, the following expressions hav
 
 “worker”means any employee, that is to say any member of the public service of the Federation or a State or any individual (other than a member of any such public service) who has entered into or works under a contract with an employer, whether the contract is for manual labour, clerical work or otherwise, expressed or implied, oral or in writing, and whether it is a contract personally to execute any work or labour or a contract of apprenticeship.
 
-55.Repeals and transitional provisions
+### 55. Repeals and transitional provisions
 
 (1) The enactments specified in the Second Schedule of this Act are hereby repealed to the extent specified in the third column of that Schedule.
 
 (2) Subject to subsection (1) of this section, any application made, fee paid, register kept, notice published or any other thing whatsoever done under or by virtue of any provision of the Trade Unions Act repealed by this Act shall be deemed to have been made, paid, kept, published or done, as the case may be, under or by virtue of the corresponding provision of this Act or the Regulations; and anything begun under any such provision may be continued under this Act as if begun under this Act.
 
-56.Short title
+### 56. Short title
 
 ThisAct may be cited as the Trade Unions Act.
 
-Schedules
+## Schedules
 
-First Schedule
+## First Schedule
 
 MATTERSTO BE PROVIDED FOR IN RULES OF TRADE UNIONS
 
@@ -1384,7 +1384,7 @@ MATTERSTO BE PROVIDED FOR IN RULES OF TRADE UNIONS
 
 15. The procedure for dissolving the trade union and for the distribution of its assets, if any.
 
-Second Schedule
+## Second Schedule
 
 REPEALS
 
@@ -1446,7 +1446,7 @@ Act 1971.
 
 The whole Act.
 
-Third Schedule
+## Third Schedule
 
 [Section 5 (7), 17, 34. 1996 No. 26.]
 
@@ -1530,15 +1530,11 @@ Trade Union
 
 Area of Jurisdiction
 
-1.
-
-Agricultural and Allied Workers Union of Nigeria
+1. Agricultural and Allied Workers Union of Nigeria
 
 Workers in all agricultural and livestock production, plantations; agricultural services including animal husbandry; fishing and horticulture; veterinary services, pest control; irrigation services (River Basin services), Forestry, logging and game reserves, Agricultural research institutions.
 
-2.
-
-Amalgamated Union of Public Corporations
+2. Amalgamated Union of Public Corporations
 
 Civil Service Technical and Recreational Services Employees; All junior staff employed in the Federal and State Corporations; civil service employees classified as technical; workers of sports commissions and stadia; public recreation clubs by whatever name called; swimming pools; amusement centres including carnivals, circuses, zoological gardens and services similarly classified, excluding Radio, Television, NITEL, NIPOST, Railways, Nigeria Airways and other corporation workers already unionised.
 
@@ -1550,9 +1546,7 @@ Components:
 
 (3) Recreational Services Employees Union.
 
-3.
-
-Maritime Workers Union of Nigeria
+3. Maritime Workers Union of Nigeria
 
 All workers in the Nigerian Ports
 
@@ -1566,9 +1560,7 @@ Components:
 
 (4) Union of Shipping, Clearing and Forwarding Agencies Workers of Nigeria.
 
-4.
-
-Medical and Health Workers Union of Nigeria.
+4. Medical and Health Workers Union of Nigeria.
 
 All workers and those
 
@@ -1576,31 +1568,23 @@ classified as paramedical, engaged in health care institutions, general hospital
 
 assistants, nutritionists, medical illustrators, midwives, medical entomologists, medical social workers, x-ray technicians, medical statistical assistants, assistant physiotherapists, physiotherapy technicians, but excluding pharmacists, nurses and midwives, radiographers, medical laboratory technologists, dental technologists.
 
-5.
-
-National Association of Nigeria Nurses and Midwives.
+5. National Association of Nigeria Nurses and Midwives.
 
 All nurses and midwives of all grades and by whatever name called, qualified to register and practice in Nigeria and who are salary earners, engaged in local government owned hospitals or health institutions; government health management boards, specialist and general hospitals; university teaching hospitals; nursing/maternity homes. Corporately owned hospitals and private health institutions.
 
-6.
-
-National Union of Air Transport Employees.
+6. National Union of Air Transport Employees.
 
 All workers in
 
 commercial airlines, airport authority, civil aviation authority and travel agencies except those in professional and administrative cadres.
 
-7.
-
-National Union of Banks, Insurance and Financial Institutions
+7. National Union of Banks, Insurance and Financial Institutions
 
 Employees.
 
 Workers in banks and closely related institutions, such as mortgage companies, industrial loan institutions, agricultural credit agencies, coperative credit societies, investment companies, holding companies. insurance carriers of all kinds; insurance agents and brokers; organisations servicing insurance carriers; consultants for policy holders; adjusting agencies; other closely related institutions not otherwise mentioned. all types of dealers in real estate.
 
-8.
-
-National Union of Chemical, Footwear, Rubber, Leather and Non-Metallic Products Employees
+8. National Union of Chemical, Footwear, Rubber, Leather and Non-Metallic Products Employees
 
 Workers in manufacture of basic industrial organic and inorganic chemicals, except products of petroleum and coal but including fertilizers, explosives and fireworks, synthetic fibre and rubber, resins, plastics, elastomers and vegetable and animal oils and fats, including the production of cake and meal by crushing or extractions from oil seeds and nuts; Manufacture of medicinal and pharmaceutical preparations, perfumes, cosmetics and other toilet preparations; Soaps and other washing and cleaning compounds including detergents; Polishes, inks, matches, candles and insecticides; Manufacture of clay products such as bricks, tiles, pipes, crucibles, architectural terracotta, stove lining, chimney pipes, and tops and refectories; Manufacture of glass and glass products except the grinding of optical lenses; Pottery, china and earthenware; Manufacture of all types of hydraulic cement such as portland; Manufacture of concrete, gypsum and plaster products; Stone products and other similar chemical and non-metallic products; Manufacture of all kinds of footwear, leggings and gaiters from leather, fabrics, plastic, wood and other materials; Tanning, currying, finishing, embossing and japanning of all kinds of hides and skins and the manufacture of leather products such as luggage handbags, pocket-books, saddlery, harness whip and other articles made of leather and leather products; Manufacture from natural or synthetic rubber of all kinds of rubber products such as tubes and tyres, vulcanized footwear, industrial and mechanical rubber goods and rubber sundries such as mats, gloves, sponges and other vulcanized articles; The reclaiming of rubber from used tyres, scrap and miscellaneous waste rubber; Rebuilding, retreading and vulcanising of tyres; Dipping, mixing, rolling, cutting and related processing of natural rubber, except on rubber plantations;
 
@@ -1610,9 +1594,7 @@ Components:
 
 (2) Footwear, Leather and Rubber Products Workers Unions of Nigeria.
 
-9.
-
-National Union of Civil Engineering Construction, Furniture and Wood
+9. National Union of Civil Engineering Construction, Furniture and Wood
 
 Workers
 
@@ -1624,41 +1606,29 @@ Components:
 
 (2) National Union of Furniture, Fixture and Wood Workers.
 
-10.
-
-National Union of Electricity Workers
+10. National Union of Electricity Workers
 
 Workers in generation, transmission and distribution of electric light and other forms of energy; excluding gas for public consumption, professionals and administrative cadres.
 
-11.
-
-National Union of Food, Beverage and Tobacco Employees.
+11. National Union of Food, Beverage and Tobacco Employees.
 
 Workers engaged in manufacture of food for human consumption and of related products such as chewing gum, spices, prepared foods for animals and fowls. Slaughtering, preparation and preservation of meat. Manufacture of dairy products. Canning and preserving of fish and other sea foods. Manufacture of grain mill products; Manufacture of bakery products. Sugar factories and refineries. Manufacture of cocoa, chocolates and sugar, confectionery and miscellaneous food preparations; Distilling, rectifying and blending of spirits. Wine industries. Breweries and manufacture of malt; manufacture of non-alcoholic beverages such as soft drinks and carbonated mineral waters; Manufacture of tobacco products; Stemming, redrying and their operations connected with preparing raw tobacco left for manufacturing.
 
-12.
-
-National Union of Hotels and Personal Services Workers;
+12. National Union of Hotels and Personal Services Workers;
 
 Workers in services involving the care of the person or his apparel. Hotels, restaurants, cafes, taverns and other drinking and eating places. Laundries and laundry services, cleaning and dyeing. Barber and beauty shops, domestic services, portrait and commercial photographic studios, shops, offices and cleaning. Security services, recreational and tourist organisations in the private sector and related services.
 
-13.
-
-National Union of Petroleum and Natural Gas Workers
+13. National Union of Petroleum and Natural Gas Workers
 
 Workers in oil well and natural gas well operations including prospecting, drilling, crude oil and natural gas pipelines. Refining, distribution and marketing of natural gas, extraction oil and natural gas and petroleum products including petrol filling stations, petroleum tanker drivers, but excluding the construction of oil and gas pipelines.
 
-14.
-
-National Union of Postal and Telecommunication Employees
+14. National Union of Postal and Telecommunication Employees
 
 Workers engaged in communication services rendered to the public whether
 
 by post, telegraph, telephone or radio including the installation and maintenance of such services. But excluding professional and administrative cadres.
 
-15.
-
-National Union of Printing, Publishing and Paper Products
+15. National Union of Printing, Publishing and Paper Products
 
 Workers in private and public printing works, lithographing and publishing newspapers, periodicals. Books, maps, atlases, sheet music and directories. Manufacture of greeting cards, book-binding, paper ruling and other works related to book-binding, services for the printing trade such as typesetting, engraving, electro-typing and stereo-typing. Paper and paper board mills and the manufacture of pulp. Manufacture of press and pulp plates and utensils, paper bags, boxes and other containers, cards and envelopes and stationery, wall paper, toilet paper, straws and other articles made of wood, rags, paper and paper board.
 
@@ -1668,55 +1638,39 @@ Components:
 
 (2) National Union of Printing and Publishing Workers.
 
-16.
-
-National Union of Road Transport Workers.
+16. National Union of Road Transport Workers.
 
 All workers engaged in transportation of passengers and goods by road, excluding the transportation of petroleum by road and transportation undertaken by self employed persons.
 
-17.
-
-National Union of Shop and Distributive Employees
+17. National Union of Shop and Distributive Employees
 
 Workers in wholesale and retail trade. The re-sale (sale without transformation) of goods to usiness unit and to institutions and government. Imports and exports; Manufacturers, sales offices and agencies; Commission merchants and commodity brokers; Assembling and buying of farm products and co-operative agricultural marketing associations; Re-sale of industrial and construction materials, machinery, business and professional equipment; Re-sale (sale without transformation) of goods for personal
 
 or house-hold consumption or utilization; Consumer co-operatives.
 
-18.
-
-National Union of Textiles Garment and Tailoring Workers
+18. National Union of Textiles Garment and Tailoring Workers
 
 Workers engaged in manufacture of textile including the preparation of textile fibre for spinning, weaving and finishing, knitting mills, cordage, rope twine and thread industries; Manufacture of weaving apparel and make-up textiles. Manufacture of carpets, rugs, oil-cloth, linoleum, artificial leather, waterproofing fabrics and jute mills.
 
-19.
-
-Nigeria Civil Service Union
+19. Nigeria Civil Service Union
 
 All junior employees of the Federal and State civil service but excluding enforcement employees in the Nigerian Customs and Immigration Services Technical, typists, stenographic; Medical, nurses and midwives and recognised professional and administrative cadres.
 
-20.
-
-Nigeria Union of Civil Service Secretariat and Stenographic
+20. Nigeria Union of Civil Service Secretariat and Stenographic
 
 All typists and stenographic staff employed by the Federal and State Governments;
 
-21.
-
-Nigeria Union of Journalists
+21. Nigeria Union of Journalists
 
 All registered journalists in paid employment in media houses, except proprietors and the self-employed.
 
-22.
-
-Nigeria Union of Local Government Employees
+22. Nigeria Union of Local Government Employees
 
 All workers in the local government councils with the exclusion of teachers and the following para-medical staff in the local government health institutions:-nurses, pharmacists, radiographers, laboratory technologists, physiotherapists, occupational therapists, speech therapists, optometricians, audiometricians, limbfitters, dieticians, dental technologists and hygienists, limb makers, instrument engineer (or curators of instruments), blood donor
 
 organisers, catering officers (medical), health superintendents, stores officers(medical), leprosy control officers and inspectors, dispensing assistants, nutritionists, medical illustrators, midwives, medical entomologists, medical statistical assistants, assistant physiotherapists, physiotherapy technicians
 
-23.
-
-Nigeria Union of Mine Workers
+23. Nigeria Union of Mine Workers
 
 Workers engaged in extraction of coal, metalliferous and non-metalliferous ores excluding petroleum but including prospecting and preparing sites for the extraction of these ores. Also included are all
 
@@ -1728,43 +1682,31 @@ Components:
 
 (2) Nigeria Coal Miners Unions.
 
-24.
-
-Nigeria Union of Pensioners
+24. Nigeria Union of Pensioners
 
 All pensioners from the civil service of the
 
 Federation including local government, statutory corporations, government-owned companies, educational institutions for which the Government of the Federation is responsible; All such similar establishments. Also private sector pensioners.
 
-25.
-
-Nigeria Union of Railway Men
+25. Nigeria Union of Railway Men
 
 Workers in Nigeria Railway Transport,
 
 excluding professionals and administrative cadres.
 
-26.
-
-Nigeria Union of Teachers
+26. Nigeria Union of Teachers
 
 Teachers employed in educational institutions of all types but excluding Universities, Polytechnics, Colleges of Education and other tertiary institutions.
 
-27.
-
-Non-Academic Staff Union of Educational and Associated Institutions.
+27. Non-Academic Staff Union of Educational and Associated Institutions.
 
 All non-academic workers employed in publicly and privately owned education, research and associated institutions including university teaching hospitals except professional, administrative, medical and para-medical staff such as nurses, pharmacists, radiographers, laboratory technologists, physiotherapists, occupational therapists, speech therapists, optometricians, audiometricians, limb fitters, dieticians, dental technologists and hygienists, limb makers, instrument engineers (or curators of instruments), blood donor organisers, catering officers (medical), health superintendents, stores officers (medical), leprosy control officers and inspectors; dispensing assistants, nutritionists, medical illustrators, midwives, medical entomologists, medical social workers, x-ray technicians, medical statistical assistants, assistant physiotherapists, physiotherapy technicians.
 
-28.
-
-Radio, Television Service Union
+28. Radio, Television Service Union
 
 Workers engaged in Radio, Television, Theatre, motion picture production, distribution and projection; operation of cinemas and services allied to the foregoing including workers in the music industry and Arts Councils.
 
-29.
-
-Steel and Engineering Workers Union of Nigeria
+29. Steel and Engineering Workers Union of Nigeria
 
 Workers engaged in manufacture, assembly, sale and service of electronic, precision and electrical equipment and appliances, measuring, controlling, laboratory and scientific instruments, surgical, medical and dental instruments, optical and photographic goods, watches, clocks and horological equipment, musical instruments, security equipments; Manufacture of basic metal form into finished products such as tin cans and other tin ware, hand tools, cutlery and hardware, hollow ware, metal stampings, lighting fixtures, fabricated wire products, metal shipping containers, safes and vaults, steel springs, bolts, nuts, washers, rivets, collapsible tubes, ordinance including small and arms and accessories; Fabrication of steel works including the erection of steel works such as welding for bridges, industrial ware houses, tanks and motor lorry bodies.
 
@@ -1898,9 +1840,9 @@ Nigeria.
 
 TRADEUNIONS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-Listof Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Trade Union (Compulsory Recognition) Order.
 

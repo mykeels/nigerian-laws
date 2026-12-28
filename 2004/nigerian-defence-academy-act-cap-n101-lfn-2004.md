@@ -4,7 +4,7 @@ CAP. N101 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Status of the Academy, etc.
 
@@ -42,17 +42,17 @@ Objects of the Academy
 
 17. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Transitional provisions as to functions, etc.
 
-SECOND SCHEDULE
+### Second Schedule
 
 Nigerian Defence Academy Statute No. 1
 
-THIRD SCHEDULE
+### Third Schedule
 
 Principal officers of the Academy
 
@@ -66,17 +66,17 @@ WHEREAS the Nigerian Defence Academy was established in 1964 to give military, a
 
 AND WHEREAS the said Academy continues to conduct its activities in the best and highest military and academic tradition.
 
-1. Status of the Academy, etc.
+## 1. Status of the Academy, etc.
 
 The Nigerian Defence Academy (in this Act referred to as "the Academy") shall continue to be a military institution and shall have powers to award its own degrees in accordance with the highest academic standards as may be prescribed by the National Universities Commission.
 
-2. Mission of the Academy
+## 2. Mission of the Academy
 
 The Academy shall provide each officer cadet with the knowledge, skills and values necessary to meet the requirements of a military officer through military, academic and character development.
 
-Objects of the Academy
+## Objects of the Academy
 
-3. Objects of the Academy
+## 3. Objects of the Academy
 
 The objects of the Academy shall be to-
 
@@ -92,11 +92,11 @@ The objects of the Academy shall be to-
 
 (f) prepare officer cadets to earn degrees in those disciplines which are of special interest to the needs and aspirations of the Armed Forces of Nigeria.
 
-4. Establishment of the Nigerian Defence Academy Council
+## 4. Establishment of the Nigerian Defence Academy Council
 
 There is hereby established for the Academy a Council to be known as the Nigerian Defence Academy Council (in this Act referred to as "the Council") which shall, for all or any of the purposes of this Act, initiate or approve the policy of the Academy, and accordingly the Council may give to the Academy directions of a general or specific nature.
 
-5. Membershipof the Council
+## 5. Membershipof the Council
 
 The Council shall consist of-
 
@@ -114,21 +114,21 @@ The Council shall consist of-
 
 (g) the Permanent Secretary of the Ministry of Defence who shall be a member and Secretary to the Council.
 
-6. Meetings of the Council
+## 6. Meetings of the Council
 
 The Council shall meet as and when necessary for the performance of its functions under this Act, and shall meet at least once a year in accordance with the provisions of the First Schedule to this Act.
 
-7. Implementation of policy
+## 7. Implementation of policy
 
 (1) No policy initiated in any way other than as provided for in section 4 of this Act shall be implemented without prior reference to and approval of the Council.
 
 (2) The deliberations of the Council shall not be inquired into by any court of law.
 
-8. Boards and committees
+## 8. Boards and committees
 
 There is hereby established for the Academy, the boards, committees and other bodies whose composition and functions shall be as provided in the Second Schedule to this Act.
 
-9. Appointment of the Commandant
+## 9. Appointment of the Commandant
 
 (1) There shall be appointed for the Academy, a Commandant, whose appointment and removal from office shall be in accordance with military posting, and who shall be responsible to the Council for-
 
@@ -154,19 +154,19 @@ There is hereby established for the Academy, the boards, committees and other bo
 
 Provided that nothing in this Act shall be deemed to detract from the military powers of command of the Commandant.
 
-10. Appointment of the Deputy Commandant
+## 10. Appointment of the Deputy Commandant
 
 There shall be appointed for the Academy a Deputy Commandant, whose appointment and removal from office shall be in accordance with military posting, and who shall assist the Commandant in the running of the Academy in accordance with the provisions of this Act.
 
-11. Appointment of other staff
+## 11. Appointment of other staff
 
 There shall be appointed for the Academy, other members of staff, in accordance with the provisions of the Third Schedule to this Act.
 
-12. Power to create offices and department
+## 12. Power to create offices and department
 
 Notwithstanding the provisions of the Third Schedule to this Act, the Council shall have power to create any office or department, necessary for the efficient running of the Academy.
 
-13. Posting of staff to the Academy
+## 13. Posting of staff to the Academy
 
 (1) The Nigerian Army, Navy and Airforce may post officers, soldiers, rating and airmen, from time to time, to fill administrative, teaching and other military or academic vacancies in the Academy.
 
@@ -174,19 +174,19 @@ Notwithstanding the provisions of the Third Schedule to this Act, the Council sh
 
 (3) Newly appointed members of staff of the Academy shall, unless exempted by the Minister, take such oaths as to secrecy and other members as the Minister may, from timeto time, direct.
 
-14. Commissioning of cadet
+## 14. Commissioning of cadet
 
 (1) A cadet shall be commissioned by the Order of the President after satisfying all military and academic requirements as provided in this Act.
 
 (2) Any cadet withdrawn before commissioning on disciplinary grounds or such other grounds except on medical or compassionate reasons shall not be granted the use of the Academy degree certificate or transcript, as the case may be.
 
-15. Union activities
+## 15. Union activities
 
 (1) No civilian personnel employed in any capacity, whether or not a member of a trade union, shall engage or take part in any union activities.
 
 (2) Any civilian personnel who contravenes the provisions of subsection (I) of this section, is guilty of an offence and liable on conviction to a fine of not less than N5,OOO or more than N20,OOO or to imprisonment for a term of not less than six months or to both such fine and imprisonment.
 
-16. Interpretation
+## 16. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -196,13 +196,15 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means Minister charged with responsibility for defence matters.
 
-17. Short title
+## 17. Short title
 
 This Act may be cited as the Nigerian Defence Academy Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 6.]
+## First Schedule
+
+[Section 6.]
 
 Transitional provisions as to functions, etc.
 
@@ -212,13 +214,13 @@ Transitional provisions as to functions, etc.
 
 3. Subject to any direction to the contrary, which may be given in that regard by the Council, any person who was a member of the staff of or was employed by the Nigerian Defence Academy, Kaduna before the coming into effect of this Act shall become the holder of the appointment at the Academy with such status, designation and functions which correspond as nearly as may be to those which appertained to him as member of staff or such an employee.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 8.]
 
 Nigerian Defence Academy Statute No. 1
 
-ARRANGEMENT OF ARTICLES
+## Arrangement of Articles
 
 ARTICLE
 
@@ -254,7 +256,7 @@ ARTICLE
 
 Nigerian Defence Academy Statute No. 1
 
-The Academy Board
+## The Academy Board
 
 1. The Academy Board shall consist of-
 
@@ -282,7 +284,7 @@ The Academy Board
 
 (l) the Registrar of the Academy, who shall be the Secretary.
 
-Functions of the Academy Board
+## Functions of the Academy Board
 
 2. (1) The Academy Board shall have the power to approve curricula and programmes taught or to be taught in the Academy.
 
@@ -290,7 +292,7 @@ Functions of the Academy Board
 
 (3) The decisions of the board on all matters pertaining to training, assessment, certification, promotion, relegation and withdrawal of cadets, shall be final and shall not be enquired into by any court of law.
 
-The Academy Advisory Council
+## The Academy Advisory Council
 
 3. (1) The Academy Advisory Council shall consist of-
 
@@ -322,7 +324,7 @@ The Academy Advisory Council
 
 (2) It shall be the function of the Academy Advisory Council to advise the Academy on any matter relating to training policies and programmes.
 
-The Academy Co-ordination Committee
+## The Academy Co-ordination Committee
 
 4. (1) The Academy Co-ordination Committee shall consist of-
 
@@ -358,7 +360,7 @@ The Academy Co-ordination Committee
 
 (vi) deserve to be withdrawn from the Academy for poor performance.
 
-The Military Training Committee
+## The Military Training Committee
 
 5. (1) The Military Training Committee shall consist of-
 
@@ -416,7 +418,7 @@ The Military Training Committee
 
 (g) deserve to be withdrawn from the Academy for poor performance.
 
-The Academic Committee
+## The Academic Committee
 
 6. (1) There shall be an Academic Committee which shall have control of the academic affairs to the Academy and be responsible, subject to the control of the Academy Board, for all academic matters.
 
@@ -468,7 +470,7 @@ The Academic Committee
 
 (g) any other functions assigned to it, from time to time, by the Academy Board.
 
-The Academic Durbar
+## The Academic Durbar
 
 7. (1) There shall be an Academic Durbar, whose membership shall consist of all members of the academic staff and graduate members of the administrative staff, with the Commandant or the Deputy Commandant, as the chairman.
 
@@ -480,7 +482,7 @@ The Academic Durbar
 
 (5) The functions of the Academic Durbar shall not include those of an association of University teachers concerned with salaries and conditions of service, nor a staff club, concerned with general amenities of social activities, it shall only be concerned with all matters affecting the academic well-being of the Academy.
 
-Rules and procedure for meetings of the Academic Durbar
+## Rules and procedure for meetings of the Academic Durbar
 
 8. (1) The Council shall maintain a Register containing the names of all members of the Academic Durbar, which shall be kept by the Academy Registrar.
 
@@ -492,7 +494,7 @@ Rules and procedure for meetings of the Academic Durbar
 
 (5) The composition of this standing committee shall be as directed by the Commandant or the Deputy Commandant.
 
-Organisation of the academic work of the Academy and Faculty Boards
+## Organisation of the academic work of the Academy and Faculty Boards
 
 9. (1) Each Faculty shall be divided into such number of departments as may be prescribed.
 
@@ -544,7 +546,7 @@ The Dean of Faculty, etc.
 
 (e) conduct which the Commandant considers to be generally of such nature as to render the continuous appointment or service of the person concerned prejudicial or detrimental to the interest of the Academy.
 
-Appointment of principal officers of the Academic Branch
+## Appointment of principal officers of the Academic Branch
 
 11. (1) When a vacancy occurs in the office of the Academy Registrar, Academy Librarian or Directors of non-academic positions, a Selection Committee shall be constituted, consisting of-
 
@@ -600,7 +602,7 @@ Miscellaneous staff provisions
 
 13 The terms and conditions of service, including those relating to remuneration, allowances, benefits and discipline of the administrative, professional and technical staff shall be as provided in the Act or the conditions of service of senior academic and non-academic staff, as prescribed, from time to time, by the Academy Council as the case may be.
 
-Interpretation
+## Interpretation
 
 14. In this Statute, the expression "the Act" means the Nigerian Defence Academy Act and any expression defined in the Act, has the same meaning as in this Statute.
 
@@ -608,7 +610,9 @@ Short title and commencement
 
 15. This Statute may be cited as the Nigerian Defence Academy Statute No 1 and shall be deemed to have come into force on 1st September, 1984.
 
-THIRD SCHEDULE [Section 11, 12.]
+## Third Schedule
+
+[Section 11, 12.]
 
 Principal officers of the Academy
 

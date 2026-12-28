@@ -4,7 +4,7 @@ CAP. I8 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment and composition of Industrial Inspectorate Division.
 
@@ -30,9 +30,9 @@ ARRANGEMENT OF SECTIONS
 
 12. Short title.
 
-SCHEDULE
+### Schedule
 
-FIRST SCHEDULE
+### First Schedule
 
 FORM 1
 
@@ -42,7 +42,7 @@ FORM 11
 
 Certificate of acceptance
 
-SECOND SCHEDULE
+### Second Schedule
 
 Matters about which a person may be required to submit returns under section 6
 
@@ -52,7 +52,7 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 [9th October, 1970] [Commencement.]
 
-1. Establishment and composition of Industrial Inspectorate Division
+## 1. Establishment and composition of Industrial Inspectorate Division
 
 (1)There shall be established as an integral part of the Federal Ministry of Industries division to be known as the Industrial Inspectorate Division (hereafter in this Act referred to as "the division") which shall, subject to the overall control and direction of the Minister, have the powers and exercise the functions conferred by or under this Act.
 
@@ -64,7 +64,7 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 (4)Any person who may be appointed as a Director or inspector shall have such qualifications and experience as are appropriate for a person required to perform the functions conferred by or under this Act.
 
-2. Duties of the Division
+## 2. Duties of the Division
 
 (1) Itshall be the duty of the division generally to carry out investigations into any proposed, new and existing undertaking involving any proposed capital expenditure, and in particular, for the purposes of determining the investment valuation of the undertaking, that is -
 
@@ -78,7 +78,7 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 (b) as far as possible prepare and keep records of all industrial plants and equipment in the country, their value and the value of similar plants and equipment in other countries.
 
-3. Notice of intention to incur capital expenditure, etc.
+## 3. Notice of intention to incur capital expenditure, etc.
 
 (1) As from the commencement of this Act, any person proposing‐
 
@@ -102,7 +102,7 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 (4) Any person who fails to comply with subsection (1) of this section shall, unless he proves that he had reasonable excuse for the failure, be guilty of an offence and liableon conviction to a fine of one thousand naira.
 
-4. Arbitration
+## 4. Arbitration
 
 (1) Any person disputing a finding of the Director relative to the investment valuation of any matter concerning his undertaking may require the matter to be submitted to arbitration and the dispute shall be resolved in the following manner, that is to say‐
 
@@ -122,7 +122,7 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 [Cap. A18.]
 
-5. Certificate of acceptance or decision of arbitration to be binding
+## 5. Certificate of acceptance or decision of arbitration to be binding
 
 (1) Where, in exercise of any of the functions conferred by or under any law, any of the bodies mentioned in subsection (2) of this section has to take account of any fact and‐
 
@@ -138,7 +138,7 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 (c) any department of the Government of the Federation or of a State.
 
-6. Returns
+## 6. Returns
 
 (1) The Director may, by notice in writing served on any person carrying on an undertaking require that person to furnish in such form as may be prescribed information on such of the matters set out in the Second Schedule to this Act (hereinafter in this Act referred to as "the returns") as the Director may specify.
 
@@ -146,13 +146,13 @@ An Act to establish the Industrial Inspectorate Division in the Federal Ministry
 
 (2) A person required to furnish returns pursuant to subsection (1) of this section, shall, within two months of the date of the notice from the Director, comply with the notice.
 
-7. Offences relating to returns
+## 7. Offences relating to returns
 
 (1) If any person required furnishing returns pursuant to section 6 of this Act fails to furnish those returns as required under this Act, he shall be guilty of an offence and liable on conviction to a fine of two hundred naira or in the case of a second or subsequent offence to a fine of four hundred naira.
 
 (2)If a person, in purported compliance with a requirement to furnish returns as specified in subsection (1) of this section, knowingly or recklessly makes any statementin the returns which is false in any material particular, he shall be guilty of an offence and liable on conviction to a fine of four hundred naira or imprisonment for a term of two years or to both such fine and imprisonment.
 
-8. Power to enter business premises and obtain information, etc.
+## 8. Power to enter business premises and obtain information, etc.
 
 For the purpose of carrying out any of his functions under this Act the Director or any inspector authorised by him in writing‐
 
@@ -160,11 +160,11 @@ For the purpose of carrying out any of his functions under this Act the Director
 
 (b) shall be entitled to require from the directors or other officers of the undertaking such information and explanation as may be required for the performance of any duty conferred under this Act.
 
-9. Offences by bodies corporate
+## 9. Offences by bodies corporate
 
 Where an offence under this Act which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary or other official of the body corporate, or any person purporting to act in any such capacity, he as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-10. Regulations
+## 10. Regulations
 
 The Minister may, make such regulations as may be required from time to time, for carrying into effect the object of this Act and, without prejudice to the foregoing, he may by regulations‐
 
@@ -172,7 +172,7 @@ The Minister may, make such regulations as may be required from time to time, fo
 
 (b) amend, alter or vary any of the forms contained in the First Schedule to this Act.
 
-11. Interpretation
+## 11. Interpretation
 
 In this Act, except where the context otherwise requires‐
 
@@ -188,13 +188,13 @@ In this Act, except where the context otherwise requires‐
 
 "Undertaking" means any undertaking carried on by way of trade or business for the production of goods or services for sale and requiring the use of industrial machinery nd other equipment, plants, buildings and other permanent or temporary fixtures on land.
 
-12. Short title
+## 12. Short title
 
 This Act may be cited as the Industrial Inspectorate Act.
 
 INDUSTRIAL INSPECTORATE ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

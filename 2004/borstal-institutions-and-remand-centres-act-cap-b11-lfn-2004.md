@@ -4,77 +4,49 @@ CAP. B11 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Section
 
 Section
 
-### Part I: Preliminary
+### Part I : Preliminary
 
-1
+1. Short title, commencement and application
 
-Short title, commencement and application
+2. Interpretation
 
-2
+### Part II : Establishment and Government of Remand Centres and Borstal institutions
 
-Interpretation
+3. Minister May by order constitute and discontinue remand centres and borstal institutions
 
-### Part II: Establishment and Government of Remand Centres and Borstal institutions
+4. Regulations
 
-3
-
-Minister May by order constitute and discontinue remand centres and borstal institutions
-
-4
-
-Regulations
-
-5
-
-Standing orders
+5. Standing orders
 
 ### Part III
 
-6
+6. Director of Prisons to have charge of remand centres and Borstal institutions
 
-Director of Prisons to have charge of remand centres and Borstal institutions
+7. Officers of remand centres and Borstal institutions
 
-7
+8. Visitors and visiting committees
 
-Officers of remand centres and Borstal institutions
+9. Voluntary visitors
 
-8
+### Part IV : Miscellaneous
 
-Visitors and visiting committees
+10. Application of Prisons Act
 
-9
+11. Facilities for observation in remand centres
 
-Voluntary visitors
+12. Transfer from borstal institution to prison
 
-### Part IV: Miscellaneous
+13. Release and supervision after borstal training
 
-10
+14. Prison officers’ reward fund
 
-Application of Prisons Act
-
-11
-
-Facilities for observation in remand centres
-
-12
-
-Transfer from borstal institution to prison
-
-13
-
-Release and supervision after borstal training
-
-14
-
-Prison officers’ reward fund
-
-Schedule
+### Schedule
 
 Borstal Training
 
@@ -86,13 +58,13 @@ An Act to provide for the establishment of borstal institutions and remand centr
 
 COMMENCEMENT: [1st April, 1962]
 
-### PART I: Preliminary
+## PART I : Preliminary
 
 Short title
 
 1. This Act may be cited as the borstal Institutions and Remand Centres Act.
 
-Interpretation
+### Interpretation
 
 2. In this Act, unless the context otherwise requires−
 
@@ -108,9 +80,9 @@ Interpretation
 
 "Remand centre" means any building or place or any part thereof, declared to be a remand centre under section 3 of this Act.
 
-### PART II: Establishment and government of remand centres and borstal institutions
+## PART II : Establishment and government of remand centres and borstal institutions
 
-Minister may by order constitute and discontinue remand centres and borstal institutions
+### Minister may by order constitute and discontinue remand centres and borstal institutions
 
 3. (1) The Minister may by order declare any building or place situated on land which has been set aside or acquired for the public purpose of the Federation to be−
 
@@ -122,7 +94,7 @@ Minister may by order constitute and discontinue remand centres and borstal inst
 
 (3) A prison or any part of a prison shall not be deemed to be discontinued as a prison by reason only that it has been declared to be a remand centre or borstal institution under subsection (1).
 
-Regulations
+### Regulations
 
 4. (1) The President may by regulation prescribe or provide for-
 
@@ -144,25 +116,25 @@ Regulations
 
 (2) Regulationsmade under subsection (1) of this section may provide that any regulations made under the Prisons Act shall apply in relation to remand centres or borstal institutions as they apply in relation to prisons, subject to such adaptations and modifications as may be prescribed.
 
-Standing orders
+### Standing orders
 
 5. (1) Standing orders made under section 7 of the Prisons Act for the good order, discipline and welfare of prisons, shall apply in relation to remand centres and borstal institutions as they apply in relation to prisons, subject to such adaptations and modifications as the Director may, with the approval of the Minister, make by standing orders, and shall be binding on all prison officers employed in remand centres or borstal institutions.
 
 (2) Standingorders made under subsection (1) of this section need not be published in the Federal Gazette.
 
-### PART III: Officers, etc.
+## PART III : Officers, etc.
 
-Director of Prisons to have charge of remand centres and borstal institutions
+### Director of Prisons to have charge of remand centres and borstal institutions
 
 6. The Director shall have the general charge and superintendence of remand centres and borstal institutions in the whole or such part of the Federation as the Minister may direct.
 
-Officers of remand centres and borstal institutions
+### Officers of remand centres and borstal institutions
 
 7. (1) Prison officers may be required to carry out duties in relation to remand centres and borstal institutions.
 
 (2) Anyprison officer so required shall not be deemed to cease to be a prison officer within the meaning of the Prisons Act, by reason only of such requirement.
 
-Visitors and visiting committees
+### Visitors and visiting committees
 
 8. (1) The Minister may, after consultation with the appropriate Commissioner of the State concerned, by notice in the Federal Gazette, appoint such persons as he may think fit to be visitors in relation to such remand centres and borstal institutions as may be specified in the notice.
 
@@ -190,37 +162,37 @@ Visitors and visiting committees
 
 (6) Theprovisions of this section which appoint officers or authorities of States to be visitors shall not come into operation in respect of any State until the President shall have signified in the Federal Gazette the consent of the Governor of the State thereto.
 
-Voluntary visitors
+### Voluntary visitors
 
 9. The Director may authorize such persons as he may think fit as voluntary visitors to carry out such functions and duties in relation to remand centres and borstal institutions as may be prescribed.
 
-### PART IV: Miscellaneous
+## PART IV : Miscellaneous
 
-Application of Prisons Act
+### Application of Prisons Act
 
 10. Exceptas otherwise provided by this Act, the Prisons Act, shall, subject to such adaptations and modifications as the President may make by regulations under section 4 of this Act, apply in relation to remand centres and borstal institutions and to inmates as it applies in relation to prisons and prisoners.
 
-Facilities for observation in remand centres
+### Facilities for observation in remand centres
 
 11. TheMinister shall cause to be provided in remand centres facilities for the observation of any person detained therein on whose physical or mental condition a medical report is required for the assistance of a court in determining the most suitable method of dealing with his case.
 
-Transfer from borstal institution to prison
+### Transfer from borstal institution to prison
 
 12. Ifa person detained in a borstal institution is reported to the Minister by the Director to be incorrigible, or to be exercising a bad influence on the other inmates of the institution, the Minister may direct that the said person shall be detained in a prison for such term, not exceeding the unexpired portion of the term for which the said person is then liable to be detained in a borstal institution, as the Minister may determine; and for the purpose of this Act, the said person shall be treated as if he had been sentenced to imprisonment for that term:
 
 Provided that no such report by the Director to the Minister shall be made earlier than six months following the date of the sentence of the person concerned to borstal training.
 
-Release and supervision after borstal training
+### Release and supervision after borstal training
 
 13. Subjectto the provisions of section 12 of this Act, a person sentenced to borstal training shall be detained in a borstal institution and after his release therefrom shall be subject to supervision in accordance with the provisions of the Schedule to this Act.
 
-Prison Officers' Reward Fund
+### Prison Officers' Reward Fund
 
 14. Allfines and forfeitures of pay inflicted upon prison officers carrying out duties in relation to a remand centre or borstal institution for offences against discipline under regulations or standing orders made or applicable under this Act shall be paid into the Prison Offices' Reward Fund established under section 13 of the Prisons Act, to be applied in accordance with the provisions of that section.
 
 _________________
 
-SCHEDULE
+## Schedule
 
 Borstal Training
 
@@ -250,9 +222,9 @@ Provided that−
 
 BORSTAL INSTITUTIONS AND REMAND CENTRES ACT
 
-SUBSIDIARY LEGISLATIONS
+## Subsidiary Legislations
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Borstal Institutions and Remand Centres Regulations.
 
@@ -260,11 +232,11 @@ List of Subsidiary Legislation
 
 3. Notice of Assent.
 
-BORSTAL INSTITUTIONS AND REMAND CENTRES REGULATIONS
+### BORSTAL INSTITUTIONS AND REMAND CENTRES REGULATIONS
 
 [L.N. 67 of 1962.]
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
 REGULATION
 
@@ -274,7 +246,7 @@ REGULATION
 
 3. Application of regulations under the Prisons Act.
 
-### PART 1: Borstal institutions
+##### PART 1 : Borstal institutions
 
 (i) Training
 
@@ -534,7 +506,7 @@ REGULATION
 
 122. Voluntary visitors' book.
 
-### PART II: Remand centres
+##### PART II : Remand centres
 
 123. Purpose.
 
@@ -558,13 +530,13 @@ REGULATION
 
 133. Withdrawal of privilege of a detainee.
 
-SCHEDULES
+##### Schedules
 
-First Schedule
+##### First Schedule
 
-### PART I: Ordinary diet
+##### PART I : Ordinary diet
 
-### PART II: Restricted diet
+#### PART II : Restricted diet
 
 SECOND SCHEDULE: Clothing
 
@@ -572,7 +544,7 @@ THIRD SCHEDULE: Offences
 
 FOURTH SCHEDULE: Punishments
 
-BORSTAL AND REMAND CENTRE REGULATIONS
+### BORSTAL AND REMAND CENTRE REGULATIONS
 
 Under section4
 
@@ -608,7 +580,7 @@ Application of regulations under the Prisons Act
 
 3. Regulations made under the Prisons Act, shall apply in relation to remand centres or borstal institutions as they apply in relation to prisons subject to such adaptations and modifications as may be prescribed.
 
-### PART I: Borstal institutions
+#### PART I : Borstal institutions
 
 (i) Training
 
@@ -1346,7 +1318,7 @@ Voluntary visitors' book
 
 122. The Superintendent shall provide in the borstal a voluntary visitors' book in which each voluntary visitor shall record visits made by him to the borstal; and it shall be the duty of the Superintendent to examine and countersign from time to time the recordings of each voluntary visitor in the book.
 
-### PART II: Remand centres
+#### PART II : Remand centres
 
 Purpose
 
@@ -1428,13 +1400,13 @@ Withdrawal of privilege of a detainee
 
 133. Any provision of this Part of these Regulations which in the opinion of the Director is in the nature of a privilege may at any time in respect of an individual detainee be withdrawn by the Director; if he is satisfied that such privilege has been abused by the individual concerned.
 
-SCHEDULES
+#### Schedules
 
-FIRST SCHEDULE
+#### First Schedule
 
 [Regulations 76 and 128.]
 
-### PART I: Ordinary diet
+##### PART I : Ordinary diet
 
 MONDAY
 
@@ -1602,7 +1574,7 @@ Palm Oil 28.3495 grams
 
 Farina(Garri) 113.399grams
 
-### PART II
+##### PART II
 
 [Regulations 27, 28 and 79 (2).]
 
@@ -1618,7 +1590,7 @@ Restricted diet
 
 2. No inmate who has been on restricted diet shall be placed upon this diet for a fresh period until an interval has elapsed equal to the period already passed by the inmate on restricteddiet.
 
-SECOND SCHEDULE
+#### Second Schedule
 
 [Regulation 80.]
 
@@ -1700,7 +1672,7 @@ THIRD SCHEDULE: Offences
 
 28. Absence from his quarter or station without proper authority.
 
-FOURTH SCHEDULE
+#### Fourth Schedule
 
 [Regulation 95.]
 
@@ -1742,7 +1714,7 @@ Provided the amount of payment recovered from a stoppage from an offender's pay 
 
 9. Caution.
 
-DELEGATION OF POWERS ORDER
+### DELEGATION OF POWERS ORDER
 
 [L.N. 181 of 1962.]
 

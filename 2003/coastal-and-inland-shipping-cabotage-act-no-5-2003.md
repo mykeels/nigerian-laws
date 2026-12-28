@@ -6,7 +6,7 @@ Act No. 5 of 2003
 
 An Act to restrict the use of Foreign vessels in Domestic Coastal trade to promote the Development of Indigenous Tonnage and to establish a Cabotage Vessel Financing Fund; and for related matters]
 
-## ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART 1 - Short title and Interpretation
 
@@ -136,7 +136,7 @@ An Act to restrict the use of Foreign vessels in Domestic Coastal trade to promo
 
 55. Savingsas to Court Proceedings.
 
-SCHEDULE
+### Schedule
 
 Repeals and Amendment
 
@@ -148,13 +148,13 @@ An Act to restrict the use of Foreign vessels in Domestic Coastal trade to promo
 
 [30th April, 2003] [Commencement.]
 
-### PART I - Short title and Interpretation
+## PART I - Short title and Interpretation
 
-1. Short title
+### 1. Short title
 
 This Act may be cited as the coastal and inland shipping (Cabotage) Act, 2003.
 
-2. Interpretation
+### 2. Interpretation
 
 In this Act -
 
@@ -212,33 +212,33 @@ In this Act -
 
 "wholly owned Nigerian vessel" means a vessel which is owned and registered in Nigeria whose 64 shares are beneficially owned by Nigerian citizens or a company registered in Nigeria with 100 per centum of its share capital beneficially owned by Nigerian citizens and the share in the vessel and the ship owning company shall be held by Nigerian citizens free from any trust or obligation in favor of non-Nigerians.
 
-### PART II - Restriction of vessel in Domestic Coastal Trade
+## PART II - Restriction of vessel in Domestic Coastal Trade
 
-3. Prohibition
+### 3. Prohibition
 
 A vessel other than a vessel wholly owned and manned by a Nigerian citizens, built and registered in Nigeria shall not engage in the domestic coastal carriage or cargo and passengers within the Coastal Territorial Inland Waters, Island or any point within the waters of the Exclusive Economic Zone of Nigeria.
 
-4. Restriction on towage
+### 4. Restriction on towage
 
 (1) A tug or vessel not wholly owned by a person who is a Nigerian citizen shall not tow any vessel from or to any port or point in Nigerian waters, or tow any vessel carrying any substance whatsoever whether of value or not or any dredge material whether or not it has commercial value from a port or point within Nigerian waters.
 
 (2) Nothing in this section shall preclude a foreign vessel from rendering assistance to persons, vessel or aircraft in danger or distress in Nigerian waters.
 
-5. Carriage of petroleum products and ancillary services.
+### 5. Carriage of petroleum products and ancillary services.
 
 A vessel tug or barge of whatever type other than a vessel, tug and barge whose beneficial ownership resides wholly in a Nigerian citizen shall not engage in the carriage of materials or supply services to and from oil rig, platforms and installations whether offshore or onshore or within any ports or points in Nigerian waters.
 
-6. Navigation in inland waters
+### 6. Navigation in inland waters
 
 A vessel of whatever type or size shall not engage in domestic trading in the inland waters of Nigeria except as a vessel that is wholly owned by Nigerian citizens.
 
-7. Rebuilt vessels
+### 7. Rebuilt vessels
 
 (1) In the case of rebuilding a vessel, such vessel, shall be eligible for sabotage services if the entire rebuilding including the construction of any major components of the hull or superstructure of the vessels is effected in Nigeria.
 
 (2) Vessel built in a foreign yard but forfeited to any Nigerian Governmental authority for breach of any laws of Nigeria or captured as war prizes are exempted from the Nigerian built requirement.
 
-8. Application to foreign vessels
+### 8. Application to foreign vessels
 
 (1) Section3-6 apply to every foreign vessel except any foreign vessel that is -
 
@@ -252,23 +252,23 @@ A vessel of whatever type or size shall not engage in domestic trading in the in
 
 (2) Notwithstanding the provisions of subsection (1) , the requirement for ministerial determination shall not apply to any vessel engaged in salvage operations for the purpose of rendering assistance to person, vessels or aircraft in danger or distress in Nigerian waters.
 
-### PART III - Waivers
+## PART III - Waivers
 
-9. Waiver on Wholly Nigerian Ownership
+### 9. Waiver on Wholly Nigerian Ownership
 
 The Minister may on the receipt of an application grant a waiver to a duly registered vessel on the requirement for a vessel under this Act to be wholly owned by Nigerian citizens where he is satisfied that there is no wholly Nigerian owned vessel that is suitable and available to provide the services or perform the activity described in the application.
 
-10. Waiver on manning Requirement
+### 10. Waiver on manning Requirement
 
 The Minister may on the receipt of an application grant a waiver to a duly registered vessel on the requirement for a vessel under this Act to be wholly manned by Nigerian citizens where he is satisfied that there is no qualified Nigerian officer or crew for the position specified in the application.
 
-11. Waiver on Nigerian built Vessels
+### 11. Waiver on Nigerian built Vessels
 
 (1) The Minister may on the receipt of an application grant a waiver to a duly registered vessel on the requirement for a vessel under this act to be built in Nigeria where he is satisfied that no Nigerian Shipbuilding Company has the capacity to construct the particular type and size of vessel specified in the application.
 
 (2) The Ministry shall immediately after the commencement of this Act compile and publish information on the type, size and characteristic of vessels and craft which are built in Nigeria.
 
-12. Order for granting of waivers
+### 12. Order for granting of waivers
 
 Where the circumstances described in Sections 9-11 apply, and the Minister has determined that a waiver be granted, the order for granting the waiver shall be -
 
@@ -280,19 +280,19 @@ Where the circumstances described in Sections 9-11 apply, and the Minister has d
 
 (b) in the second instance, to any vessel registered in Nigeria and owned by a shipping company registered in Nigeria provided that the applicant shall comply with all the relevant provisions of this Act.
 
-13. Duration of a waiver.
+### 13. Duration of a waiver.
 
 A waiver granted under this Act shall specify the period of time for which it shall be valid, which period shall not in any circumstance exceed one (1) year.
 
-14. Minister to issue guidelines on waivers
+### 14. Minister to issue guidelines on waivers
 
 (1) The Minister shall immediately after the commencement of this Act, establish and publish the criteria and guidelines for the issuance of waivers under this Act.
 
 (2) The waiver system provided for under this Act may be reviewed after five (5) years from the commencement of this Act by the National Assembly.
 
-### PART IV - Licence to Foreign Vessel
+## PART IV - Licence to Foreign Vessel
 
-15. Grant of licence to foreign vessels and conditions
+### 15. Grant of licence to foreign vessels and conditions
 
 (1) Upon application for a licence by a person resident in Nigeria acting on behalf of a foreign owned vessel, the Minister may issue a restricted license for the foreign owned vessel to be registered for participation in the Coastal Trade, where the Minister is satisfied that-
 
@@ -314,7 +314,7 @@ A waiver granted under this Act shall specify the period of time for which it sh
 
 (4) The licence issued under subsection (1) shall be carried on board the vessel at all times.
 
-16. Terms and conditions of licence
+### 16. Terms and conditions of licence
 
 (1) The Minister may issue a licence under section 15 subject to any terms and conditions that the Minister considers appropriate including without restricting the generality of the foregoing terms and conditions respecting-
 
@@ -324,11 +324,11 @@ A waiver granted under this Act shall specify the period of time for which it sh
 
 (2) Any license granted under section 15 shall be for a fee and the minister shall, by a notice in the Gazette, specify the amount of the license fee and the terms thereof.
 
-17. Duration of licence
+### 17. Duration of licence
 
 A license issued pursuant to section 15 to a foreign vessel shall set out the period of time for which it is valid, which period shall not exceed one (1) year or the term of any certificate or the document referred to in section 15(1) (e) provided that the license term shall not in any circumstance exceed one year.
 
-18. Suspension, cancellation and variation of licence.
+### 18. Suspension, cancellation and variation of licence.
 
 The Minister may by order, suspend or cancel a licence or vary the terms and conditions of a licence where-
 
@@ -338,21 +338,21 @@ The Minister may by order, suspend or cancel a licence or vary the terms and con
 
 (c) it is expedient to cancel, suspend or vary the license or permit for reasons of national or public interest.
 
-19. Tarriff on licence
+### 19. Tarriff on licence
 
 Where it is deemed expedient to grant a licence in conformity with the provision of this Act, the Minister shall impose a tariff on the vessel as a condition for granting the waiver.
 
-20. Minister to issue guidelines on licence
+### 20. Minister to issue guidelines on licence
 
 The Minister shall immediately after the commencement of this Act, establish and publish the criteria and guidelines for the issuance of licences under this Act.
 
-21. Operating without licence
+### 21. Operating without licence
 
 A foreign owned and foreign-crewed vessels shall not participate in the domestic coastal trade without the license and authorization required by the provisions of this Act.
 
-### PART V - Registration
+## PART V - Registration
 
-22. Registration
+### 22. Registration
 
 (1) Notwithstanding the provisions of any other laws and subject to section 47, every vessel intended for use under this Act shall be duly registered by the Registrar of Ships in the Special Register for Vessels and Ship Owning Companies engaged in Cabotage and shall meet all the requirements for eligibility as set forth under this Act and its amendments to the extent that the said Merchant Shipping Act is not inconsistent with the provisions of this Act.
 
@@ -390,7 +390,7 @@ A foreign owned and foreign-crewed vessels shall not participate in the domestic
 
 (m) any other craft or vessel used for carriage on, through or underwater of persons, property or any substance whatsoever.
 
-23. Ownership requirements
+### 23. Ownership requirements
 
 (1) Subject to sections 9-12 a vessel shall not be registered for use in the domestic trade unless the minister is satisfied that-
 
@@ -418,7 +418,7 @@ A foreign owned and foreign-crewed vessels shall not participate in the domestic
 
 (iv) by any other means whatsoever control of any interest in the company in excess of 40 per centum is conferred upon or permitted to be exercised by any person who is not a citizen of Nigeria.
 
-24. Proof of ownership
+### 24. Proof of ownership
 
 In the performance of his duties under this part, the Minister shall take due care and carry out adequate investigation to ascertain the true ownership of vessels and ship owning companies and shall issue guidelines for determination thereof which shall include-
 
@@ -436,7 +436,7 @@ In the performance of his duties under this part, the Minister shall take due ca
 
 (g) suchfurther requirements as the Minister may specify.
 
-25. Deletion from Registry
+### 25. Deletion from Registry
 
 Any vessel registered, granted a licence or permit in accordance with the provisions of this Act shall be deleted from the registry where it is determined that-
 
@@ -444,7 +444,7 @@ Any vessel registered, granted a licence or permit in accordance with the provis
 
 (b) the required certification and documentation has expired or it is no longer eligible for registration under the Merchant Shipping Act or under this Act.
 
-26. Citizen requirement for ship financing
+### 26. Citizen requirement for ship financing
 
 (1) In the case of ship mortgage or ship financing by financial institutions a vessel would be eligible for registration under this Act where the following requirements are satisfied-
 
@@ -454,23 +454,23 @@ Any vessel registered, granted a licence or permit in accordance with the provis
 
 (2) In addition to the requirements under subsection (1) , the charterer or mortgagee shall before registration produce an affidavit sworn to by the financial institutions in a court of superior records certifying that the financial institution’s interest is solely and primarily a financial investment without the ability and intent to contract the vessel’s operation to a non- citizen and that it does not derive a majority of its aggregate revenue from the operation or management of the vessel.
 
-27. Temporary registration
+### 27. Temporary registration
 
 The Minister shall immediately after the commencement of this Act issue regulations and guidelines which shall permit foreign owned vessels engaged in the domestic trade, a temporary registration in the Nigerian Registry, which registration shall cover the duration of the contract for which the vessels are employed.
 
-28. Age of Vessels
+### 28. Age of Vessels
 
 Any vessel registered under this Nigerian Registry at the date of coming into force of this Act and who is over 15 years old shall continue to be eligible for participation in the coastal trade for a period of five years after the commence of this Act provided the vessel possesses a certificate of registry and a certificate of seaworthiness from a recognised classification authority.
 
-### PART VI - Enforcement
+## PART VI - Enforcement
 
-29. Special Register
+### 29. Special Register
 
 (1) For the purpose of enforcing this Act, the Minister shall maintain in the office of the Registrar of Ships a separate Register for vessels intended for use in the domestic and inland waters trade under this Act to be called Special Register for Vessels.
 
 (2) Notwithstanding the provisions of any other laws, the Register for vessels involved in the coastal and inland waters trade under subsection (1) of this section shall be for both large and small vessels.
 
-30. Enforcement unit and officers
+### 30. Enforcement unit and officers
 
 (1) The Minister shall immediately after the commencement of this Act create an enforcement unit within the National Maritime Authority with appropriate operational guidelines and shall designate the officers in that unit as enforcement officers.
 
@@ -478,7 +478,7 @@ Any vessel registered under this Nigerian Registry at the date of coming into fo
 
 (3) In carrying out the duties and functions of an enforcement officer under this Act, an enforcement officer shall, if so requested, produce the identity card referred to in subsection(2) of this section to the person appearing to be in charge of any ship in respect of which the enforcement officer is acting.
 
-31. Powers of enforcement officers
+### 31. Powers of enforcement officers
 
 (1) Where an enforcement officer believes on reasonable grounds that a vessel has contravened the provisions of this Act, the enforcement officer may stop and board the vessel, detain the vessel or its officers or both and, with a warrant, search the vessel and seize anything found in or on the vessel that the enforcement officer, believes on reasonable grounds shall afford evidence with respect to any contravention of this Act.
 
@@ -494,23 +494,23 @@ Any vessel registered under this Nigerian Registry at the date of coming into fo
 
 (d) where necessary enlist the assistance of the Nigerian Customs Service, the Nigerian Navy, the Nigerian Police and any other law enforcement as he may deem necessary.
 
-32. Detention order
+### 32. Detention order
 
 (1) Where an enforcement officer believes on reasonable grounds that an offence under this Act has been committed by or in respect of a vessel, the enforcement officer may without a court order by reasons of exigent circumstance make a detention order in respect of the ship.
 
 (2) A detention order made under subsection (1) shall as soon as it is practicable be registered in court.
 
-33. Port clearance to vessels
+### 33. Port clearance to vessels
 
 Notwithstanding the provisions of any other laws, no port clearance shall be granted to a vessel engaged in domestic coastal shipping unless the owner, charterer, master or agent satisfies the proper customs or such other authority authorised to issue port clearance that the vessel is licensed to engage in domestic shipping or has the prescribed waiver.
 
-34. Publishing requirements for employment vessels
+### 34. Publishing requirements for employment vessels
 
 Any person engaged in the business of employing vessels for the domestic coastal trade shall specify and publish all the requirements to be satisfied with respect to the employment of vessels.
 
-### PART VII - Offences
+## PART VII - Offences
 
-35. Offences against this act.
+### 35. Offences against this act.
 
 (1) A vessel commits an offence if the vessel contravenes-
 
@@ -520,11 +520,11 @@ Any person engaged in the business of employing vessels for the domestic coastal
 
 (c) section22 and is liable on conviction to a fine of not less than N 5, 000,000.00
 
-36. Failure to comply with a requirement etc. of an enforcement officer.
+### 36. Failure to comply with a requirement etc. of an enforcement officer.
 
 Any person who without reasonable excuse, fails to comply with a requirement made, or direction given, by an enforcement officer under this act commits offence and shall on conviction if it is an individual, be liable to a fine not less than N100, 000.00 and shall on conviction if the offence is committed by a body corporate, be liable to fine of not less than N 5, 000,000.00.
 
-37. False or misleading settlements.
+### 37. False or misleading settlements.
 
 (1) A person shall not, in purported compliance with a requirement under this Act or for any other reason provide to the relevant governmental Authorities or an enforcement officer-
 
@@ -534,11 +534,11 @@ Any person who without reasonable excuse, fails to comply with a requirement mad
 
 (2) Any person who contravenes subsection (1) shall be guilty of an offence and on conviction, if it an individual be liable to a fine not less than N 500,000.00 and if it is a body corporate to a fine not less than N 15,000,000:00 and or forfeiture of the vessel involved with the offence.
 
-38. Deemed separate offence.
+### 38. Deemed separate offence.
 
 When an offence is committed by a vessel under sections 3,4,5,6 and 21 on more than one day or is continued by the vessel for more than one day, it shall be deemed to be a separate offence for each day on which the offence is committed or continued.
 
-39. Liability of ship owners, companies and officers
+### 39. Liability of ship owners, companies and officers
 
 (1) Where an offence is committed under this Act or regulations made under it by a vessel, a ship owning company or a body of persons-
 
@@ -566,19 +566,19 @@ When an offence is committed by a vessel under sections 3,4,5,6 and 21 on more t
 
 Any person who contravenes any provision of this Act or any regulations made there under commits an offence and shall no conviction, where no specific penalty is prescribed thereof, be liable to a fine not less than N500,000.00.
 
-41. Jurisdiction
+### 41. Jurisdiction
 
 Jurisdiction over the matters and offence referred to in this Act lie with the Federal High Court.
 
-### PART VIII - Cabotage Vessel Financing Fund
+## PART VIII - Cabotage Vessel Financing Fund
 
-42. Cabotage Vessel and Financing fund.
+### 42. Cabotage Vessel and Financing fund.
 
 (1) There is established a fund to be known as the Cabotage Vessel Financing Fund (herein in this Act referred to as "the Fund") .
 
 (2) The purposes of the Fund shall be to promote the development of indigenous ship acquisition capacity by providing financial assistance to Nigerian operators in the domestic coastal shipping.
 
-43. Funding
+### 43. Funding
 
 There shall be paid into the Fund -
 
@@ -594,13 +594,13 @@ There shall be paid into the Fund -
 
 The fund shall be collected by the National Maritime Authority and deposited in commercial banks and administered under guideline that shall be proposed by the Minister and approved by the National Assembly.
 
-45. Beneficiaries
+### 45. Beneficiaries
 
 The beneficiaries of the Fund shall be Nigerian citizens and shipping companies wholly owned by Nigerians.
 
-### PART IX - Miscellaneous
+## PART IX - Miscellaneous
 
-46. Regulations
+### 46. Regulations
 
 (1) The Minister shall, in accordance with this Act and as practicable after the commencement of this Act make regulations for the purposes this Act, and, in particular, may make regulations prescribing the criteria to be applied by the Minister for the making of the determinations referred to in sections 9 – 16.
 
@@ -618,49 +618,49 @@ The beneficiaries of the Fund shall be Nigerian citizens and shipping companies 
 
 (f) providing for any other such matters as are contemplated by, or necessary for giving full effect to this Act and for its due administration.
 
-47. Licence waivers on board.
+### 47. Licence waivers on board.
 
 Licences, waivers, approvals or permits referred to in this Act shall be carried on board the vessel at all times.
 
-48. Requisition of vessels by Minister
+### 48. Requisition of vessels by Minister
 
 The Minister may in times of economic crisis or national emergency, by order compel vessels registered under this Act, to provide essential services to sustain basic needs of people to fulfil existing multi-lateral agreements.
 
-49. Powers of delegation.
+### 49. Powers of delegation.
 
 (1) The Minister may by instrument delegate his powers, duty or function under this Act to any person to be exercised or performed by such person, as the case may be, and, if so exercised or performed, shall be deemed to have been exercised by the Minister.
 
 (2) Anydelegation by the Minister under this section may be revoked by instrument.
 
-50. Units of accounts
+### 50. Units of accounts
 
 (1) Where any sum of money is mentioned in this Act, it shall be the value of such sum of money at the date of coming into force of this Act.
 
 (2) The value of such money shall be determined by the Central Bank of Nigeria from time to time and may be made public as and when required by the court.
 
-51. Transitional Provisions.
+### 51. Transitional Provisions.
 
 The provisions under this Act shall be enforced from the first anniversary of the day on which this Act comes into force, that is to say, 1(one) year after the commencement date of this Act.
 
-52. Vessels with valid licence
+### 52. Vessels with valid licence
 
 In the case of any vessel that, immediately prior to the coming into force of this Act, is operating pursuant to a valid coastal trade licence under the Merchant Shipping Act or Sea Fisheries Act, the provisions of this Act shall apply to that vessel in respect of any activity authorised to be performed by the licence would otherwise have expired had this Act not come into force.
 
-53. Repeals and amendments.
+### 53. Repeals and amendments.
 
 Any provisions of any existing laws with respect to the registration of vessels, ownership, size and type of vessel, participation in Nigerian domestic coastal and inland waters trade in whatever forms that is inconsistent with the provisions of this act is repealed in so far as it affects matters under this Act and in particular as set out in the Schedule to this Act.
 
-54. Savings
+### 54. Savings
 
 All of the provisions of the merchant shipping Act and other relevant legislation and regulations that are in force immediately before the commencement of this Act shall, so far as they are consistent with this Act continue to be in force.
 
-55. Savings as to court proceedings
+### 55. Savings as to court proceedings
 
 Except as expressly provided in this Act, nothing in this Act shall affect the rights of any party to any proceedings commenced in any court on or before the commencement of this Act.
 
 _________________
 
-SCHEDULE
+## Schedule
 
 [Section 53.]
 
@@ -694,7 +694,7 @@ _____________________
 
 COASTAL AND INLAND SHIPPING (CABOTAGE) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 _______________________
 

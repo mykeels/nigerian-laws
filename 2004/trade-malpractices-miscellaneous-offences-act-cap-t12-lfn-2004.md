@@ -4,7 +4,7 @@ CAP. T12 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Trade malpractices offences.
 
@@ -26,7 +26,7 @@ An Act to create certain offences relating to trade malpractices.
 
 [23rd November, 19921 [Commencement.]
 
-1. Trade malpractices offences
+## 1. Trade malpractices offences
 
 (1) Notwithstanding anything to the contrary in any law, as from the commencement of this Act, any person who-
 
@@ -48,7 +48,7 @@ An Act to create certain offences relating to trade malpractices.
 
 (3) Except where the context otherwise requires, any word or expression used in this section shall have the same meaning as assigned thereto under the Weights and Measures Act.
 
-2. Establishment of the Malpractices Investigation Panel
+## 2. Establishment of the Malpractices Investigation Panel
 
 (1) For the purpose of investigating whether any offence has been or is being committed under section 1 of this Act, there is hereby established, under the Federal Ministry of Commerce, a Special Trade Malpractices Investigation Panel (in this Act referred to as "the Panel") which shall consist of one person to represent each of the following Federal Ministries and bodies, that is-
 
@@ -56,29 +56,29 @@ An Act to create certain offences relating to trade malpractices.
 
 (2) The person representing the Federal Ministry of Commerce shall be the chairman of the Panel.
 
-3. Report by the Panel
+## 3. Report by the Panel
 
 The Panel constituted under section 2 of this Act shall, on completing an investigation into any case, make a report to the Attorney-General of the Federation.
 
-4. Prosecution of offences
+## 4. Prosecution of offences
 
 If the Attorney-General of the Federation, after considering the report made to him by the Panel under section 3 of this Act, is of the opinion that an offence under this Act has been or is being committed, he, or such officer of the Federal Ministry of Justice as he may authorise in that behalf, may institute proceedings against the person accused of the offence in the tribunal established under the Miscellaneous Offences Act in accordance with the procedure set out in the said Act.
 
 [Cap. MI7.]
 
-5. Offences by bodies corporate
+## 5. Offences by bodies corporate
 
 Where an offence under this Act is committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate, or any person who was purporting to act in any such capacity, any such director or other person mentioned in this section, as the case may be, as well as the body corporate shall be deemed to be guilty of that offence, and shall be liable to be proceeded against and punished as provided under subsection (1) of section 1 of this Act.
 
-6. Application of the Weights and Measures Act
+## 6. Application of the Weights and Measures Act
 
 For the purpose of prosecuting offences under this Act, this Act shall be read together with the Weights and Measures Act, so however that where there is a conflict between the provisions of this Act and the said Act, the provisions of this Act shall prevail.
 
-7. Short title
+## 7. Short title
 
 This Act may be cited as the Trade Malpractices (Miscellaneous Offences) Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

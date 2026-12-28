@@ -4,7 +4,7 @@ CAP. N26 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-### PART I
+## PART I
 
 Establishment, etc., of the National Council of Nigerian Vision
 
@@ -18,7 +18,7 @@ Establishment, etc., of the National Council of Nigerian Vision
 
 5. Allowances, etc., of members.
 
-### PART II
+## PART II
 
 Objectives, functions and powers of the Council
 
@@ -28,7 +28,7 @@ Objectives, functions and powers of the Council
 
 8. Powers of the Council.
 
-### PART III
+## PART III
 
 Technical committees
 
@@ -40,13 +40,13 @@ Technical committees
 
 12. Proceedings of the technical committee.
 
-### PART IV
+## PART IV
 
 Staff
 
 13. Secretary and other staff of the Council.
 
-### PART V
+## PART V
 
 Financial provisions
 
@@ -62,7 +62,7 @@ Financial provisions
 
 19. Power to borrow.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
@@ -84,7 +84,7 @@ An Act to establish the National Council of Nigerian Vision for the purpose of e
 
 [17th November, 1997] [Commencement.]
 
-### PART I
+## PART I
 
 Establishment, etc., of the National Council of Nigerian Vision
 
@@ -202,7 +202,7 @@ A member of the Council may, at any time—
 
 There shall be paid to every member of the Council such allowances and expenses as the Federal Government may, from time to time, direct.
 
-### PART II
+## PART II
 
 Objectives, functions and powers of the Council
 
@@ -274,7 +274,7 @@ For the purpose of implementing the Vision Programme, the Council shall have pow
 
 (i) do such other things which, in the opinion of the Council, are calculated to facilitate the effective carrying out of the functions of the Council under this Act.
 
-### PART III
+## PART III
 
 Technical committees
 
@@ -312,7 +312,7 @@ A technical committee shall—
 
 A technical committee of the Council shall, subject to the provisions of this Act, regulate its own proceedings.
 
-### PART IV
+## PART IV
 
 Staff
 
@@ -332,7 +332,7 @@ Staff
 
 (3) The other staff of the Council shall be drawn from the civil or public service of the Federation or of a State and from the private sector.
 
-### PART V
+## PART V
 
 Financial provisions
 
@@ -388,7 +388,7 @@ The Council shall, not later than 30 June in each year, prepare and submit to th
 
 (3) Notwithstanding subsection (1) of this section, where the sum to be borrowed is in foreign currency, the Council shall not borrow the sum without the prior approval, in writing, of the President.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
@@ -416,7 +416,7 @@ In this Act, unless the context otherwise requires—
 
 This Act may be cited as the National Council of Nigerian Vision (Establishment, etc.) Act.
 
-Schedule
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE COUNCIL, ETC.
 
@@ -462,7 +462,7 @@ CHAPTER N26
 
 NATIONAL COUNCIL OF NIGERIAN VISION (ESTABLISHMENT, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

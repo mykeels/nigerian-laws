@@ -4,7 +4,7 @@ CAP. H4 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Preliminary
 
@@ -60,7 +60,7 @@ Miscellaneous and general
 
 21. Short title and extent.
 
-SCHEDULE
+### Schedule
 
 Notice for inclusion in Hire‐purchase agreement
 
@@ -80,7 +80,7 @@ Subject to the provisions of section 19 of this Act, the provisions of this Act 
 
 Operation and termination of agreements, etc.
 
-2. Requirements relating to hire‐purchase and credit‐sale agreements
+## 2. Requirements relating to hire‐purchase and credit‐sale agreements
 
 (1) Beforeany hire‐purchase agreement is entered into in respect of any goods, the owner shall state in writing to the prospective hirer, otherwise than in the note or memorandum of the agreement, a price at which the goods may be purchased by him for cash (in this section referred to as the "cash price"):
 
@@ -116,7 +116,7 @@ Provided that, if the court is satisfied in any action that a failure to comply 
 
 (b) paragraph (c) of subsection (2) of this section, and the reference to that paragraph in the proviso to the subsection, were omitted.
 
-3. Avoidance of certain provisions in agreements
+## 3. Avoidance of certain provisions in agreements
 
 The following provisions in an agreement shall be void, that is to say, any provision‐
 
@@ -132,7 +132,7 @@ The following provisions in an agreement shall be void, that is to say, any prov
 
 (f) whereby a hirer or buyer is required to avail himself of the services, as insurer or repairer or in other capacity whatsoever, of a person other than a person selected by the hirer or buyer in the exercise of his unfettered discretion.
 
-4. Conditions and warranties implied in hire‐purchase agreements
+## 4. Conditions and warranties implied in hire‐purchase agreements
 
 (1) In every hire‐purchase agreement there shall be‐
 
@@ -150,7 +150,7 @@ The following provisions in an agreement shall be void, that is to say, any prov
 
 (4) Nothing in this section shall prejudice the operation of any other enactment or rule of law whereby any condition or warranty is to be implied in a hire‐purchase agreement.
 
-5. Power of Minister to regulate terms of hire‐purchase and credit‐sale transactions
+## 5. Power of Minister to regulate terms of hire‐purchase and credit‐sale transactions
 
 The Minister may by regulations published in the Federal Gazette make such provision as he considers expedient‐
 
@@ -162,7 +162,7 @@ The Minister may by regulations published in the Federal Gazette make such provi
 
 (d) for prescribing penalties for offences against the regulations not exceeding a fine of one thousand naira in respect of any particular offence.
 
-6. Duty of parties to furnish information
+## 6. Duty of parties to furnish information
 
 (1) Atany time before the final payment has been made under a hire‐purchase agreement or credit‐sale agreement, any person entitled to enforce the agreement against the hirer or buyer shall, within fourteen days from the date on which he receives a request in writing from the hirer or buyer and the hirer or buyer has tendered to him the sum of twenty kobo for expenses, supply to the hirer or buyer a copy of any memorandum or note of the agreement, together with a statement signed by the said person or his agent showing‐
 
@@ -182,11 +182,11 @@ The Minister may by regulations published in the Federal Gazette make such provi
 
 (4) Ifa hirer fails without reasonable cause to give the said information within four‐ teen days from the date of the receipt of a request under subsection (3) of this section, he shall be guilty of an offence and liable on summary conviction to a fine not exceeding twenty naira; and if any information given by or on behalf of a hirer in pursuance of a request under that subsection is to his knowledge false in a material particular, the hirer shall be guilty of an offence and liable on summary conviction to a fine not exceeding one hundred naira.
 
-7. Appropriation of payments under hire‐purchase agreements
+## 7. Appropriation of payments under hire‐purchase agreements
 
 A hirer who is liable to make payments in respect of two or more hire‐purchase agreements to the same owner shall, notwithstanding any agreement to the contrary, be entitled, on making any payment in respect of the agreements which is not sufficient to discharge the total amount then due under all the agreements, to appropriate the sum so paid by him in or towards the satisfaction of the sum due under anyone of the agreements, or in or towards the satisfaction of the sums due under any two or more of the agreements in such proportions as he thinks fit; and if he fails to make any such appropriation as aforesaid the payment shall by virtue of this section be appropriated towards the satisfaction of the sums due under the respective hire‐purchase agreements in the pro‐ portions which those sums bear to one another.
 
-8. Right of hirer to determine hire‐purchase agreement
+## 8. Right of hirer to determine hire‐purchase agreement
 
 (1) A hirer shall, at any time before the final payment under a hire‐purchase agreement falls due, be entitled to determine the agreement by giving notice of termination in writing to any person entitled or authorised to receive any sums payable under the agreement and shall, on determining the agreement under this section, be liable, without prejudice to any liability which has accrued before the termination, to pay the amount, if any, by which one‐half of the hire‐purchase price exceeds the total of the sums paid and the sums due in respect of the hire‐purchase price immediately before the termination, or such less amount as may be specified in the agreement.
 
@@ -202,7 +202,7 @@ A hirer who is liable to make payments in respect of two or more hire‐purchase
 
 Recovery of goods, etc.
 
-9. Restriction on recovery of goods otherwise than by action
+## 9. Restriction on recovery of goods otherwise than by action
 
 (1) Wheregoods have been let under a hire‐purchase agreement and the relevant proportion of the hire‐purchase price has been paid (whether in pursuance of a judgment or otherwise) or tendered by or on behalf of the hirer or any guarantor, the owner shall not enforce any right to recover possession of the goods from the hirer otherwise than by action and except as provided by subsection (5) of this section.
 
@@ -222,7 +222,7 @@ Recovery of goods, etc.
 
 (5) Inthe application of the provisions of this section to motor‐vehicles, where three or more installments of the hire‐purchase price of a motor‐vehicle under the agreement are due and unpaid, the owner may remove the motor vehicle to any premises under his control for the purpose of protecting it from damage or depreciation and retain it there pending the determination of any action, and the owner shall be liable to the hirer for any damage or loss which may be caused by the removal.
 
-10. Powersof court in actions to recover goods
+## 10. Powersof court in actions to recover goods
 
 (1) Where,in any case to which section 9 of this Act applies, an owner commences an action to enforce a right to recover possession of goods from a hirer after the relevant proportion of the hire‐purchase price has been paid or tendered as aforesaid, the owner shall not take any step to enforce payment of any sum due under the hire‐purchase agreement or under any contract of guarantee relating to the agreement, except by claiming the sum in the action.
 
@@ -256,11 +256,11 @@ Recovery of goods, etc.
 
 (11) When an owner has recovered a part of the goods let under a hire‐purchase agreement and the recovery was effected in contravention of section 10 of this Act, the provisions of this section shall not apply in relation to any action by the owner to recover the remainder of the goods.
 
-11. Applicationof sections 9 and 10 of this Act to successive hire‐purchase agreements between same parties
+## 11. Applicationof sections 9 and 10 of this Act to successive hire‐purchase agreements between same parties
 
 Where goods have been let under a hire‐purchase agreement and, at any time after the relevant proportion of the hire‐purchase price has been paid or tendered, the owner makes a further hire‐purchase agreement with the hirer comprising those goods, the provisions of sections 9 and 10 of this Act shall have effect as respects that further agreement from its commencement.
 
-12. Effectof suspension of order for delivery up of goods
+## 12. Effectof suspension of order for delivery up of goods
 
 (1) Whilethe operation of an order for the specific delivery of goods to the owner is postponed under section 10 of this Act, the hirer shall be deemed to be a bailee of the goods under and on the terms of the hire‐purchase agreement:
 
@@ -300,7 +300,7 @@ Provided that, in the case of a breach of any condition relating to the payment 
 
 Provided that where a guarantor is a party to the action, no such order shall be made before the date fixed for the hearing of the action.
 
-13. Powersof court as to payments arising on determination of hire‐purchase agreements
+## 13. Powersof court as to payments arising on determination of hire‐purchase agreements
 
 (1) Wherea hire‐purchase agreement validly provides for the payment by the hirer on or after the determination of the agreement or the bailment of such sum as, when added to the sums paid and the sums due in respect of the hire‐purchase price before the determination, is equal to a fixed amount, and a claim is made in respect of any such sum in an action to which section 10 of this Act applies, then‐
 
@@ -310,7 +310,7 @@ Provided that where a guarantor is a party to the action, no such order shall be
 
 (2) Wherethe hirer or a guarantor has paid or has been ordered to pay any such sum as aforesaid and the owner subsequently seeks to recover the goods in an action to which section 10 of this Act applies, the court may treat that sum as paid or payable, as the case may be, in respect of the hire‐purchase price.
 
-14. Adverse possession and conversion
+## 14. Adverse possession and conversion
 
 (1) Where,in any action by an owner of goods which have been let under a hire‐ purchase agreement to enforce a right to recover possession of the goods from the hirer, the owner proves that, before the commencement of the action and after the right to re‐ cover possession of the goods accrued, the owner made a request in writing to the hirer to surrender the goods, the hirer's possession of the goods shall, for the purposes of the owner's claim to recover possession of them, be deemed to be adverse to the owner.
 
@@ -320,7 +320,7 @@ Provided that where a guarantor is a party to the action, no such order shall be
 
 Control of advertisements
 
-15. Advertisements subject to control
+## 15. Advertisements subject to control
 
 (1) Thissection applies to any advertisement of any goods as being available for disposal by way of hire‐purchase or credit‐sale, if the advertisement includes one or more of the elements mentioned in subsection (2) of this section and is not an advertisement falling within subsection (3) of this section.
 
@@ -338,7 +338,7 @@ Control of advertisements
 
 (b) the terms of credit‐sale set out in the advertisement are such that no single article could be disposed of in accordance with those terms at a total price exceeding ten naira.
 
-16. Informationto be included in advertisements
+## 16. Informationto be included in advertisements
 
 (1) Anadvertisement to which section 15 of this Act applies shall not be displayed or issued by any means unless it includes all the information required by this section and each part of that information is displayed or stated clearly in the advertisement in such a way as not to give undue prominence or emphasis to any part of it in comparison with any other part.
 
@@ -396,7 +396,7 @@ Control of advertisements
 
 (c) in determining for the purposes of subsection (1) of this section whether each part of the information required by this Act is displayed clearly in the advertisement in such a way as not to give undue prominence or emphasis to any part of it in comparison with any other part, regard shall be had to the length of time for which the advertisement is displayed (or, if different parts of the advertisement are displayed successively, to the length of time taken by each of them and to the aggregate length of time taken by them all) as well as to the contents of the advertisement.
 
-17. Penalties
+## 17. Penalties
 
 (1) Subjectto the provisions of this section, any person who displays or issues an advertisement in contravention of the provisions of section 16 of this Act, or causes an advertisement to be displayed or issued in contravention of those provisions, shall be guilty of an offence and liable on summary conviction‐
 
@@ -416,7 +416,7 @@ Provided that, for the purposes of the application of subsection (2) of this sec
 
 Miscellaneous and general
 
-18. Powerof Minister to require information about hire‐purchase business, etc.
+## 18. Powerof Minister to require information about hire‐purchase business, etc.
 
 (1) TheMinister may by regulations published in the Federal Gazette make provision
 
@@ -452,7 +452,7 @@ shall, except in so far as the contrary is proved, be deemed to be a valid autho
 
 he shall be guilty of an offence and liable on summary conviction to imprisonment for a term not exceeding two years.
 
-19. Powerof Minister to exclude goods, etc., from operation of the Act
+## 19. Powerof Minister to exclude goods, etc., from operation of the Act
 
 (1) TheMinister may by order published in the Federal Gazette‐
 
@@ -462,7 +462,7 @@ he shall be guilty of an offence and liable on summary conviction to imprisonmen
 
 (2) Inthis section, "statutory corporation" means a body corporate established directly by a law in force in Nigeria.
 
-20. Interpretation, etc.
+## 20. Interpretation, etc.
 
 (1) Inthis Act, unless the context otherwise requires‐
 
@@ -536,11 +536,11 @@ he shall be guilty of an offence and liable on summary conviction to imprisonmen
 
 (c) where it is reasonably necessary that any such goods should be constructed or erected on the premises where they are to be used, any work carried out for the purpose of the construction or erection.
 
-21. Shorttitle and extent
+## 21. Shorttitle and extent
 
 This Act may be cited as the Hire‐purchase Act, and shall apply throughout the Federation.
 
-SCHEDULE
+## Schedule
 
 [Section2 (2) (c).]
 
@@ -570,15 +570,15 @@ Restriction of owner's right to recover goods
 
 HIRE‐PURCHASE ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 Hire‐purchase Regulations
 
-HIRE‐PURCHASE REGULATIONS
+### HIRE‐PURCHASE REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
 1. Short title and application.
 
@@ -610,25 +610,25 @@ ARRANGEMENT OF REGULATIONS
 
 15. Monthlyreturns: penalties.
 
-SCHEDULES
+##### Schedules
 
-FIRST SCHEDULE
+##### First Schedule
 
 Goods to which these Regulations apply
 
-SECOND SCHEDULE
+##### Second Schedule
 
 Requirements relating to hire‐purchaseand credit‐sale agreements
 
-THIRD SCHEDULE
+##### Third Schedule
 
 Substituted agreements
 
-FOURTH SCHEDULE
+##### Fourth Schedule
 
 Formula for calculating true rate of interest or charge
 
-FIFTH SCHEDULE
+##### Fifth Schedule
 
 Returns
 
@@ -638,13 +638,13 @@ under sections 2 (2), 5 and 18
 
 [1st October, 1968] [Commencement.]
 
-1. Short title and application
+#### 1. Short title and application
 
 (1) TheseRegulations may be cited as the Hire‐purchase Regulations.
 
 (2) The Hire‐purchase Act having been extended in its application by the Hire‐ purchase (Application) Act, these Regulations shall have effect throughout the Federation.
 
-2. Interpretation
+#### 2. Interpretation
 
 (1) Inthese Regulations, unless the context otherwise requires‐
 
@@ -656,7 +656,7 @@ under sections 2 (2), 5 and 18
 
 (2) Expressionsused in these Regulations where not inconsistent herewith have the meaning assigned to them by the Hire‐purchase Act.
 
-3. Requirements relating to hire‐purchase and credit‐sale agreements
+#### 3. Requirements relating to hire‐purchase and credit‐sale agreements
 
 (1) A person shall not dispose of any goods to which these Regulations apply in pursuance of a hire‐purchase or a credit‐sale agreement entered into on or after the specified date unless the requirements specified in Part I of the Second Schedule to these Regulations are or have been complied with in relation to that agreement.
 
@@ -666,7 +666,7 @@ under sections 2 (2), 5 and 18
 
 (b) he was not a party to any agreement or arrangement under or as a result of which money could be borrowed or otherwise acquired or agreed or otherwise to be acquired to facilitate the making of payments of the description mentioned in paragraph 2 of this regulation.
 
-4. Further requirements relating to hire‐purchase and credit‐sale agreements
+#### 4. Further requirements relating to hire‐purchase and credit‐sale agreements
 
 A person shall not, by virtue of a hire‐purchase or credit‐sale agreement entered into on or after the specified date, be in possession of any goods to which these Regulations apply unless‐
 
@@ -682,13 +682,13 @@ Provided that where a hire‐purchase or credit‐sale agreement has been varied
 
 (ii) inthe case of a hire‐purchase agreement, by one payment to be made within the period of three months commencing with the date of the agreement.
 
-5. Owner of goods not to permit the possession of his goods in contravention of regulation 4
+#### 5. Owner of goods not to permit the possession of his goods in contravention of regulation 4
 
 (1) A person shall not knowingly cause or permit any goods to which these Regulations apply, owned by him, to be in possession of another person by virtue of a hire‐ purchase agreement if the possession of those goods by that other person contravenes the provisions of regulation 4 of these Regulations.
 
 (2) A person shall not knowingly cause or permit any goods to which these Regulations apply, owned by him immediately before he enters into a credit‐saleagreement, to be in possession of another person by virtue of any such agreement if the possession of those goods by that other person contravenes the provisions of regulation 4 of these Regulations.
 
-6. Regulations 3, 4 and 5 not to apply in certain cases
+#### 6. Regulations 3, 4 and 5 not to apply in certain cases
 
 In any proceedings for an alleged contravention, in relation to any agreement, of the provisions of regulations 3, 4 and 5 of these Regulations, it shall be a defence if the defendant proves that‐
 
@@ -700,7 +700,7 @@ In any proceedings for an alleged contravention, in relation to any agreement, o
 
 (d) work on the goods in fulfilment of the contract to buy had been begun before the specified date.
 
-7. Conditions under which possession of goods may be transferred in anticipation of hire‐purchaseor credit‐sale agreement
+#### 7. Conditions under which possession of goods may be transferred in anticipation of hire‐purchaseor credit‐sale agreement
 
 (1) A person shall not knowingly cause or permit another person to be in possession of any goods to which these Regulations apply in anticipation of the making of a hire‐ purchase or credit‐sale agreement in respect of those or other goods to which these Regulations apply, unless within fourteen days of those goods being disposed of to that other person, that other person has made actual payment of an amount, calculated in respect of those goods in accordance with the provisions of paragraph 2 of this regulation to the person who had disposed of the goods to him.
 
@@ -710,7 +710,7 @@ In any proceedings for an alleged contravention, in relation to any agreement, o
 
 (4) Anypayment made by virtue of this regulation shall not be repaid in whole or in part unless and until the goods in respect of which the payment was made have been re‐ turned to the person to whom it was made.
 
-8. Prohibition of variation of hire‐purchase or credit‐sale agreement in certain cases
+#### 8. Prohibition of variation of hire‐purchase or credit‐sale agreement in certain cases
 
 (1) A person shall not enter into any agreement whereby any hire‐purchase or credit‐ sale agreement entered into after the specified date comprising goods to which these Regulations apply is varied in either or both of the following respects, that is to say‐
 
@@ -726,7 +726,7 @@ In any proceedings for an alleged contravention, in relation to any agreement, o
 
 (b) comprises goods to which these Regulations apply but not comprised in that other agreement.
 
-9. Exceptions to regulation 8, etc.
+#### 9. Exceptions to regulation 8, etc.
 
 (1) Nothingin regulations 3 and 4 of these Regulations shall apply to the disposal or possession of any goods under any hire‐purchase or credit‐sale agreement (hereinafter called "the substituted agreement") if‐
 
@@ -736,7 +736,7 @@ In any proceedings for an alleged contravention, in relation to any agreement, o
 
 (2) Nothingin regulation 8 of these Regulations shall prohibit the entering into of a substituted agreement if the conditions contained in sub‐paragraphs (a) and (b) of paragraph (1) of this regulation are complied with in relation to that agreement.
 
-10. Possessionacquired through death of the hirer or by assignment to a body corporate
+#### 10. Possessionacquired through death of the hirer or by assignment to a body corporate
 
 In relation to any hire‐purchase or credit‐sale agreement in pursuance of which any goods to which these Regulations apply are disposed of to, or by virtue of which any such goods are in the possession of‐
 
@@ -750,17 +750,17 @@ these Regulations shall have effect as if‐
 
 (ii) themaximum period prescribed by these Regulations for the payment of the balance due in respect of those goods were the period specified in column 3 of Part _ of the First Schedule to these Regulations in relation to the goods of the appropriate description less the period commencing with the date of the making of the first agreement under which the deceased or the transferor, as the case may be, was in possession of those goods, and terminating respectively with the date of death or transfer.
 
-11. Penalties
+#### 11. Penalties
 
 (1) Anyperson who contravenes the provisions of regulation 3, 4, 5, 7 or 8 of these Regulations shall be guilty of an offence and liable on summary conviction to a fine not exceeding two hundred naira.
 
 (2) Wherean offence under this regulation or regulation 15 of these Regulations committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary, or other similar officer of the body corporate or any person who was purporting to act in such capacity, he as well as the body corporate shall be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-12. Regulationsnot to apply to certain credit‐sale agreements
+#### 12. Regulationsnot to apply to certain credit‐sale agreements
 
 Nothing in these Regulations shall apply in relation to a credit‐sale agreement under which the property in all the goods passes unconditionally to the buyer on or before the delivery of the goods to him and which provides for the whole of the purchase price or, where part of that price is to be paid before the agreement is entered into, the balance to be paid either by approximately equal instalments at equal intervals spread over a period of less than nine months commencing with the date of the agreement or by one payment to be made within the period of three months commencing with that date.
 
-13. Goodsaffected by these Regulations
+#### 13. Goodsaffected by these Regulations
 
 (1) The goods to which these Regulations apply are‐
 
@@ -770,11 +770,11 @@ Nothing in these Regulations shall apply in relation to a credit‐sale agreemen
 
 (2) The provisions of Part __ of the Second Schedule to these Regulations shall apply for the purpose of determining whether the requirements specified in paragraph 2 of Part _ ofthat Schedule have been complied with.
 
-14. Methodof calculating true rate of interest
+#### 14. Methodof calculating true rate of interest
 
 The true rate of interest required to be stated in the note or memorandum in accordance with the provisions of section 2 (2) (b) of the Act shall be calculated in accordance with the formula prescribed in the Fourth Schedule to these Regulations.
 
-15. Monthlyreturns: penalties
+#### 15. Monthlyreturns: penalties
 
 (1) Asfrom the specified date, every person carrying on the business of disposing of goods by means of hire‐purchase or credit‐sale transactions or of making funds available for the purpose of such transactions (hereinafter called "the specified person") shall half yearly, from the 1st day of April 1970 complete Forms 1, 2 and 3 in the Fifth Schedule to these Regulations in quadruplicate (hereinafter called "the returns") and deliver the re‐ turns to the Minister.
 
@@ -790,13 +790,13 @@ The true rate of interest required to be stated in the note or memorandum in acc
 
 ___________________
 
-SCHEDULES
+#### Schedules
 
-FIRST SCHEDULE
+#### First Schedule
 
 [Regulations 7 and 13.]
 
-### PART I
+##### PART I
 
 Goods to which these Regulations apply
 
@@ -822,7 +822,9 @@ Goods (being goods included in a description of goods in Part I of this Schedule
 
 5. Seagoingships constructed or adapted for the commercial transportation of goods or passengers, tugs and fishing vessels; and goods disposed of to any person as equipment for such a ship, tug or vessel owned or chartered by him.
 
-SECOND SCHEDULE [Regulations 3 and 4.]
+#### Second Schedule
+
+[Regulations 3 and 4.]
 
 Requirements relating to hire‐purchase and credit‐sale agreements
 
@@ -854,7 +856,9 @@ Provided that this sub‐paragraph shall not apply in respect of a hire‐purcha
 
 (c) the manufacturer of the goods to be disposed of thereunder.
 
-THIRD SCHEDULE [Regulation 9.]
+#### Third Schedule
+
+[Regulation 9.]
 
 Substituted agreements
 
@@ -882,7 +886,9 @@ Substituted agreements
 
 9. The intervals at which instalments are payable are not longer than the intervals at which the instalments were payable under the replaced agreement immediately before the substituted agreement was entered into or, where the substituted agreement is in substitution for more than one agreement, not longer than the shortest intervals at which the instalments were pay‐ able under any replaced agreement immediately before the substituted agreement was entered into.
 
-FOURTH SCHEDULE [Regulation 14.]
+#### Fourth Schedule
+
+[Regulation 14.]
 
 Formula for calculating true rate of interest or charge The true rate of interest is represented by the following formula‐
 
@@ -896,7 +902,9 @@ Formula for calculating true rate of interest or charge The true rate of interes
 
 (iv) (iii) "n" is the total number of instalments payable.
 
-FIFTHSCHEDULE [Regulation 15]
+#### Fifthschedule
+
+[Regulation 15]
 
 Returns
 
@@ -974,37 +982,23 @@ ASSETS
 
 N
 
-1.
+1. Capital
 
-Capital
+1. Fixed Assets
 
-1.
-
-Fixed Assets
-
-2.
-
-(a) Authorised
+2. (a) Authorised
 
 (b) Issued
 
 (c) Paid-up
 
-2.
+2. Hire Purchase and credit-sales repayable as from the date of this return
 
-Hire Purchase and credit-sales repayable as from the date of this return
+3. Capital reserve
 
-3.
+4. Debentures
 
-Capital reserve
-
-4.
-
-Debentures
-
-4.
-
-Other current assets
+4. Other current assets
 
 ## Reference
 

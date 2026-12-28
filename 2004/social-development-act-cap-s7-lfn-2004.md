@@ -4,7 +4,7 @@ CAP. S7 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of Social Development division
 
@@ -22,7 +22,7 @@ An Act to establish a Social Development division of the Ministry of Employment 
 
 [28th February, 1974] [Commencement.]
 
-1. Establishment of Social Development division
+## 1. Establishment of Social Development division
 
 (1) There shall be established as an integral part of the Federal Ministry of Employment Labour and Productivity a division to be known as the Social Development division (in this Act referred to as "the division").
 
@@ -32,7 +32,7 @@ An Act to establish a Social Development division of the Ministry of Employment 
 
 (4) The Director and other officers of the division shall be members of the public service of the Federation (within the meaning of the Constitution of the Federal Republic of Nigeria, 1999).
 
-2. Duties of the division
+## 2. Duties of the division
 
 The division shall, subject to this Act, be charged with responsibility for the following matters, that is to say-
 
@@ -60,7 +60,7 @@ The division shall, subject to this Act, be charged with responsibility for the 
 
 (l) development of sports.
 
-3. Establishment, functions and composition of National Advisory Committee for Social Development
+## 3. Establishment, functions and composition of National Advisory Committee for Social Development
 
 (1) There shall also be established a committee to be known as the National Advisory Committee for Social Development (in this Act referred to as "the advisory committee") which shall meet from time to time for the purpose of deliberating on matters relating to social development and tendering advice thereon to the Minister.
 
@@ -90,7 +90,7 @@ The division shall, subject to this Act, be charged with responsibility for the 
 
 (6) The quorum for meetings of the advisory committee shall be seven.
 
-4. Interpretation
+## 4. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -100,11 +100,11 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with responsibility for Employment Labour and Productivity.
 
-5. Short title
+## 5. Short title
 
 This Act may be cited as the Social Development Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

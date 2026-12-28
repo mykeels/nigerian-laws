@@ -30,7 +30,7 @@ Entered………………………………………………………………�
 
 On…………………………………………………………………………..and has completed the stipulated training as indicated hereunder.
 
-*He/She is sitting for the ………………………………………………………………attempt and during the period of training *he/she had………………………………………………days of Sick-Leave and ………………………..days of Vacation Leave.
+\*He/She is sitting for the ………………………………………………………………attempt and during the period of training \*he/she had………………………………………………days of Sick-Leave and ………………………..days of Vacation Leave.
 
 Duringthe whole time, his/her conduct has been satisfactory.
 
@@ -176,7 +176,7 @@ _________________________________________________________________________
 
 ________________________________
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Regulation 24.]
 

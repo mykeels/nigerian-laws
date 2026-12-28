@@ -4,7 +4,7 @@ CAP. W4 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -88,13 +88,13 @@ An Act to replace former legislation on the establishment of the West African Ex
 
 [22nd June, 1973] [Commencement.]
 
-### PART I
+## PART I
 
 General
 
 West African Examinations Council
 
-1. West African Examinations Council continued existence
+### 1. West African Examinations Council continued existence
 
 (1) The institution known as the West African Examinations Council shall continue to be in existence in Nigeria and shall, in accordance with the provisions of this Act, continue to discharge its responsibility for holding such examinations in Nigeria as may be necessary in the public interest in the same manner as (pursuant to the laws respectively in force in the other territories of West Africa as defined in section 24 of this Act) it may hold examinations in such territories:
 
@@ -106,7 +106,7 @@ Provided that the President may, after consultation with the Council, issue dire
 
 [Schedule.]
 
-2. Functions of the Council
+### 2. Functions of the Council
 
 The functions of the Council shall be to—
 
@@ -122,13 +122,13 @@ The functions of the Council shall be to—
 
 (iii) assist any body so invited in the conduct of such examinations in West Africa , so however that no examinations having a lower standard than any examination of equal status conducted pursuant to this Act shall be conducted in West Africa by any such body.
 
-3. Administrative and Finance Committee
+### 3. Administrative and Finance Committee
 
 (1) The Council shall appoint from among its members a committee to be known as the Administrative and Finance Committee to which it may delegate power to act between meetings of the Council in respect of any matter with which the Council is charged under this Act.
 
 (2) The Administrative and Finance Committee may appoint a national sub-committee in each of the countries in which the Council is established and may delegate to any such sub-committee such powers as it thinks fit in regard to administrative and financial matters affecting only the country in which such sub-committee is established.
 
-4. Staff of the Council
+### 4. Staff of the Council
 
 (1) There shall be a Registrar to the Council to be appointed by the Council to manage the affairs of the Council under its direction.
 
@@ -136,7 +136,7 @@ The functions of the Council shall be to—
 
 (3) The remuneration and tenure of office and conditions of service of the Registrar and other officers and servants of the Council shall be determined by the Council.
 
-5. Staff discipline
+### 5. Staff discipline
 
 (1) Every employee of the Council whose salary is not less than the prescribed salary or, if his appointment contains provisions for increases in salary, who may receive a maximum annual salary thereunder exceeding the prescribed salary, shall be subject to the authority of the Council.
 
@@ -148,7 +148,7 @@ The functions of the Council shall be to—
 
 (5) The Council may by order published in the Federal Gazette determine the prescribed salary for the purposes of subsection (1) above.
 
-6. Application of Pensions Act
+### 6. Application of Pensions Act
 
 (1) The President may by order published in the Federal Gazette declare the office of any person employed by the Council to be a pensionable office in Nigeria for the purposes of the Pensions Act.
 
@@ -164,7 +164,7 @@ The functions of the Council shall be to—
 
 Financial provisions, etc.
 
-7. Offices and premises
+### 7. Offices and premises
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions, the Council may—
 
@@ -174,7 +174,7 @@ Financial provisions, etc.
 
 (2) The Council may sell or lease any land, offices or premises held by it and no longer required for the performance of its functions.
 
-8. Compulsory acquisition of land
+### 8. Compulsory acquisition of land
 
 (1) Whenever there is any hindrance to the acquisition by the Council of any land required for any purpose of the Council under this Act (including any failure by the Council to reach agreement as to the amount to be paid in respect of the acquisition), the Minister for Education, on the application of the Council and after such enquiry as he may think fit, may declare that the land is required for the service of the Council.
 
@@ -192,17 +192,17 @@ Financial provisions, etc.
 
 (c) signed by the Registrar to the Council, shall be a sufficient description of the land for the purposes of an application under that subsection.
 
-9. Power to accept gifts, etc.
+### 9. Power to accept gifts, etc.
 
 (1) The Council may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person making the gift.
 
 (2) The Council shall not accept any gift if the conditions attached by the person making the gift to the acceptance thereof are inconsistent with the functions of the Council.
 
-10. Power to borrow
+### 10. Power to borrow
 
 The Council may borrow on such terms or conditions such sums of money as the Council may require in the exercise of the functions conferred on it under this Act or any other written law.
 
-11. Fund to be maintained by the Council
+### 11. Fund to be maintained by the Council
 
 (1) The Council shall establish and maintain a fund from which there shall be defrayed all expenditure incurred by the Council.
 
@@ -216,7 +216,7 @@ The Council may borrow on such terms or conditions such sums of money as the Cou
 
 (d) all other assets from time to time accruing to the Council.
 
-12. Expenditure of the Council, etc.
+### 12. Expenditure of the Council, etc.
 
 (1) The Council may from time to time apply the proceeds of the fund established pursuant to section 11 of this Act—
 
@@ -234,7 +234,7 @@ The Council may borrow on such terms or conditions such sums of money as the Cou
 
 (2) The Council may from time to time invest money standing to its credit in such manner and to such extent as the Council may think necessary or expedient.
 
-13. Accounts
+### 13. Accounts
 
 (1) The Council shall keep proper accounts and other records relating thereto and shall cause to be prepared not later than 30 June in each year a statement of accounts relating to the last preceding financial year.
 
@@ -242,9 +242,9 @@ The Council may borrow on such terms or conditions such sums of money as the Cou
 
 (3) As soon as the accounts of the Council have been audited, the Council shall cause the statement of accounts together with the auditors’ report thereon to be published in such manner as it thinks fit.
 
-National Committees
+### National Committees
 
-14. National Committees
+### 14. National Committees
 
 (1) A National Committee shall be established by the Council in each of the following countries, that is—
 
@@ -256,7 +256,7 @@ National Committees
 
 (3) Every member of a National Committee shall hold office for a period of four years from the date of his appointment and shall be eligible for re-appointment.
 
-15. Duties of National Committees
+### 15. Duties of National Committees
 
 (1) It shall be the duty of every National Committee—
 
@@ -272,13 +272,13 @@ National Committees
 
 Associate membership
 
-16. Associated Countries
+### 16. Associated Countries
 
 (1) The Council shall have power to admit as an Associated Country any West African country, other than those mentioned in section 14 (1) of this Act, which wishes to be associated to a limited extent with the work of the Council.
 
 (2) The power to admit an Associated Country shall be exercised by a resolution of the Council passed by a simple majority of members present at an annual general meeting of the Council but only after application for admission has been received from the country concerned and in such manner as the Council may approve.
 
-17. Powers and privileges of Associated Countries
+### 17. Powers and privileges of Associated Countries
 
 (1) Every Associated Country shall have the right to appoint as many delegates as the Council may by resolution passed at a general meeting determine to attend any of the following meetings, that is—
 
@@ -302,7 +302,7 @@ Associate membership
 
 (b) the use of the data processing facilities of the Council in such manner as the Registrar may direct.
 
-18. Termination of status of Associated Country
+### 18. Termination of status of Associated Country
 
 Any right or privilege conferred upon an Associated Country by virtue of its association with the Council under this Act shall cease—
 
@@ -310,11 +310,11 @@ Any right or privilege conferred upon an Associated Country by virtue of its ass
 
 (b) upon notice being served on the Associated Country by the Council that its association with the Council has been terminated, so however that the Council shall not serve notice unless it is satisfied that the Associated Country is no longer ready or able to discharge the obligations of an Associated Country under this Act or that its continued association with the Council shall not be in the best interest of the Council.
 
-### PART II
+## PART II
 
 Offences in relation to examinations
 
-19. Penalties for illegally using examination papers
+### 19. Penalties for illegally using examination papers
 
 (1) If a candidate for an examination—
 
@@ -328,7 +328,7 @@ Offences in relation to examinations
 
 (b) shall be in addition to such other penalties as a court may impose upon conviction for an offence under the aforesaid section 20 or 21, and the power to impose any of the penalties under this section shall be exercised by the Council or by any person authorised in that behalf by the Council.
 
-20. Leakage of examination papers, etc.
+### 20. Leakage of examination papers, etc.
 
 (1) Any person engaged in setting, moderating, revising, vetting, printing or in the collection, storage, distribution or custody of live question papers or instructions, or in making drafts or copies thereof or engaged as a supervisor, invigilator, attendant or other-wise howsoever who, before or during the period of an examination knowingly or recklessly and without being lawfully authorised so to do, discloses the contents of any such live question paper or instructions, or of any draft or copy thereof to any person (whether a candidate for that examination or not) shall be guilty of an offence and shall be liable on conviction to a fine of N2,000 or imprisonment for a term of five years or to both such fine and imprisonment.
 
@@ -346,7 +346,7 @@ Offences in relation to examinations
 
 “Young person” means a person who has attained the age of fourteen years but is under the age of seventeen years.
 
-21. Impersonation, etc., at examinations
+### 21. Impersonation, etc., at examinations
 
 Any person who, for the purpose of an examination conducted pursuant to this Act—
 
@@ -354,7 +354,7 @@ Any person who, for the purpose of an examination conducted pursuant to this Act
 
 (b) utters any document which has been issued by the Council or by any other lawful authority to another person, and whereby that other person is certified to be a person possessed of any qualification recognised for any purpose or to be entitled to any right or privilege, and falsely represents himself to be the person named in the document, shall be guilty of an offence and shall be liable on conviction to a fine of N200 or imprisonment for a term of six months or to both such fine and imprisonment.
 
-22. Post-examination investigating committee: constitution of, etc.
+### 22. Post-examination investigating committee: constitution of, etc.
 
 (1) Whether or not a prosecution is brought under section 20 or 21 of this Act, the Council may, within sixty days after the conclusion of an examination, in any case where information reaches the Council subsequent to that examination that a candidate at that examination had access to or used live questions or question papers, without lawful authority so to do, constitute a committee to investigate the matter.
 
@@ -366,11 +366,11 @@ Any person who, for the purpose of an examination conducted pursuant to this Act
 
 (3) The committee shall at the conclusion of its investigation make a report to the Awarding Committee of the Council containing such recommendations as to which of the penalties set out in section 19 of this Act, are to be imposed by the Council or otherwise and, subject to the approval of the Council, the Awarding Committee shall take such action thereon (including the cancellation of examination results in respect of, or of any certificate which might have been issued by the Council to, any candidate to whom subsection (1) of this section applies) as it thinks appropriate in the circumstances.
 
-### PART III
+## PART III
 
 Miscellaneous and supplementary
 
-23. Regulations
+### 23. Regulations
 
 (1) The Council may make regulations generally for its purposes under this Act; and without prejudice to the generality of the foregoing, regulations may provide for—
 
@@ -380,7 +380,7 @@ Miscellaneous and supplementary
 
 (2) Where regulations are made pursuant to subsection (1) of this section, it shall not be necessary for their validity to cause them to be published in the Federal Gazette but the Council shall bring them to the notice of such interested persons (including the officers and servants of the Council) in such manner as the Council may, from time to time, determine.
 
-24. Interpretation
+### 24. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -390,7 +390,7 @@ In this Act, unless the context otherwise requires—
 
 “West Africa” means the Gambia, Ghana, Nigeria and Sierra Leone and any other country in West Africa which may accede for the purposes of paragraph (b) of section 14 (1) of this Act.
 
-25. Repeals and saving
+### 25. Repeals and saving
 
 (1) The West African Examination Council (Nigerian Status) Act is hereby repealed.
 
@@ -398,11 +398,11 @@ In this Act, unless the context otherwise requires—
 
 [Cap. I23.]
 
-26. Short title
+### 26. Short title
 
 This Act may be cited as the West African Examinations Council Act.
 
-Schedule
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE COUNCIL, ETC.
 

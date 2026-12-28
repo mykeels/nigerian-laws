@@ -4,7 +4,7 @@ CAP. S8 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 I. Short title.
 
@@ -168,55 +168,55 @@ Conveyances on sale
 
 59. Where interest in land transferred by sale and possession without a conveyance.
 
-39. Provisionsfor use of adhesive stamps on bills and notes.
+## 39. Provisionsfor use of adhesive stamps on bills and notes.
 
-40. Provisionsas to stamping foreign bills and notes.
+## 40. Provisionsas to stamping foreign bills and notes.
 
-41. Provisionsas to bills and notes purporting to be drawn abroad.
+## 41. Provisionsas to bills and notes purporting to be drawn abroad.
 
-42. Penaltyfor issuing any unstamped bill or note.
+## 42. Penaltyfor issuing any unstamped bill or note.
 
-43. Onebill only of a set need be stamped.
+## 43. Onebill only of a set need be stamped.
 
-Bills of lading
+## Bills of lading
 
-44. Billsof lading.
+## 44. Billsof lading.
 
-Bills of sale
+## Bills of sale
 
-45. Billsof sale.
+## 45. Billsof sale.
 
-46. Provisionsas to duty on charter-party.
+## 46. Provisionsas to duty on charter-party.
 
-47. Charter-partiesexecuted abroad.
+## 47. Charter-partiesexecuted abroad.
 
-48. Termsupon which charter-parties may be stamped after execution.
+## 48. Termsupon which charter-parties may be stamped after execution.
 
 Contract notes
 
-49. Provisionsas to contract notes.
+## 49. Provisionsas to contract notes.
 
-50. Obligationto execute contract note.
+## 50. Obligationto execute contract note.
 
-51. Extension of provisions as to contract notes to sale or purchase of options.
+## 51. Extension of provisions as to contract notes to sale or purchase of options.
 
 Conveyances on sale
 
-52. Meaningof "conveyance on sale".
+## 52. Meaningof "conveyance on sale".
 
-53. How ad valorem duty is to be calculated in respect of stock and securities.
+## 53. How ad valorem duty is to be calculated in respect of stock and securities.
 
-54. Howconsideration consisting of periodical payments to be charged.
+## 54. Howconsideration consisting of periodical payments to be charged.
 
-55. Conveyanceon sale with further covenant.
+## 55. Conveyanceon sale with further covenant.
 
-56. Howconveyance in consideration of a debt is to be charged.
+## 56. Howconveyance in consideration of a debt is to be charged.
 
-57. Directionas to duty in certain cases.
+## 57. Directionas to duty in certain cases.
 
-58. Certaincontracts to be chargeable as conveyances on sale.
+## 58. Certaincontracts to be chargeable as conveyances on sale.
 
-59. Where interest in land transferred by sale and possession without a conveyance.
+## 59. Where interest in land transferred by sale and possession without a conveyance.
 
 60. Provisionas to sale of an annuity or right not before in existence.
 
@@ -330,7 +330,7 @@ Warrant for goods
 
 99. Meaningand provisions as to warrants for goods.
 
-### PART III
+## PART III
 
 Supplemental
 
@@ -356,7 +356,7 @@ Definition of "loan capital".
 
 Provided that nothing herein shall be interpreted as preventing the appointment by the President and by a Governor of the same person to be both a Federal and a State commissioner under section 6 of this Act.
 
-4. Stamping and collection of duties on corporate instruments
+### 4. Stamping and collection of duties on corporate instruments
 
 (1) The Federal Government shall be the only competent authority to impose, charge and collect duties upon instruments specified in the Schedule to this Act if such instru- ment relates to matters executed between a company and an individual, group or body of individuals.
 
@@ -364,7 +364,7 @@ Provided that nothing herein shall be interpreted as preventing the appointment 
 
 (3) In this section, "company" includes banks and other financial institutions.
 
-5. Manner of denoting duty
+### 5. Manner of denoting duty
 
 (1) All duties for the time being chargeable under the provisions of this Act upon any instruments shall be paid and denoted according to the provisions in this Act, and, except where express provision is made to the contrary in this Act or by the regulations made thereunder, are to be denoted by impressed stamps only.
 
@@ -378,7 +378,7 @@ Provided that nothing herein shall be interpreted as preventing the appointment 
 
 Appointment of commissioners
 
-6. Commissioners of stamp duties
+### 6. Commissioners of stamp duties
 
 (1) The relevant Civil Service Commission may appoint one or more officers who shall be commissioners of stamp duties and shall have the care and management of the duties to be taken under this Act.
 
@@ -386,7 +386,7 @@ Appointment of commissioners
 
 (3) When appointing a commissioner, the President or Governor, as the case may be, may signify that the duty of such commissioner shall be confined to adjudication under section 15 of this Act.
 
-7. Discontinuance and issue of dies
+### 7. Discontinuance and issue of dies
 
 (1) Until discontinued as provided in this section, the dies for impressed revenue stamps in use at the coming into force of this Act shall continue to be used, and the com- missioners may, from time to time, procure new dies of the same design.
 
@@ -400,7 +400,7 @@ Provided that-
 
 (b) all persons having in their possession any material stamped with the discontinued dies, and which by reason of the providing of such new die has been rendered useless, may, at any time within six months after the day stated in the notice, send the said material to the Accountant-General who shall cause the stamp on such material to be cancelled and refund the amount of duty paid upon such material.
 
-8. Instruments to be separately charged with duty in certain cases
+### 8. Instruments to be separately charged with duty in certain cases
 
 Except where express provision to the contrary is made by this or any other Act-
 
@@ -408,7 +408,7 @@ Except where express provision to the contrary is made by this or any other Act-
 
 (b) an instrument made for any consideration or consideration in respect whereof it is chargeable with ad valorem duty, and also for any further or other valuable consideration, or considerations, shall be separately and distinctly charged, as if it were a separate instrument, with duty in respect of each of the considerations.
 
-9. Facts and circumstances affecting duty to be set forth in instrument
+### 9. Facts and circumstances affecting duty to be set forth in instrument
 
 All the facts and circumstances affecting the liability of any instrument to duty, or the amount of the duty with which any instrument is chargeable, shall be fully set forth in the instrument; and every person who, with intent to defraud the Government of the Federation or of any State-
 
@@ -416,7 +416,7 @@ All the facts and circumstances affecting the liability of any instrument to dut
 
 (b) being employed or concerned in or about the preparation of any instrument, neglects or omits fully and truly to set forth therein all the said facts and circumstances, shall be guilty of an offence and liable on conviction to a fine of forty naira.
 
-10. Modeof calculating ad valorem duty in certain cases
+### 10. Modeof calculating ad valorem duty in certain cases
 
 (1) Where an instrument is chargeable with ad valorem duty in respect of-
 
@@ -428,7 +428,7 @@ All the facts and circumstances affecting the liability of any instrument to dut
 
 Use of adhesive stamps
 
-11. Cancellationof adhesive stamps
+### 11. Cancellationof adhesive stamps
 
 (1) An instrument, the duty upon which is required or permitted by law to be denoted by an adhesive stamp, shall not be deemed duly stamped with an adhesive stamp unless the person required by law to cancel such adhesive stamp cancels the same by writing on or across the stamp his name or initials, or the name or initials of his firm, together with the true date of his so writing, or otherwise effectively cancels the stamp and renders the same incapable of being used for any other instrument or for any postal purpose or for payment of a telegram:
 
@@ -438,7 +438,7 @@ Provided that, when the person required by law to cancel an adhesive stamp is an
 
 (3) Every person who, being required by law to cancel an adhesive stamp, neglects or refuses duly and effectively to do so in the manner aforesaid, shall be guilty of an offence and liable on conviction to a fine of twenty naira.
 
-12. Propertime for stamping instruments
+### 12. Propertime for stamping instruments
 
 Every instrument first executed in Nigeria, which by law may be or is required to be stamped with an adhesive stamp, shall be stamped on or before its first execution, and such stamp shall be cancelled by the person by whom the instrument is first executed and, at the time of such execution:
 
@@ -454,9 +454,9 @@ Provided that where an instrument is prepared or attested by or executed before 
 
 (2) The expression "instrument" in this section, includes a telegram and any postal article within the meaning of the Nigerian Postal Services Act.
 
-Appropriated stamps
+### Appropriated stamps
 
-14. Appropriatedstamps
+### 14. Appropriatedstamps
 
 (1) A stamp which by any word or words on the face of it is appropriated to any particular description of instrument shall not be used, or if used, shall not be available, for an instrument of any other description.
 
@@ -464,11 +464,11 @@ Appropriated stamps
 
 Adjudication by a commissioner
 
-15. Asto denoting certificate
+### 15. Asto denoting certificate
 
 Where the duty with which an instrument is chargeable depends in any manner upon the duty paid upon another instrument, the payment of such last-mentioned duty shall, upon the application to a commissioner, payment of a fee of 26 kobo and production of both the instruments, be denoted upon such first-mentioned instrument by a certificate under the hand of the commissioner.
 
-16. Thecommissioner may be required to express his opinion as to duty
+### 16. Thecommissioner may be required to express his opinion as to duty
 
 (1) Subject to such regulations as the Minister or Governor, as the case may be, may think fit to make, a commissioner may be required by any person to express his opinion with reference to the amount of duty (if any) payable on any executed instrument; and in such case, a certificate shall be endorsed on the instrument, under the hand of the commissioner, stating that, in his opinion, such instrument is not chargeable with any duty, or the particular amount with which, in his opinion, it is chargeable or, if in his opinion such is the case, that it is duly stamped:
 
@@ -476,25 +476,25 @@ Provided that nothing in this section shall extend to any instrument chargeable 
 
 (2) An adhesive stamp for the fee prescribed under sections 15 and 66 of this Act shall be supplied to the commissioner by the person requiring the certificate at the time when the application for the certificate is made and such stamp shall be fixed to the in- strument by the commissioner and cancelled by him prior to giving the certificate.
 
-17. The commissioner may call for and refuse to proceed without evidence
+### 17. The commissioner may call for and refuse to proceed without evidence
 
 In any case of application to a commissioner with reference to any instrument, the commissioner may require to be furnished with such evidence by means of affidavit or otherwise as he may deem necessary in order to show to his satisfaction whether all the facts and circumstances affecting the liability of the instrument to duty, or the amount of the duty chargeable thereon, are fully and truly set forth therein, and may refuse to pro- ceed upon any such application until such evidence has been furnished accordingly.
 
-18. Personsauthorised to take declarations and affidavits
+### 18. Personsauthorised to take declarations and affidavits
 
 Any statutory declaration or affidavit made in pursuance of or for the purposes of this Act or any other Act for the time being in force relating to stamp duties may be made before any of the commissioners or any other person authorised by law to administer oaths.
 
-19. Effect of assessment by commissioner and payment of duty in accordance therewith
+### 19. Effect of assessment by commissioner and payment of duty in accordance therewith
 
 Every instrument bearing a certificate of a commissioner that it is not chargeable with duty or that it is duly stamped, or being stamped with the amount of duty assessed and certified by him shall be admissible in evidence and available for all purposes, notwithstanding any objection relating to duty:
 
 Provided that an instrument upon which the duty has been assessed by a commissioner shall not be stamped otherwise than in accordance with the assessment of the commissioner.
 
-20. Two commissioners not to adjudicate on same instrument
+### 20. Two commissioners not to adjudicate on same instrument
 
 Any person, other than a public officer in the exercise of his official duties who, after an instrument has been submitted to a commissioner for his opinion as to the amount of duty with which the instrument is chargeable, subsequently submits the same instrument to a different commissioner for an expression of his opinion as to the amount of duty with which the instrument is chargeable, shall be guilty of an offence and shall be liable on conviction to a fine of twenty naira.
 
-21. Personsdissatisfied may appeal.
+### 21. Personsdissatisfied may appeal.
 
 (1) Any person who is dissatisfied with the assessment of a commissioner may, within 21 days after the date of the assessment, and on payment of duty in conformity therewith, appeal against the assessment to the High Court of the State in which the assessment was made and may for that purpose require the commissioner to state and sign a case, setting forth the question upon which his opinion was required, and the assessment made by him.
 
@@ -508,7 +508,7 @@ Any person, other than a public officer in the exercise of his official duties w
 
 (b) in the event of the court assessing an amount of duty greater than that assessed by the commissioner, the difference between the amount of duty assessed by the commissioner and the amount assessed by the court together with any fine or penalty which may have been incurred but not yet paid, with or without costs as the court may determine, shall be paid by the appellant, forthwith or within such time as the court may direct, in stamps which shall be affixed to or impressed on the document in the presence of a commissioner and in the case of adhesive stamps, cancelled by him.
 
-22. Terms upon which instruments not duly stamped may be received in evidence
+### 22. Terms upon which instruments not duly stamped may be received in evidence
 
 (1) Upon the production of an instrument chargeable with any duty as evidence in any court of civil judicature in Nigeria, or before any arbitrator or referee, notice shall be taken by the judge, magistrate, arbitrator, or referee of any omission or insufficiency of the stamps thereon, and if the instrument is one which may legally be stamped after the execution thereof, it may, on payment to the officer of the court whose duty it is to read the instrument, or to the arbitrator or referee, of the amount of the unpaid duty, and the penalty payable on stamping the same, and of a further sum of two naira, be received in evidence, saving all just exceptions on other grounds.
 
@@ -518,9 +518,9 @@ Any person, other than a public officer in the exercise of his official duties w
 
 (4) Except as aforesaid and subject to the provisions of section 90 (3) of this Act, an instrument executed in Nigeria, or relating, wheresoever executed, to any property situate or to any matter or thing done or to be done in Nigeria, shall not, except in criminal proceedings, be given in evidence, or be available for any purpose whatever, unless it is duly stamped in accordance with the law in force in Nigeria at the time when it was first executed.
 
-Stamping of instruments after execution
+### Stamping of instruments after execution
 
-23. Stampingof instruments after execution
+### 23. Stampingof instruments after execution
 
 (1) Except where other express provision is made in this Act, any unstamped or in- sufficiently stamped instrument may be stamped with an impressed stamp at any time within forty days from the first execution thereof (unless such period of forty days is reduced by an order as provided in subsection (7) of this section) upon payment of the duty or unpaid duty only but after that time the said instrument may only be stamped upon payment of the unpaid duty and a penalty of twenty naira, and also by way of further penalty, where the unpaid duty exceeds twenty naira, of interest on such duty, at the rate of ten per cent per annum, from the day upon which the instrument was first executed up to the time when the amount of interest is equal to the unpaid duty.
 

@@ -4,7 +4,7 @@ CAP. R11 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Punishmentfor robbery.
 
@@ -38,7 +38,7 @@ An Act to make comprehensive provisions for matters relating to armed robbery.
 
 [29th March, 1984] [Commencement]
 
-1. Punishment for robbery
+## 1. Punishment for robbery
 
 (1) Any person who commits the offence of robbery shall upon trial and conviction under this Act, be sentenced to imprisonment for not less than 21 years.
 
@@ -62,13 +62,13 @@ Punishment for attempted robbery, etc.
 
 (3) Any person found in any public place in possession of any firearms whether real or imitation and in circumstances reasonably indicating that the possession of the fire- arms is with intent to the immediate or eventual commission by that person or any other person of any offence under section 1 of this Act or under the foregoing provisions of this section shall upon conviction under this Act be sentenced to imprisonment for not less than fourteen years but not more than twenty years.
 
-3. Punishment for illegal possession of firearms
+## 3. Punishment for illegal possession of firearms
 
 (1) Any person having a firearm in his possession or under his control in contravention of the Firearms Act or any order made thereunder shall be guilty of an offence under this Act and shall upon conviction under this Act be sentenced to a fine of twenty thousand naira or to imprisonment for a period of not less than ten years, or to both.
 
 (2) For the avoidance of doubt, section 28 of the Firearms Act shall, subject as provided in section 12 (4) of this Act, have effect notwithstanding subsection (l) of this section.
 
-4. Offences relating to sheltering and treating armed robber
+## 4. Offences relating to sheltering and treating armed robber
 
 (1) It shall be an offence punishable under this Act for any person to knowingly house, shelter, or give quarters to any person who has committed an offence under section 1 (2) of this Act.
 
@@ -86,13 +86,13 @@ Punishment for attempted robbery, etc.
 
 (b) in the case of a hospital or clinic, to a tine of ten thousand naira and in addition the hospital or clinic shall be closed down.
 
-5. Offence and punishment for receiving
+## 5. Offence and punishment for receiving
 
 Any person who receives anything which has been obtained by means of any act constituting an offence under this Act shall be guilty of an offence under this Act and shall be liable upon conviction to be sentenced to imprisonment for life.
 
 r 1990 No. 31.]
 
-6. Punishment for parties to offences under section 1, 2, 3 or 4
+## 6. Punishment for parties to offences under section 1, 2, 3 or 4
 
 Any person who-
 
@@ -102,13 +102,13 @@ Any person who-
 
 (c) supplies, procures or provides any person with firearms for use to commit an offence under section 1 or 2 of this Act, whether or not he is present when the offence is committed or attempted to be committed, shall be deemed to be guilty of the offence as a principal offender and shall be liable to be proceeded against and punished accordingly under this Act.
 
-7. Forfeiture of assets
+## 7. Forfeiture of assets
 
 (1) All the assets, movable or immovable, including motor vehicles, of any person convicted of an offence under this Act shall be forfeited to the Government of the State in which the asset or property is situated or found.
 
 (2) The Governor of a State may constitute a panel consisting of such number of persons (including an officer of the State Ministry of Justice) as he may think tit to conduct an investigation for the purpose of ascertaining the assets of any person convicted of an offence under this Act.
 
-8. Power to arrest by force without warrant, etc.
+## 8. Power to arrest by force without warrant, etc.
 
 (1) A police officer or a member of the armed forces may arrest without warrant any person reasonably suspected of having committed or of being about to commit an offence under this Act and the police officer or member of the armed forces may use such force, including the use of firearms, as may be reasonably necessary to effect the arrest of that person or to prevent his escape.
 
@@ -118,11 +118,11 @@ Any person who-
 
 (b) notwithstanding anything to the contrary in any law.
 
-9. Trial of offences
+## 9. Trial of offences
 
 Offences under this Act shall be triable in the High Court of the State concerned.
 
-10. Adaptation of Act to the Federal Capital Territory, Abuja
+## 10. Adaptation of Act to the Federal Capital Territory, Abuja
 
 The provisions of this Act shall apply to the Federal Capital Territory, Abuja as if it were one of the States of the Federation, and accordingly-
 
@@ -132,7 +132,7 @@ The provisions of this Act shall apply to the Federal Capital Territory, Abuja a
 
 (c) any reference to any other person, office or authority of a State shall be construed as being a reference to the person, office or authority of the Federation with like status, designation or powers; and in particular, any reference to the Attorney-General of a State shall be construed as being a reference to the Attorney-General of the Federation.
 
-11. Interpretation
+## 11. Interpretation
 
 (1) In this Act, unless the context otherwise requires-
 
@@ -160,11 +160,11 @@ The provisions of this Act shall apply to the Federal Capital Territory, Abuja a
 
 (f) in the case of money, an intent to use it at the will of the person who takes or converts it, although he may intend afterwards to repay the amount to the owner.
 
-12. Short title
+## 12. Short title
 
 This Act may be cited as the Robbery and Firearms (Special Provisions) Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

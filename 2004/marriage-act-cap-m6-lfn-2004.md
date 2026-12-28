@@ -4,249 +4,139 @@ CAP. M6 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-1.
+1. Short title.
 
-Short title.
+2. Interpretation.
 
-2.
+3. Marriage districts.
 
-Interpretation.
+4. Appointment of registrars.
 
-3.
+5. Offices of registrars.
 
-Marriage districts.
-
-4.
-
-Appointment of registrars.
-
-5.
-
-Offices of registrars.
-
-6.
-
-Places of worship to be licensed for celebration of marriages.
+6. Places of worship to be licensed for celebration of marriages.
 
 Preliminaries to Marriage
 
-7.
+7. Notice of marriage.
 
-Notice of marriage.
+8. Signature of notice by person unable to write or to understand English language.
 
-8.
+9. Registrars to supply forms of notice.
 
-Signature of notice by person unable to write or to understand English language.
+10. Notice to be entered in marriage notice book and published.
 
-9.
-
-Registrars to supply forms of notice.
-
-10.
-
-Notice to be entered in marriage notice book and published.
-
-11.
-
-(1) Registrar to issue certificate on proof of conditions by affidavit.
+11. (1) Registrar to issue certificate on proof of conditions by affidavit.
 
 (3) Explanations to be given.
 
-12.
+12. Marriage to take place within three months after date of notice.
 
-Marriage to take place within three months after date of notice.
+13. Minister may' grant licence to marry.
 
-13.
+14. Caveat may be entered against issue of certificate.
 
-Minister may' grant licence to marry.
+15. When caveat entered question to be referred to court.
 
-14.
+16. Removal of caveat.
 
-Caveat may be entered against issue of certificate.
-
-15.
-
-When caveat entered question to be referred to court.
-
-16.
-
-Removal of caveat.
-
-17.
-
-Compensation and costs.
+17. Compensation and costs.
 
 Consent to Marriage in certain cases necessary
 
-18.
+18. Consent to marriage of minors.
 
-Consent to marriage of minors.
+19. Signature or consent by person unable to write or to understand English language.
 
-19.
-
-Signature or consent by person unable to write or to understand English language.
-
-20.
-
-Consent where no parent or guardian capable of consenting.
+20. Consent where no parent or guardian capable of consenting.
 
 Celebration of Marriage
 
-21.
+21. Marriage in licensed place of worship. Proviso as to times and witnesses.
 
-Marriage in licensed place of worship. Proviso as to times and witnesses.
+22. Minister not to celebrate marriage if impediment nor without licence etc.
 
-22.
+23. Where minister may celebrate marriage.
 
-Minister not to celebrate marriage if impediment nor without licence etc.
+24. Registrars to be provided with books of certificates.
 
-23.
+25. Entries to be made in marriage certificate.
 
-Where minister may celebrate marriage.
+26. Signature of certificate. Duplicate certificate to be sent to registrar.
 
-24.
+27. Marriage in a registrar’s office. Form to be observed.
 
-Registrars to be provided with books of certificates.
+28. Marriage certificate to be signed.
 
-25.
-
-Entries to be made in marriage certificate.
-
-26.
-
-Signature of certificate. Duplicate certificate to be sent to registrar.
-
-27.
-
-Marriage in a registrar’s office. Form to be observed.
-
-28.
-
-Marriage certificate to be signed.
-
-29.
-
-Marriage under licence.
+29. Marriage under licence.
 
 Registry and Evidence of Marriages
 
-30.
+30. Marriage certificate to be registered.
 
-Marriage certificate to be registered.
+31. Correction of clerical errors in marriage certificates.
 
-31.
-
-Correction of clerical errors in marriage certificates.
-
-32.
-
-Evidence of marriage.
+32. Evidence of marriage.
 
 Invalid Marriages
 
-33.
+33. Invalid marriages.
 
-Invalid marriages.
+34. Marriages under this Act valid.
 
-34.
+35. Native marriages.
 
-Marriages under this Act valid.
+36. Fees Second Schedule.
 
-35.
+37. Fees may be remitted on ground of poverty.
 
-Native marriages.
-
-36.
-
-Fees Second Schedule.
-
-37.
-
-Fees may be remitted on ground of poverty.
-
-38.
-
-Minister may receive customary fees
+38. Minister may receive customary fees
 
 Offences and Penalties
 
-39.
+39. Marriage with a person previously married.
 
-Marriage with a person previously married.
+40. Making false declarations etc. for marriage.
 
-40.
+41. False pretence of impediment to marriage.
 
-Making false declarations etc. for marriage.
+42. Unlawfully performing marriage ceremony.
 
-41.
+43. Wilful neglect of duty to fill up or transmit marriage in marriage.
 
-False pretence of impediment to marriage.
+44. Personation in marriage.
 
-42.
+45. Fictitious marriage.
 
-Unlawfully performing marriage ceremony.
+46. Contracting marriage under this Act when already married by native law.
 
-43.
+47. Contracting marriage by native law when already married by this Act.
 
-Wilful neglect of duty to fill up or transmit marriage in marriage.
-
-44.
-
-Personation in marriage.
-
-45.
-
-Fictitious marriage.
-
-46.
-
-Contracting marriage under this Act when already married by native law.
-
-47.
-
-Contracting marriage by native law when already married by this Act.
-
-48.
-
-Marrying minor without prescribed consent.
+48. Marrying minor without prescribed consent.
 
 Foreign Marriages
 
-49.
+49. Validity of foreign marriages.
 
-Validity of foreign marriages.
+50. Marriage officers.
 
-50.
+51. Marriage officers office.
 
-Marriage officers.
+52. Act to apply subject to modifications.
 
-51.
-
-Marriage officers office.
-
-52.
-
-Act to apply subject to modifications.
-
-53.
-
-Modifications referred to in section 52.
+53. Modifications referred to in section 52.
 
 Forms
 
-54.
-
-Forms.
+54. Forms.
 
 Repeals.
 
-55.
+55. Repeals
 
-Repeals
-
-First Schedule
+### First Schedule
 
 MARRIAGE ACT
 
@@ -392,7 +282,7 @@ Registry and Evidence of Marriages
 
 32. Every certificate of marriage which shall have been filed in the office of the registrar of any district, or a copy thereof, purporting to be signed and certified as a true copy by the registrar of such district for the time being, and every entry in a marriage register book, or copy thereof certified as aforesaid, shall be admissible as evidence of the marriage to which it relates, in any court of justice or before any person having by law of consent of parties authority to hear, receive, and examine evidence.
 
-Invalid Marriages
+## Invalid Marriages
 
 33. (1) No marriage in Nigeria shall be valid where either of the parties thereto at the time of the celebration of such marriage is married under customary law to any person other than the person with whom such marriage is had.
 
@@ -472,11 +362,11 @@ Foreign Marriages
 
 (i) power to reduce, remit or refund fees under section 38 of this Act shall be vested in the marriage officer."
 
-Forms
+## Forms
 
 54. The forms contained in the First Schedule may be used in the cases to which they are applicable, with such alterations as may be necessary.
 
-Repeals
+## Repeals
 
 55. The Marriage Ordinance,* the Marriage Proclamation and the Foreign Marriage Ordinance, 1913,t are hereby repealed:
 

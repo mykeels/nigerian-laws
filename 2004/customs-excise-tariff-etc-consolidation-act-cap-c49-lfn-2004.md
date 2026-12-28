@@ -4,9 +4,9 @@ CAP. C49 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
-### PART I- Customs duties of goods imported into or exported from Nigeria
+### PART I - Customs duties of goods imported into or exported from Nigeria
 
 1. General rules for the interpretation of the Harmonized Systems.
 
@@ -66,9 +66,9 @@ An Act to provide for the imposition of ad valorem customs and excise duties pay
 
 [1st March, 1995] [Commencement]
 
-### PART I - Customs duties of goods imported into or exported from Nigeria.
+## PART I - Customs duties of goods imported into or exported from Nigeria.
 
-1. General rules for the interpretation of the Harmonized System.
+### 1. General rules for the interpretation of the Harmonized System.
 
 Theclassification of goods according to various Schedules to this Act shall be in accordance with the General Rules for the interpretation of the Harmonized System set out in Part II of this Act.
 
@@ -76,11 +76,11 @@ Theclassification of goods according to various Schedules to this Act shall be i
 
 [First Schedule]
 
-3. Charge of import duty.
+### 3. Charge of import duty.
 
 Where in any heading or in any Harmonized System Code, (in this Act referred to as the H.S. Code) of the First Schedule to this Act, a rate of duty payable shall be the amount of the rate shown in the Customs Duty Rate for the year or years in which the goods concerned are imported into Nigeria, and on the importation into Nigeria of goods classified in that heading or H. S. Code there shall, subject to the provision of section 4 of this Act, be charged an import duty at the rate shown in the Customs Duty Rate column.
 
-4. Partial exemption of fish from import duty
+### 4. Partial exemption of fish from import duty
 
 In Chapter 3 of the First Schedule to this Act, the rates of import duty specified in the Customs Duty Rate Column H.S. Code 0304.9000 and H.S. Code 0306.1100 to 0307.9900 shall not apply to fish-
 
@@ -90,41 +90,41 @@ b. processed and landed aboard vessels flying the Nigerian flag and owned by Nig
 
 4A. Any machinery, equipment or spare part imported into Nigeria by an industrial establishment, engaged in the exploration, processing or power generation through the utilisation of Nigerian gas, for its operation, shall be exempted from the customs duties setout in Schedule 1 to this Act .
 
-5. Concession for utilization of Nigerian gas
+### 5. Concession for utilization of Nigerian gas
 
 Anymachinery, equipment or spare part imported into Nigeria by an industrial establishment engaged in the exploration, processing or power generation through the utilization of Nigerian gas, for its operation, shall be exempted from the customs duties set out in the First Schedule to this Act.
 
-6. Levy on imported sugar
+### 6. Levy on imported sugar
 
 In addition to the customs duty and other approved charges, a five per cent levy on the C.I.F value is hereby imposed on imported sugar.
 
-7. Customs duty rate on raw materials for the manufacture of essential drugs
+### 7. Customs duty rate on raw materials for the manufacture of essential drugs
 
 Theimportation of raw materials for the manufacture of drugs by bona fide drug manufacturers shall attract a ten per cent customs duty rate.
 
-8. Exemption from import duty
+### 8. Exemption from import duty
 
 Goodsspecified in the Second Schedule of this Act imported into Nigeria shall, subject to such conditions as are set out therein, be exempted from the duties set out in the Custom Duty Rate Column of the First Schedule to this Act.
 
-9. Goods prohibited from being imported
+### 9. Goods prohibited from being imported
 
 Goodsspecified in the Third and Fourth Schedules to this Act shall be prohibited from being imported into Nigeria.
 
 [First Schedule]
 
-10. Restriction on importation of arms and ammunitions
+### 10. Restriction on importation of arms and ammunitions
 
 The goods classified in the first Schedule to this Act as arms and ammunitions, except for arms and ammunitions imported by the Armed Forces of Nigeria and the Nigeria Police Force under the Second Schedule to this Act, shall only be imported into Nigeria by licence issued by the appropriate authorities.
 
-11. Goods absolutely prohibited for exportation
+### 11. Goods absolutely prohibited for exportation
 
 The goods specified in the Sixth Schedule to this Act shall remain in force for seven years with respect thereto from the date of commencement of this Act.
 
-12. Restriction on modification of duty imposed on goods, etc.
+### 12. Restriction on modification of duty imposed on goods, etc.
 
 The duties imposed on goods specified in the First Schedule to this Act shall remain in force for seven years with respect thereto from the date of commencement of this Act.
 
-13. Power to impose, vary or remove any import duty and to amend the Schedules.
+### 13. Power to impose, vary or remove any import duty and to amend the Schedules.
 
 (1). Notwithstanding the provisions of section 12 of this Act, the President may, on the recommendation of the Tariff Review Board, by order –
 
@@ -140,7 +140,7 @@ d) substitute a new Schedule or Schedules thereto.
 
 (3). An order made under subsection (1) of this section shall have effect from the date of its publication in the Gazette
 
-14. Effect of enactment reducing or removing duty.
+### 14. Effect of enactment reducing or removing duty.
 
 (1). Where this or any other enactment has the effect of reducing or removing the duty on any goods, any person by whom any such goods are entered shall, where the minister so directs
 
@@ -156,13 +156,13 @@ ii. give security to the Nigerian Customs Service by bond or otherwise for such 
 
 (2). All payments made under subsection (1) of this section shall, without prejudice to the provisions of section (1) of this Act, be brought to account as duties of customs.
 
-15. Excess duty to be repaid
+### 15. Excess duty to be repaid
 
 (1) If the amount paid as duty on any goods under any provision of this Act or any other enactment, together with any additional amount paid under section 14 (1) of this Act, exceeds the duty payable on such goods immediately after the expiration of such provision, the balance shall, on application, be repaid by the Nigeria Customs Service to the person who paid such amount.
 
 (2) Subject to the provisions of section 14 (2) of this Act, any bond or other security given by any person under section 14 (1) of this Act shall, on the expiration of the enactment concerned, be cancelled.
 
-16. Effect of increase of duty or reduction
+### 16. Effect of increase of duty or reduction
 
 (1) Where, in accordance with the provisions of this Act or any enactment, any new customs import duty is imposed or any customs duty is increased and any goods in respect of which the duty is payable are delivered on or after the day on which the new increased duly takes effect in pursuance of a contract made before that day, the seller of the goods may, in the absence of any agreement to the contrary, recover, as an addition to the contract price, a sum equal to any amount paid to him in respect of the goods on account of the new duty or the increase of duty, as the case may be.
 
@@ -170,15 +170,15 @@ ii. give security to the Nigerian Customs Service by bond or otherwise for such 
 
 (3) Where the contract price has been or is to be adjusted in accordance with this section and any repayment is made to the seller under section 15 of this Act, the seller shall allow the benefit of such payment to the buyer.
 
-17. Duty on goods imported in containers
+### 17. Duty on goods imported in containers
 
 If any goods chargeable with duty according to the weight or quantity thereof are imported in any container intended for sale, or of a kind usually sold with goods when they are sold retail, and if such container is marked or labeled as containing, or commonly sold as containing or is commonly reputed to contain, a specific weight or quantity of such goods, then such container shall be deemed to contain not less than such specific weight or quantity.
 
-18. Importation of prohibited goods
+### 18. Importation of prohibited goods
 
 If for any reason whatsoever the Federal Government approves the importation of any item under the Third Schedule to this Act the beneficiary shall pay the customs duty as prescribed in the First Schedule to this Act or the duty specified in the letter of approval in addition to such other approved charges, provided the approval was obtained prior to the importation.
 
-19. Columns that may or may not form part of Act
+### 19. Columns that may or may not form part of Act
 
 In the First, Third and Fifth Schedules to this Act., the following columns shall form part of this Act-
 
@@ -196,7 +196,7 @@ i. statistical description;
 
 ii. unit of quantity but shall not form part of this Act.
 
-### PART II
+## PART II
 
 Generalrules for the interpretation of the Harmonized System
 
@@ -228,15 +228,15 @@ b. Subject to the provisions of rule 5 (a) above, packaging materials and packin
 
 (6). For legal purposes, the classification of goods in the sub-headings of a heading shall be determined according to the terms of those sub-headings and any related subheading notes and, mutates mutandis, to the above rules, on the understanding that only sub-headings at the same level are comparable. For the purpose of this rule, the relative section and chapter notes also apply, unless the context otherwise requires.
 
-### PART III
+## PART III
 
 ExciseTariff, etc
 
-21. Goods liable to excise duty
+### 21. Goods liable to excise duty
 
 (1) Goods manufactured in Nigeria and specified in the Fifth Schedule to this Act shall be charged with duties of excise at the rates specified under the Duty Column in the said Schedule.
 
-### PART IV
+## PART IV
 
 Citation,repeals and interpretation
 
@@ -13440,9 +13440,7 @@ Natural or cultured pearls, precious or semi-precious stones, metals, metals cla
 
 (b) Of precious metal or of metal clad with precious metal, are to be classified in this Chapter.
 
-2.
-
-(a) Heading 71.13, 71.14 and 71.15 do not cover articles in which precious metal or metal clad with precious metal is present as minor constituents only, such as minor fittings or minor ornamentation (for example, monograms, ferrules and rims), and paragraph (b) of the foregoing Note does not apply to such articles
+2. (a) Heading 71.13, 71.14 and 71.15 do not cover articles in which precious metal or metal clad with precious metal is present as minor constituents only, such as minor fittings or minor ornamentation (for example, monograms, ferrules and rims), and paragraph (b) of the foregoing Note does not apply to such articles
 
 (b) Heading 71.16 does not cover articles containing precious metal or metal clad with precious metal (other than as minor constituents).
 
@@ -21178,7 +21176,7 @@ SCHEDULE 4
 
 GOODS: THE IMPORTATION OF WHICH IS ABSOLUTELY PROHIBITED
 
-### PART 1
+## PART 1
 
 ABSOLUTEPROHIBITION (OTHER THAN TRADE)
 
@@ -21640,7 +21638,7 @@ President, Commander-in-Chief
 
 of the Armed Forces,Federal Republic of Nigeria.
 
-EXPLANATORY NOTE
+## Explanatory Note
 
 (This note does not form part of the above Act but is intended to explain its purpose).
 

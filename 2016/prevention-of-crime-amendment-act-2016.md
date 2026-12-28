@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act amends the Prevention of Crimes Act, Cap, P27, Laws of the Federation of Nigeria 2004 by increasing the prescribed penalties.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Amendment of Cap. P27 LFN, 2004.
 
@@ -28,7 +28,7 @@ Amendment of Cap. P27 LFN, Section 3 (1)
 
 1. The Prevention of Crime Act, Cap. P27 Laws of the Federation of Nigeria, 2004 (in this Act referred to as “the Principal Act”) is amended as set out in this Act.
 
-Amendment of Section 3 (1)
+## Amendment of Section 3 (1)
 
 2. Section 3 (1) of the Principal Act is amended –
 
@@ -38,7 +38,7 @@ Amendment of Section 3 (1)
 
 (c) in subsection (4), by substituting for the word “against” in line 2, the word, “under”.
 
-Amendment of Section 4
+## Amendment of Section 4
 
 3. Section 4 of the Principal Act is amended by substituting for the word, “President” in line 1, and the marginal note, the words, “Commissioner of Police”.
 

@@ -4,7 +4,7 @@ CAP. N112 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Nigerian Institute of Advanced Legal Studies.
 
@@ -54,7 +54,7 @@ ARRANGEMENT OF SECTIONS
 
 24. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Council, etc.
 
@@ -66,13 +66,13 @@ An Act to establish the Nigerian Institute of Advanced Legal Studies to be respo
 
 [27th June, 1984] [Commencement. ]
 
-1. Establishment of the Nigerian Institute of Advanced Legal Studies
+## 1. Establishment of the Nigerian Institute of Advanced Legal Studies
 
 (1) There is hereby established an institute to be known as the Nigerian Institute of Advanced Legal Studies (in this Act referred to as "the Institute") which shall have the functions assigned to it by this Act.
 
 (2) The Institute shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Membership of the Council, etc.
+## 2. Membership of the Council, etc.
 
 (1) There shall be established for the management of the affairs of the Institute a body to be known as the Nigerian Institute of Advanced Legal Studies Council (in this Act referred to as "the Council").
 
@@ -98,7 +98,7 @@ An Act to establish the Nigerian Institute of Advanced Legal Studies to be respo
 
 (3) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters therein mentioned.
 
-3. Functions of the Council
+## 3. Functions of the Council
 
 (1) The Council shall be responsible for the determination of the overall policy of the Institute and in particular for the financial and operational programmes of the Institute and for ensuring implementation of such policies and programmes.
 
@@ -110,7 +110,7 @@ An Act to establish the Nigerian Institute of Advanced Legal Studies to be respo
 
 (c) promote or undertake any other activity that in the opinion of the Council is calculated to help achieve the purposes of t he Institute.
 
-4. Functions of the Institute
+## 4. Functions of the Institute
 
 The functions of the Institute shall be-
 
@@ -128,13 +128,13 @@ The functions of the Institute shall be-
 
 (g) to carry out other activities as are necessary and expedient for the full discharge of any of its functions under or pursuant to this Act.
 
-5. Director-General of the Institute
+## 5. Director-General of the Institute
 
 (1) There shall be a Director-General of the Institute who shall be appointed by the President.
 
 (2) Subject to the general control of the Council, the Director-General shall be the chief executive of the Institute and shall be responsible for the execution of the policy of the Institute and the day-to-day running of the affairs of the Institute.
 
-6. Principal officers of the Institute
+## 6. Principal officers of the Institute
 
 The other principal officers of the Institute shall be-
 
@@ -144,19 +144,19 @@ The other principal officers of the Institute shall be-
 
 (c) the Bursar who shall be responsible to the Director-General for the day-to-day administration and control of the financial affairs of the Institute.
 
-7. Appointment of other staff
+## 7. Appointment of other staff
 
 (1) The Council may appoint such fit and proper persons on permanent, temporary or contract basis as employees of the Institute as it may consider necessary.
 
 (2) Without prejudice to the generality of subsection (1) of this section, the Council may appoint persons as employees of the Institute, either by way of transfer or secondment from any of the public services in the Federation or otherwise howsoever, as it considers necessary.
 
-8. Conditions of service and remuneration of the Director-General and other staff of the Institute
+## 8. Conditions of service and remuneration of the Director-General and other staff of the Institute
 
 (1) The Director-General shall hold office for four years in the first instance renewable for a period of four years at a time thereafter, on such terms as to the emoluments of his office, and otherwise as may be specified in his letter of appointment.
 
 (2) The remuneration, tenure and conditions of service of employees of the Institute (including the Director-General) shall be as those applicable to staff in Nigerian Universities or otherwise as may be determined, from time to time, by the Federal Government.
 
-9. Pensions
+## 9. Pensions
 
 (1) It is hereby declared that service in the Institute shall be approved service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in the Institute shall, in respect of their service in the Institute, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
@@ -166,7 +166,7 @@ The other principal officers of the Institute shall be-
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Federal Government (not being power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Institute and not by any other person or authority.
 
-10. Special provisions relating to pension of professors employed at the Institute
+## 10. Special provisions relating to pension of professors employed at the Institute
 
 A person who retires as a professor having served-
 
@@ -174,13 +174,13 @@ A person who retires as a professor having served-
 
 (b) who during the period of service was absent from the Institute only on approved national or the Institute's assignment, shall be entitled to pension at a rate equivalent to his last annual salary and such allowances as the Council may, from time to time, determine as qualifying for pension and gratuity, in addition to any other retirement benefits to which he may be entitled.
 
-11. Power to accept gifts
+## 11. Power to accept gifts
 
 (1) Subject to subsection (2) of this section, the Council may accept gifts of land, money, books or other property upon such terms and conditions, if any, as may be specified by the person making the gift.
 
 (2) The Council shall not accept any gift if the conditions attached thereto by the person making the gift are inconsistent with the functions of the Council under this Act.
 
-12. Residences, offices and premises
+## 12. Residences, offices and premises
 
 (1) For the purposes of providing residential accommodation for its staff, offices and premises as may be considered necessary for the performance of its functions, the Council may-
 
@@ -190,7 +190,7 @@ A person who retires as a professor having served-
 
 (2) The Council may, with the approval of the Attorney-General, sell or lease any residential quarters, land, offices or premises held by it and no longer required for the performance of its functions.
 
-13. Financial provisions
+## 13. Financial provisions
 
 (1) The Council shall establish and maintain a fund from which there shall be defrayed all expenses incurred by the Council.
 
@@ -202,7 +202,7 @@ A person who retires as a professor having served-
 
 (c) all subscriptions, fees and charges for services rendered by the Institute and all other sums that may accrue to the Institute from any source.
 
-14. Borrowing power
+## 14. Borrowing power
 
 (1) The Institute may, with the consent of the Attorney-General or in accordance with the general authority given by the Federal Government, borrow by way of loan or overdraft from any source any moneys required by the Institute to meet its obligations and to discharge its functions under this Act so however that no such consent or authority shall be required where the sum or the aggregate of the sums involved at any time does not exceed such amount as is for the time being specified in relation to the Institute by the Federal Government.
 
@@ -210,7 +210,7 @@ A person who retires as a professor having served-
 
 (3) The Council may invest any surplus funds of the Institute in such securities as may be permitted by law.
 
-15. Annual estimates, accounts and audit
+## 15. Annual estimates, accounts and audit
 
 (1) The Council shall cause to be prepared not later than five months before the end of each year an estimate of the expenditure and income of the Institute during the next succeeding financial year and when prepared they shall be submitted to the Attorney-General.
 
@@ -218,7 +218,7 @@ A person who retires as a professor having served-
 
 (3) The accounts of the Institute shall be audited as soon as practicable after the end of each year by auditors appointed from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-16. Procedure in respect of suit against the Institute, etc.
+## 16. Procedure in respect of suit against the Institute, etc.
 
 (1) No suit against the Institute, a member of the Council or any employee of the Institute for any act done in pursuance or execution of any law or of any public duties or in respect of any alleged neglect or default in the execution of such law duties shall lie or be instituted in any court unless it is commenced within twelve months next after the act, neglect or default complained of or, in the case of a continuance of damage or injury, within twelve months next after the ceasing thereof.
 
@@ -232,23 +232,23 @@ A person who retires as a professor having served-
 
 (d) the relief which he claims.
 
-17. Service of documents
+## 17. Service of documents
 
 The notice referred to in subsection (2) of section 16 of this Act and any summons, notice or other document required or authorised to be served upon the Institute under the provisions of this Act or any other law may be served by delivering the same to the chairman or the Director-General, or by sending it by registered post addressed to the Director-General at the principal office of the Institute.
 
-18. Restriction on execution against the property of the Institute
+## 18. Restriction on execution against the property of the Institute
 
 In any action or suit against the Institute no execution or attachment or process in the nature thereof shall be issued against the Institute but any sums of money which by judgment of the court be awarded against the Institute shall, subject to any directions given by the Institute, be paid from the general reserve fund of the Institute.
 
-19. Indemnity of members of the Council and employees of the Institute
+## 19. Indemnity of members of the Council and employees of the Institute
 
 Every member of the Council, agent, auditor or employee for the time being of the Institute shall be indemnified out of the assets of the Institute against any liability incurred by him in defending any proceeding whether civil or criminal, if any such proceeding is brought against him in his capacity as such member, agent, auditor or employee as afore-said.
 
-20. Annual report
+## 20. Annual report
 
 The Council shall, not later than 30 September in each year, submit to the Attorney-General a report on the activities of the Institute and its administration during the immediately preceding year and shall include in such report the audited accounts of the Institute.
 
-21. Staff regulations
+## 21. Staff regulations
 
 (1) The Council may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Institute and without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -258,11 +258,11 @@ The Council shall, not later than 30 September in each year, submit to the Attor
 
 (2) Staff regulations made under subsection (1) of this section, shall not have effect until approved by the Attorney-General, and when so approved they need not be published in the Federal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-22. Transitional provisions
+## 22. Transitional provisions
 
 All appointments of officers made by the Institute previous to the date of commencement of this Act shall be deemed to have been validly made and the existing rights of such officers, if any, to pensions and gratuities shall by virtue of this section, be preserved.
 
-23. Interpretation
+## 23. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -278,11 +278,13 @@ In this Act, unless the context otherwise requires-
 
 "member" includes the chairman of the Council.
 
-24. Short title
+## 24. Short title
 
 This Act may be cited as the Nigerian Institute of Advanced Legal Studies Act.
 
-SCHEDULE [Section 2 (3).]
+## Schedule
+
+[Section 2 (3).]
 
 Supplementary provisions relating to the Council, etc.
 
@@ -370,7 +372,7 @@ Miscellaneous
 
 (2) Any document purporting to be a contract, instrument or other document duly signed or sealed on behalf of the Council shall be received in evidence and, unless the contrary is provided, be presumed without further proof to have been so signed and sealed.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 ## Reference
 

@@ -4,7 +4,7 @@ CAP. F8 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -68,13 +68,13 @@ Miscellaneous and supplementary
 
 25. Short title.
 
-SCHEDULE
+### Schedule
 
-FIRST SCHEDULE
+### First Schedule
 
 List of colleges of education
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary provisions relating to the Council, etc.
 
@@ -84,17 +84,17 @@ An Act to establish the Federal Colleges of Education listed in the Act, whose f
 
 [14th March, 1986] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of Federal Colleges of Education
+### Establishment of Federal Colleges of Education
 
-1. Establishment of Federal Colleges of Education
+### 1. Establishment of Federal Colleges of Education
 
 (1) There are hereby established the Federal Colleges of Education specified in the First Schedule to this Act (in this Act collectively referred to as "College") which shall have such powers and exercise such functions as are conferred on them by this Act.
 
 (2) Each College shall be a body corporate with perpetual succession and a common seal and shall have power to acquire and dispose of interests in movable and immovable property and may sue and be sued in its corporate name.
 
-2. Governing Council of each College
+### 2. Governing Council of each College
 
 (1) The governance of each College and the direction of its affairs shall vest in the Governing Council of the College concerned (in this Act referred to as "the Council").
 
@@ -110,7 +110,7 @@ Establishment of Federal Colleges of Education
 
 (3) The provisions of the Second Schedule to this Act shall have effect with respect to the Council as specified therein.
 
-3. Membership of the Council of each College
+### 3. Membership of the Council of each College
 
 (1) The Council of each College, other than a Federal College of Education (Technical) shall consist of a chairman and the following other members, to be appointed by the President-
 
@@ -150,7 +150,7 @@ Establishment of Federal Colleges of Education
 
 (i) the Provost of the College.
 
-4. Tenure of office of members of the Council
+### 4. Tenure of office of members of the Council
 
 (1) A member of the Council (other than an ex-officio member) shall hold office for a term of three years and subject to the provisions of subsection (2) of this section, shall be eligible for re-appointment for a further period of three years.
 
@@ -160,7 +160,7 @@ Establishment of Federal Colleges of Education
 
 (b) the Minister is satisfied that it is not in the interest of the College for the person appointed to continue in office and notifies the member in writing to that effect.
 
-5. Functions of each College
+### 5. Functions of each College
 
 Thefunctions of each College shall be-
 
@@ -176,7 +176,7 @@ Thefunctions of each College shall be-
 
 (d) to perform such other functions as in the opinion of the Council may serve to promote the objectives of the College.
 
-6. Powers of the Council
+### 6. Powers of the Council
 
 (1) For the carrying out of the functions of each College, the Council shall have power to-
 
@@ -216,7 +216,7 @@ Thefunctions of each College shall be-
 
 (2) The power of the Council to establish further schools within the College shall be exercisable by order and not otherwise.
 
-7. Visitation
+### 7. Visitation
 
 (1) TheMinister of Education shall be the Visitor of each College.
 
@@ -226,7 +226,7 @@ Thefunctions of each College shall be-
 
 (b) for such other purpose or in respect of any other affairs of the College as the Visitor may deem fit.
 
-8. The Academic Board and its functions
+### 8. The Academic Board and its functions
 
 (1) There shall be established for each College a board to be known as the Academic Board which shall consist of the following members-
 
@@ -246,11 +246,11 @@ Thefunctions of each College shall be-
 
 (c) discharging any other functions which the Council may from time to time delegate to it.
 
-9. Power of Minister to give directions to the Council
+### 9. Power of Minister to give directions to the Council
 
 Subject to the provisions of this Act, the Minister may give to the Council directions of a general character or relating generally to matters of policy with regard to the exercise by the Council of its functions under this Act and it shall be the duty of the Council to comply with such directions.
 
-10. The Provost of each College
+### 10. The Provost of each College
 
 (1) There shall be a Provost of each College (in this Act referred to as "the Provost") who shall be appointed by the President, in accordance with the provisions of this section.
 
@@ -290,7 +290,7 @@ and thereafter draw up a short list of suitable candidates for consideration;
 
 (b) may be reappointed for one further period of four years and no more.
 
-11. DeputyProvosts
+### 11. DeputyProvosts
 
 (1) There shall be for each college a Deputy Provost.
 
@@ -330,7 +330,7 @@ and thereafter draw up a short list of suitable candidates for consideration;
 
 (b) may be reappointed for one further period of two years and no more.
 
-12. TheRegistrar and other staff of each College
+### 12. TheRegistrar and other staff of each College
 
 (1) The Council of each College shall appoint a Registrar to such College (hereinafter referred to as the Registrar") who shall keep the records and conduct the correspondence of the Council and shall perform such other duties as the Council and subject thereto as the Provost may from time to time direct.
 
@@ -350,7 +350,7 @@ and thereafter draw up a short list of suitable candidates for consideration;
 
 (c) for ten years or more, the Council may allow him to serve as Registrar for a further period of one year only and thereafter he shall relinquish his post and be assigned other duties in the College.
 
-13. Otherprincipal officers of the College
+### 13. Otherprincipal officers of the College
 
 (1) There shall be for each College the following principal officers in addition to the Registrar, that is-
 
@@ -376,7 +376,7 @@ and thereafter draw up a short list of suitable candidates for consideration;
 
 (c) for ten years or more, the Council may allow him to serve in that capacity for a further period of one year only and thereafter he shall relinquish his post and be assigned other duties in the College.
 
-14. Resignation of appointment of principal officers
+### 14. Resignation of appointment of principal officers
 
 A principal officer may resign his appointment-
 
@@ -384,13 +384,13 @@ A principal officer may resign his appointment-
 
 (b) in any other case, by notice to the Council.
 
-15. Other employees of the College
+### 15. Other employees of the College
 
 (1) The Council may appoint such other persons to be employees of the College as the Council may determine to assist the Provost and the principal officers of the College in the performance of their functions under this Act.
 
 (2) Subject to the provisions of this Act, the remuneration, tenure of office and conditions of service of the employees of the Council shall be determined by the Council in consultation with the Federal Civil Service Commission.
 
-16. SelectionBoard for other principal officers
+### 16. SelectionBoard for other principal officers
 
 (1) There shall be, for each College, a selection Board which shall consist of-
 
@@ -404,17 +404,17 @@ A principal officer may resign his appointment-
 
 (2) The functions, procedure and other matters relating to the Selection Board constituted under subsection (1) of this section shall be as the Council may, from time to time, determine.
 
-17. Pensions
+### 17. Pensions
 
 (1) It is hereby declared that service in each College shall be approved service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in each College shall in respect of their service in the College be entitled to pensions, gratuities and other retirement benefits as are prescribed there under, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
 (2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable there under by a Minister or other authority of the Government of the Federation (other than the power to make regulations under section 23 thereof) shall be exercisable by the College and not by any other person or authority.
 
-### PART II
+## PART II
 
 Financial provisions
 
-18. Establishmentof fund of each College
+### 18. Establishmentof fund of each College
 
 (1) The Council shall establish and maintain a fund which shall be applied towards the promotion of the objectives specified in this Act.
 
@@ -428,25 +428,25 @@ Financial provisions
 
 (3) The Council shall submit to the Minister, through the National Commission for Colleges of Education, not later than three months before the end of each financial year or at such other time as he may direct, an estimate of its revenue and expenditure for the next succeeding financial year.
 
-19. Power to accept gifts
+### 19. Power to accept gifts
 
 (1) The Council may accept gifts of land, money or other property upon such terms and conditions if any, as may be specified by the person making the gift.
 
 (2) The Council shall not accept any gift if the conditions attached by the person making the gift are inconsistent with the functions of the Council.
 
-20. Accountsand audit
+### 20. Accountsand audit
 
 The Council shall keep proper accounts of its receipts, payments, assets and liabilities and shall in respect of each year cause the accounts to be audited.
 
-21. Annualreports
+### 21. Annualreports
 
 The Council shall as soon as may be after the expiration of each financial year, prepare and submit to the Minister a report of its activities during the immediately preceding financial year and shall include in the report a copy of the audited accounts of the College for that year and of the auditor's report on the accounts.
 
-### PART III
+## PART III
 
 Miscellaneous and supplement
 
-22. Offices and premises
+### 22. Offices and premises
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions, the Council may-
 
@@ -456,7 +456,7 @@ Miscellaneous and supplement
 
 (2) The Council may, with the approval of the Minister, sell any interest in or lease any land, offices or premises held by it and no longer required for the performance of its functions.
 
-23. Disciplineof students
+### 23. Disciplineof students
 
 (1) The Council may make rules providing for the Provost to conduct enquiries into alleged breaches of discipline (including lack of diligence) by students and such rules may make different provisions for different circumstances.
 
@@ -486,7 +486,7 @@ Miscellaneous and supplement
 
 (10) In all cases under this section, the decision of the Council shall be final unless reversed by the Minister on appeal by the student.
 
-24. Interpretation
+### 24. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -504,13 +504,13 @@ In this Act, unless the context otherwise requires-
 
 "Member" means a member of the Council including the chairman.
 
-25. Short title
+### 25. Short title
 
 This Act may be cited as the Federal Colleges of Education Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 1 (1).]
 
@@ -556,7 +556,7 @@ List of Colleges of Education
 
 (t) Federal College of Education, Eha - Amufu.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Supplementary Provisions Relating to the Council, etc.
 
@@ -594,7 +594,7 @@ Miscellaneous
 
 FEDERALCOLLEGES OF EDUCATION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. M17 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Offences and penalties
 
@@ -26,7 +26,7 @@ Commencement: 31st December, 1983
 
 Offences and Penalties
 
-1. Offences triable by Federal High Court
+## 1. Offences triable by Federal High Court
 
 (1) The Federal High Court shall have power to try any person for any of the offences specified under this section and to impose the penalty relating thereto.
 
@@ -200,13 +200,13 @@ Attempt to commit offence, etc.
 
 (b) where a person is charged with any of the offences specified under this section, but the evidence establishes an attempt to commit that offence, he may be convicted of having attempted to commit that offence although the attempt is not separately charged and shall be liable to the same punishment as prescribed for the offence under this section.
 
-2. Powers of arrest, issue of search warrants, etc.
+## 2. Powers of arrest, issue of search warrants, etc.
 
 (1) Any person who commits an offence under this Act shall be arrested without warrant by a police officer or customs officer, as the case may be.
 
 (2) Notwithstandingthe provisions of any other enactment conferring power to search, if the Judge of the Federal High Court is satisfied that there is reasonable ground to suspect that there may be found in any building or other place whatsoever, any money or other property or any books, records, accounts, statements or information in any other form whatsoever which, in his opinion, are or may be material to the subject-matter of any trial under this Act, he may issue a warrant under his hand authorising any police officer to search, if necessary by force, the said building or other place or any part thereof, and to search for, seize and remove any such thing as aforesaid found therein.
 
-3. Offence by body corporate, evidence of accomplices, etc.
+## 3. Offence by body corporate, evidence of accomplices, etc.
 
 (1) Where an offence under this Act which has been committed by a body corporate is proved to have been committed with the connivance of or to be attributable to any neglect on the part of a director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, where practicable, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
@@ -232,13 +232,13 @@ In this Act, unless the context otherwise requires-
 
 "Public building" means any building, structure or edifice belonging to, occupied by or operated on behalf of the Government of the Federation or of a State or any department or statutory corporation thereof; and "public property" shall be construed accordingly.
 
-5. Short title
+## 5. Short title
 
 This Act may be cited as the Miscellaneous Offences Act.
 
 MISCELLANEOUS OFFENCES ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

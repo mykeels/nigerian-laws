@@ -4,7 +4,7 @@ CAP. E21 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 SECTION
 
@@ -16,11 +16,11 @@ EXPORT PRODUCE (FEDERAL POWERS) ACT
 
 An Act to confer sundry powers in relation to certain produce intended for export.
 
-1. Short Title
+## 1. Short Title
 
 This Act may be cited as the Export Produce (Federal Powers) Act.
 
-2. Powers to prescribe grades, etc., for produce
+## 2. Powers to prescribe grades, etc., for produce
 
 (1) Notwithstanding the provisions of any other Act, the Minister for the time being charged with responsibility for external trade may, from time to time, make regulations prescribing grades and standards of quality for any produce intended for export, not being produce for export purchased by the relevant Commodity Board.
 
@@ -28,13 +28,13 @@ This Act may be cited as the Export Produce (Federal Powers) Act.
 
 EXPORT PRODUCE (POWERS) FEDERAL ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 1. Export Produce (Federal Powers) (Prescribed Grades and Standards for Capsicums) Regulations.
 
 2. Export Produce (Federal Powers) (Prescribed Grades and Standards for Rubber) Regulations.
 
-EXPORT PRODUCE (FEDERAL POWERS) (PRESCRIBED GRADES AND STANDARDS FOR CAPSICUMS) REGULATIONS
+### EXPORT PRODUCE (FEDERAL POWERS) (PRESCRIBED GRADES AND STANDARDS FOR CAPSICUMS) REGULATIONS
 
 These Regulations may be cited as the Export Produce (Federal Powers) (Prescribed Grades and Standards) Regulations.
 
@@ -62,9 +62,9 @@ Grade II-Nigerian Ordinary Capsicums which do not qualify for grade I, and which
 
 Nigerian Ordinary Chillies and Nigerian Ordinary Capsicums shall not be mixed together in any grade but shall be graded separately.
 
-EXPORT PRODUCE (FEDERAL POWERS) (PRESCRIBED GRADES AND STANDARDS FOR RUBBER) REGULATIONS
+### EXPORT PRODUCE (FEDERAL POWERS) (PRESCRIBED GRADES AND STANDARDS FOR RUBBER) REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
 REGULATION
 
@@ -80,11 +80,11 @@ EXPORT PRODUCE (FEDERAL POWERS) (PRESCRIBED GRADES AND STANDARDS FOR RUBBER) REG
 
 These regulations may be cited as the Export Produce (Federal Powers) (Prescribed Grades and Standards for Rubber) Regulations.
 
-2. Prescribedgrades and standards
+#### 2. Prescribedgrades and standards
 
 The following grades and standards of quality for rubber intended for export not being produce for export purchased by the Commodity Board, are prescribed.
 
-3. Rubber
+#### 3. Rubber
 
 Rubber shall be graded as follows-
 

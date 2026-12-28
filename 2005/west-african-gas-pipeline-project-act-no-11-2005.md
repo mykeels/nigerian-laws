@@ -4,13 +4,13 @@ Act No. 11 of 2005
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act provides for national legislation to implement the obligations of the Federal Republic of Nigeria under the WAGP Treaty and the International Project Agreement of the West African Gas Project involving the Federal Republic of Nigeria and the Republics of Benin, Ghana and Togo.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I-CORPORATE MATTERS
+### PART I -CORPORATE MATTERS
 
 1. Local incorporation of the West African Pipeline Company, shippers, buyers and other persons, etc.
 
@@ -18,7 +18,7 @@ ARRANGEMENT OF SECTIONS
 
 3. Keeping of accounts and submission. of reports.
 
-### PART II- THE WAGP AUTHORITY·
+### PART II - THE WAGP AUTHORITY·
 
 4. Power of the WAGP Authority.
 
@@ -32,7 +32,7 @@ ARRANGEMENT OF SECTIONS
 
 9. Funding of the WAGP Authority.
 
-### PART III-LICENSING
+### PART III -LICENSING
 
 10. Grantand conditions of pipeline licence.
 
@@ -62,7 +62,7 @@ ARRANGEMENT OF SECTIONS
 
 22. Powerto amend and supplement.
 
-### PART V-FINANCIAL PROVISIONS
+## PART V -FINANCIAL PROVISIONS
 
 23. Agreedfiscal regime.
 
@@ -82,7 +82,7 @@ ARRANGEMENT OF SECTIONS
 
 31, Waiver of immunity.
 
-### PART VI-ENVIRONMENTAL PROVISIONS
+## PART VI -ENVIRONMENTAL PROVISIONS
 
 32. General environmental liability.
 
@@ -90,7 +90,7 @@ ARRANGEMENT OF SECTIONS
 
 34. Mitigation measures for certain environmental impacts existing before the commencement of the Project.
 
-### PART VII-MISCELLANEOUS PROVISIONS
+## PART VII -MISCELLANEOUS PROVISIONS
 
 35. Empowerment to carry out the project.
 
@@ -108,13 +108,13 @@ ARRANGEMENT OF SECTIONS
 
 42. Short Title.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 SUPPLEMENTARYPROVISIONS RELATING TO AGREED FISCAL REGIME
 
-SECOND SCHEDULE
+## Second Schedule
 
 SUBJECT MATTER OF THE WAGP REGULATIONS.
 
@@ -132,7 +132,7 @@ And whereas the WAGP Treaty including the International Project Agreement has be
 
 Now therefore, it is- Enacted by the National Assembly of the Federal Republic of Nigeria -
 
-### PART I- CORPORATE MATTERS
+### PART I - CORPORATE MATTERS
 
 1-(1) The West African Gas Pipeline Company (in this Act referred to as "The Company") shall-
 
@@ -200,7 +200,7 @@ Pipeline System; or
 
 (3) The Company shall have no obligation to prepare or maintain or file financial reports in respect of any branch, subsidiary or place of business in Nigeria or otherwise solely in respect of the Company's activities in Nigeria.
 
-### PART II-THE WAGP AUTHORITY
+### PART II -THE WAGP AUTHORITY
 
 4. The WAGP Authority shall have the power to-
 
@@ -220,7 +220,7 @@ Pipeline System; or
 
 9. The Government shall have the power to take all measures required of it under the WAGP Treaty or the international Project Agreement. or which it considers necessary, to provide funds and support the activities of the WAGP Authority as uie need arises.
 
-### PART III- LICENSlNG
+### PART III - LICENSlNG
 
 10.-(1)The Company shall construct and operate the Pipeline System pursuant to a licence granted by the Minister in accordance with the provisions of the Oil Pipelines Act and this Act.
 
@@ -272,7 +272,7 @@ Pipeline System; or
 
 19. The transmission of natural gas through Nigeria or across its territorial boundaries may be restricted during a period of a national emergency declared by the President in accordance with the Constitution of the Federal Republic of Nigeria 1999 and upon the cessation of such national emergency, any restrictions placed on the transmission of natural gas through Nigeria or across its territorial boundaries shall cease.
 
-### PARTIV- WAGP REGULATIONS
+### PART IV - WAGP REGULATIONS
 
 20.-(1)The Minister shall adopt and implement, as delegated legislation, the WAGP Regulations.
 
@@ -344,7 +344,7 @@ Pipeline System; or
 
 (2) The amount of any award obtained against Nigeria or the Corporation under a dispute resolution procedure in any agreement relating to the Project to which it is a party will constitute conclusive evidence of the existence and amount of the claim against it.
 
-### PARTVI-ENVIRONMENTALPROVISIONS
+### PART VI -ENVIRONMENTALPROVISIONS
 
 32. The Company, its affiliates. shareholders or the Project Contractors shall be liable for any environmental damage that occurs by reason of any of the Project activities.
 
@@ -356,7 +356,7 @@ Pipeline System; or
 
 34. Notwithstanding any exemption mentioned in section 33 of this Act. if an existing environmental damage which occurred prior to the construction commitment date will be exacerbated by any environmental impact identified in the environmental impact assessment carried out for the Project. the Company. its affiliates or the Project Contractors shall take appropriate mitigation or remediation measures to prevent the worsening of the existing environmental damage.
 
-### PART VII-MISCELLANEOUS PROVISIONS
+### PART VII -MISCELLANEOUS PROVISIONS
 
 35. The Minister may, upon receipt of a copy of a notice from the WAGP Authority to the Company given in accordance with Article IV 2 (2) (a) (xiii) of the WAGP Treaty, make Regulations requiring as a matter of law the Company to comply with the provisions of the Access code.
 
@@ -594,7 +594,7 @@ Service, and
 
 42. This Act may be cited as the West African Gas Pipeline Project (Special Provisions, etc.) Act, 2005.
 
-FIRST SCHEDULE
+## First Schedule
 
 Section 23
 
@@ -1182,7 +1182,7 @@ and including the 31st October prior to the calendar year for which the calculat
 
 (8) If the Company claims a credit in accordance with this Act, Nigeria Shall cease to owe that amount to the Company under this paragraph with effect from the time when, due to the credit, it pays a lesser amount of income tax than it would otherwise have paid.
 
-### PART VI-PENALTIES
+### PART VI -PENALTIES
 
 36.(1) The Tax Authority of Nigeria may impose penalties on the Company in accordance with this Part of this Schedule but may not otherwise impose penalties on the Company or any WAGP Company.'
 
@@ -1230,7 +1230,7 @@ and including the 31st October prior to the calendar year for which the calculat
 
 (3) Where the Tax Authority of Nigeria serves a notice upon the Company, it shall specify the grounds for imposing the penalty, the amount of Ute penalty and the date which shall not be less than thirty days after the date on which the notice is received by the Company on which, in the absence of any appeal, the Company is to make payment of the penalty.
 
-### PARTII- APPEALS
+### PART II - APPEALS
 
 41. Subjectto the right to appeal to the WAGP Tribunal as set out below, the Fiscal Review Board shall have exclusive jurisdiction to hear applications filed by any applicable person for review of a decision or action or inaction of Nigeria, the Tax Authority of Nigeria, any other State Authority or the WAGP Authority in relation to the application of the agreed fiscal regime (including Non- WAGP Regime matters which are modified by the implementation of the Agreed Fiscal Regime), including the specific applications set out in this Part.
 
@@ -1318,7 +1318,7 @@ interest due;
 
 (7) Anyamount of costs or interest under this paragraph 53 of this Schedule received by a party to such a proceeding shall not be taxable in the hands of that party and no payment by a party of an amount awarded under this paragraph shall be deductible as an allowable expense.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Section 21
 

@@ -4,27 +4,19 @@ CAP. B14 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Section
 
 Section
 
-1
+1. Short title
 
-Short title
+2. Interpretation
 
-2
+3. Application
 
-Interpretation
-
-3
-
-Application
-
-4
-
-Powers of Minister
+4. Powers of Minister
 
 BUILDING LINES (FEDERAL TRUNK ROADS) ACT
 
@@ -34,11 +26,11 @@ An Act to provide for the application of building lines in respect of Federal tr
 
 COMMENCEMENT: [14th November, 1957]
 
-Short title
+## Short title
 
 1. This Act may be cited as the Building Lines (Federal Trunk Roads) Act.
 
-Interpretations
+## Interpretations
 
 2. In this Act-
 
@@ -46,11 +38,11 @@ Interpretations
 
 "Minister" means the Minister for the time being charged with responsibility for matters relating to Federal trunk roads.
 
-Application
+## Application
 
 3. This Act shall apply in respect of any Federal trunk road notwithstanding anything contained in any other Act or law and whether or not the same is within a township, urban district or the area of authority of any local government council.
 
-Powers of Minister
+## Powers of Minister
 
 4. In relation to Federal trunk roads-
 
@@ -60,7 +52,7 @@ Powers of Minister
 
 BUILDING LINES (FEDERAL TRUNK ROADS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. H5 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Refiner's licence.
 
@@ -66,15 +66,15 @@ ARRANGEMENT OF SECTIONS
 
 30. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Provisions relating to forfeiture
 
 Hydrocarbon Oil Refineries Act
 
-SECOND SCHEDULE
+### Second Schedule
 
 Form of warrant of distress
 
@@ -86,25 +86,25 @@ An Act to make provision for the licensing and control of the refining of hydroc
 
 [11th June, 1965] [Commencement.]
 
-1. Refiner's licence
+## 1. Refiner's licence
 
 Subject to the provisions of this Act, no person shall refine any hydrocarbon oils save in a refinery and under a licence issued under this Act (hereunder referred to as "a refiner's licence").
 
-2. Application for refiner's licence
+## 2. Application for refiner's licence
 
 An application for a refiner's licence may be made by any person in the prescribed form and manner to the Nigerian Customs Service Board (in this Act referred to as "the Board") in respect of the premises mentioned in that behalf in the application.
 
-3. Grant of application
+## 3. Grant of application
 
 If the Board, after due enquiry, is satisfied that the premises mentioned in an application and intended to be used by the applicant as a refinery are in such a state and contains such equipment as would enable proper control for excise purposes to be exercised over activities to be carried on therein, the Board shall, on payment of a fee of five hundred naira, issue to the applicant a refiner's licence in the prescribed form in respect of such premises.
 
-4. Refusal to grant application
+## 4. Refusal to grant application
 
 (1) If the Board, after the enquiry, is not satisfied as required by section 3 of this Act in respect of the premises to which the application relates, the Board may refuse to grant the application, and shall notify the applicant in writing of such refusal.
 
 (2) A notification by the Board under subsection (1) of this section of its refusal to grant an application shall contain particulars of what the Board considers necessary to be done in respect of the premises before the application can be granted.
 
-5. Revocation of licence
+## 5. Revocation of licence
 
 (1) If at any time during the currency of a refiner's licence the Board is satisfied that-
 
@@ -114,13 +114,13 @@ If the Board, after due enquiry, is satisfied that the premises mentioned in an 
 
 (2) The Board shall notify a licence-holder in writing of the revocation of his licence under subsection (1) of this section.
 
-6. Expiration and renewal of licence
+## 6. Expiration and renewal of licence
 
 (1) A refiner's licence issued under this Act shall, unless previously revoked, remain in force until 31st December next following the date of issue, and shall then expire.
 
 (2) An application for the renewal of a refiner's licence may be made to the Board in the prescribed form and manner by the person to whom the licence was issued and the provisions of sections 3 and 4 of this Act shall apply to such application as they apply to an application made under section 2 of this Act.
 
-7. Offences under section 1 of this Act
+## 7. Offences under section 1 of this Act
 
 (1) Any person who refines hydrocarbon oils in contravention of the provisions of section 1 of this Act shall be guilty of an offence, and shall be liable-
 
@@ -130,7 +130,7 @@ If the Board, after due enquiry, is satisfied that the premises mentioned in an 
 
 (2) Any hydrocarbon oils in respect of the refining of which a person is convicted of an offence under this section shall be liable to forfeiture.
 
-8. Making of entries
+## 8. Making of entries
 
 (1) The holder of a refiner's licence shall make entry of any premises or articles to which the licence relates as the excise laws may require, and such entry shall be made in the form and manner and contain the particulars prescribed by the Board, and the premises and articles shall be, and be kept, marked in such manner as the Board may direct.
 
@@ -148,7 +148,7 @@ If the Board, after due enquiry, is satisfied that the premises mentioned in an 
 
 (4) If any person making entry of any premises or article contravenes or fails to comply with any direction of the Board given under this section with respect thereto he shall be guilty of an offence punishable on conviction by a fine of four hundred naira.
 
-9. New or further entries of same premises
+## 9. New or further entries of same premises
 
 (1) The Board may at any time, by notice in writing to the person by whom any existing entry was signed addressed to him at any premises entered by him, require a new entry to be made of any premises or article to which the existing entry relates, and the existing entry shall, without prejudice to any liability incurred, become void at the expiration of fourteen days from the delivery of the notice.
 
@@ -156,7 +156,7 @@ If the Board, after due enquiry, is satisfied that the premises mentioned in an 
 
 (3) Where the person by whom entry has been made of any premises absconds or quits possession of the premises and discontinues the trade in respect of which the entry was made, and the Board permits a further entry to be made of the premises by some other person, the former entry shall be deemed to have been withdrawn and shall be void.
 
-10. Proof as to entries
+## 10. Proof as to entries
 
 For the purpose of any proceedings before any court, if any question arises as to whether or not entry under the excise laws has been made by any person of any premises or article, or for any purpose, then-
 
@@ -164,25 +164,25 @@ For the purpose of any proceedings before any court, if any question arises as t
 
 (b) if the officer in whose custody any such entry, if made, would be, gives evidence that the original entries produced by him to the court constitute all those in his custody and that no such entry as is in question is among them, it shall be deemed, until the contrary is proved, that no such entry has been made.
 
-11. Offences in connection with entries
+## 11. Offences in connection with entries
 
 (1) If any person being the holder of refiner's licence issued under this Act uses, for any purpose of his trade, any premises or article required by this Act to be entered for that purpose without entry thereof having been duly made, he shall be guilty of an offence punishable on conviction by a fine of one thousand naira, and any goods found on such premises shall be liable to forfeiture.
 
 (2) If any person who has made entry of any premises or article fraudulently uses those premises or that article for any purpose other than that for which entry thereof was made, he shall be guilty of an offence punishable on conviction by a fine of one thousand naira.
 
-12. Power to enter upon premises for inspection purposes
+## 12. Power to enter upon premises for inspection purposes
 
 (1) An officer may at any time enter upon any premises to which a refiner's licence relates for the purposes of inspecting the premises and may examine and take account of any equipment, meters, vessels, utensils, goods or materials used for or in any way connected with the refining of hydrocarbon oils.
 
 (2) Where an officer, after having demanded admission into any such premises as aforesaid, and declared his name and business at the entrance thereto, is not immediately admitted, that officer and any person acting in his aid may break open any door or window of such premises or break through any wall thereof for the purpose of entering the premises.
 
-13. Payment of excise duty
+## 13. Payment of excise duty
 
 (1) Every holder of a refiner's licence shall pay any duty of excise payable in respect of any hydrocarbon oils refined by him at or within such time, at such place and to such person as the Board may direct, whether or not the payment of that duty has been secured by bond or otherwise.
 
 (2) If any excise duty payable is not paid as aforesaid, it shall be paid on demand made by the Board either to the holder of the refiner's licence personally or by delivering the demand in writing at his place of abode or the premises to which his licence relates, and, if it is not so paid on demand, the licence-holder, unless he can show that the demand was not so made or delivered shall, in addition to the amount of the excise duty, be liable to a penalty equal to twice the amount thereof or six hundred naira whichever is the greater.
 
-14. Effect of variation in balances struck or excess, etc., in stock of materials
+## 14. Effect of variation in balances struck or excess, etc., in stock of materials
 
 (1) If at any time when an account is taken by the proper officer and a balance is struck of the quantity of refined hydrocarbon oils in the possession of the holder of the refiner's licence, that quantity differs from the quantity thereof which ought to be kept in his possession according to any account required by this Act to be kept, the following provisions shall apply-
 
@@ -196,15 +196,15 @@ For the purpose of any proceedings before any court, if any question arises as t
 
 (b) if any deficiency is found which cannot be accounted for to the satisfaction of the Board, the quantity or value of materials representing such deficiency shall be deemed to have been used in manufacture and, in any particular case, duty shall be charged on the quantity or value of excisable goods reckoned to have been purchased with such quantity or value of materials.
 
-15. Power to enter on premises, etc., in case of unlawful refining
+## 15. Power to enter on premises, etc., in case of unlawful refining
 
 If any officer has reasonable grounds to suspect that any refining of hydrocarbon oils contrary to the provisions of this Act is being carried out on any land or premises, he may enter thereon, if need be by force, and dismantle or seize any apparatus and equipment used for or in connection with such unlawful refining.
 
-16. Power to seize goods in particular cases
+## 16. Power to seize goods in particular cases
 
 Where any refined hydrocarbon oils subject to excise duty become liable to forfeiture under this Act, but such products are not available in sufficient quantity for forfeiture, the Board may seize from the stock of the holder of the refiner's licence, any quantity of such products available or materials capable of conversion into such products of such quantity as would attract up to the same amount of duty as that on the refined hydrocarbon oils liable to forfeiture.
 
-17. Forfeiture and condemnation of refined hydrocarbon oil seized
+## 17. Forfeiture and condemnation of refined hydrocarbon oil seized
 
 (1) Any officer, police officer, or person authorised in that behalf by the Board may at any time seize or detain any refined hydrocarbon oils liable to forfeiture under this Act or which such officer, or person so authorised has reasonable grounds to believe are so liable to forfeiture.
 
@@ -214,7 +214,7 @@ Where any refined hydrocarbon oils subject to excise duty become liable to forfe
 
 [First Schedule.]
 
-18. Power to levy distress
+## 18. Power to levy distress
 
 (1) Where any excise duty on hydrocarbon oils refined under a refiner's licence re- mains unpaid after the time within which it is payable, the Board may authorise the levying of a distress-
 
@@ -236,7 +236,7 @@ Where any refined hydrocarbon oils subject to excise duty become liable to forfe
 
 (7) In exercising the power of distress conferred by this section, the person to whom authority to levy distress is given may distrain upon all goods or things belonging to the licence-holder wherever such goods or things may be found.
 
-19. Excise control facilities
+## 19. Excise control facilities
 
 (1) The holder of a refiner's licence shall provide and maintain at his own expense on the premises to which his licence relates-
 
@@ -260,7 +260,7 @@ Where any refined hydrocarbon oils subject to excise duty become liable to forfe
 
 (c) hasany fitting on premises or on any apparatus or thing whatsoever fastened or attached in such fashion that adequate supervision and control by an officer for the purposes of this Act is not practicable, the holder of the licence, or member of his family, or the servant, as the case may be, shall be guilty of an offence and shall on conviction be liable to a fine of two thousand naira or to a term of imprisonment of two years.
 
-20. Licensees to keep records
+## 20. Licensees to keep records
 
 (1) Every holder of a refiner's licence shall keep on the premises to which the licence relates such records and make all entries therein relating to the refining of hydrocarbon oils and the storage and delivery of hydrocarbon oils and such other materials as the Board may require.
 
@@ -270,7 +270,7 @@ Where any refined hydrocarbon oils subject to excise duty become liable to forfe
 
 (4) Failure by the holder of a refiner's licence to comply with the provisions of this section shall be an offence for which the offender shall be liable on summary conviction to a fine of one thousand naira.
 
-21. Power to require information from licence-holder
+## 21. Power to require information from licence-holder
 
 (1) The holder of a refiner's licence shall-
 
@@ -296,15 +296,15 @@ Where any refined hydrocarbon oils subject to excise duty become liable to forfe
 
 (6) In this section "accountant approved by the Board" means an accountant who is a member of one of the professional bodies for the time being declared by the Board, by notice in the Federal Gazette, to be approved for such purposes, but does not include any such member if he is the holder of a refiner's licence or is employed by any such holder.
 
-22. Unlawful assumption of office
+## 22. Unlawful assumption of office
 
 If for any of the purposes incidental to the control of the refining of hydrocarbon oils under this Act any person, without lawful authority, assumes the name, designation or character of an officer he shall, in addition to any other punishment, be liable on conviction to a fine of not less than four hundred naira or more than one thousand naira, or to imprisonment for a term of two years, or to both.
 
-23. Officers to have powers of police officers
+## 23. Officers to have powers of police officers
 
 For the avoidance of doubt, officers acting under this Act shall have the same powers, authorities and privileges as are given by law to police officers.
 
-24. Offence of concealing, etc., refined hydrocarbon oils on licensed premises
+## 24. Offence of concealing, etc., refined hydrocarbon oils on licensed premises
 
 (1) If any person-
 
@@ -330,17 +330,17 @@ Provided that nothing in this subsection or in section 26 of this Act shall affe
 
 (3) Any certificate under subsection (1) of this section may be proved by the production of either the original certificate or a certified copy thereof purporting to be signed by an officer of the court by which it was granted.
 
-26. Compensation in special cases
+## 26. Compensation in special cases
 
 (1) Where any refined hydrocarbon oils on the premises of the holder of a refiner's licence are destroyed, stolen or unlawfully removed by or with the assistance or connivance of an officer of the Nigerian Customs Service, and that officer is convicted of the offence the Board shall, if the holder of the refiner's licence was not a party to the of- fence, pay compensation for any loss caused by any such destruction, theft or removal; and it is hereby declared that in any such case no duty shall be payable on any such refined hydrocarbon oils by the licence-holder and duty (if any) paid thereon by the licence-holder shall be refunded.
 
 (2) Subject to the provisions of subsection (1) of this section, compensation shall not be paid by the Board, and no action shall lie against the Board or any officer for any loss or damage caused to any goods by any officer acting in the execution of his duty except where the loss or damage occurs as the direct result of the unlawful act or negligence of such officer.
 
-27. Offences by bodies corporate
+## 27. Offences by bodies corporate
 
 Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-28. Regulations
+## 28. Regulations
 
 (1) The Minister may make such regulations with regard to the conduct of refineries as appear to the Minister to be appropriate for the purpose of ensuring the payment of excise duty on the hydrocarbon oils refined on the premises; and, without prejudice to the generality of the foregoing, such regulations may in particular provide for-
 
@@ -366,7 +366,7 @@ Where an offence under this section which has been committed by a body corporate
 
 (3) Every person who is guilty of an offence under this section shall be liable on conviction to a fine of not less than two hundred naira or more than one thousand naira in respect of any particular offence, or to imprisonment for a term of two years, or both such fine and such imprisonment, and for the forfeiture or disposal of anything in respect of which the offence is committed.
 
-29. Interpretation
+## 29. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -384,15 +384,15 @@ In this Act, unless the context otherwise requires-
 
 "Refinery" means any bonded premises approved by the Board for the treatment of hydrocarbon oils.
 
-30. Short title
+## 30. Short title
 
 This Act may be cited as the Hydrocarbon Oil Refineries Act.
 
 ________________________________
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 17 (3).]
 
@@ -484,7 +484,7 @@ Special provisions as to certain claimants
 
 (3) If the claimant accepts any amount tendered to him under this paragraph, he shall not be entitled to maintain any action on account of the seizure, detention, sale or destruction of the thing.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 18 (2).]
 
@@ -502,7 +502,7 @@ Collector (or as the case may be)
 
 HYDROCARBON OIL REFINERIES ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

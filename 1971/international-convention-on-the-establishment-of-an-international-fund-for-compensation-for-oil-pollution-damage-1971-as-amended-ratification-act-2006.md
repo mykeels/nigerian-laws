@@ -642,7 +642,7 @@ Article6(3) of the 1992 Fund Protocol is amended as follows:
 
 • the reference in paragraph 4(c) to `"200 million units of account"` shall read "300,740,000 units of account".
 
-# SUPPLEMENTARY FUND CONVENTION
+## SUPPLEMENTARY FUND CONVENTION
 
 Protocol of 2003 to the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992
 

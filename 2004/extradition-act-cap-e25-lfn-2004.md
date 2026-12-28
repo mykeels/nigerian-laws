@@ -4,7 +4,7 @@ CAP. E25 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 Applicationof Act
 
@@ -66,13 +66,13 @@ General
 
 23. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Countries in respect of which orders under section 1 are in force
 
-SECOND SCHEDULE
+### Second Schedule
 
 Forms for use for the purposes of this Act
 
@@ -84,7 +84,7 @@ An Act to repeal the former Extradition Laws made by or applicable to Nigeria an
 
 Applicationof Act
 
-1. Power to apply Act by order
+## 1. Power to apply Act by order
 
 (1) Where a treaty or other agreement (in this Act referred to as an extradition agreement) has been made by Nigeria with any other country for the surrender, by each country to the other, of persons wanted for prosecution or punishment, the President may by order published in the Federal Gazette apply this Act to that country.
 
@@ -98,7 +98,7 @@ Applicationof Act
 
 (6) An order under this section, applying this Act to a country with which an extradition agreement is in force on the date on which this Act is made, may be made at anytime after that date, but shall not come into force before the commencement of this Act.
 
-2. Application of Act to Commonwealth countries
+## 2. Application of Act to Commonwealth countries
 
 (1) Subject to the provisions of this section, this Act shall apply to every separate country within the Commonwealth.
 
@@ -114,9 +114,9 @@ Applicationof Act
 
 (5) In the case of a country to which this Act applies by virtue of subsection (1) of this section, that fact shall not prevent an order from being made under section 1 (1) of this Act in respect of that country if an extradition agreement is made with that country, and on the coming into force of an order under section 1 (1) of this Act in respect of such a country, this section shall cease to apply to that country and any order made under subsection (4) of this section in respect of that country, shall cease to have effect.
 
-Restrictionson surrender of fugitives
+## Restrictionson surrender of fugitives
 
-3. Restrictions on surrender of fugitives
+## 3. Restrictions on surrender of fugitives
 
 (1) A fugitive criminal shall not be surrendered if the Attorney-General or a court dealing with the case is satisfied that the offence in respect of which his surrender is sought is an offence of a political character.
 
@@ -154,7 +154,7 @@ it would, having regard to all the circumstances in which the offence was commit
 
 (9) In this section, "a court dealing with the case" in relation to a fugitive criminal, means any magistrate dealing with the fugitive's case in pursuance of section 8 of this Act or any court before which the fugitive is brought on or by virtue of an application made by him or on his behalf for a writ of habeas corpus.
 
-4. Offences under military law
+## 4. Offences under military law
 
 (1) A fugitive criminal may be surrendered notwithstanding that the Attorney-General or a court dealing with the case is satisfied that the offence constitutes an offence only under military law or law relating only to military obligations.
 
@@ -162,11 +162,11 @@ it would, having regard to all the circumstances in which the offence was commit
 
 Surrender of fugitives
 
-5. Liability of fugitives to surrender
+## 5. Liability of fugitives to surrender
 
 Every fugitive criminal of a country to which this Act applies shall, subject to the provisions of this Act, be liable to be arrested and surrendered in the manner provided by this Act, whether the offence in respect of which his surrender is sought was committed before or after the commencement of this Act or the application of this Act to that country, and whether or not there is concurrent jurisdiction in any court in Nigeria over that offence.
 
-6. Requests for surrender, and powers of Attorney-General thereon
+## 6. Requests for surrender, and powers of Attorney-General thereon
 
 (1) A request for the surrender of a fugitive criminal of any country shall be made in writing to the Attorney-General by a diplomatic representative or consular officer of that country and shall be accompanied by a duly authenticated warrant of arrest or certificate of conviction issued in that country.
 
@@ -182,7 +182,7 @@ Every fugitive criminal of a country to which this Act applies shall, subject to
 
 (c) the nationality of the fugitive and the place where he is ordinarily resident.
 
-7. Power of magistrate to issue warrant on receipt of order under section 6
+## 7. Power of magistrate to issue warrant on receipt of order under section 6
 
 (1) A warrant for the arrest of a fugitive criminal, whether accused of or unlawfully at large after conviction of an extradition offence, may be issued by a magistrate on receipt of an order of the Attorney-General under section 6 of this Act relating to the fugitive, if such evidence is produced as would in the opinion of the magistrate justify the issue of the warrant if the offence in question had been committed in Nigeria or the fugitive had been convicted of it in Nigeria.
 
@@ -190,7 +190,7 @@ Every fugitive criminal of a country to which this Act applies shall, subject to
 
 (3) A fugitive criminal arrested on a warrant issued under this section shall be brought before a magistrate as soon as is practicable after he is so arrested.
 
-8. Power of magistrate to issue provisional warrant
+## 8. Power of magistrate to issue provisional warrant
 
 (1) A provisional warrant for the arrest of a fugitive criminal, whether accused of or unlawfully at large after conviction of an extradition offence, may be issued by a magistrate without any order of the Attorney-General under section 6 of this Act, if such information and evidence is produced as would, in the opinion of the magistrate, justify the issue of a warrant for the arrest of the fugitive, if the offence in question had been committed in the district or division in which he has jurisdiction or the fugitive had been convicted of the offence there.
 
@@ -210,7 +210,7 @@ Every fugitive criminal of a country to which this Act applies shall, subject to
 
 (7) The release of any person under subsection (3) or (6) of this section shall not prejudice his subsequent arrest and surrender if a request for his surrender is afterwards made.
 
-9. Hearing of case by magistrate and committal or discharge of prisoner
+## 9. Hearing of case by magistrate and committal or discharge of prisoner
 
 (1) When a fugitive criminal is brought before a magistrate on a warrant under section 7 of this Act, or when, in the case of a fugitive criminal brought before a magistrate on a provisional warrant under section 8 of this Act and remanded in pursuance of subsection (5) of the said section 8, an order of the Attorney-General under section 6 of this Act relating to that fugitive is received, the magistrate shall proceed with the case in the same manner, as near as may be, and shall have the same jurisdiction and powers, as if the fugitive were brought before him charged with an offence committed within his jurisdiction.
 
@@ -244,7 +244,7 @@ Every fugitive criminal of a country to which this Act applies shall, subject to
 
 (7) Where the circumstances are not such as to require the magistrate to commit the prisoner to prison under the provisions of subsections (3), (4), (5) and (6) of this section, the magistrate shall order the prisoner to be discharged.
 
-10. Surrender of fugitive in due course after committal
+## 10. Surrender of fugitive in due course after committal
 
 (1) A fugitive criminal committed to prison under section 9 of this Act, shall not be surrendered before the expiration of fifteen days beginning with the day on which he is so committed or, if a writ of habeas corpus has been issued, until the court has given its decision on the return to the writ, whichever is the later.
 
@@ -252,7 +252,7 @@ Every fugitive criminal of a country to which this Act applies shall, subject to
 
 (3) Any person to whom an order under subsection (2) of this section directs a fugitive criminal to be surrendered may receive, hold in custody and convey out of Nigeria the person surrendered to him in pursuance of the order, and if the person so surrendered escapes from any custody to which he has been delivered in pursuance of the order, he shall be liable to be retaken in the same manner as any person who escapes from lawful custody.
 
-11. Postponement of surrender of fugitives
+## 11. Postponement of surrender of fugitives
 
 (1) Subject to subsection (2) of this section, where a fugitive criminal-
 
@@ -262,11 +262,11 @@ Every fugitive criminal of a country to which this Act applies shall, subject to
 
 (2) Subject to the provisions of this Act, a prisoner serving such sentence as is referred to in subsection (1) (b) of this section, may at the discretion of the President, be returned temporarily to another country within the Commonwealth in which he is accused of a returnable offence to enable proceedings to be brought against the prisoner in relation to that offence, on such condition as may be agreed between the President and that country requesting the surrender of the prisoner.
 
-12. Discharge of fugitive if not removed from Nigeria within limited time
+## 12. Discharge of fugitive if not removed from Nigeria within limited time
 
 If a fugitive criminal who has been committed to prison under section 9 of this Act is not surrendered and conveyed out of Nigeria within two months beginning with the day on which he is so committed or, if a writ of habeas corpus has been issued, within two months beginning with the day on which the court gives its decision on the return to the writ, whichever is the later, the High Court of the territory in which he is, may, on application made by or on behalf of the fugitive, and upon proof that reasonable notice of the intention to make the application has been given to he Attorney-General, order the fugitive to be discharged from custody.
 
-13. Seizure and surrender of property
+## 13. Seizure and surrender of property
 
 (1) A police officer who on a warrant under section 7 of this Act or provisional warrant under section 8 of this Act arrests a fugitive criminal accused of an extradition offence, may seize and detain any property found in the possession of the fugitive at the time of the arrest which appears to him to be reasonably required as evidence for the purpose of proving that the fugitive committed the offence of which he is accused.
 
@@ -274,7 +274,7 @@ If a fugitive criminal who has been committed to prison under section 9 of this 
 
 (3) Nothing in this section shall prejudice any rights which any person may have in any property which falls to be handed over under this section; and where any such rights exist, the property shall not be handed over under this section except on condition that the country obtaining the surrender of the fugitive criminal in question shall return it as soon as may be after the trial of the fugitive.
 
-14. General power of Attorney-General to order release of fugitive
+## 14. General power of Attorney-General to order release of fugitive
 
 If it appears to the Attorney-General at any time, in the case of any fugitive criminal who is on remand or awaiting his surrender under this Act-
 
@@ -282,9 +282,9 @@ If it appears to the Attorney-General at any time, in the case of any fugitive c
 
 (b) that a request for his surrender is not forthcoming or, where such a request has been made, that it is not being proceeded with, the Attorney-General may order all proceedings for the surrender of that fugitive to the country in question to be discontinued and the fugitive, if in custody, to be released.
 
-Fugitivesurrendered to Nigeria not triable for previous crimes
+## Fugitivesurrendered to Nigeria not triable for previous crimes
 
-15. Fugitive surrendered to Nigeria not triable for previous crimes
+## 15. Fugitive surrendered to Nigeria not triable for previous crimes
 
 Where, in accordance with the law of any county within the Commonwealth or in pursuance of an extradition agreement between Nigeria and another country (whether within the Commonwealth or not), any person accused of or unlawfully at large after conviction of an offence committed within the jurisdiction of Nigeria is surrendered to Nigeria by the county in question, then, so long as he has not had a reasonable opportunity of returning to that country, that person shall not be detained (whether under this Act or otherwise), tried or otherwise dealt with in Nigeria for or in respect of an offence committed by him before his surrender to Nigeria other than-
 
@@ -294,9 +294,9 @@ Where, in accordance with the law of any county within the Commonwealth or in pu
 
 Providedthat a person falling within this section shall not be detained or tried for an offence by virtue of paragraph (b) of this section without the prior consent of the country surrendering him.
 
-Transit of surrendered fugitives through Nigeria
+## Transit of surrendered fugitives through Nigeria
 
-16. Transit of surrendered fugitives through Nigeria
+## 16. Transit of surrendered fugitives through Nigeria
 
 (1) Transit through Nigeria of a person being or about to be conveyed from one country to another on his surrender pursuant to-
 
@@ -308,7 +308,7 @@ Transit of surrendered fugitives through Nigeria
 
 Evidence
 
-17. Duly authenticated documents to be received in evidence
+## 17. Duly authenticated documents to be received in evidence
 
 (1) In any proceedings under this Act, any of the following documents, if duly authenticated, shall be received in evidence without further proof, namely-
 
@@ -334,7 +334,7 @@ Evidence
 
 (4) For the purposes of this Act judicial notice shall be taken of the official seals of ministers of state of countries other than Nigeria.
 
-18. Taking of evidence in Nigeria for use abroad
+## 18. Taking of evidence in Nigeria for use abroad
 
 The testimony of any witness in Nigeria may be obtained in relation to any criminal matter pending in any court or tribunal in another country in like manner as it may be obtained in relation to any civil matter under any law for the time being in force in any part of Nigeria as regards the taking of evidence there in relation to civil or commercial matters pending before tribunals in other countries:
 
@@ -342,7 +342,7 @@ Providedthat this section shall not apply in the case of any criminal matter of 
 
 General
 
-19. Forms
+## 19. Forms
 
 (1) The forms set out in the Second Schedule to this Act may, with such variations as the circumstances of the particular case may require, be used in the circumstances to which they relate, and when so used shall be good and sufficient in law.
 
@@ -350,7 +350,7 @@ General
 
 (2) The Attorney-General may by order published in the Federal Gazette amend the said Second Schedule.
 
-20. Returnable offences
+## 20. Returnable offences
 
 (1) A fugitive criminal may only be returned for a returnable offence.
 
@@ -358,7 +358,7 @@ General
 
 (3) Offences described in subsection (2) of this section are returnable offences notwithstanding that any such offences are of a purely fiscal nature under the laws of the country seeking the return of the fugitive and punishable as prescribed in subsection (2) of this section.
 
-21. Interpretation
+## 21. Interpretation
 
 (1) In this Act, unless the context otherwise requires, the following expressions have the meanings hereby assigned to them respectively, that is to say-
 
@@ -390,7 +390,7 @@ General
 
 (b) every vessel and aircraft of any country, whether within the Commonwealth or not, shall be treated as being within the jurisdiction of, and as forming part of, that country.
 
-22. Saving for proceedings begun before commencement of Act
+## 22. Saving for proceedings begun before commencement of Act
 
 Where,before the commencement of this Act-
 
@@ -400,13 +400,15 @@ Where,before the commencement of this Act-
 
 (b) a warrant for the apprehension of any person has been endorsed in Nigeria under section 3 of the Fugitive Offenders Act 1881, the Acts or Act in question shall, for the purposes of any proceedings arising out of that requisition or warrant, continue to apply as if this Act had not been made, and the person in question shall be liable to be apprehended and surrendered accordingly.
 
-23. Short title
+## 23. Short title
 
 This Act may be cited as the Extradition Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 1(5).]
+## First Schedule
+
+[Section 1(5).]
 
 Countries in respect of which orders under section 1 are in force
 
@@ -420,13 +422,11 @@ Liberia
 
 L.N. 32 of 1967
 
-2.
-
-The United States of America 1967
+2. The United States of America 1967
 
 L.N. 33 of 1967
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 19 (1).]
 
@@ -492,7 +492,7 @@ DATED this……………………………………………………………�
 
 Magistrate
 
-SECOND SCHEDULE
+## Second Schedule
 
 FORM V [Section 10.]
 
@@ -510,7 +510,7 @@ Attorney-General of the Federation
 
 EXTRADITION ACT
 
-SUBSIDIARYLEGISLATION
+## Subsidiarylegislation
 
 No Subsidiary Legislation
 

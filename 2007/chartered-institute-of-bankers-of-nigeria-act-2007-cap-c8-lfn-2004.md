@@ -4,41 +4,41 @@ CAP. C8 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I: Establishment, etc. of the Chartered Institute of Bankers of Nigeria
+### PART I : Establishment, etc. of the Chartered Institute of Bankers of Nigeria
 
 1. Establishment, etc. of Chartered Institute of Bankers of Nigeria.
 
 2. Membership of the Institute.
 
-### PART II: Responsibilities of the Institute
+### PART II : Responsibilities of the Institute
 
 3. Responsibilities of the Institute.
 
-### PART III: Election of President and the Vice-Presidents of the Institute
+### PART III : Election of President and the Vice-Presidents of the Institute
 
 4. Election of President and the Vice-President of the Institute.
 
-### PART IV: Membership of Governing Council of the Institute, etc.
+### PART IV : Membership of Governing Council of the Institute, etc.
 
 5. Membership of Governing Council of the Institute, etc.
 
-### PART V: Power of the Governing Council
+### PART V : Power of the Governing Council
 
 6. Power of the Governing Council.
 
-### PART VI: Financial provisions
+### PART VI : Financial provisions
 
 7. Fund of the Institute.
 
-### PART VII: Appointment of Registrar, etc
+### PART VII : Appointment of Registrar, etc
 
 8. Appointment of Registrar, etc .
 
 9. Publication of register and lists of correction, etc.
 
-### PART VIII: Registration of Members
+### PART VIII : Registration of Members
 
 10. Registration ofmembers.
 
@@ -64,7 +64,7 @@ ARRANGEMENT OF SECTIONS
 
 18. Provision of library facilities, etc.
 
-### PART XI - Offences, etc.
+## PART XI - Offences, etc.
 
 19. Offences and penalties.
 
@@ -76,13 +76,13 @@ ARRANGEMENT OF SECTIONS
 
 23. Short title.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 Supplementary Provisions relating to the Council
 
-SECOND SCHEDULE
+## Second Schedule
 
 Supplementary Provisions relating to the Disciplinary Tribunal and Investigative Panel
 
@@ -544,7 +544,7 @@ but no such person shall interfere with the giving of any instruction or the hol
 
 (8) A person whose name is struck off the register in pursuance of a direction of the Disciplinary Tribunal under this section, shall not be entitled to be registered again, except, in pursuance of a direction in that behalf; and a direction under this section for the striking off of a person's name from the register prohibits him from making an application for membership or restoration of his membership until after the period specified by the direction that his name should remain struck off, and if he makes an application during the currency of the prohibition such an application shall be invalid.
 
-### PARTX - Application of this Act to Unregistered Persons
+### PART X - Application of this Act to Unregistered Persons
 
 15. Application of this Act to unregistered persons
 
@@ -656,9 +656,9 @@ This Act may be cited as the Chartered Institute of Bankers of Nigeria Act, 2007
 
 __________________________
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section5 (3).]
 
@@ -740,7 +740,7 @@ The Council shall have power to do anything which in its opinion is calculated t
 
 _____________________
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 13(9)]
 
@@ -804,7 +804,7 @@ The quorum of the Investigating Panel shall be three.
 
 10. Any expenses of the Disciplinary Tribunal or the Investigating Panel shall be defrayed by the Institute.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

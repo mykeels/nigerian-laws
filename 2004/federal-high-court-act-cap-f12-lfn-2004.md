@@ -4,11 +4,11 @@ CAP. F12 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to establish the Federal High Court as a High Court with certain special powers and to provide for all other matters connected therewith.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### Part I - The Constitution of the Federal High Court
 
@@ -162,9 +162,9 @@ An Act to establish the Federal High Court as a High Court with certain special 
 
 [COMMENCEMENT 13th April 1973]
 
-### Part I - The Constitution of the Federal High Court
+## Part I - The Constitution of the Federal High Court
 
-Establishment of the Federal High Court.
+### Establishment of the Federal High Court.
 
 1. (1) There is hereby established a High Court of Justice which shall be styled "The Federal High Court (hereafter in this Act referred to as "the Court").
 
@@ -178,7 +178,7 @@ Establishment of the Federal High Court.
 
 (4) The Court shall assume its functions on such date as may be appointed by an order made by the President of the Federal Republic of Nigeria.
 
-Appointment of Judges.
+### Appointment of Judges.
 
 2. (1) The Chief Judge of the Court and the other Judges of that Court shall be appointed by the President on the recommendation of the Federal Judicial Service Commission.
 
@@ -194,17 +194,17 @@ Provided that in computing the period during which any person has been qualified
 
 (4) If the office of any Judge of the Court other than the Chief Judge's is vacant or if the person holding the office is acting as Chief Judge or is for any reason unable to perform the functions of his office, the President acting after consultation with the Federal Judicial Service Commission, may appoint a person with such qualifications as prescribed in this Act to act in the office of a Judge of the Court; and any person so appointed shall continue to act for the period of the appointment or if no period is specified until his appointment is revoked.
 
-Tenure of office of Judges.
+### Tenure of office of Judges.
 
 3. Any person holding or appointed to act in the office of the Chief Judge or a Judge of the Court may be removed from his office or appointment in accordance with the provisions of the Constitution.
 
-Precedence.
+### Precedence.
 
 4. (1) The Chief Judge shall take precedence of the other Judges of the Court, and the other Judges shall take precedence after the Chief Judge in accordance with such directions as may be given by the President.
 
 (2) The Chief Judge shall rank equal with the Chief Judge of the States of the Federation and of the Federal Capital Territory, Abuja in precedence and the Judges of the Court shall, in like manner, rank with the Judges of the High Courts of the States and of the Federal Capital Territory, Abuja.
 
-Salaries and allowances of Judges.
+### Salaries and allowances of Judges.
 
 5. (1) There shall be paid to the Chief Judge and to each of the other Judges of the Court, such salaries and remunerations as are payable, respectively , to the Chief Judge of the States of the Federation and of the Federal Capital Territory, Abuja and the Judges of the High Courts of the States and of the Federal Capital Territory, Abuja.
 
@@ -212,7 +212,7 @@ Salaries and allowances of Judges.
 
 (3) The amounts payable under the provisions of this section shall be charged upon and paid out of the Consolidated Revenue Fund of the Federation.
 
-Seal of the Court.
+### Seal of the Court.
 
 6. (1) The Court shall have and may use a seal bearing a device or impression approved by the Chief Judge with the inscription "The Federal High Court".
 
@@ -220,9 +220,9 @@ Seal of the Court.
 
 (3) Such seal shall be a seal of the Court for all purposes for which it may be required under the provisions of any enactment or Rule of Court.
 
-### Part II - Jurisdiction and Law
+## Part II - Jurisdiction and Law
 
-Jurisdiction, etc.
+### Jurisdiction, etc.
 
 7. (1) The Court shall have and exercise jurisdiction in civil causes –
 
@@ -250,7 +250,7 @@ Jurisdiction, etc.
 
 (4) The National Assembly may by an Act confer jurisdiction on the Court in respect of such other causes and matters of like nature as those set out in the foregoing subsections as he may, from time to time, at his discretion specify.
 
-Cesser of jurisdiction, etc.
+### Cesser of jurisdiction, etc.
 
 8. (1) In so far as jurisdiction is conferred upon the Court in respect of the causes or matters mentioned in the foregoing provisions of this Part of this Act, the High Court or any other court of a State or of the Federal Capital Territory, Abuja shall, to the extent that jurisdiction is so conferred upon the Court, cease to have jurisdiction in relation to such causes or matters.
 
@@ -258,25 +258,25 @@ Cesser of jurisdiction, etc.
 
 (3) Nothing in the foregoing provisions of this section shall affect the jurisdiction and all other powers of the High Court or any other court of a State to continue to hear and determine causes and matters which are part-heard before such court at the date of the assumption of the functions of the Federal High Court or at the date when jurisdiction is otherwise conferred on the Court by the President, and any proceedings in any such causes and matters, which are still part-heard at the expiration of the period of six months beginning with the date of assumption of the functions of the Court or at the date when jurisdiction is otherwise conferred on the Court, shall abate on the expiration of that period.
 
-Practice and procedure.
+### Practice and procedure.
 
 9. (1) The jurisdiction vested in the Court shall, so far as practice and procedure are concerned, be exercised in the manner provided by this Act or any other enactment or by such rules and orders of court as may be made pursuant to this Act.
 
 (2) Where a matter arises in respect of which no provision of no adequate provisions are made in the Rules under subsection (1) of this Act or in any other Act, Decree or enactment, the Court shall adopt such procedure as it deems fit to do substantial justice between the parties concerned
 
-Administration of law and equity.
+### Administration of law and equity.
 
 10. Subject to the provisions of this Act, in every civil cause or matter commenced in the Court, law and equity shall be administered by the Court concurrently.
 
-Determination of matter completely and finally.
+### Determination of matter completely and finally.
 
 11. The Court in the exercise of the jurisdiction vested in it by or under this Act shall, in every cause or matter nave power to grant, either absolutely or on such terms and conditions as the Court thinks just, all such remedies whatsoever as any of the parties thereto may appear to be entitled to in respect of any legal or equitable claim properly brought forward by them in the cause or matter so that, as far as possible, all matters in controversy between the parties may be completely and finally determined and all multiplicity of legal proceedings concerning any of those matters avoided.
 
-Rules of equity to prevail.
+### Rules of equity to prevail.
 
 12. Subject to the express provisions of any other enactment, and in all matters not particularly mentioned in this Act in which there was formerly or there is any conflict or variance between the rules of equity and the rules of common law with reference to the same matter, the rules of equity shall prevail in the Court so far as the matters to which those rules relate are cognisable by the Court.
 
-Injunctions and receivers.
+### Injunctions and receivers.
 
 13. (1) The Court may grant an injunction or appoint a receiver by an interlocutory order in all cases in which it appears to the Court to be just or convenient so to do.
 
@@ -286,7 +286,7 @@ Injunctions and receivers.
 
 (4) The power conferred by this section to grant an injunction by an interlocutory order may be exercised notwithstanding that the same is granted against an officer or authority of the Federation as such.
 
-Orders of mandamus, prohibition and certiorari.
+### Orders of mandamus, prohibition and certiorari.
 
 14. (1) The Court shall have the power to make an order of mandamus requiring any act to be done or an order of prohibition prohibiting any proceedings, cause or matter, or an order of certiorari removing any proceedings, cause or matter into the Court for any purpose.
 
@@ -294,25 +294,25 @@ Orders of mandamus, prohibition and certiorari.
 
 (3) Subject to the foregoing provision of this section, the references in any written law to any writ of mandamus, prohibition or certiorari shall be construed as references to an order corresponding thereto and the references to the issue or award of any such order shall in like manner be so construed.
 
-Injunction in lieu of quo warranto..
+### Injunction in lieu of quo warranto..
 
 15. In any case where any person acts in an office in which he is not entitled to act, the Court may grant an injunction restraining him from so acting and may (if the case so requires) declare the office to be vacant.
 
-Execution of instruments by order of Court.
+### Execution of instruments by order of Court.
 
 16. Where any person neglects or refuses to comply with a judgment or order of the Court directing him to execute any conveyance, contract or other document, or to endorse any negotiable instrument, the Court may, on such terms and conditions, if any, as may be just order that the conveyance, contract or other document shall be executed, or that the negotiable instrument shall be endorsed by such person as the Court may nominate for that purpose, and a conveyance, contract, document or instrument so executed or endorsed shall operate and be for all purposes as valid as if it had been executed or endorsed by the person originally directed to execute or endorse it.
 
-Reconciliation in civil and criminal cases.
+### Reconciliation in civil and criminal cases.
 
 17. In any proceedings in the Court, the Court may promote reconciliation among the parties thereto and encourage and facilitate the amicable settlement thereof.
 
-Reservation of point of law for Court of Appeal.
+### Reservation of point of law for Court of Appeal.
 
 18. The Court may, at any time during the hearing of a criminal cause and before its decision is announced, and if so required by the Attorney- General of the Federation shall, state a case on a point of law for the opinion of the Court of Appeal.
 
-### Part III - Sitting and Distribution of Business
+## Part III - Sitting and Distribution of Business
 
-Divisions of the Court.
+### Divisions of the Court.
 
 19. (1) The Court shall have and exercise jurisdiction throughout the Federation, and for that purpose the whole area of tile Federation shall be divided by the Chief Judge into such number of Judicial Divisions (not less than four) as he may, from time to time, specify and he may designate any such Judicial Division or part thereof by such name as he may think fit.
 
@@ -322,17 +322,17 @@ Divisions of the Court.
 
 (4) Subject to the directions of the Chief Judge, every Judge of the Court shall sit for the trial of civil and criminal causes or matters and for the disposal of other legal business pending at such places in the Federation and at such times as the Chief Judge may think fit.
 
-Sittings.
+### Sittings.
 
 20. (1) Subject to Rules of Court and to any provisions pertaining to vacations as may be prescribed the Court shall open throughout the year for the transaction of any pending general legal business.
 
 (2) Provisions shall be made for the hearing of all such applications as may be required to be expeditiously or immediately heard.
 
-Judge's absence.
+### Judge's absence.
 
 21. Where the Judge who shall preside over the sitting of the Court is from any cause unable or fails to attend the same on the day appointed, and no other Judge is able to attend in his stead, the Court shall stand adjourned from day-to-day until a Judge shall attend or until the Court shall be adjourned or closed by order under the hand of a Judge.
 
-Power of transfer.
+### Power of transfer.
 
 22. (1) A Judge of the Court may at any time or at any stage of the proceedings in any cause or matter before final judgment, either with or without application from any of the parties thereto, transfer such cause or matter before him to any other Judge of the Court.
 
@@ -348,29 +348,29 @@ Power of transfer.
 
 Proceedings to be disposed of by single Judge.
 
-Proceedings to be disposed of by single Judge.
+### Proceedings to be disposed of by single Judge.
 
 23. Every proceeding in the Court and all business arising thereout shall, so far as is practicable and convenient and subject to the provisions of any enactment or law, be heard and disposed of by a single Judge, and all proceedings in an action subsequent to the hearing or trial, down to and including the final judgment or order, shall, so far as is practicable and convenient, be taken before the Judge before whom the trial or hearing took place.
 
-Powers of single Judge in Court and in chambers.
+### Powers of single Judge in Court and in chambers.
 
 24. A Judge may, subject to Rules of Court, exercise in Court or in chambers all or any part of the jurisdiction vested in the Court in all such causes and matters and in all such proceedings in any causes or matters as may be heard in Court or in chambers respectively by a single Judge of a High Court of Justice in England.
 
-Discharge of orders made in chambers.
+### Discharge of orders made in chambers.
 
 25. Subject to the provisions of this Act with respect to appeals in matters of practice and procedure, every order made by a judge in chambers except orders as to costs only, may upon notice be set aside or discharged by the judge sitting in Court.
 
-Power to transfer causes or matters to magistrates’ courts.
+### Power to transfer causes or matters to magistrates’ courts.
 
 26. Where in the opinion of a Judge of the Court any cause or matter before him is such as will be heard and determined or disposed of more expeditiously by a magistrate's court, the Judge of the Court may, subject to the provisions of this Act, at his discretion order that such cause or matter be heard and determined by a magistrate's court exercising jurisdiction in the State in which the cause of action pertaining thereto arose, or in the Federal Capital Territory, Abuja as the case may be, in accordance with Rules of Court made under section 44 of this Act; and the magistrate's court shall have jurisdiction for the hearing and determination of such cause or matter and may exercise powers in relation thereto (within the limits of its general powers) as if original jurisdiction had been conferred upon it by virtue of this Act.
 
-Transfer of causes or matters from magistrates' courts.
+### Transfer of causes or matters from magistrates' courts.
 
 27. (1) Where a magistrate, either of his own motion or on the application of any person concerned, is of opinion that any cause or matter brought before him is one in respect of which jurisdiction is vested in the Court, the magistrate shall report to the Chief Judge of the High Court of the State or of the Federal Capital Territory, Abuja the pendency of the cause or matter.
 
 (2) The Chief Judge of the State or of the Federal Capital Territory, Abuja may on receipt of the report made pursuant to subsection (1) of this section exercise in respect of the cause or matter so reported the same power of transfer as is conferred by subsection (3) of section 22 of this Act; and the provisions of subsections (4) to (6) of that section shall apply in respect of such transfer to the same extent as they apply in respect of transfers made under that section.
 
-Appellate jurisdiction.
+### Appellate jurisdiction.
 
 28. The Court shall have appellate jurisdiction to hear and determine appeals from –
 
@@ -382,7 +382,7 @@ Appellate jurisdiction.
 
 (d) the decisions of any other body established by or under any other Federal enactment or law in respect of matters concerning which jurisdiction is conferred by this Act.
 
-Power of Court in civil appeals.
+### Power of Court in civil appeals.
 
 29. On the hearing of an appeal under section 28 of this Act, the Court may draw any inference of fact and either-
 
@@ -394,7 +394,7 @@ Power of Court in civil appeals.
 
 (d) make a final or other order on such terms as the Court may think proper to ensure the determination on the merits of the real questions in controversy between the parties.
 
-Power of Court in criminal appeals
+### Power of Court in criminal appeals
 
 30. On an appeal from a conviction in a magistrate's court, the Court may-
 
@@ -410,7 +410,7 @@ Provided that the Court, notwithstanding that it is of the opinion that the poin
 
 (e) substitute for the conviction a special finding that the appellant was insane at the time that he did the act or made the omission constituting the offence with which he was charged before the magistrate.
 
-Power of Court on appeal against acquittal or dismissal.
+### Power of Court on appeal against acquittal or dismissal.
 
 31. (1) Subject to the provisions of this Act, the Court may, on an appeal against an acquittal or dismissal-
 
@@ -420,13 +420,13 @@ Power of Court on appeal against acquittal or dismissal.
 
 (2) Subject as aforesaid, on an appeal against an acquittal or dismissal, the Court shall make any amendment or any consequential or incidental order that may appear just and proper.
 
-Appeals to the Court of Appeal.
+### Appeals to the Court of Appeal.
 
 32. Subject to the provisions of the Constitution of the Federal Republic of Nigeria, the Court of Appeal Act and the Rules of the Court of Appeal, appeals shall lie from the decisions of the Court in its original or appellate jurisdictions to the Court of Appeal.
 
 ### Part 1V - General Provisions to Trial and Procedure
 
-Criminal procedure.
+### Criminal procedure.
 
 33. (1) Subject to the provisions of this section, criminal proceedings before the Court shall be conducted substantially in accordance with the provisions of the Criminal Procedure Act, and the provisions of that Act shall, with such modifications as may be necessary to bring it into conformity with the provisions of this Act, have effect in respect of all matters falling within the jurisdiction of the Court.
 
@@ -434,25 +434,25 @@ Criminal procedure.
 
 (3) For the purposes of this section, except the contrary intention appears from the context, any reference in the Criminal Procedure Act to the Attorney-General of a State shall be construed as a reference to the Attorney-General of the Federation.
 
-Trial of revenue causes or matters in priority to any other business.
+### Trial of revenue causes or matters in priority to any other business.
 
 34. (1) As far as practicable all revenue causes or matters shall, notwithstanding anything to the contrary in any enactment or law be tried, determined or disposed of in priority to, any other business of the Court.
 
 (2) In this section, "revenue causes or matters" means causes or matters concerned with, involving or pertaining to the revenue of the Government of the Federation in respect of which jurisdiction is conferred upon the Court by or under the provisions of this Act.
 
-Trial with assessors.
+### Trial with assessors.
 
 35. (1) In any civil cause or matter, the Court may, if it thinks it expedient so to do or in a manner prescribed under any enactment or law, call in the aid of one or more assessors specially qualified and try and hear the cause or matter wholly or partially with the assistance of such assessors.
 
 (2) The remuneration, if any, to be paid to an assessor shall be as determined by the Court or otherwise as so prescribed.
 
-Reference for report.
+### Reference for report.
 
 36. (1) Subject to Rules of Court, the Court may refer to an official or special referee for inquiry or report any question arising in any cause or matter other than a criminal proceeding.
 
 (2) The report of an official or special referee may be adopted wholly or partially by the Court or a Judge and, if so adopted, may be endorsed as a judgment or order to the same effect.
 
-Reference for trial.
+### Reference for trial.
 
 37. In any cause or matter other than a criminal proceeding,
 
@@ -462,7 +462,7 @@ Reference for trial.
 
 (c) if the question in dispute consists wholly or in part of accounts, the Court or a Judge may at any time order the whole cause or matter, or any question or issue of fact arising therein, to be tried before a special referee or an official referee or officer of the Court or arbitrator respectively agreed on by the parties.
 
-Powers and remuneration of referee and arbitrators.
+### Powers and remuneration of referee and arbitrators.
 
 38. (1) In all cases of reference to an official or special referee or arbitrator, the official or special referee or arbitrator shall be deemed to be an officer of the Court, and referees and subject to Rules of Court shall have such authority, conduct the reference in such manner, as the Court or a Judge may direct.
 
@@ -472,29 +472,29 @@ Powers and remuneration of referee and arbitrators.
 
 (4) The remuneration to be paid to a special referee or arbitrator to whom any matter is referred under an order of the Court or a Judge shall be determined by the Court or a Judge.
 
-Court to have powers as in submissions.
+### Court to have powers as in submissions.
 
 39. The Court or a Judge shall, in relation to references have all such powers as are conferred by the Arbitration and Conciliation Act on the Court or a Judge in relation to submission.
 
-Power to order habeas corpus to issue.
+### Power to order habeas corpus to issue.
 
 40. The Court or a Judge may order that a writ of habeas corpus ad testificandum shall issue to bring up a prisoner for examination before an official or special referee or arbitrator.
 
-Statement of case pending arbitration.
+### Statement of case pending arbitration.
 
 41. A referee or arbitrator may at any stage of the proceedings under a reference, and shall, if so directed by the Court or a Judge, state in the form of a special case for the opinion of the Court any question of law arising in the course of the reference.
 
-Power of Court to impose terms as to costs.
+### Power of Court to impose terms as to costs.
 
 42. An order made under the provisions of this Act relating to inquiries and trials by referees may be made on such terms as to costs or otherwise as the Court or a Judge thinks fit.
 
-Meaning of "reference".
+### Meaning of "reference".
 
 43. In the provisions of this Act relating to inquiries trials by referees, unless the context otherwise requires, the expression "reference" relates to a reference under an order made by the Court or a Judge under the said provisions.
 
-### Part V - Rules of Court
+## Part V - Rules of Court
 
-Power to make Rules of Court.
+### Power to make Rules of Court.
 
 44. (1) The Chief Judge may, with the approval of the National Council of Ministers, make Rules of Court for carrying this Act into effect, and in particular and without prejudice to the generality of the foregoing, for all or any of the following purposes and matters-
 
@@ -550,7 +550,7 @@ Power to make Rules of Court.
 
 ### Part V1 – Venue
 
-Places where offence may be tried.
+### Places where offence may be tried.
 
 45. Subject to the power of transfer contained in this Act, the place for the trial of offences shall be as follows-
 
@@ -574,9 +574,9 @@ such offence may be tried by a Court exercising jurisdiction in any of such area
 
 (e) an offence committed while the offender is in the course of performing a journey or voyage may be tried by a Court in or into the area or place of whose jurisdiction the offender or person against whom or the thing in respect of which the offence was committed resides, is or passed in the course of that journey or voyage.
 
-### Part VII – Miscellaneous
+## Part VII – Miscellaneous
 
-Chief Registrar and other officers of Court.
+### Chief Registrar and other officers of Court.
 
 46. (1) The Federal Judicial Service Commission may, from time to time, appoint a fit and proper person to be the Chief Registrar of the Court who shall perform such duties in execution of the powers and authorities of the Court as may, from time to time, be assigned to him by the Rules of Court and, subject thereto, by any special order of the Chief Judge.
 
@@ -584,45 +584,45 @@ Chief Registrar and other officers of Court.
 
 (3) The Chief Registrar, registrars and deputy registrars shall have power to administer oaths and perform such other duties with respect to any proceedings in the Court as may be prescribed by the rules or by any special order of the Chief Judge.
 
-Negligence or misconduct of officers.
+### Negligence or misconduct of officers.
 
 47. If an officer of the Court, employed to execute an order, wilfully or by neglect or omission loses the opportunity of executing it, then on complaint of the person aggrieved, and proof of the act alleged, the Court may, if it thinks fit, order the officer to pay the damages sustained by the person complaining, or part thereof, and the order shall be enforced as an order directing payment of money.
 
-Restriction on officers of Court buying property sold at execution.
+### Restriction on officers of Court buying property sold at execution.
 
 48. No person in permanent employment as an officer of the Court shall or may directly or indirectly or by the intervention of a trustee or otherwise purchase any property sold at execution, and in the event of any such person purchasing; or being interested in the purchase of any property at an execution sale, such purchase shall be entirely void:
 
 Provided that nothing herein contained shall prevent any such person from purchasing by leave of the Court at an execution sale any property which it may be necessary for him to purchase in order to protect the interest of himself, his wife or child.
 
-Costs.
+### Costs.
 
 49. Subject to the provisions of this Act or any other enactment, Rules of Court or law, the costs of and incidental to all proceedings in the Court shall be in the discretion of the Court or Judge, and the Court or Judge shall have full power to determine by whom and to what extent the costs are to be paid.
 
-Allowances to witnesses.
+### Allowances to witnesses.
 
 50. (1) The presiding Judge may in any matter order and allow to all persons required to attend, or examined as witnesses, such sum or sums of money as may be specified by Rules of Court as well as for defraying the reasonable expenses of such witnesses as for allowing them a reasonable compensation for their trouble and loss of time.
 
 (2) No person may refuse to attend as a witness, or to give evidence when so required by process of the Court, on the ground that his expenses have not been first paid or provided for.
 
-How allowances are to be defrayed.
+### How allowances are to be defrayed.
 
 51. All sums of money so allowed shall be paid in Civil proceedings by the party on whose behalf the witness is called and shall be recoverable as ordinary costs of suit if the Court shall so order, and in criminal proceedings they shall, unless ordered by the Court to be paid by the party convicted or the prosecutor, be paid out of the general revenue .
 
-Person in Court may be required to give evidence though not summoned.
+### Person in Court may be required to give evidence though not summoned.
 
 52. Any person present in Court, whether a party or not in a cause or matter, may be compelled by the Court to give evidence or produce any document in his possession or in to his power in the same manner and subject to the same rules as if he had been summoned to attend and give evidence or produce such document and may be punished for any refusal to obey the order of the Court.
 
-In what cases prisoners may be brought by warrant to give evidence.
+### In what cases prisoners may be brought by warrant to give evidence.
 
 53. A Judge may issue a warrant under his hand for bringing up any person confined as a prisoner under any sentence or order of commitment for trial, or otherwise, or brought under civil process to be examined as a witness in any cause or matter pending or to be inquired of in the Court:
 
 Provided that such warrant shall not be granted as of course, unless the Judge shall have probable grounds for believing that the evidence of the prisoner is likely to prove material.
 
-Production and custody of prisoners required to give evidence.
+### Production and custody of prisoners required to give evidence.
 
 54. The Superintendent of Prisons or person in whose custody such prisoner may be shall forthwith obey such warrant by bringing the prisoner to the Court in his custody, or by delivering him to an officer of the Court as the warrant may order, and if the prisoner shall under the terms of the warrant be delivered to any officer of the Court, the Superintendent of Prisons or other person shall not be liable for the escape of such prisoner.
 
-Law not to affect rules of evidence or jurisdiction.
+### Law not to affect rules of evidence or jurisdiction.
 
 55. Nothing in this Act and nothing in the Rules of Court made under or applied by this Act shall affect the mode of giving evidence in accordance with the provisions of the Evidence Act and other rules of evidence:
 
@@ -632,23 +632,23 @@ Provided that nothing in this section shall-
 
 (b) affect the power of the Court for special reasons to allow depositions or affidavits to be read.
 
-Representation of the Government, etc.
+### Representation of the Government, etc.
 
 56. (1) In the case of a prosecution by or on behalf of the Government of the Federation or by any public officer in his official capacity the Government of the Federation or that officer may be represented by a law officer, State Counsel, or by any legal practitioner duly authorised in that behalf by or on behalf of the Attorney-General of the Federation.
 
 (2) In any civil cause or matter in which the Government of the Federation or any public officer in his official capacity is a party or in any civil cause or matter affecting the revenue of the Government of the Federation, that Government or that officer may be represented by a law officer, State Counsel, or any legal practitioner or other person duly authorised in that behalf by or on behalf of the Attorney-General of the Federation.
 
-Right to practise.
+### Right to practise.
 
 57. All persons admitted as legal practitioners to practise in Nigeria shall subject to the provisions of the Constitution and the Legal Practitioners Act have the right to practise in the Court.
 
-Provisions pending appeal.
+### Provisions pending appeal.
 
 58. (1) The operation of any order made on conviction by the Court for the payment of compensation or of any of the expenses of the prosecution or for the restoration of any property to any person or for forfeiture shall (unless the Judge before whom the conviction takes place directs to the contrary in any case in which, in his opinion, the title to the property is not in dispute) be suspended until the expiration of fifteen days after the date of the conviction.
 
 (2) Subject to the provisions of subsections (1) of this section, an appeal to the Court of Appeal shall not operate as a stay of execution but the Court may order a stay of execution either unconditionally or upon the performance of such conditions as may be imposed in accordance with Rules of Court.
 
-Notes of evidence and minutes of proceedings to be kept by presiding Judge.
+### Notes of evidence and minutes of proceedings to be kept by presiding Judge.
 
 59. (1) In every cause or matter the presiding Judge shall take down in writing the substance of all oral evidence given before the Court and minutes of the proceedings, and shall sign the same at any adjournment of the case and at the conclusion thereof:
 
@@ -658,25 +658,25 @@ Provided that the presiding Judge may cause the whole or any part of the proceed
 
 (3) The record so kept as aforesaid or a copy thereof purporting to be signed and certified as a true copy by the registrar shall at all times, without further proof, be admitted as evidence of such proceedings and of the statements made by the witnesses.
 
-Inspection.
+### Inspection.
 
 60. In any case the Court may on the application of either party, or of its own motion, make such order for the inspection by the Court, the parties or witnesses of any movable or immovable property, the inspection of which may be material to the proper determination of the question in dispute, and give such direction respecting such inspection as to the Court may seem fit.
 
-Chief Judge may appoint commissioners for affidavits or for taking evidence.
+### Chief Judge may appoint commissioners for affidavits or for taking evidence.
 
 61. The Chief Judge may appoint under his hand and the seal of the Court, from time to time, such and so many persons as may be requisite to be commissioners for taking affidavits and declarations and receiving production of documents, or for taking the examination of witnesses on interrogatories or otherwise which may be necessary to be taken in respect of any proceedings in the Court, and any order of the Court for the attendance and examination of witnesses or production of documents before any such commissioner shall be enforced in the same manner as an order to attend and be examined or produce documents before the Court.
 
-Protection of commissioner from action.
+### Protection of commissioner from action.
 
 62. No action shall be brought against any commissioner in respect of any act or order bona fide performed or made by him in the execution, or supposed execution, of the powers or jurisdiction vested in him, but every such act or order if in excess of such powers and jurisdiction shall be liable to be, revised, altered, amended or set aside upon summary application to the Court.
 
-Judicial officers not liable to be sued if they acted in good faith.
+### Judicial officers not liable to be sued if they acted in good faith.
 
 63. (1) No Judge or other person acting judicially shall be liable to be sued in any court for any act done or ordered to be done by him in the discharge of his judicial duty, whether or not within the limits of his jurisdiction.
 
 (2) No officer of the Court or other person bound to execute the lawful warrants or orders of any such Judge or other person acting judicially shall be liable to be sued in any court, for the execution of any warrant or order which he would be bound to execute, if within the jurisdiction of the person issuing the same.
 
-interpretation.
+### interpretation.
 
 64. (1) In this Act, unless the context otherwise requires-
 
@@ -716,7 +716,7 @@ interpretation.
 
 (2) For enabling full effect to be given to the provisions of this Act-
 
-(a) any reference (whether express or by necessary implication) in the Constitution of the Federal Republic of Nigeria to a "High Court of a territory", `High Court", `court of law" or a `court of record"-
+(a) any reference (whether express or by necessary implication) in the Constitution of the Federal Republic of Nigeria to a "High Court of a territory", \`High Court", \`court of law" or a \`court of record"-
 
 (i) in so far as the reference relates to or is connected with the jurisdiction, powers, practice and procedure of a High Court; and
 
@@ -748,11 +748,11 @@ shall be construed as references to the Court, notwithstanding that in an approp
 
 Shall be construed with such modifications as may be necessary to bring them into conformity with the provisions of this Act.
 
-Savings.
+### Savings.
 
 65. Nothing in this Act shall be construed as affecting the constitution, powers and functions of any tribunal established by or under any other Federal enactment in so far as the jurisdiction conferred thereby (whether civil or criminal) is expressly laid down there under.
 
-Short title.
+### Short title.
 
 66. This Act may be cited as the Federal High Court Act.
 

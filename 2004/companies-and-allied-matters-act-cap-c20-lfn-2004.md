@@ -8,7 +8,7 @@ CAP C20 LAWS OF THE FEDERATION OF NIGERIA
 
 ARRANGEMENT BY PARTS
 
-### Part A: Companies
+## Part A : Companies
 
 I
 
@@ -86,19 +86,19 @@ XVIII
 
 Miscellaneous and supplemental
 
-### Part B: Business Names
+## Part B : Business Names
 
-### Part C: Incorporated Trustees
+## Part C : Incorporated Trustees
 
-### Part D: Short Title
+## Part D : Short Title
 
 CITATION
 
 An Act to establish the Corporate Affairs Commission, provide for the incorporation of companies and incidental matters, registration of business names and the incorporation of trustees of certain communities, bodies and associations.
 
-### Part A - Companies
+## Part A - Companies
 
-### Part I
+## Part I
 
 Corporate Affairs commission
 
@@ -236,7 +236,7 @@ Corporate Affairs commission
 
 "Chairman" means the Chairman of the Commission; and "member" means any member of the Commission, including the Chairman.
 
-### Part II
+## Part II
 
 Incorporation of companies and incidental matters
 
@@ -858,7 +858,7 @@ Promoters
 
 (4) No period of limitation shall apply to any proceedings brought by the company to enforce any of its rights under this section but in any such proceedings the court may relieve a promoter in whole or in part and on such terms as it thinks fit from liability hereunder if in all the circumstances, including lapse of time, the court thinks it equitable to do so.
 
-### Part III
+## Part III
 
 Acts by or on behalf of the Company
 
@@ -978,7 +978,7 @@ Authentication and service of documents
 
 78. A court process shall be served on a company in the manner provided by the Rules of Court and any other document may be served on a company by leaving it at, or sending it by post to, the registered office or head office of the company.
 
-### Part IV
+## Part IV
 
 Membership of the company
 
@@ -1156,7 +1156,7 @@ Disclosure of beneficial interest in shares
 
 98. The matter relating to beneficial interests in shares required by section 94 of this Act shall entered in a different part of the register of interests which shall be so made up that the entries inscribed in it appear in chronological order.
 
-### Part V
+## Part V
 
 Share Capital
 
@@ -1350,7 +1350,7 @@ Miscellaneous matters relating to capital
 
 (f) The payment of the interest shall not operate as a reduction of the amount paid up on the shares in respect of which it is paid.
 
-### Part VI
+## Part VI
 
 Shares
 
@@ -1796,7 +1796,7 @@ Transaction by company in respect of its own shares
 
 (2) A subsidiary which, at the commencement of this Act, is a holder of shares of its holding company, or a subsidiary which acquired shares in its holding company before it became a subsidiary of that holding company, may continue to hold such shares but, subject to subsection (1) of this section, shall have no right to vote at meetings of the holding company or any class of shareholders of the holding company and shall not acquire any future shares in it except on a capitalisation issue.
 
-### Part VII
+## Part VII
 
 Debentures
 
@@ -2278,7 +2278,7 @@ Registration of appointment order, etc.
 
 210. Subject to the provisions of this Part of this Act and unless the context otherwise admits, the provisions of sections 146, 147, 151, 153, 156 and 157 of this Act relating to share certificates and transfer of shares shall apply in respect of shares as if debentures were substituted for shares and debentures holders for shareholders
 
-### Part VIII
+## Part VIII
 
 Meetings and Proceedings of Companies
 
@@ -2620,7 +2620,7 @@ Resolutions.
 
 243. The provisions of the foregoing sections shall apply to any class meeting except where expressly excluded by this Act.
 
-### Part IX
+## Part IX
 
 Directors and Secretaries of the company
 
@@ -3208,7 +3208,7 @@ Provided that, in the case of a return containing particulars with respect to an
 
 (b) references to a former forename or surname in the case of a married woman shall not include the name or surname by which she was known previous to the marriage.
 
-CHAPTER 2
+## CHAPTER 2
 
 Secretaries
 
@@ -3698,7 +3698,7 @@ Savings for legal practitioners and bankers
 
 Financial Statement and Audit
 
-CHAPTER 1
+## CHAPTER 1
 
 Financial statements
 
@@ -4152,7 +4152,7 @@ Power to alter accounting requirements
 
 (c) Reduce the classes of documents to be delivered to the Commission under section 343 of this Act.
 
-CHAPTER 2
+## CHAPTER 2
 
 Audit
 
@@ -4736,7 +4736,7 @@ Construction of references
 
 Winding up of Companies
 
-CHAPTER I: Preliminary
+## CHAPTER I : Preliminary
 
 Modes of Winding Up
 
@@ -4782,7 +4782,7 @@ Contributories in case of bankruptcy of member
 
 (2) The provisions of this section shall extend and apply with all necessary changes to the case of an insolvent person.
 
-CHAPTER 2
+## CHAPTER 2
 
 Winding up by the court
 
@@ -5274,7 +5274,7 @@ Appeals from orders
 
 456. Subject to rules of court, an appeal from any order or decision made or given in the winding up of a company by the court under this Act shall lie in the same manner and subject to the same conditions as an appeal from any order or decision of the court in cases within its ordinary jurisdiction.
 
-CHAPTER 3
+## CHAPTER 3
 
 Voluntary winding up
 
@@ -5520,7 +5520,7 @@ Saving of rights of creditors and contributories
 
 485. The winding up of a company shall not bar the right of any creditor or contributory to have it wound up by the court; but where the applicant for winding up is a contributory, an order shall not be made unless the court is satisfied that the rights of contributories shall be prejudiced by the members' or creditors' voluntary winding up, as the case may be.
 
-CHAPTER 4
+## CHAPTER 4
 
 Winding up subject to supervision of court
 
@@ -5550,7 +5550,7 @@ Effect of supervision order
 
 (2) A winding up subject to the supervision of the Court shall not amount to a winding up by the court for the purpose of the provisions of this Act as specified in Schedule 12 to this Act (dealing with provisions which do not apply in the case of winding up subject to the supervision of the court) but, subject to this, an order for a winding up subject to supervision shall for all purposes be an order for winding up by the court: Provided that where the order for winding up subject to supervision of the Committee was made in relation to a creditors' voluntary winding up in which a Committee of inspection had been appointed, the order shall be deemed to be an order for winding up by the court for the purposes of section 434 of this Act, (except subjection (1) thereof) save in so far as the operation of that section is excluded in a voluntary winding up by general rules made under this Act.
 
-CHAPTER 5
+## CHAPTER 5
 
 Provisions applicable to every mode of winding up
 
@@ -5996,7 +5996,7 @@ Annual accounts of company winding up and disposal
 
 (2) The Accountant-General of the Federation shall, before the end of each year in which the audit is made, prepare for submission to the National Council of Ministers an account of the winding up of companies as audited by the Director of Audit of the Federation, showing in respect of such winding up, the receipts and expenditure during the previous year, and any other matters which the National Council of Ministers or the Minister, as the case may be, may require.
 
-CHAPTER 6
+## CHAPTER 6
 
 Winding up of unregistered companies
 

@@ -4,7 +4,7 @@ CAP. T9 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 TRADE DISPUTES (ESSENTIAL SERVICES) ACT
 
@@ -118,7 +118,7 @@ Where any trade dispute exists or is apprehended and it appears to the Minister 
 
 (2) While this Act is in force sections 41 and 42 of the Trade Disputes Act shall stand suspended.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

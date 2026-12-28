@@ -4,7 +4,7 @@ CAP. N118 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Establishment of the Commission
 
@@ -52,13 +52,13 @@ An Act to set up a Law Reform Commission for Nigeria to undertake the progressiv
 
 Establishment of the Commission
 
-1. Establishment of the Nigerian Law Reform Commission
+## 1. Establishment of the Nigerian Law Reform Commission
 
 (1) There is hereby established a commission to be known as the Nigerian Law Reform Commission (in this Act referred to as "the Commission").
 
 (2) The Commission shall be a body corporate with perpetual succession and a common seal and may hold, acquire and dispose of any property or interest in property, movable and immovable.
 
-2. Appointment and tenure of office of members etc.
+## 2. Appointment and tenure of office of members etc.
 
 (1) The members of the Commission shall be appointed by the President and shall consist of four full-time Commissioners, one of whom shall be designated as the chairman.
 
@@ -78,7 +78,7 @@ Provided that this subsection shall not apply to a member who is the holder of a
 
 (7) Except in the case of persons holding high judicial office, the chairman and the full-time Commissioners shall not while holding office as Commissioners hold any other offices of emolument either in the public service or in any other service whatsoever.
 
-3. Proceedings
+## 3. Proceedings
 
 (1) The Commission shall have power to regulate its proceedings and may make standing orders for the purpose and, subject to any such standing orders and to subsection (2) of this section, may function notwithstanding-
 
@@ -86,7 +86,7 @@ Provided that this subsection shall not apply to a member who is the holder of a
 
 (3) Where standing orders made under subsection (1) of this section provide for the Commission to co-opt persons who are not members of the Commission, such persons may attend meetings of the Commission and advise it on any matter referred to them by the Commission but shall not count towards a quorum and shall not be entitled to vote at any meeting of the Commission.
 
-4. Committees
+## 4. Committees
 
 (1) Subject to its standing orders, the Commission may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Commission is concerned.
 
@@ -96,7 +96,7 @@ Provided that this subsection shall not apply to a member who is the holder of a
 
 Functions
 
-5. Functions of the Commission
+## 5. Functions of the Commission
 
 (1) Subject to the following provisions of this section, it shall be the duty of the Commission generally to take and keep under review all Federal laws with a view to their systematic and progressive development and reform in consonance with the prevailing norms of Nigerian society including, in particular, the codification of such laws, the elimination of anomalies, the repeal of obsolete, spent and unnecessary enactments, the reduction in number of separate enactments, the reform of procedural laws in consonance with changes in the machinery of the administration of justice and generally the simplification and modernisation of the law.
 
@@ -114,11 +114,11 @@ Functions
 
 (8) For the purposes of subsection (1) of this section "Federal laws" means all laws within the legislative competence of the Government of the Federation and includes all received law and rules of law in force in the Federation and having effect as if enacted by the Federal legislature and all procedural laws and all subsidiary instruments made under or pursuant to any such law.
 
-6. Interim reports
+## 6. Interim reports
 
 Where the Attorney-General has referred a matter to the Commission-
 
-7. References by States
+## 7. References by States
 
 (1) Notwithstanding section 5 (1) of this Act, the Commission shall have power to consider proposals for reform of State laws from any State, group of States or all the States in the Federation and submit reports thereon to the appropriate Attorney-General or Attorneys-General.
 
@@ -132,7 +132,7 @@ Where the Attorney-General has referred a matter to the Commission-
 
 Staff and financial provisions
 
-8. Secretary and other staff of the Commission
+## 8. Secretary and other staff of the Commission
 
 (1) There shall be appointed for the Commission by the President, on the recommendation of the Attorney-General, a Secretary who shall-
 
@@ -146,7 +146,7 @@ Staff and financial provisions
 
 (3) The remuneration and tenure of office of the employees of the Commission shall be determined by the Commission after consultation with the Federal Civil Service Commission.
 
-9. Service in the Commission to be pensionable, etc.
+## 9. Service in the Commission to be pensionable, etc.
 
 (1) Subject to subsection (3) of this section, persons employed in the Commission shall in respect of their service in the Commission be entitled to pensions, gratuities and other retirement benefits as prescribed under the Pensions Act in respect of persons holding equivalent posts; and accordingly, and notwithstanding the provisions of the Pensions Act, it is hereby declared that service in the Commission shall be approved service for the purposes of that Act.
 
@@ -156,7 +156,7 @@ Staff and financial provisions
 
 (3) Nothing in this section shall prevent the appointment of a person to any office in the Commission on terms and conditions which preclude the grant of a pension or gratuity in respect of service in that office.
 
-10. Establishment of fund by the Commission
+## 10. Establishment of fund by the Commission
 
 (1) The Commission shall establish and maintain a fund consisting of such monies as may in each financial year be appropriated by the Government of the Federation for the purposes of the Commission.
 
@@ -172,7 +172,7 @@ Staff and financial provisions
 
 (d) any other payment for anything incidental to the foregoing provisions or in connection with or incidental to any other function of the Commission under or pursuant to this Act.
 
-11. Accounts and audit
+## 11. Accounts and audit
 
 (1) The secretary to the Commission shall in each financial year prepare estimates of recurrent and capital expenditure and, when approved by the Commission, the estimates shall be forwarded through the Attorney-General for approval by the Government of the Federation.
 
@@ -182,17 +182,17 @@ Staff and financial provisions
 
 Supplementary
 
-12. Annual report
+## 12. Annual report
 
 (1) In addition to any other report prescribed under this Act, the Commission shall prepare and submit to the President, through the Attorney-General, not later than the 30th of June in each financial year, a report on the activities of the Commission during the immediately preceding financial year, and shall include in such report a copy of the audited accounts of the Commission for that year and the auditor's report thereon.
 
 (2) The Commission may, from time to time, publish general reports on its activities for sale to members of the public.
 
-13. Regulations
+## 13. Regulations
 
 The Commission may make regulations generally for the purposes of carrying out or giving full effect to the provisions of this Act.
 
-14. Interpretation
+## 14. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -204,13 +204,13 @@ In this Act, unless the context otherwise requires-
 
 "member" means any member of the Commission and includes the chairman.
 
-15. Short title
+## 15. Short title
 
 This Act may be cited as the Nigerian Law Reform Commission Act.
 
 NIGERIAN LAW REFORM COMMISSION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

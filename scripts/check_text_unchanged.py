@@ -16,7 +16,7 @@ from laws import ROOT, law_files, read
 
 INVISIBLE = dict.fromkeys(map(ord, "\u00ad\u200b\u200c\u200d\u200e\u200f\ufeff"))
 HEADING = re.compile(r"^(?:[-*+]\s+)?#{1,6}(?=\s|$)\s*")
-LIST_NUMBER = re.compile(r"^(\d{1,3})\.?(?=\s|$)\s*")   # "1", "1." and "1. Title" all count as 1
+LIST_NUMBER = re.compile(r"^(\d{1,3})(?:\.(?!\d)|(?=\s|$))\s*")   # "1", "1." and "1. Title" all count as 1
 RULE = re.compile(r"-{3,}|_{3,}")
 HEADER = re.compile(
     r"\A# [^\n]*\n(?:\s*\n|CAP\. [A-Z]\d+ L\.F\.N\. 2004\n|Act No\. \d+ of \d{4}\n|>[^\n]*\n)*")
@@ -45,7 +45,7 @@ def without_title(text):
 
 
 def same(old, new):
-    old_forms = {normalise(old), normalise(without_title(old))}
+    old_forms = {normalise(old), normalise(without_title(old)), normalise(HEADER.sub("", old))}
     new_forms = {normalise(new), normalise(HEADER.sub("", new))}
     return bool(old_forms & new_forms)
 
@@ -68,7 +68,8 @@ def compare(job):
     new = read(path)
     if same(old, new):
         return None
-    a, b = normalise(without_title(old)), normalise(HEADER.sub("", new))
+    strip = HEADER if HEADER.search(old) and "\n> **" in old[:400] else re.compile(r"\A#[^\n]*\n")
+    a, b = normalise(strip.sub("", old)), normalise(HEADER.sub("", new))
     at = next((n for n, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
     return f"CHANGED {path}\n  was: {a[max(0, at-30):at+50]}\n  now: {b[max(0, at-30):at+50]}"
 

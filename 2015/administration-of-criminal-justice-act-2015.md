@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORNDUM
+## Explanatory Memorndum
 
 This Act provides for theadministration of criminal justice system whichpromotes efficient management of criminal justiceinstitutions. speedy dispensation of justice,protection of the society from crimes and protection ofthe rights and interest of the suspect, thedefendant and victims in Nigeria.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART 1 -PRELIMINARY
 
@@ -112,7 +112,7 @@ I
 
 49. Provisions of sections 12 and 13 toapply to arrests under section 48.
 
-### PART 4- PREVENTION OF OFFENCES AND SECURITY FOR GOODBEHAVIOUR
+### PART 4 - PREVENTION OF OFFENCES AND SECURITY FOR GOODBEHAVIOUR
 
 50. Police to prevent offences andinjury to public property.
 
@@ -160,7 +160,7 @@ I
 
 71. Discharge of sureties.
 
-### PART 6- PUBLIC NUISANCE
+### PART 6 - PUBLIC NUISANCE
 
 72. Conditional order for removal ofnuisance.
 
@@ -258,7 +258,7 @@ I
 
 112. Procedure for receiving complaint andfirst information report.
 
-### PART 14-ENFORCING APPEARANCE OF SUSPECT
+### PART 14 -ENFORCING APPEARANCE OF SUSPECT
 
 113. Compelling appearance of a suspect.
 
@@ -308,7 +308,7 @@ I
 
 135. Power to dispense with personal attendanceof defendant in certain cases.
 
-### PART 16-MISCELLANEOUS PROVISIONSREGARDING PROCESS
+### PART 16 -MISCELLANEOUS PROVISIONSREGARDING PROCESS
 
 136. Irregularity in summons, warrant, service,or arrest.
 
@@ -326,7 +326,7 @@ I
 
 142. Certain provisions applicabletoall summonses and warrants in criminal matters.
 
-### PART 18- SEARCH \VARRANTS
+### PART 18 - SEARCH \VARRANTS
 
 143. Application for search warrant
 
@@ -422,7 +422,7 @@ I
 
 188. Bondspersons may arrest abscondingdefendant orsuspect.
 
-### PART 20--PROPERTY AND PERSONS
+### PART 20 --PROPERTY AND PERSONS
 
 189. Methods of stating multiple ownership ofproperty.
 
@@ -432,7 +432,7 @@ I
 
 192. Husband and wife competent aswitnesses.
 
-### PART21 - THECHARGE
+### PART 21 - THECHARGE
 
 193. Forms of charges in Second Scheduleto be used and adapted.
 
@@ -600,7 +600,7 @@ I
 
 269 Position in court of person summoned.
 
-### PART 28- PLEA BARGAIN AND PLEA GENERALLY
+### PART 28 - PLEA BARGAIN AND PLEA GENERALLY
 
 270 Plea bargain guidelines.
 
@@ -650,7 +650,7 @@ I
 
 292. Removal to another State.
 
-### PART 30- DETENTION TIME LIMITS
+### PART 30 - DETENTION TIME LIMITS
 
 293. Applications for remand or other interlocutory proceedings.
 
@@ -706,7 +706,7 @@ I
 
 318. Error or omission not toaffect legality of act.
 
-### PART 32- COSTS,COMPENSATION, DAMAGES AND RESTITUTION
+### PART 32 - COSTS,COMPENSATION, DAMAGES AND RESTITUTION
 
 319. Power of court to order payment ofexpenses orcompensation
 
@@ -966,7 +966,7 @@ I
 
 438. Conditions attached to detention in a safe custody or suitable placeother than prison ormental asylum
 
-### PART 42- DEPORTATION
+### PART 42 - DEPORTATION
 
 439. Meaning of "deport"
 
@@ -1030,7 +1030,7 @@ I
 
 467. Confinement in rehabilitation andcorrectional centre.
 
-### PART 45-PAROLE
+### PART 45 -PAROLE
 
 468 Court may direct release of prisoner beforecompletion of sentence.
 
@@ -1096,7 +1096,7 @@ I
 
 495. Citation.
 
-Schedule
+### Schedule
 
 ADMINISTRATION OF CRIMINAL JUSTICEACT, 2015
 
@@ -1106,31 +1106,31 @@ An Act to provide for the administration of criminaljustice in the courts of the
 
 ENACTED by the National Assembly of theFederal Republic of Nigeria:
 
-### PART 1- PRELIMINARY
+## PART 1 - PRELIMINARY
 
-Purpose.
+### Purpose.
 
 1. (1)The purpose of this Act is to ensure that the system ofadministration of criminal justice inNigeria promotes efficientmanagement of criminal justiceinstitutions, speedy dispensation of justice, protection of thesociety fromcrime and protectionof the rights and interests of the suspect, thedefendant, andthe victim.
 
 (2) The courts, law enforcement agencies andother authorities or persons involved in criminal justice administration shall ensure compliance with theprovisions of this Act for the realisation of itspurposes.
 
-Application.
+### Application.
 
 2.(1) Without prejudice tosection 86 of this Act, theprovisions ofthis Act shall apply tocriminal trialsfor offences established by anAct of the National Assembly and other offences punishable inthe Federal Capital Territory, Abuja.
 
 (2) The provisions of thisAct shall not apply to a Court Martial.
 
-### PART 2 -ARREST, BAIL AND PREVENTIVEJUSTICE
+## PART 2 -ARREST, BAIL AND PREVENTIVEJUSTICE
 
-Arrest generally.
+### Arrest generally.
 
 3. A suspect or defendant alleged or charged with committingan offence established by anAct of the National Assembly shall be arrested, investigated, inquired into, tried or dealt with according to theprovisions ofthis Act, except otherwise providedunder this Act.
 
-Mode of arrest.
+### Mode of arrest.
 
 4. Inmaking anarrest, the police officer or other persons making thearrest shall actually touch orconfine the body of the suspect, unless there is asubmission tothe custodyby word or action.
 
-No unnecessary restraint
+### No unnecessary restraint
 
 5. A suspector defendant may notbe handcuffed, bound or be subjected to restraintexcept:
 
@@ -1140,7 +1140,7 @@ No unnecessary restraint
 
 (c) by order of a court.
 
-Notification of cause of arrest andrights of suspect
+### Notification of cause of arrest andrights of suspect
 
 6. (1) Exceptwhen the suspectisin the actual course of the commission of an offence or ispursued immediately after the commission of an offence or has escaped fromlawful custody, the police officer or other personsmaking the arrest shall informthe suspect immediately of the reason for thearrest.
 
@@ -1154,11 +1154,11 @@ Notification of cause of arrest andrights of suspect
 
 Provided the authorityhaving custody of the suspectshall havethe responsibilityof notifying the nextof kin or relative of the suspect of the arrest at no cost to thesuspect.
 
-Arrest in lieu prohibited
+### Arrest in lieu prohibited
 
 7. Aperson shall not be arrested in placeof a suspect.
 
-Humane treatment of arrested suspect
+### Humane treatment of arrested suspect
 
 8. (1) A suspect shall:
 
@@ -1172,7 +1172,7 @@ Humane treatment of arrested suspect
 
 (4) The arraignment andtrial ofa suspect fora crime shall be, inaccordance with the provisions of thisAct unless otherwise stated in this Act.
 
-Search of arrested suspect
+### Search of arrested suspect
 
 9. (1)Where a suspect is arrested by a police officer or aprivate person, the officermaking the arrest or to whom theprivate person hands over thesuspect:
 
@@ -1210,11 +1210,11 @@ Inventory of Arrested Suspect
 
 (7) Whereany property has been taken from a suspect underthis section, and thesuspect is not charged before a court but is released on theground thatthere is nosufficient reason to believe that he has committedan offence, anyproperty sotaken from the suspect shall be returnedto him, provided the property is neitherconnected to nor a proceed of offence.
 
-Examination of arrested suspect
+### Examination of arrested suspect
 
 11. Where a suspectis in lawful custody on a chargeof committing an offence of such a nature andalleged to have been committed in such circumstances that there arereasonable grounds for believing that an examination of his person will affordevidence asto the commission of the offence, aqualified medical practitioner or any certified professional with relevantskills, acting at the request of a police officer,may make such an examination of thesuspect in custody as isreasonably necessary in order to ascertain the facts which mayafford the evidence, and to use such force as isreasonably necessary for that purpose.
 
-Search of a Place entered by Suspectsought to be arrested
+### Search of a Place entered by Suspectsought to be arrested
 
 12.(1) Where a person or police officer acting under a warrant of arrest or otherwisehaving authority to arrest, has reason to believethat the suspect to be arrested has entered into or is within anyhouse or place, the person residing in or being incharge of the house or place shall, on demand by thepolice officer or person actingfor the police officer, allow him free access to the houseor place andafford allreasonable facilities to search the houseor place forthe suspect sought to bearrested.
 
@@ -1226,7 +1226,7 @@ Search of a Place entered by Suspectsought to be arrested
 
 (b) afford her every reasonable opportunity andfacility forwithdrawing, and may then enter.the houseor place, butthe notice shall not benecessary where the person making the arrestis a woman.
 
-Power to break out of a house orplace for the purpose of liberation
+### Power to break out of a house orplace for the purpose of liberation
 
 13. A police officer or any other person authorised tomake an arrest may break out of ahouse or place in order to liberate himself or any otherperson who, having lawfullyentered for the purpose ofmaking an arrest. is detained in thehouse or place.
 
@@ -1266,7 +1266,7 @@ Recording of arrest
 
 (5) Notwithstandingthe provision of subsection (4) of thissection, anoral confessionof arrested suspect shall be admissible inevidence.
 
-Central Criminal Records Registry
+### Central Criminal Records Registry
 
 16. (1) There shall be established at theNigeria Police Force aCentral Criminal Registry.
 
@@ -1274,7 +1274,7 @@ Central Criminal Records Registry
 
 (3) The State or Federal Capital Territory(FCT) Police Command shall ensure that the decisions of the court in allcriminal trialsare transmitted to the Central CriminalRecords Registry within 3 0 days ofthe judgement.
 
-Recording of Statement of Suspect
+### Recording of Statement of Suspect
 
 17.(1) Where a suspect is arrested on allegation ofhaving committed an offence, hisstatement shall be taken, if he so wishes to makea statement.
 
@@ -1286,7 +1286,7 @@ Recording of Statement of Suspect
 
 (5) Thesuspect referred to in subsection (1) of this section shall also endorsethe statement with his full particulars.
 
-Arrest by Police Officer withoutWarrant
+### Arrest by Police Officer withoutWarrant
 
 18.(1) A police officer may,without anorder ofa courtand without E. warrant, arrest asuspect:
 
@@ -1316,7 +1316,7 @@ Arrest by Police Officer withoutWarrant
 
 (2) The authority given to apolice officer to arrest asuspect who commits an offence in his presence shall be exercisable in respect of offences committed in theofficer's presencenotwithstanding that the Act creating the offence provides that the suspect cannot bearrested without awarrant.
 
-Refusal to give name and Residence
+### Refusal to give name and Residence
 
 19.(1) Where a suspect who, in the presence of a police officer, has committed or hasbeen accusedof committing an offence triable summarily, refuses on demand of theofficer to give his name andresidential address, or gives a name orresidential address which the officer has reasonto believe tobe false, he may be arrested by the officer in order that hisname orresidential addressmay be ascertained.
 
@@ -1326,11 +1326,11 @@ Refusal to give name and Residence
 
 (4) Wherethe suspect on being brought before the court stillrefuses, the court may dealwith him as it will deal with an uncooperative witness underthis Act.
 
-Arrest by private person
+### Arrest by private person
 
 20. A private person may arrest a suspect inNigeria who in his presence commits anoffence, orwhom he reasonably suspects ofhaving committed an offence for whichthe police is entitled to arrest without awarrant.
 
-Arrest by owner of property
+### Arrest by owner of property
 
 21. A suspect found committing an offenceinvolving injuryto property may be arrestedwithout awarrant by the owner ofthe property or his servants, agent or personsauthorised byhim.
 
@@ -1338,7 +1338,7 @@ Arrest of suspect doing damage topublic property
 
 22. A private person may arrest any suspectfound damaging public property.
 
-Handing over of an arrested suspectby private person
+### Handing over of an arrested suspectby private person
 
 23. (1) Aprivate person whoarrests a suspect without a warrant shall immediately handover the suspect so arrested to a police officer, or, in the absence of a policeofficer, shalltake the suspect to thenearest police station, and the police officer shall make a note of thename, address andother particulars of the private personmaking the arrest.
 
@@ -1354,17 +1354,17 @@ Handing over of an arrested suspectby private person
 
 (7) Theprovisions ofsection 15 of this Act do notapply to this section unless thesuspect arrested and handed over has been re-arrested in accordance with subsection (2) ofthis section.
 
-Offence committed in presence ofJudge or Magistrate
+### Offence committed in presence ofJudge or Magistrate
 
 24. Where an offence is committed in thepresence of aJudge orMagistrate within thedivision ordistrict in whichthe Judge is sittingor to which the Magistrate is assigned,the Judge or Magistrate may himself arrest ororder aperson toarrest the suspect and maythereupon, subjectto the provisions contained in thisAct as to bail, commit the suspect to custody.
 
-Arrest by Magistrate
+### Arrest by Magistrate
 
 25.(1) A Magistrate may arrestor direct the arrest in his presence of asuspect whosearrest on a warrant he could have lawfully ordered if thefacts known to himat the time of making or directing the arrest hadbeen statedbefore himon oath by some other person.
 
 (2) Where a suspect is arrested inaccordance with the provisions of either section 23 or 24of this Act, the Judge or Magistrate making ordirecting themaking of such arrest may deal with thesuspect soarrested inthe same manner as ifthe suspecthad been brought before him by or under thedirections of any other person.
 
-Arrest for offence committed inpresence of judge Magistrate or Justice of thePeace
+### Arrest for offence committed inpresence of judge Magistrate or Justice of thePeace
 
 26. A Judge, Magistrate, orJustice of the Peace may arrest or direct thearrest of a suspect committing an offence in hispresence andshall thereupon hand him over to apolice officer who shall proceed to take necessary action.
 
@@ -1372,11 +1372,11 @@ When person is bound to assist inarrest
 
 27. A person is bound to assist a Judge, Magistrate, Justice of thePeace, police officer or otherperson reasonably demanding his aidin arresting or preventing the escape of asuspect whom the Judge, Magistrate, Justice of the Peace, police officer or otherperson is authorised to arrest.
 
-Pursuit of suspect into otherjurisdictions
+### Pursuit of suspect into otherjurisdictions
 
 28. A person authorised to effect the arrest of any suspect may, for the purpose ofeffecting the arrest, pursue him into any partof Nigeria.
 
-Quarterly Report of Arrests to theAttorney-General
+### Quarterly Report of Arrests to theAttorney-General
 
 29.(1) The Inspector-General ofPolice and the head of every agency authorisedby Jaw to make arrests shall remit quarterly to the Attorney-General of the Federation a record of allarrests made with orwithout wan-ant in relation to federal offenceswithin Nigeria.
 
@@ -1396,13 +1396,13 @@ Release on bail of a suspect arrestedwithout warrant
 
 (3) Wherea suspect is takeninto custody and it appears to the police officer incharge of the station that the offence is of a capital nature, the arrestedsuspect shall bedetained incustody, andthe police officermay refer the matterto the Attorney-General of theFederation forlegal advice andcause the suspect to be taken before a courthaving jurisdiction with respect to the offencewithin areasonable time.
 
-Power to release on bail beforecharge is accepted
+### Power to release on bail beforecharge is accepted
 
 31.(1) Where a suspect is taken into custody, and it appears to theofficer that the inquiryinto the case cannotbe completed forthwith, he may dischargethe suspect on hisentering into arecognizance, with or without sureties for areasonable amount, to appear at the policestation andat such times as arenamed inthe recognizance,unless hepreviously receives notice in writing from the police officerin charge of that police stationthat his attendance is not required.
 
 (2) A recognizance under subsection (1) of thissection maybe enforced asif it were arecognizance conditional for the appearance of the said suspect before aMagistrate s court or the mace in which the police station named in therecognizance is situate.
 
-Remedy of Suspect Detained in Custody
+### Remedy of Suspect Detained in Custody
 
 32.(1) Where a suspect taken into custody in respect of a non-capital offence is notreleased on bail after 24 hours, a court having jurisdiction withrespect to theoffence may be notified by application onbehalf of the suspect.
 
@@ -1448,13 +1448,13 @@ Chief Magistrate to visit PoliceStations every month
 
 (5) Where there is default by an officer in charge of a police station or official in charge of anagency authorised to make arrestto comply with the provisions ofsubsection (3) of this section, thedefault shall be treated as amisconduct and.. shall be dealt with iriaccordance with therelevant Police Regulationunder the PoliceAct, or pursuant to any otherdisciplinary procedure prescribedby any provisionregulating the conduct of the officer or official of theagency.
 
-### PART 3 - WARRANTS
+## PART 3 - WARRANTS
 
-General Authority to issues Warrant
+### General Authority to issues Warrant
 
 35. Where under a law, there is power to arrest a suspect without warrant, awarrant for his arrest may be issued.
 
-Form and Requisites of Warrant ofArrest
+### Form and Requisites of Warrant ofArrest
 
 36. (1) A warrant of arrest issued under thisAct, unless the contrary isexpressly provided under any other law, shall:
 
@@ -1466,15 +1466,15 @@ Form and Requisites of Warrant ofArrest
 
 (2) A warrant shall state concisely the offencecir matter for which it is issued and shall nameor otherwise describe the suspectto be arrested, and it shall order the policeofficer or officers to whom it isdirected to arrest the suspect andbring him beforethe court to answerthe complaint or statement, or to testify or be dealt withaccording tothe circumstances of the case, and to be further dealt with accordingto law.
 
-Warrant to be Issued on complaintonly on oath
+### Warrant to be Issued on complaintonly on oath
 
 37. A warrant of arrest shall not be issued in thefirst instance in respect of any complaint or statement unlessthe complain, or statement is on oath eitherby the complainanthimself orb;' a material witness.
 
-Warrant may be issued on any day
+### Warrant may be issued on any day
 
 38. A warrant of arrest may be issued on anyday, including a Sunday orpublic holiday.
 
-Warrant to whom Directed and Duration
+### Warrant to whom Directed and Duration
 
 39.(1) A warrant of arrest may be directed to a police officer by name orto all policeofficers.
 
@@ -1482,17 +1482,17 @@ Warrant to whom Directed and Duration
 
 (3) Where a warrant ofarrest has been executed and thesuspect arrested has beenreleased, the warrant shall nolonger be valid authority for re-arresting the suspect.
 
-Warrant of arrest may in exceptionalcases be directed to other persons
+### Warrant of arrest may in exceptionalcases be directed to other persons
 
 40.(1) A court issuing a warrant ofarrest may, where its immediate execution isnecessary andno police officeris immediately available, directit to some otherperson or persons and the person or persons shall execute the same.
 
 (2) Aperson, when executing awarrant of arrest directed to him, shall have all thepowers, rights, privileges and protectiongiven to orafforded by lawto apolice officer executing a warrant of arrest andshall conform with the requirement placed by lawon a police officer.
 
-Public summons for Persons Absconding
+### Public summons for Persons Absconding
 
 41. Where a court has reason to believe, whether after evidence or not,that a suspect,against whom a warrant of arrest has been issuedby itself or by any court orJustice of the Peace, has absconded or is concealing himselfso that tile warrant cannotbe executed, the court may publish a public summons inwriting requiring that person toappear at a specific place and aspecific time not lessthan 30 days from the date ofpublishing the public summons.
 
-Publication of Public Summons
+### Publication of Public Summons
 
 42. (1) A public summons shall be published:
 
@@ -1504,7 +1504,7 @@ Publication of Public Summons
 
 (2) A statementin writing from the Judge of theHigh Court or aMagistrate to the effect that thepublic summons was duly published on aspecified day, shall beconclusive evidence that requirements of thissection have been complied with and thatthe public summons was published on such day.
 
-Execution of Warrant and Procedure
+### Execution of Warrant and Procedure
 
 43. (1) A warrant ofarrest may be executed on any day,including a Sunday orpublic holiday.
 
@@ -1514,7 +1514,7 @@ Execution of Warrant and Procedure
 
 ( 4) Asuspect arrested on awarrant of arrest shall, subject to the provisions of the Constitution of theFederal Republicof Nigeria, sections 44 and45 of this Act, be broughtbefore the court that issued the warrant ofarrest,
 
-Power to Arrest on Warrant butwithout the Warrant
+### Power to Arrest on Warrant butwithout the Warrant
 
 44. A warrant of arrest may be executed notwithstandingthat it is not in the possession at the time of the personexecuting the warrant but the warrant shall, on the demand of thesuspect, be shown to him as soon as practicableafter his arrest.
 
@@ -1538,7 +1538,7 @@ Court may Direct particulars ofsecurity to be taken on Execution of Warrant
 
 (5) Subject to theprovisions ofsection 4E ofthis Act. theprevisions of subsections (3) and (4) of this section shall not have effect with respect 10 a warrant executedoutside Nigeria.
 
-Procedure on Arrest of Suspectoutside Division or District of Court IssuingWarrant
+### Procedure on Arrest of Suspectoutside Division or District of Court IssuingWarrant
 
 46.(1) Where a warrant ofarrest is executed in aState outside thedivision ordistrict ofthe court bywhich it was issued, the suspect shall, unless securityis taken under section 45 of thisAct, betaken before the court 'Ni thinthe division or district in which the arrest was made.
 
@@ -1550,37 +1550,37 @@ Procedure on Arrest of Suspectoutside Division or District of Court IssuingWarra
 
 (3) Nothing in thissection is deemed toprevent a police officer from taking security under section 30 of this Act.
 
-Warrant Issued by the Federal HighCourt
+### Warrant Issued by the Federal HighCourt
 
 47. (1) A warrant of arrestissued by aFederal High Court sitting anywhere in Nigeriamay be executed in any part of Nigeria.
 
 (2) A warrant issued under thissection may be executed inaccordance withsection 44of this Act.
 
-Re-arrest of Suspect Escaping
+### Re-arrest of Suspect Escaping
 
 48. Where asuspect in lawful custody escapes or is rescued, the person from whosecustody be escapes or is rescued or any other person maypursue andre-arrest him in any place in Nigeria.
 
-Provisions of Sections 12 and 13 toApply to Arrests under Section 48
+### Provisions of Sections 12 and 13 toApply to Arrests under Section 48
 
 49. The provisions ofsections 12 and 13 ofthis Act shall apply toarrests under section 48 of this Act, although theperson making such arrest is notacting undera warrant and is not a police officer havingauthority to arrest.
 
-### PART 4 -PREVENTION OF OFFENCES AND SECURITY FOR GOOD BEHAVIOUR
+## PART 4 -PREVENTION OF OFFENCES AND SECURITY FOR GOOD BEHAVIOUR
 
-Police to Prevent Offences and Injuryto Public Property
+### Police to Prevent Offences and Injuryto Public Property
 
 50. (1) A police officer mayintervene for the purpose ofpreventing, andshall, tothe best of his ability, prevent the commission of anoffence.
 
 (2) A police officer may of his authorityintervene to prevent an injury attempted to be committed in hispresence to any public property, whether movable orimmovable, or the removal of orinjury to an)' public landmark or buoyor other mark used fornavigation.
 
-Information of Design to CommitOffence
+### Information of Design to CommitOffence
 
 51. A police officer receiving information of a design to commit any offence shallcommunicate the information to thepolice officer to whom he is subordinate, and to anyother officer whose duty it is to prevent or take cognizance of the commission of the offence.
 
-Arrest by Police to Prevent Offences
+### Arrest by Police to Prevent Offences
 
 52. Notwithstanding the provisions of thisAct or any other law relating toarrest, apolice officer upon areasonable suspicion of a design to commit an offence may arrest,without ordersfrom a Magistrate and without warrant, the suspect where it appears to theofficer that the commission of theoffence cannot otherwise be prevented.
 
-Prevention by other public officersof Offences and Injury to Public Property
+### Prevention by other public officersof Offences and Injury to Public Property
 
 53. (1) A Judge, Magistrate, or any otherpublic officercharged withresponsibility for maintaining law andorder may intervene for the purpose ofpreventing and shall, to the best of his ability,prevent the commissionof an offence, for which he isauthorised to arrest without a warrant or any damage to any public property,movable or immovable.
 
@@ -1592,7 +1592,7 @@ Prevention by other public officersof Offences and Injury to Public Property
 
 (c) inthe prevention of the removal of anypublic landmark, buoy or othermark used for navigation.
 
-Power of Magistrate to requireExecution of Recognizance for Keeping Peace
+### Power of Magistrate to requireExecution of Recognizance for Keeping Peace
 
 54. (1) Where a Magistrate is informed on oath thata suspect is likely to:
 
@@ -1608,7 +1608,7 @@ the Magistrate may, inthe manner provided in this Part, require the suspectto sh
 
 (b) subject of the informationunder subsection (L) ofthis section withinthe jurisdiction of the Magistrate, or theplace where thebreach of the peace or disturbance has occurred or where thesuspect is. is within the jurisdiction of theMagistrate.
 
-Security for good behaviour forSuspected persons
+### Security for good behaviour forSuspected persons
 
 55. Where a Magistrate is informed on oaththat:
 
@@ -1618,7 +1618,7 @@ Security for good behaviour forSuspected persons
 
 the Magistrate may, in themanner provided in this Pait, requirethe suspect to showcause whybe should notbe ordered toenter into arecognizance, with sureties, for his good behaviour for such period not exceeding 1 year, as the Magistrate deems fit.
 
-Security for good behaviour forhabitual offenders
+### Security for good behaviour forhabitual offenders
 
 56. Where a Magistrate is informed on oath that a suspect withinthe local limits of hisjurisdiction:
 
@@ -1636,7 +1636,7 @@ Security for good behaviour forhabitual offenders
 
 such Magistrate may, in the mannerprovided inthis Act, require such suspect to show cause why he should not beordered toenter into a recognizance with sureties for hisgood behaviour for such period; not exceeding 3 years,as the Magistrate deems fit.
 
-Order to be Made
+### Order to be Made
 
 57. Where a Magistrate acting under sections 54, 55 or 56 of this Act considers it necessary to require asuspect toshow cause under the section, he shall make an order inwriting setting out:
 
@@ -1648,7 +1648,7 @@ Order to be Made
 
 (d) the number, character, and class of sureties, if any, required.
 
-Procedure in respect of suspectpresent in court
+### Procedure in respect of suspectpresent in court
 
 58. Where the suspect inrespect ofwhom anorder is madeis present in court, it shall be read over to him or, if he so desires, the substance of the information shall beexplained to him.
 
@@ -1658,15 +1658,15 @@ Summons or warrant in case of suspectnot present
 
 (2) Where it appears to theMagistrate, onthe report ofa police officer or onother information, the substance of which reportor information shall be recorded by theMagistrate, that there is reason to fear the commission ofa breach ofthe peace,and that the breach of the peace cannot be prevented otherwise than by theimmediate arrestof the suspect, the Magistrate may atany time issue a warrant for his arrest.
 
-Copy of order under Section 59 toaccompany summons or warrant
+### Copy of order under Section 59 toaccompany summons or warrant
 
 60. A summons or warrant of arrest issued under section 59 of this Act shall be accompaniedby a copy of the order made under section 57 of this Act, and the copyshall be delivered by the officer serving orexecuting thesummons or warrant to thesuspect served with or arrested under it.
 
-Power to dispense with personalattendance
+### Power to dispense with personalattendance
 
 61. The Magistrate may, where he sees sufficient cause, dispense with the personalattendance of a suspect called on toshow cause why he should not be ordered to enterinto a recognizancefor keeping the peace, and may permit him to appearby alegal practitioner.
 
-Inquiry as to truth of Information
+### Inquiry as to truth of Information
 
 62.(1) Where an order under section 57 of thisAct has been read or explained undersection 58of this Act to a suspect incourt, or where the suspect appearsor is brought before a Magistrate in compliance with orin execution of a summons or warrant issued under section 59 of this Act, the Magistrate shall proceedto inquire into the truth of the information upon which the actionhas been taken,and to take such further evidence as may appearnecessary.
 
@@ -1692,7 +1692,7 @@ may, for reasons to be recorded in writing, directthe suspect inrespect of whom 
 
 (6) Wheretwo or more suspects have been associated together inthe matterunder inquiry, they may be dealt with in the sameor separate inquiriesas the Magistratethinksfit.
 
-Order to give Security
+### Order to give Security
 
 63.(1) Where on an inquiry it isproved that it isnecessary for keeping the peace ormaintaining goodbehaviour, as the case may be, that the suspect in respect of whom the inquiry is made should enter into a recognizance, with or withoutsureties, the Magistrate shall make an orderaccordingly, but:
 
@@ -1704,7 +1704,7 @@ Order to give Security
 
 (2) Asuspect ordered to give security for good behaviour under this • section may . appealto the High Court.
 
-Discharge of Suspect informed Against
+### Discharge of Suspect informed Against
 
 64. Where on an inquiry under section 59 ofthis Act it is not proved that it is necessaryfor keepingthe peace ormaintaining good behaviour, as the case may be, that thesuspect inrespect of whom the inquiry is made shouldenter intoa recognizance, the Magistrate shallmake an entry on the record to thateffect, andshall, if the suspect:
 
@@ -1712,31 +1712,31 @@ Discharge of Suspect informed Against
 
 (b) is not in custody, discharge him.
 
-### PART 5 - PROCEEDINGIN ALL CASES SUBSEQUENT TO ORDER TOFURNISH SECURITY
+## PART 5 - PROCEEDINGIN ALL CASES SUBSEQUENT TO ORDER TOFURNISH SECURITY
 
-Commencement of period for whichsecurity is required
+### Commencement of period for whichsecurity is required
 
 65. (1) Where asuspect inrespect of whom an order requiring securityis made undersection 57of this Actis, at the time the order is made,sentenced toor undergoing a sentence ofimprisonment, the period for which the security is required shallcommence on the expiration of thesentence.
 
 (2) Inother case, the period shallcommence on the date of the order unless theCourt, for sufficient reason, fixes a later date.
 
-Conditions of recognizance
+### Conditions of recognizance
 
 66. The recognizance to beentered into by asuspect under section 57 of this Act shallbind himto keep the peace or beof good behaviour, as the case may be, and in thelatter case the commission orattempt to commit or the aiding, abetting, counselling,or procuring the commission, anywhere withinNigeria, of anoffence punishable withimprisonment, wherever it may becommitted, anytime during the continuanceof the recognizance, shall be a breach of therecognizance.
 
-Power to reject sureties
+### Power to reject sureties
 
 67. A court may refuse to accept a surety offered under any ofthe preceding sections on theground that, for reasons to be recorded by theCourt, the surety is an unfit person.
 
-Procedure on failure of suspect togive security
+### Procedure on failure of suspect togive security
 
 68. Where a suspect ordered to give security does notgive the security on orbefore the date on which the period forwhich the security is to begiven commences, he shall,except in the case mentioned in of this section, becommitted toprison untilthe period expires or until within the period he givesthe security to the court that made the orderrequiring it.
 
-Power to release suspect imprisonedfor failure to give security
+### Power to release suspect imprisonedfor failure to give security
 
 69. Where a court is of the opinion that asuspect imprisonedfor failing to give securitymay be released without hazard to thecommunity, theCourt may, ifit deems fit, order the suspect to be discharged.
 
-Power of High Court to cancelrecognizance
+### Power of High Court to cancelrecognizance
 
 70. The High Court may at any time, for sufficient reasons to be recordedin writing,cancel any recognizance forkeeping the peace or for good behaviour executed under any ofthe preceding sections by order of anylower court.
 
@@ -1750,9 +1750,9 @@ Discharge of Sureties
 
 (4) An order made under subsection (3) of this section shall, for the purposes ofsections 65,66, 67 and 68 of this Act, bedeemed tobe an order under section 57 of this Act.
 
-### PART 6 - PUBLIC NUISANCE
+## PART 6 - PUBLIC NUISANCE
 
-Conditional order for removal ofnuisance
+### Conditional order for removal ofnuisance
 
 72. Where a court considers, on receiving a policereport or other information and ontaking such evidence, if any, as itdeems fit.that anoffence relating to public nuisance is being committed, thecourt may make a conditional order requiring the suspect:
 
@@ -1760,13 +1760,13 @@ Conditional order for removal ofnuisance
 
 (b) to appear before the court at a time and place w be fixed by the orderand apply to have the order set aside or modified in the mannerhereinafter provided.
 
-Service of Order
+### Service of Order
 
 73. (1) An order made under section 72 ofthis Act shall, if practicable, be servedon the suspect against whom itis made inthe manner provided forthe service of asummons.
 
 (2) Where an order referred to insubsection (1) cannot be served in the mannerlaid down in that subsection, it may be served by registered letter throughthe post,addressed to the suspect againstwhom it is made at hislast known address or, where his last address is not known, then byaffixing anotice in some conspicuous place in the town or village or near which the nuisance or offence is beingcommitted.
 
-Suspect to whom order is addressed toobey or appear before Court
+### Suspect to whom order is addressed toobey or appear before Court
 
 74. A suspectagainst whom an order under section 72 ofthis Act is made shall:
 
@@ -1774,7 +1774,7 @@ Suspect to whom order is addressed toobey or appear before Court
 
 (b) appear in accordancewith the orderand apply tohave the orderset aside or modified.
 
-Consequences of failure to obey orderor to appear
+### Consequences of failure to obey orderor to appear
 
 75. Where a suspect against whom an order under section72 of this Act is made does notperform theact specified in the order or appear and apply to have the order set aside •or modified, he is liable, where the act:
 
@@ -1792,7 +1792,7 @@ Procedure where suspect appears
 
 (b) not satisfied, it shall cancel the order.
 
-Consequence of disobedience to ordermade absolute
+### Consequence of disobedience to ordermade absolute
 
 77. Where the acts directed by an order under section 72 of this Act which is madeabsolute under section 75 or 76 (2)(a) ofthis Actis not performed within the time fixed and in the manner specified in the order, the court may cause it to be performed andmay recover the cost of performing it either by:
 
@@ -1800,19 +1800,19 @@ Consequence of disobedience to ordermade absolute
 
 (b) seizure and sale of any othermovable property of theperson against whom the order under section 72 of thisAct was made in the manner prescribed in this Act forthe recovery of a fine.
 
-Order pending Inquiry
+### Order pending Inquiry
 
 78.( 1) Where the court making an order under section 72 of this Act considers thatimmediate measures should be taken to prevent imminent danger orinjury ofa serious kind to thepublic, it may issue such further order to the suspectagainst whom the order was made as isrequired toobviate orprevent thedanger orinjury pending the determination of the matter.
 
 (2) In default of the suspect referredto in subsection (1) of this section immediatelydisobeying thefurther order referred to inthat subsection or if notice of the order cannot, by the exercise of due diligence, beserved onhim immediately, the courtmay use or cause to be used suchmeans asit thinks fitto obviate the danger or to prevent the injury.
 
-Prohibition of repetition orcontinuance or nuisance
+### Prohibition of repetition orcontinuance or nuisance
 
 79. A court may, in anyproceeding under thisPart or in anycriminal proceeding inrespect ofa public nuisance, order any suspectnot torepeat orcontinue the publicnuisance.
 
-### PART 7-ATTACHMENT WHERE A PERSON DISOBEYS SUMMONS ORWARRANT
+## PART 7 -ATTACHMENT WHERE A PERSON DISOBEYS SUMMONS ORWARRANT
 
-Attachment of Property of suspectabsconding
+### Attachment of Property of suspectabsconding
 
 80. A Judge or a Magistrate may, at anytime afteraction hasbeen taken under section 41 of this Act or on an application made in thatregard aftersummons orwarrant hasbeen issued but disobeyed, order the attachmentof any property, movable orimmovable or both, belongingto a suspect the subject of thepublic summons or warrant.
 
@@ -1824,7 +1824,7 @@ Order to attach property
 
 (3) Anyproperty under attachment shall not be sold until the expiration of threemonths from the date of the attachmentunless itis subject to speedy decay or theJudge orMagistrate considers that the sale would be for the benefit of the owner,in either of which cases the judge or Magistrate may cause itto be sold whenever he thinks fit.
 
-Restoration of attached property
+### Restoration of attached property
 
 82.(1) Where within one year from the date of theattachment, a suspect, whoseproperty is or has been at the disposal of theCourt under section 80 of this Act, appears voluntarily or being arrested is brought before the Court and proves to itssatisfaction that he:
 
@@ -1834,7 +1834,7 @@ Restoration of attached property
 
 (2) Where,after one year from the date of attachment, thesuspect whoseproperty isattached or has been at the disposal of thecourt does not appear voluntarily, theproperty or the net proceed of its salesha!1 be forfeited to the Federal or State Government as the case may .be.
 
-Issue of warrant in lieu of or inaddition to summons
+### Issue of warrant in lieu of or inaddition to summons
 
 83. (1) A court or Justice of the Peaceempowered by this Act to issue a summons for the Issue ofwarrant in appearance of a suspect may, afterrecording reasons in writing, issue awarrant for his arrest in addition to or insteadof the summons where: , .
 
@@ -1844,31 +1844,31 @@ Issue of warrant in lieu of or inaddition to summons
 
 (2) A court or Justice of the Peace empowered by this Act toissue a warrant for thearrest of a suspect may issue a summons in placeof a warrant where he thinks fit.
 
-Power to take bond for appearance
+### Power to take bond for appearance
 
 84. Where a suspect forwhose appearance or arrest a summons or warrantmay be issued is present before a court or Justiceof the Peace, the court or Justice of thePeace may require him to execute a bond, with orwithout sureties, for hisappearance beforea court.
 
-Provisions of this Part generallyapplicable to Summons and Warrant
+### Provisions of this Part generallyapplicable to Summons and Warrant
 
 85. The provisions contained in this Partrelating to summonses andwarrants andtheir issue, service and execution shall, so far as may be, apply to every summons andevery warrant issued under this Act.
 
-### PART 8 - PROVISIONSRELATING TOCRIMINAL TRIALS ANDINQUIRIES INGENERAL
+## PART 8 - PROVISIONSRELATING TOCRIMINAL TRIALS ANDINQUIRIES INGENERAL
 
-Application of Part 8
+### Application of Part 8
 
 86. The provisions of thisPart and Pans 9 to 30 of this Act shall apply to all criminaltrials and proceedings unless express provision is made inrespect of any particular court or form of trial orproceeding.
 
-General authority to bring suspectbefore a court
+### General authority to bring suspectbefore a court
 
 87. A court has authority to compel theattendance before it of a suspect who iswithin thejurisdiction and is charged with an offence committed within the State, Federation or theFederal CapitalTerritory, Abuja, as the case may be, or which accordingto law may be dealt with asif the offencehad been committed within thejurisdiction and to deal with the suspect according tolaw.
 
-Right of making complaint
+### Right of making complaint
 
 88. (1) A person may make a complaint against any other person alleged to have committedor to be committing an offence.
 
 (2) Notwithstanding anything to the contrary contained in any other law, a policeofficer may make a complaint in a case of assault eventhough theparty aggrieved declines or refuses to make acomplaint.
 
-Form of complaint
+### Form of complaint
 
 89.(1) It is not necessary that acomplaint shall be in writing, unless it isrequired to be so by the law on which it isfounded, orby some other Jaw, and where a complaint is not made in writing, the court orregistrar shall reduce it intowriting.
 
@@ -1884,17 +1884,17 @@ Form of documents in criminalproceedings
 
 90. A complaint, summons, warrant or any other document laid,issued or made for thepurpose ofor in connection with anyproceedings beforea court foran offence, shallbe sufficient if it contains a statement of the specific offence withwhich the suspect ischarged, togetherwith such particulars as may be necessary for giving reasonableinformation as to the nature of thecharge.
 
-Rule as to statement of exception
+### Rule as to statement of exception
 
 91. Any exception, exemption, proviso, condition. excuse, or qualification, whether it doesor does not in any enactment creating anoffence accompanyin the same section, the description of the offence, may be proved by the defendant, but need not bespecified orrefuted inthe complaint, andwhere sospecified or refuted, no proof in relation to the matter so specified or refuted shall be required on the part of thecomplainant.
 
-Limitation of period for making aprivate complaint
+### Limitation of period for making aprivate complaint
 
 92. In every case where no time is specially limited for making a complaint for asummary conviction of anoffence in the lawrelating to such offence, such complaint if madeother than by a person in his official capacity,shall bemade within six years from the time when thematter of such complaint arose, and not after.
 
-### PART 9 - PLACE OF TRIAL OR INQUIRY
+## PART 9 - PLACE OF TRIAL OR INQUIRY
 
-Venue generally
+### Venue generally
 
 93.(1) An offence shall ordinarily beinquired into andtried bya court within the local limits of whose jurisdiction:
 
@@ -1910,15 +1910,15 @@ Venue generally
 
 (3) TheCommissioner of Police shall ensure that one ormore armedpolicemen areposted to provide security during every criminaltrial.
 
-Offence at sea of outside of Nigeria
+### Offence at sea of outside of Nigeria
 
 94. An offence committed at sea or outside theterritory ofNigeria, may be tried orinquired into at any place in Nigeria to which thesuspect is firstbrought, orto which he may be taken thereafter.
 
-Offence committed on a journey
+### Offence committed on a journey
 
 95. An offence committed while the suspectis in the course of performing ajourney orvoyage may be tried or inquired into by a court inthe State or division ordistrict ofwhose jurisdiction the suspect or theperson against whom. or the thing in respect of whichthe offence was committed resides, is or passed inthe course of that journey orvoyage.
 
-Offence commenced and completed indifferent States
+### Offence commenced and completed indifferent States
 
 96. Where an offence:
 
@@ -1928,7 +1928,7 @@ Offence commenced and completed indifferent States
 
 the suspect may be dealt with, triedand punished as if the offence had been actuallyor wholly committed in any of the States, orFederal Capital Territory, Abuja.
 
-Chief Judge to decide questions as tocourt of Inquiry or place of trial
+### Chief Judge to decide questions as tocourt of Inquiry or place of trial
 
 97. Where a question arisesas to which ofthe two or more courts of the Federal CapitalTerritory, Abujaought to inquire into or try any offence, it shall bedecided bythe Chief Judge of the Federal Capital Territory,Abuja.
 
@@ -1942,7 +1942,7 @@ Chief Judge may transfer case
 
 (4) The investigating body shall submitits report within two weeks ofappointment except otherwise specified.
 
-When cases may be remitted to anothercourt
+### When cases may be remitted to anothercourt
 
 99. A court before which a person charged with having committed anoffence isbrought shall, where:
 
@@ -1950,7 +1950,7 @@ When cases may be remitted to anothercourt
 
 (b) inthe opinion ofthe court, the offence ought to be convenientlyinquired into or tried by anothercourt, within a reasonable period not exceeding 7days, send the case and all processes relating to thecase to the head of court for re-assignmentto that other court, and whereappropriate, remand the suspectcharged in custodyor require him to give security for his attendance before that other court to answer thecharges and to be dealt with accordingly.
 
-Removal under Warrant
+### Removal under Warrant
 
 100.(1) Where a suspect is to beremanded in custody, a wan am shall be issued by theremitting court and that warrant shall be sufficient authority to any person to whomit is directed to:
 
@@ -1970,7 +1970,7 @@ Transfer of case where cause ofcomplaint has arisen out of jurisdiction
 
 the court shall, by its warrant, committhe suspectto prison, subject to suchsecurity asit may deem appropriate in thecircumstances, until he can be taken before a court wherein the cause ofcomplaint arose.
 
-Court may assume jurisdiction undercertain conditions
+### Court may assume jurisdiction undercertain conditions
 
 102.(1)Notwithstanding the provisions of sections 93 arid 98 of this Act, a Judge orMagistrate of a division or district in which asuspect:
 
@@ -1984,19 +1984,19 @@ may, where he considers thatjustice would be better served and having regards to
 
 (2) The offence referred to insubsection (1) of this section shall, for allpurposes, be deemed to have been committed in thatdivision or district.
 
-Assumption of jurisdiction aftercommencement of proceedings
+### Assumption of jurisdiction aftercommencement of proceedings
 
 103. Where a case is commenced in anyother division or district than that in which it oughtto have been commenced, the court may assume jurisdiction in accordancewith the provisions of section 101 ofthis Act and all acts performed and all decisions given by the courtduring the trial or any other proceedingshall be deemed to be valid in allrespect as if the jurisdiction had been assumed prior tothe performance of the acts and the giving of thedecisions.
 
-### PART 10 - POWERS OF THEATTOMTEY-GENERAL
+## PART 10 - POWERS OF THEATTOMTEY-GENERAL
 
-Information by the Attorney-General
+### Information by the Attorney-General
 
 104.(1) The Attorney-General of theFederation may prefer information in any court inrespect of an offence created by an Act of theNational Assembly.
 
 (2) The Attorney-General of the Federation may authorize any other person toexercise any or all the powers conferred on himtinder this section.
 
-Issuance of legal advice and otherdirectives to Police
+### Issuance of legal advice and otherdirectives to Police
 
 105.(1) The Attorney-General of the Federation may issue legal advice or such otherdirective to the Police or any other law enforcement agency in respect of anoffence created by an Act of the NationalAssembly.
 
@@ -2004,7 +2004,7 @@ Issuance of legal advice and otherdirectives to Police
 
 (3) The Attorney-General of the Federation may requestfrom thePolice or any other agency for the case file in anymatter inrespect ofan offence createdby an Act of theNational Assembly and thePolice or other agency shall immediately send the casefile as requested.
 
-Prosecution of Offences
+### Prosecution of Offences
 
 106. Subject to the provisions of theConstitution, relating to the powers of prosecution by theAttorney-General of the Federation, prosecutionof all offences in any court shall beundertaken by:
 
@@ -2014,9 +2014,9 @@ Prosecution of Offences
 
 (c) a legal practitioner authorized toprosecute by this Act or any other Act ofthe National Assembly.
 
-### PART 11 - CONTROL OF CRIMINAL PROCEEDINGS BY THEATTORNEY---GENERAL
+## PART 11 - CONTROL OF CRIMINAL PROCEEDINGS BY THEATTORNEY---GENERAL
 
-Discontinuance of Criminal cases
+### Discontinuance of Criminal cases
 
 107. (1) Inany criminal proceeding for an offence created by an Act of the NationalAssembly, and at any stage of the proceeding beforejudgment, the Attorney-General of the Federation may discontinuethe proceedings eitherby stating in courtor informing the court in writing that theAttorney-General of the Federation intends thatthe proceeding shall not continue and based on the notice the suspectshall immediately be discharged in respect of thecharge or informationfor which the discontinuance isentered.
 
@@ -2034,7 +2034,7 @@ Discontinuance of Criminal cases
 
 (4) Wherediscontinuance is entered in accordance with theprovisions of this section, the discharge of asuspect shall not operate as a barto any subsequent proceeding against him onaccount of the same facts.
 
-Withdrawals from prosecution intrials and inquiries before a court
+### Withdrawals from prosecution intrials and inquiries before a court
 
 108.(1) In any trial orproceeding beforea court, aprosecutor may, or on the instruction of theAttorney-General of the Federation, in case ofoffence against an Act of theNational Assembly, may, at anystage beforejudgment is pronounced, withdrawthe charge against anydefendant either generally or in respect of one or more ofthe offences with which the defendant is charged.
 
@@ -2050,9 +2050,9 @@ Withdrawals from prosecution intrials and inquiries before a court
 
 (5) A discharge of a defendant under this section does not operate as a bar tosubsequent proceedings against him on account ofthe same facts, except asotherwise provided under this section.
 
-### PART 12 - INSTITUTION OF PROCEEDINGS
+## PART 12 - INSTITUTION OF PROCEEDINGS
 
-Differentmethods of instituting criminal proceedings
+### Differentmethods of instituting criminal proceedings
 
 109. Subject to the provisions of any otherlaw, criminal proceedingsmay, in accordance with the provisions of thisAct, beinstituted:
 
@@ -2066,7 +2066,7 @@ Differentmethods of instituting criminal proceedings
 
 (e) byinformation orcharge filedby aprivate prosecutorSJ!bject to theprovision ofthis Act.
 
-Mode of instituting criminalproceedings in a Magistrate Court
+### Mode of instituting criminalproceedings in a Magistrate Court
 
 110. (1) Criminalproceedings institutedin a Magistrate court may be:
 
@@ -2120,9 +2120,9 @@ Returns by Comptroller-General ofPrisons
 
 (3) Upon receipt of such return, therecipient shalltake suchsteps asare necessary to address the issues raised in thereturn in furtherance of theobjectives ofthis Act.
 
-### PART 13 - FIRST INFORMATION REPORT
+## PART 13 - FIRST INFORMATION REPORT
 
-Procedure for receiving complaint andfirst information report
+### Procedure for receiving complaint andfirst information report
 
 112. (1) Where a complaint is brought before a policeofficer incharge ofa police stationconcerning the commission of anoffence and is:
 
@@ -2164,13 +2164,13 @@ the police shall, if the complaint ismade orally,reduce the complaint or cause i
 
 (11) Where in the proceeding before a Magistratecourt, the court, at any stage beforejudgment, is of the opinion that the case is one which ought to be tried by theHigh Court, he shall transfer the casealong withthe suspect toa High Court fortrial upon a charge or information in accordance with theprovisions of this Ad.
 
-### PART 14 - ENFORCING APPEARANCE OFSUSPECT
+## PART 14 - ENFORCING APPEARANCE OFSUSPECT
 
-Compelling appearance of a suspect
+### Compelling appearance of a suspect
 
 113. A court may issue a summons or warrant asprovided in this Act to compel theappearance before it of a suspect accused ofhaving committed an offence in anyplace, whether within or outside Nigeria,triable ina State orin the Federal CapitalTerritory, Abuja.
 
-Summons and Warrants
+### Summons and Warrants
 
 114. In every case, the courtmay proceed either by way ofsummons to the defendant or by way of warrant for his arrest in the first instance according to the nature andcircumstances of the case.
 
@@ -2184,37 +2184,37 @@ Making of complaint and issue ofprocess
 
 (2) TheMagistrate shall not refuseto issue asummons orwarrant only because the alleged offence is one forwhich a suspect may be arrestedwithout warrant.
 
-### PART 15 - ISSUE,FORM AND SERVICE OF SUMMONS
+## PART 15 - ISSUE,FORM AND SERVICE OF SUMMONS
 
-Issue and service
+### Issue and service
 
 116. A summons may be issued orserved onany day, including a Sunday orpublic holiday.
 
-Issue of summons and its contents
+### Issue of summons and its contents
 
 117. Where a complaint is made before aMagistrate as provided in section 115 of this Act andthe Magistrate decides to issue a summons, the summonsshall bedirected to thesuspect, stating conciselythe substance of the complaintand requiringhim toappear at a certain time and place not lessthan 48hours after the service of the summonsbefore the court to answer to thecomplaint and to be furtherdealt withaccording tolaw.
 
-Hearing by consent before return dateof summons
+### Hearing by consent before return dateof summons
 
 118. The court may, if itdeems fit and with the consentof the parties, hear and determine acomplaint notwithstanding that the time within whichthe defendant was required toappear maynot have elapsed.
 
-Summons with immediate return date inspecial circumstances
+### Summons with immediate return date inspecial circumstances
 
 119. Where, on a complaint being madebefore a Magistrate as provided in section 115 of thisAct, the Magistrate decides to issue asummons, the defendant may be directed toappear immediatelyin cases wherean affidavitis madeby the complainant either at the time ofmaking the complaint orsubsequently that the defendantis likely to leave the district within48 hours.
 
-Discretion in ex parte application
+### Discretion in ex parte application
 
 120. A summons issued by a court underthis Act shall be inwriting, madein duplicate,signed bythe presiding officer of the court or bysuch otherofficer asthe ChiefJudge may specify,from time to time.
 
-Summons to be in duplicate
+### Summons to be in duplicate
 
 121. A summons issued by acourt under this Actshall be in writing,made in duplicate,signed bythe presidingofficer ofthe court or by such otherofficer asthe ChiefJudge may specify,from time to time.
 
-Service of summons
+### Service of summons
 
 122. A summons shall be served by a police officer or by an officer of the courtissuing itor other public officer, orthrough a courier service company duly registeredwith the Chief Judge as a process service agent ofthe court under this Act.
 
-Normal methods of effecting service
+### Normal methods of effecting service
 
 123. The person effecting service of a summonsshall effect it by delivering it on:
 
@@ -2244,31 +2244,31 @@ Normal methods of effecting service
 
 (g) any arm of the armed forces, to the Director of Legal Services of theService or Command concerned.
 
-Service where persons summoned cannotbe found
+### Service where persons summoned cannotbe found
 
 124. Where service in the manner provided bysection 123 (a) of thisAct cannot, by the exercise of due diligence, beeffected, the serving officer may, with leave ofthe court, affix one of the duplicates of thesummons to some conspicuous part ofthe premises or place in which the individual tobe served ordinarily resides orworks, and on doing so the summons shall be deemedto have been duly served,
 
-Service on public officers
+### Service on public officers
 
 125. (1) Wherea public officer is to beserved witha summons, thecourt issuing thesummons maysend it in duplicateto the officer in charge of thedepartment inwhich the person is employed for thepurpose ofbeing served on theperson, ifit appears to the court that it maybe most conveniently so served.
 
 (2) Theofficer in charge of the departmentshall, on receivingthe summons,cause itto be served in the manner provided bysection 123 (a) ofthis Act and shallreturn the duplicate to the court under his signature, with the endorsementrequired bysection 115of this Act, which signature shall be evidence of theservice.
 
-Service outside jurisdiction of court
+### Service outside jurisdiction of court
 
 126. Where a courtissues asummons to a person outside its jurisdiction, the summonsshall besent in duplicate to a court in whose jurisdictionthe person resides or works.
 
-Proof of service when serving officernot present
+### Proof of service when serving officernot present
 
 127. Where the officer who serveda summons is not present at the hearing of the case,proof of service may be done by endorsement on aduplicate ofthe summons and byan affidavit showing when and howthe service waseffected.
 
-Receipt of service of summons
+### Receipt of service of summons
 
 128. (1) Where a summons has been served on the personto whom it isaddressed oris delivered to any other person, the person towhom itis addressed or the person to whom it isdelivered, asthe case may be, shall acknowledge receipt at the back of theduplicate.
 
 (2) Where service is not effected bydelivering the summons to anindividual but by some other method approved by thisAct, the person effecting service shall endorseon the duplicate particulars of the method by whichhe effected service.
 
-Persons refusing to sign receipt maybe arrested
+### Persons refusing to sign receipt maybe arrested
 
 129. A person who is required to sign areceipt onthe back ofa duplicate summons to the effect that he has received thesummons andfails to sign the receipt may be:
 
@@ -2276,27 +2276,27 @@ Persons refusing to sign receipt maybe arrested
 
 (b) detainedin custody orcommitted to prison for such time notexceeding 14days as the court may deem fit.
 
-Proof of service
+### Proof of service
 
 130. An affidavit or declaration madebefore acourt bythe serving officer or by awitness to the service orreturn slip ofa registered courier service company that a summons has been served and aduplicate of the summons endorsed, by theperson towhom itwas delivered ortendered orwith whom it wasleft is admissible in evidence and the statements made init is deemed to be correct unless thecontrary is proved.
 
-Summons disobeyed, warrant may beissued
+### Summons disobeyed, warrant may beissued
 
 131. Where the court is satisfied that the suspect has been served with asummons and the suspect does not appear at thetime and place appointedin and by the summons and hispersonal attendance has not been dispensed with under section 135 ofthis Act, the court may issue awarrant forhis arrest andproduction before the court.
 
-Issues of warrant for suspect in thefirst instance
+### Issues of warrant for suspect in thefirst instance
 
 132. Where a complaint is before a Magistrateas provided inthis Act, andthe Magistratedecides to issue a warrant, he shall issue awarrant to arrest the suspect andbring him before the court to answer the complaintand be dealt with according to law.
 
-Application of sections 35 t o47 tosuch warrant
+### Application of sections 35 t o47 tosuch warrant
 
 133. Where a warrant of arrest is issued inconsequence ofa complaint on oath as provided under section 132 of this Act, theprovisions ofsections 35 to 47 ofthis Act shallapply to such warrant.
 
-Warrant may be issued before or afterreturn date of summons
+### Warrant may be issued before or afterreturn date of summons
 
 134. Notwithstanding theissue of a summons as in section 177 of thisAct, awarrant may be issued at anytime before or after the time appointedfor theappearance ofthe suspect.
 
-Power to dispense with personalattendance of defendant in certain cases
+### Power to dispense with personalattendance of defendant in certain cases
 
 135. (1) Where a Magistrate issues a summons in respect of any offence for which thepenalty is a fine not exceeding N10,000.00 or imprisonment for a term notexceeding six months or both, the Magistrate, onapplication of the defendant:
 
@@ -2312,9 +2312,9 @@ Power to dispense with personalattendance of defendant in certain cases
 
 (5) Where the attendance of adefendant hasbeen dispensed with, and hisattendance is subsequently required, the cost of anyadjournment for that purpose shall be borneby the defendant.
 
-### PART 16 - MISCELLANEOUS PROVISIONS REGARDINGPROCESS
+## PART 16 - MISCELLANEOUS PROVISIONS REGARDINGPROCESS
 
-Irregularities in summons, warrant,service or arrest
+### Irregularities in summons, warrant,service or arrest
 
 136. Where a defendant is before a court, whether voluntarily, or on summons, or afterbeing arrested with or without warrant, or while incustody for the same orany other offence, the trial may be heldnotwithstanding:
 
@@ -2324,7 +2324,7 @@ Irregularities in summons, warrant,service or arrest
 
 (c) anydefect in the complaint, or anyirregularity in the arrest or custody of the defendant.
 
-Irregularities which vitiateproceedings
+### Irregularities which vitiateproceedings
 
 137. Where a court or Justice of thePeace, whois not empowered by 1 aw does any ofthe following things:
 
@@ -2344,17 +2344,17 @@ Irregularities which vitiateproceedings
 
 (i) decides an appeal, the proceedings shall bevoid.
 
-Variance between charge and complaint
+### Variance between charge and complaint
 
 138. A variancebetween the charge containedin the summons or warrant and the offencealleged in the complaint, orbetween anyof them and the evidence adducedon the pan of the prosecution, shallnot affect the validity of anyproceeding.
 
-Process valid notwithstanding deathor vacation of office of person issuing
+### Process valid notwithstanding deathor vacation of office of person issuing
 
 139. A summons, warrant of any description or otherprocess issued under a law shall not be invalidated by reason of the person who signed the summons orwarrant beingdead, ceasing to hold officeor have jurisdiction.
 
-### PART 17 -SAVING OFVALIDITY OF PROCESS
+## PART 17 -SAVING OFVALIDITY OF PROCESS
 
-Validity of process warrant ofcommitment and warrant of distress.
+### Validity of process warrant ofcommitment and warrant of distress.
 
 140. (1) A warrant of commitmentshall not be held void byreason of any defect in it,where it is alleged that the defendant has been•convicted or ordered to do orabstain from doing an act or a thing required tobe done or left undone and there is agood andvalid orderto sustain the warrant.
 
@@ -2362,7 +2362,7 @@ Validity of process warrant ofcommitment and warrant of distress.
 
 (3) ThisAct shall not prejudice the right of a person tocompensation for any special damage caused by defect orirregularity in the execution of a warrant ofdistress.
 
-General addresses of process forissue and execution
+### General addresses of process forissue and execution
 
 141.(1) In additionto the provisions of sections 36 and40 ofthis Act in respect ofwarrants of arrest, all summonses, warrantof every description and process ofwhatever description shall be sufficiently addressedfor service or.execution by being directed to the Sheriff.
 
@@ -2370,17 +2370,17 @@ General addresses of process forissue and execution
 
 (3) Where a warrant of arrest is addressed tothe Sheriff the warrant may be executed by apolice officer or officer of a court.
 
-Certain provisions applicable to allsummonses and warrants in criminal matters
+### Certain provisions applicable to allsummonses and warrants in criminal matters
 
 142. The provisions contained in this Act in respect of warrants of arrest, and theprovisions contained in this Part relating tosummonses, warrants of anydescription and other process and their issuance, service, enforcementand execution shall, so far as may be, apply to every summons,warrant of any description and other processissued in respect of matters within the criminaljurisdiction of the court.
 
-### PART 18 - SEARCH WARRANTS
+## PART 18 - SEARCH WARRANTS
 
-Application for search warrant
+### Application for search warrant
 
 143. Where an investigation under this Act isbeing made by a police officer, he may apply to acourt or Justice of the Peace within the local limitsof whose jurisdiction he is for the issue of asearch warrant.
 
-Cases in which search warrants may beused
+### Cases in which search warrants may beused
 
 144.(1)Where a court orJustice of the Peace is satisfied by information on oathand in writing that thereis reasonable ground for believing that there is in anybuilding, ship, carriage, receptacle, motor vehicle,aircraft or place:
 
@@ -2398,25 +2398,25 @@ the court or Justice of the Peace mayat any time issue a warrant authorising ano
 
 (b) arrestthe occupier of the house or place where the thing was foundwhere the court deems fit to direct on thewarrant.
 
-Discharge of suspected person
+### Discharge of suspected person
 
 145. Where the occupier of anybuilding orthe person in whosepossession a thing named in a search warrant is found and isbrought beforea court or Justice of the Peace and acomplaint isnot made that he has committed an offence, the court orJustice of the Peace shall immediately discharge him.
 
-Search warrant to be signed byMagistrate or Justice of the Peace
+### Search warrant to be signed byMagistrate or Justice of the Peace
 
 146.(1) A search warrant shall be under the hand by ofthe Judge, Magistrate orJustice of the Peace issuing it.
 
 (2) A warrant shall remain in force until it is executedor cancelled by thecourt whichissued it.
 
-Search warrant to whom directed
+### Search warrant to whom directed
 
 147. A search warrant may bedirected toone or more persons and, where directed to morethan one, it may be executed by all or by any oneor more of them.
 
-Time when search warrant may beissued and executed
+### Time when search warrant may beissued and executed
 
 148. A searchwarrant maybe issued and executedat any time onany day, including a Sundayor public holiday.
 
-Person in charge of closed place toallow access
+### Person in charge of closed place toallow access
 
 149. (1)Where anybuilding or otherthing orplace liableto search is closed, aperson residing in or being in charge of the building, thing or place shall, on demandof the police officer or other person executingthe search warrant,allow him free andunhindered accessto it and afford all reasonable facilities for its search.
 
@@ -2430,19 +2430,19 @@ Person in charge of closed place toallow access
 
 (6) Where a place to be searched is abuilding physically occupied by a woman who,according tocustom or religion does not appear inpublic, theperson making the search shall, before entering thebuilding, givenotice to the woman that she maywithdraw andshall afford her every reasonable facility for withdrawing and may thenenter the building.
 
-Occupant of place searched may attend
+### Occupant of place searched may attend
 
 150. The occupant of a place searched or someperson onhis behalf shall be permitted to be present at thesearch and shall, if he so requires, receive a copy of the list ofthings seized there, signed or sealed by thewitnesses, ifany.
 
-Execution of search warrant outsidejurisdiction
+### Execution of search warrant outsidejurisdiction
 
 151. A person executing a searchwarrant beyond thejurisdiction of the court or Justice of the Peace issuing it shall,before doing so, apply to the court within whose jurisdictionsearch is to be made and shall act under itsdirections.
 
-Magistrate may direct search in hispresence
+### Magistrate may direct search in hispresence
 
 152. A Magistrate or Justice of the Peace may direct a search to be conducted in hispresence of any place for the searchof which he is competent to issue a searchwarrant.
 
-Detention of articles recovered
+### Detention of articles recovered
 
 153. (1)Where upon theexecution ofa search warrant anything referred to insection 144of this Act is recovered, it maybe detained bythe police, taking reasonablecare that it is preserved until the trial or anyfurther proceeding.
 
@@ -2462,35 +2462,35 @@ Detention of articles recovered
 
 (5) Any property or a part of the property may be applied to thepayment ofany costor compensation directed by the court to be paid by the defendant, or personentitled to the property.
 
-Perishable articles may be disposedof by court
+### Perishable articles may be disposedof by court
 
 154. Where a thing seized under a searchwarrant is ofa perishable or noxious nature, it may be disposed of in suchmanner as the court may direct.
 
-Search fo rand disposal of gunpowder
+### Search fo rand disposal of gunpowder
 
 155. Where the thing to be searched for under a search warrant is gunpowder, arms,ammunition or any other explosive, dangerous or noxious substance or thing, theperson making the search has powers andprotection as are given by a law for the timebeing in force to a person lawfully authorisedto search for the thing, thething shall be disposed of in the same manner as directed by the Jaw, or in the absence of thedirection, asthe court may either generally or in anyparticular instance order.
 
-Disposal of counterfeit currency andcertain other things
+### Disposal of counterfeit currency andcertain other things
 
 156. Where, in consequence of theexecution of a search warrant, there isbrought before a court any forged banknote,banknote paper, counterfeitcurrency, instrument,orother thing for forgery orcounterfeiting, the possession of which, in the absenceof lawful excuse, is an offence, the court maycause the thing to be defaced ordestroyed.
 
-Transmission to court of other State
+### Transmission to court of other State
 
 157. Where a search warrant isissued inrespect ofan offence against the law of any State ofNigeria and a summons has beenissued for that offence by, orany person has been charged with that offence before a court of that State, the Courtissuing the searchwarrant may, except he has disposed of the thing in accordance with section 153 of thisAct, transmit anything seized andbrought before him tothat courtand in relation to anything so transmitted, thefunctions conferred on a Magistrate by this Act shall beexercised and performed by thatcourt instead of the Magistrate who issued the searchwarrant.
 
-### PART 19-BAIL AND RECOGNIZANCES: GENERALLY
+## PART 19 -BAIL AND RECOGNIZANCES: GENERALLY
 
-General entitlement to bail
+### General entitlement to bail
 
 158. When a person who is suspected to have committedan offence oris accused of anoffence is arrested or detained, or appears or is brought before a court, he shall,subject re the provisions of this Part, beentitled tobail.
 
-Power of court to order person incustody to be brought before it
+### Power of court to order person incustody to be brought before it
 
 159.(1) Where 2 suspect ordefendant is detained in a prison, policestation or any otherplace ofdetention, the court may issue an order to the officer in charge of theprison,' police station or other place to produce thesuspect or defendant at the time and date specified in theorder before the court.
 
 (2) Thecourt may, onproduction of the person orsubsequently, make such order or givesuch directives, as it considers appropriate in thecircumstances in accordance with the provisions ofthis Act.
 
-Recognizance by parent or guardian ofa child
+### Recognizance by parent or guardian ofa child
 
 160. (1) Where a child is arrested with orwithout warrant and cannot be brought forthwith before a court, the police officer in immediate charge for the time being of thepolice stationto which the child isbrought, shall inquire into the case and shallexcept-
 
@@ -2514,7 +2514,7 @@ Bail where a person is charged withcapital offence
 
 (c) any other circumstances that theJudge may, in theparticular facts of thecase, consider exceptional.
 
-Bailwhere a defendant is charged with offenceexceeding three years imprisonment
+### Bailwhere a defendant is charged with offenceexceeding three years imprisonment
 
 162. A defendant charged with an offence punishable with imprisonment for a termexceeding threeyears shall, on application to thecourt, bereleased onbail except in anyof the following circumstances:
 
@@ -2530,15 +2530,15 @@ Bailwhere a defendant is charged with offenceexceeding three years imprisonment
 
 (f) undermine or jeopardize the objectives or the purposeor the functioning of the criminal justice administration, including the bailsystem.
 
-Bail where a defendant is chargedwith offence not exceeding three yearsimprisonment
+### Bail where a defendant is chargedwith offence not exceeding three yearsimprisonment
 
 163. In any other circumstance otherthan those referred to in sections 16 1 and 162 of thisAct, thedefendant shall be entitled to bail, unless the court sees reasons to thecontrary.
 
-Bail in respect of matters in otheroffences
+### Bail in respect of matters in otheroffences
 
 164. Where a defendant isbrought before a court on anyprocess in respect of anymatter not included within Sections 158 to 163 of thisAct, the person may, atthe discretionof the court, be released on hisentering intorecognizance, in the manner provided in this Act,for his appearance before the court or any other court at the time and placementioned in the recognizance.
 
-Conditions for bail
+### Conditions for bail
 
 165. (1) Theconditions for bail in any case shall be atthe discretion of the court with due regard to the circumstances of thecase and shall not be excessive.
 
@@ -2546,11 +2546,11 @@ Conditions for bail
 
 (3) The money or security deposited shall bereturned tothe defendant or his surety or sureties, as the case may be, at the conclusionof the trial or on an application by thesurety to the court to discharge hisrecognizance.
 
-Recognizance in respect of a child
+### Recognizance in respect of a child
 
 166. Where in any case the defendant inrespect ofwhom the court makes an orderrequiring that a recognizance beentered into is achild, the child shall not executethe recognizance but the court shall require a parent, legal guardian or other fitperson, with or without sureties, to enter into arecognizance that the child shall do what isrequired under the court's order.
 
-Sureties
+### Sureties
 
 167. (1) A defendant admitted to bail may berequired toproduce suchsurety orsureties as,in the opinion of the court, will besufficient to ensure his appearanceas and when required.
 
@@ -2558,7 +2558,7 @@ Sureties
 
 (3) A person shall not be denied, prevented or restricted from entering into arecognizance or standing as surety for any defendant or applicanton theground only that the person is a woman.
 
-Judge may vary bail fixed bymagistrate or Police
+### Judge may vary bail fixed bymagistrate or Police
 
 168. A Judge of a High Court may direct that the:
 
@@ -2566,11 +2566,11 @@ Judge may vary bail fixed bymagistrate or Police
 
 (b) defendant in custody in a State or in the Federal Capital Territory,Abuja be admitted to bail.
 
-Reconsideration of bail
+### Reconsideration of bail
 
 169. Where a defendant has been admittedto bail and circumstances arise which,in the opinion of the Attorney-General of theFederation would justify the court in cancellingthe bail or requiring a greater amount, a courtmay, on application being made by the Attorney-General of theFederation, issue a warrant for the arrest of thedefendant and,after giving the defendant an opportunity of beingheard, may commit him to prison to await trial, oradmit him to bail for the same or an increasedamount.
 
-Before whom recognizance may beexecuted
+### Before whom recognizance may beexecuted
 
 170. (1) Theterms of recognizance fixed by the court inrespect to any surety orsureties shall be processed in that court.
 
@@ -2578,7 +2578,7 @@ Before whom recognizance may beexecuted
 
 (3) Recognizance entered into as prescribed insubsection (2) of this section shall have the sameeffect as if they have been entered into beforethat court.
 
-Release on execution of recognizance
+### Release on execution of recognizance
 
 171. (1)As soon as recognizance has been entered into in accordance with the provisionsof section 164 of thisAct or money or other security deposited in theregistry ofthe court:
 
@@ -2590,7 +2590,7 @@ Release on execution of recognizance
 
 (3) Nothing in this section or inany other sectionrelating to bailis deemed to require the release of a defendantliable to be detained for some matter other thanthat in respect of which the recognizance wasentered into or to which the bail relates.
 
-Mode of entering into recognizance
+### Mode of entering into recognizance
 
 172. Where as a condition for the release of any defendant,he is required to enter into arecognizance with sureties, the recognizance of the sureties may betaken separately and either before or after the recognizance of the principal, and if so taken, therecognizance of the principal andsureties shall be as binding as if they had beentaken together and at the same time.
 
@@ -2608,7 +2608,7 @@ Provided that theJudge shall state in hisrecord the reason for the variation of 
 
 (4) Nothing in this section or inany other section relating to bail is deemed torequire the release of a defendant liable to bedetained forsome matter otherthan thatin respect of which the recognizance wasentered into or to which the bail relates.
 
-Defendant bound by recognizance toappear before a court or police may be committedto prison
+### Defendant bound by recognizance toappear before a court or police may be committedto prison
 
 174. Where an application is made before the Court by information on oath by acomplainant, surety or other person that adefendant bound by recognizance to appear before acourt or police officer:
 
@@ -2616,7 +2616,7 @@ Defendant bound by recognizance toappear before a court or police may be committ
 
 (b) forthe purpose ofevading justice, is about to leave or has left thedivision or district of the court beforewhich he is to appear or in whichhe normally resides, the court may cause him to be arrested and maycommit him to prison until the trial, unlessthe court considers it fitto admit him to bail on further recognizance.
 
-Reconsideration of amount of bail onapplication by law officer or police
+### Reconsideration of amount of bail onapplication by law officer or police
 
 175. Where a defendant has been admitted to bailand circumstances arise which, if the defendant had not been admitted to bail would,in the opinion of a law officer or police officer, justify the court inrefusing bail or in requiring bail of greater amount, a court.may:
 
@@ -2624,7 +2624,7 @@ Reconsideration of amount of bail onapplication by law officer or police
 
 (b) after givinghim an opportunity of being heard, commit him 10 prisonto await trial or admit him to bail for thesame or an increased amount as the court may deem just.
 
-Variation of a recognizance of suretyunsuitable
+### Variation of a recognizance of suretyunsuitable
 
 176. Where at any time after a recognizance has beenentered into, it appears to the courtthat for any reason the surety orsureties areunsuitable, the court may:
 
@@ -2632,17 +2632,17 @@ Variation of a recognizance of suretyunsuitable
 
 (b) on his coming to the court, orderhim to execute a fresh recognizancewith other surety or sureties, as the case may be.
 
-Discharge of sureties
+### Discharge of sureties
 
 177. (1) Allor any of the sureties to a recognizance may atany time apply to the courtwhich causedthe recognizance to be taken to discharge the bond either wholly or sofar as relates to the applicant.
 
 (2) Onan application under subsection (1) of this section, the court shall issue awarrant forthe arrestof the defendant on whose behalfthe recognizance wasexecuted and on his appearance shalldischarge therecognizance either wholly or so far asrelates to the applicant and shall require the defendant to find othersufficient sureties or meet some other conditionsand if he fails to do so, may makesuch order as it considers fit.
 
-Order of fresh security upon originalorder
+### Order of fresh security upon originalorder
 
 178. Where a surety to a recognizance becomes insolvent or diesor where arecognizance is forfeited, the court may order the defendant from whom the recognizance wasdemanded tofurnish fresh security in accordance with the directions of the originalorder and, ifthe security is not furnished, thecourt may proceed as if there had beendefault in complying with the original order.
 
-Forfeiture of recognizance
+### Forfeiture of recognizance
 
 179. (1)Where it is proved to the satisfaction of the court by which arecognizance has been taken or, when therecognizance bond is for appearance before a court and it isproved to the satisfaction of the court that arecognizance has been forfeited, the court shall recordthe grounds ofproof and may call on any person bound bythe bond to pay the penalty thereof or to showcause why it should not be paid.
 
@@ -2654,7 +2654,7 @@ Forfeiture of recognizance
 
 (5) The court may at its discretion remit any portion of the penalty and enforcepayment in part only.
 
-Mitigation of forfeiture
+### Mitigation of forfeiture
 
 180. The court may at any time cancel ormitigate theforfeiture, onthe person liable under the recognizance applyingand giving security to the satisfaction of the court,for thefuture performance of the condition of therecognizance and paying, orgiving securityfor thepayment ofthe costs incurred in respect of the forfeiture or on such otherconditions as the court may consider just.
 
@@ -2666,7 +2666,7 @@ Where defendant fails to find surety
 
 (b) orderedto give security for good behaviour, an order committing him to prison for theremainder of the period for which he was originallyordered to give security or until he findssufficient sureties.
 
-Forfeiture on conviction
+### Forfeiture on conviction
 
 182. (1) Where a recognizance to keep the peace and beof good behaviour or not to do or commit some act orthing, hasbeen entered into bya defendant as principal or assurety before a court,a court, onproof that the person bound bythe recognizance as principal has beenconvicted of an offence which is by law a breach of thecondition of the recognizance, may orderthat the:
 
@@ -2676,23 +2676,23 @@ Forfeiture on conviction
 
 (2) A certified copy of the judgment of the court by which the defendant wasconvicted of the offence may be used asevidence inproceedings under this section and, where the certified copy is so used, the court shall presumethe defendantcommitted the offence until the contrary isproved.
 
-Where recognizance forfeited warrantmay be issued
+### Where recognizance forfeited warrantmay be issued
 
 183. Where a recognizance is ordered to beforfeited, the court having jurisdiction over thematter, may, immediately or at any time after the order,issue awarrant ofcommitment against a person liable, whetheras principalor surety under therecognizance, for any term not exceeding the termprescribed inrespect of a like sum in the scale ofimprisonment set out in this Act except the amount due under therecognizance is paid.
 
-Arrest on failure to appear
+### Arrest on failure to appear
 
 184. Where a defendant who is bound by arecognizance or bond to appear before a court or police station does notso appear, the courtmay issue a warrant for his arrest.
 
-Payment on recognisance
+### Payment on recognisance
 
 185. All sumspaid orrecovered in respect of a recognizanceorder by a court inpursuance of section J 78 of this Act to be forfeited shat be paidto the Treasury and a receiptissued which shall be produced in courtas evidence ofpayment.
 
-Appeal
+### Appeal
 
 186. An order of forfeiture made under this Actshall be subject to appeal
 
-Registration of bonds persons
+### Registration of bonds persons
 
 187. (1) The Chief Judge of the Federal High Court or ofthe High Court of the FederalCapital Territory, Abuja may make regulationfor the registration and licensing of corporate bodies orpersons to act asbondspersons within the jurisdiction of thecourt in which they are registered.
 
@@ -2710,7 +2710,7 @@ Registration of bonds persons
 
 (8) The Chief Judge may withdraw theregistration of a bondsperson who contravenesthe terms of his licence.
 
-Bondsperson may arrest abscondingdefendant or suspect
+### Bondsperson may arrest abscondingdefendant or suspect
 
 188. Where a bondsperson arrests a defendant or suspect who isabsconding orwho hebelieves is trying to evade or avoid appearance in courthe shall:
 
@@ -2718,9 +2718,9 @@ Bondsperson may arrest abscondingdefendant or suspect
 
 (b) the defendant arrested shall be taken tothe appropriate court within 12 hours.
 
-### PART 20 - PROPERTY AND PERSONS
+## PART 20 - PROPERTY AND PERSONS
 
-Methods of stating multiple ownershipof property
+### Methods of stating multiple ownershipof property
 
 189. Where in a complaint, summons, warrant of anydescription, charge sheet, information or any document issuedby a court in the exercise ofits criminaljurisdiction it isnecessary torefer to the ownership of anyproperty, whether movable or immovable, which belongs to or is in thepossession ofmore than oneperson, may if:
 
@@ -2746,7 +2746,7 @@ Methods of stating multiple ownershipof property
 
 (g) the property belongs toa woman whohas contracted a marriage under the Marriage Act or amarriage recognised as a valid marriage under any law in force in Nigeria, be stated as belongingto the marriedwoman.
 
-Description of persons in criminalprocess
+### Description of persons in criminalprocess
 
 190. (1) Wherein a complaint, summons, warrant of any description, charge sheet,information or any document issued by a court in the exercise of its criminaljurisdiction, it is necessary to refer to aperson, the description or designation of thatperson shall be such as is reasonably sufficient to identify him except asprovided under section 232 of this Act.
 
@@ -2756,21 +2756,21 @@ Description of persons in criminalprocess
 
 (4) Adefendant whois accused of anoffence shall not be described as "a personunknown" exceptin the case of a verdict found on a coroner'sinquisition.
 
-Remedies of married woman against herhusband and others in respect of her person orproperty
+### Remedies of married woman against herhusband and others in respect of her person orproperty
 
 191. A woman who has contracted a valid marriage shallhave in her own name against all persons, includingthehusband ofthe marriage, the same remedies and redress by way ofcriminal proceeding for the protection and security of her person or her ownseparate property as if such property belonged to heras an unmarried woman.
 
-Husband and wife competent aswitnesses
+### Husband and wife competent aswitnesses
 
 192. ln any proceeding takenunder the provisions of section 191 of thisAct, the husbandand wife shall be competent and compellable witnesses in accordance with theprovisions ofthe Evidence Act, 2011.
 
-### PART21-THE CHARGE
+## PART 21 -THE CHARGE
 
-Forms of charges in second scheduleto be used and adapted
+### Forms of charges in second scheduleto be used and adapted
 
 193. A charge may be as in the forms set out inthe Second Schedule of thisAct, with suchmodification as may be necessary in thecircumstances of each case.
 
-Offence to be stated in charge
+### Offence to be stated in charge
 
 194. (1) A charge shall statethe offence with which the defendant is charged.
 
@@ -2782,7 +2782,7 @@ Offence to be stated in charge
 
 (3) The law, the section of the law and thepunishment section of the law againstwhich the offence is said to have been committed, shall beset out in the-charge.
 
-Legal presumption of charge
+### Legal presumption of charge
 
 195. The fact that a charge is made isequivalent to a statement that every legalcondition required by law to constitute the offence charged wasfulfilled in the particular case.
 
@@ -2792,25 +2792,25 @@ Legal presumption of charge
 
 (2) A charge sheet shall be filed with thephotograph of the defendant and his fingerprint impression, provided that where thephotograph andfinger print impression are not available, it shall notinvalidate the charge.
 
-Charge of criminal breach of trust
+### Charge of criminal breach of trust
 
 197. Where a defendant is chargedwith criminal breach of trust or fraudulent appropriationof property, it is sufficient tospecify thegross sum in respect of which the offence isalleged to have been committed and thedates between which the offence is alleged to have been committed without specifying particular items or exact dates, and thecharge so framed shall be deemed to be a charge ofa single offence.
 
-Charge of criminal falsification ofaccounts
+### Charge of criminal falsification ofaccounts
 
 198. When a defendant is charged withfalsification of accounts, fraudulent falsificationof accounts or fraudulent conversion, it shall besufficient to allege ageneral intent to defraud without naming anyparticular person intended to be defrauded orspecifying any particular sum of money intended to bethe subject ofthe fraud or any particular day on which the offence wascommitted.
 
-Charge may contain the manner inwhich the offence was committed
+### Charge may contain the manner inwhich the offence was committed
 
 199. Where the nature of the offence is suchthat theparticulars required by sections 194 and 196 of this Act do not give the defendant sufficient notice of the matter withwhich he is charged, the charge shall also contain such particulars ofthe mannerin which the offence was committed as willbe sufficient for that purpose.
 
-Sense of words used in charge
+### Sense of words used in charge
 
 200. (1) In a charge, words used in describing anoffence are deemed to have been used in thesense attached to them, respectively, in thelaw creating the offence.
 
 (2) Figures, expressions and abbreviation may beused for expressing anything which is commonly expressed bythose figures, expression or abbreviation.
 
-Description ofproperty and joint owners
+### Description ofproperty and joint owners
 
 201.(1) The description ofproperty in a charge shall be inordinary language indicatingwith reasonable clearness the property referred to and where the propertyis sodescribed it is notnecessary, except when requiredfor the purpose of describing an offence depending on any special ownership ofproperty or special value ofproperty, to name the person to whom.the property belongs or the value of the property.
 
@@ -2818,35 +2818,35 @@ Description ofproperty and joint owners
 
 (3) Where the owner of any property is acompany, association, club or society, proof ofthe registration of the company, association, club or society shall not berequired unless the court decides that proofshall be given, in which case, thefurther hearing may be adjourned for the purpose or the court may, in itsdiscretion, amend the proceedings by substituting the name of some person orpersons for the registered title.
 
-Description of bank or currency notes
+### Description of bank or currency notes
 
 202.(1) Any bank or currency note may be described asmoney, and any averment as to money, regarding the description of the property, shall be sustained by proof ofany amount of any bank or currency note, although the particular species ofcurrency ofwhich the amount was composed or theparticular nature of the bank or currency note need notbe proved.
 
 (2) Ina case of stealing and defrauding by falsepretences, the bankor currency notemay be described by proof that the defendant dishonestlyappropriated or obtained any bank orcurrency note,or any portion of its value, although the bank orcurrency note may have been deliveredto him in order that some part of its value should bereturned tothe party delivering it or toan)' other person, and that partshould have been returned accordingly.
 
-Provision as to Statutory Offences
+### Provision as to Statutory Offences
 
 203.(1) Where a law constituting an offence statesthe offence to be the omission to do any one ofdifferent acts in the alternative, or the doing orthe omission to do any act in any one of thedifferent capacities, or with any one of thedifferent intentions, or states any partof the offence in the alternative, the act, omission, capacity, orintention, or other matter stated in thealternative in the law, may be stated in thealternative in the charge.
 
 (2) It shall not be necessary in any charge where theoffence isone constitutedby alaw to negate any exception or exemption from orqualification to the operation of the law creatingthe offence.
 
-Description of persons
+### Description of persons
 
 204. The description ordesignation ofthe defendant in a charge or of any other person to whomreference is made therein may be in the manner setout in section 190 of thisAct.
 
-Description of document
+### Description of document
 
 205. Where it is necessaryto referto adocument or an instrument in a charge, it issufficient to describe it by any name ordesignation by which it is commonly known, or bythe purport of the document without setting out thecontent or attaching a copy of such document to the charge.
 
-General rule as to description
+### General rule as to description
 
 206. Subject to any other provision of this Act, it issufficient to describe anyplace, time, thing, matter, act, or omission towhich it is necessary to refer in a chargein ordinary language in such a manner as toindicate with reasonable clarity the place, time,thing; matter, act or omission referred to.
 
-Statement of intent
+### Statement of intent
 
 207. It is not necessary in stating an intent todefraud, deceive or injure to state an intent todefraud, deceiveor injure anyparticular person, where the law creating the offencedoes not make an intent to defraud, deceiveor injure aparticular person an essential ingredient of theoffence.
 
-Defendants who may be charged jointly
+### Defendants who may be charged jointly
 
 208. The following defendants may be charged andtried together, defendant accused of:
 
@@ -2862,7 +2862,7 @@ Defendants who may be charged jointly
 
 (f) dishonestly receiving stolen property orassisting in concealmentof stolen property, or in respect ofstolen property the possession of which has been transferred by one offence, and anotheraccused of offences committed during a fight or series offights arising out ofanother fight, and persons accusedof abetting anyof these offences.
 
-Separate charges for distinctoffences
+### Separate charges for distinctoffences
 
 209. For every distinct offence with which adefendant isaccused, there shall be a separate charge and everycharge shall be tried separatelyexcept in the following circumstances:
 
@@ -2874,33 +2874,33 @@ Separate charges for distinctoffences
 
 (d) cases mentioned in sections 210 to215 of this Act
 
-Attempt same as substantive offences
+### Attempt same as substantive offences
 
 210. An offence is deemed to be an offence ofthe same kind as an attempt to commit that offence wherethe attempt isitself an offence.
 
-Trial for more than one offence
+### Trial for more than one offence
 
 211. Where in one series of acts oromissions so connected togetheras to formthe sametransaction or which form orare part of a series of offences of the same ora similar character, more offences than one arecommitted bythe same defendant, charges for theoffences may bejoined and the defendant accused tried for the offences at onethat.
 
-Offences falling within twodefinitions
+### Offences falling within twodefinitions
 
 212. Where the acts or omissions alleged constitutean offence falling withintwo ormore separate definitions in anylaw for the time being in force under which offencesare defined or punished, the defendantaccused ofthem may be charged with andtried atone trial for each of those offences.
 
-Acts constituting one offence butconstituting a different offence when combined
+### Acts constituting one offence butconstituting a different offence when combined
 
 213. Where several acts oromissions, of which one ormore than one would by itselfor themselves constitutean offence, constitutedwhen combinedwith adifferent offence,the defendant accused of them may be charged with and tried at one trial for theoffence constituted by those acts or omission when combined or for any offence, constitutedby any one or more of those acts.
 
-Where it is doubtful which offencehas been committed
+### Where it is doubtful which offencehas been committed
 
 214. Where a single act oromission orseries ofacts or omissions is of such a nature that it is doubtful which ofseveral offences, thefacts of which can be proved, will constitutethe offence with which the defendant may be charged withhaving committedall orany of those offences and any number of those charges may betried atonce orhe may be charged in the alternative with having committed any ofthose offences.
 
-Incidental offences in the sametransaction
+### Incidental offences in the sametransaction
 
 215. Where a single act or omission the fact orcombination offacts constitutes more thanone offence, the defendant may be charged andtried at one trial for one or more ofthose offences.
 
-### PART22- ALTERATION OR AMENDMENT OF CHARGES
+## PART 22 - ALTERATION OR AMENDMENT OF CHARGES
 
-Alteration and amendment of charge bypermission of court
+### Alteration and amendment of charge bypermission of court
 
 216. (1) A courtmay permit analteration oramendment toa charge or framing of a newcharge at any time before judgment is pronounced.
 
@@ -2910,59 +2910,59 @@ Alteration and amendment of charge bypermission of court
 
 (4) Whereany defendant is committed for trial without a charge or with animperfect or erroneous charge, the court may frame a charge or addor alter the charge as the case may be having regard to theprovisions ofthis Act.
 
-Procedure on alteration of charge
+### Procedure on alteration of charge
 
 217.(1) Where a new charge is framedor alteration made to a charge under the provisions ofsection 216 ofthis Act, thecourt shall call on the defendant to plead to thenew or altered charge as if he has been arraigned for thefirst time.
 
 (2) Thecourt shall proceed with the trial as ifthe new oraltered charge had been theoriginal charge.
 
-When court may proceed with trialimmediately after altering, adding to or framingcharge
+### When court may proceed with trialimmediately after altering, adding to or framingcharge
 
 218.(1) Where the charge asrevised under section 216 or 21 7 of this Act is such thatproceeding immediatelywith the trial is not likely in the opinion of the court,to prejudice the defendant in his defence or theprosecutor, as the case may be, in theconduct of the case, the court may in itsdiscretion forthwithproceedwith the trial as if the charge so revised hadbeen the original charge.
 
 (2) Wherea charge is so amended, anote ofthe order for amendment shall beendorsed onthe charge, and the charge shall be treated, for thepurpose of all proceedings inconnection therewith, ashaving been filedin the amended form.
 
-Recall of witnesses when charge isrevised
+### Recall of witnesses when charge isrevised
 
 219. Where a charge is altered, amended or substituted after the commencement of thetrial, the prosecutor and the defendant shall be allowed to recall orre-summon and examine anywitness who may have been examined and to call anyfurther witness,provided that such examination shall be limited to the alteration, amendment orsubstitution made.
 
-Effect of error
+### Effect of error
 
 220. An error in statingthe offence orthe particulars required to be stated in a charge or an omissionto state the offence or those particulars, or anyduplicity, mis-joinderor non- joinder of the particulars of the offence shallnot be regarded at any stage of the case as material unlessthe defendant was in fact misled by the error oromission.
 
-Objection to a charge
+### Objection to a charge
 
 221. Objections shall not be taken orentertained duringproceeding ortrial onthe groundof an imperfect or erroneous charge.
 
-Effect of material error
+### Effect of material error
 
 222.(1) Where an appellate court is of theopinion thata defendantconvicted ofan offence was misled in his defence by theabsence ofa charge, or by an error in the charge,which has occasioned a miscarriage ofjustice, it may direct that the trial berecommenced on another charge.
 
 (2) Wherethe appellate court is of the opinion that the facts of thecase aresuch thatno valid charge could have beenpreferred against thedefendant in respectof the facts proved, it shall quash the conviction.
 
-### PART 23 - CONVICTIONWHEN CHARGED WITH ONE OF SEVERALOFFENCES OR OF ANOTHER OFFENCE
+## PART 23 - CONVICTIONWHEN CHARGED WITH ONE OF SEVERALOFFENCES OR OF ANOTHER OFFENCE
 
-Where defendant charged with oneoffence may be convicted of another
+### Where defendant charged with oneoffence may be convicted of another
 
 223. Where a defendant is charged with one offence and it appears in evidence that hecommitted a similar offence with which he might have been charged under theprovisions ofthis Act, he may be convicted of the offence, which he isshown tohave committed although he was not charged with it.
 
-Full offence charged, attempt proved
+### Full offence charged, attempt proved
 
 224. Where a defendant is charged with anoffence but the evidence establishes anattempt to commit the offence, he may be convicted ofhaving attempted to commit thatoffence although the attempt is not separately charged.
 
-Attempt charged, full offence proved
+### Attempt charged, full offence proved
 
 225. Where a defendant is charged with anattempt tocommit anoffence but the evidence establishes thecommission ofthe fulloffence he shallnot be entitled to an acquittal but he may be convicted of theattempt and punished accordingly.
 
-Liabilityas to further prosecution
+### Liabilityas to further prosecution
 
 226. Where a defendant has been convicted of al'. attempt under either section 224 or 225of this Act, he shall not subsequently be liable to beprosecuted for the offence for which he was convicted ofattempting to commit.
 
-On charge of an offence conviction asaccessory after the fact to that or connectedoffence may follow
+### On charge of an offence conviction asaccessory after the fact to that or connectedoffence may follow
 
 227. Where a defendant is charged with anoffence andthe evidence establishes that he is an accessory after the fact to that offence or to some other offence of which adefendant charged with the first-mentionedoffence, may be convicted by virtue of anyof the provisions of this Act, he may beconvicted asan accessory after the fact to that offence orthat other offence, as the case may be and be punished accordingly.
 
-Defendant tried for lesser offencebut a higher offence is proved
+### Defendant tried for lesser offencebut a higher offence is proved
 
 228.(1)Where on the trial of adefendant for a lesser offence it appears that the factsproved in evidence amount in law to a higher offence notcharged, the defendantshall not by this reason be acquitted of thelesser offence.
 
@@ -2970,19 +2970,19 @@ Defendant tried for lesser offencebut a higher offence is proved
 
 (3) Where a charge is brought for the higher offence pursuant to this section, thedefendant shall be tried before another court.
 
-Conviction of kindred offencesrelating to property
+### Conviction of kindred offencesrelating to property
 
 229. Where a defendant is charged with anoffence relating to property and the evidenceestablishes the commissionby him with respect to the sameproperty ofanother offence, he may be convicted of that otheroffence althoughhe was not charged with it.
 
-Defendant charged with burglary maybe convicted of kindred offence
+### Defendant charged with burglary maybe convicted of kindred offence
 
 230. Where on trial forburglary, housebreaking or related offence,the facts proved inevidence Justify a conviction for some other offences and notthe offence with which the defendant is charged,he may be convicted of the other offence and bepunished asif he had been convicted on a charge or aninformation charging him with the offence
 
-On charges of rape conviction underdefilement, incest, unnatural or indecent assaultmay follow
+### On charges of rape conviction underdefilement, incest, unnatural or indecent assaultmay follow
 
 231. Where on a trial forrape, defilement, incest, unnatural or indecent offences againsta person, the facts proved in evidence can groundconviction for an indecent assault and not theoffence with which the defendant is charged, he maybe convicted of the offence ofindecent assault, and bepunished as if he had been convicted on a chargeor an information charging him with the offence ofindecent assault.
 
-Procedure for trial on charge forcertain offences
+### Procedure for trial on charge forcertain offences
 
 232.(1)A trial for the offencesreferred to in subsection (4) of this section maynot, where the court so determines, be held in anopen court.
 
@@ -3010,15 +3010,15 @@ Procedure for trial on charge forcertain offences
 
 (5) Any contravention of theprovisions ofsubsection (2) of thissection shall be anoffence and liable on conviction to a minimum term of oneyear imprisonment.
 
-On charge of Defilement Conviction ofIndecent Assault may follow
+### On charge of Defilement Conviction ofIndecent Assault may follow
 
 233. Where on a trial for anoffence ofdefilement, the facts proved inevidence warrant a conviction for an indecentassault and not the offence with whichthe defendantis charged, the defendant may be convicted ofindecent assault although he was notcharged with that offence.
 
-Where murder or infanticide ischarged and concealment of birth is proved
+### Where murder or infanticide ischarged and concealment of birth is proved
 
 234. Where a defendant ischarged and tried for the murder of child or forinfanticide andit appears on the evidence that thedefendant wasnot guilty ofmurder orof infanticide, as the case may be, but was guilty of the offence of concealment ofbirth, the defendant may be convicted of thatoffence.
 
-Where murder is charged andinfanticide proved
+### Where murder is charged andinfanticide proved
 
 235.(1)Where a defendant is chargedand tried for the murder of a newly-born childand it appears on the evidence that the defendantwas not guilty of murder but was guilty of infanticide, the defendant may beconvicted ofinfanticide.
 
@@ -3030,13 +3030,13 @@ Where murder is charged andinfanticide proved
 
 (c) acquitted on the ground that by virtue of anapplicable law he was not criminally responsible, and dealt with accordingly or in accordancewith this Act or any other law.
 
-Where offence proved is not includedin offence charged
+### Where offence proved is not includedin offence charged
 
 236.(1)Where a defendant ischarged with an offence consisting of severalparticulars, a combination of some of which constitutes a lesser offence in itself and thecombination isproved butthe remaining particulars are notproved, he may beconvicted of, or pleadguilty to the lesser offence althoughhe was not charged with it.
 
 (2) Where a defendant is charged with anoffence andfacts areproved which reduce it to alesser offence, he may be convicted of the lesseroffence although he was notcharged with it.
 
-Withdrawal of remaining charges onconviction on one of several charges
+### Withdrawal of remaining charges onconviction on one of several charges
 
 237. (1)Where more than one charge is made against adefendant and aconviction basbeen had on one or more of them, the prosecutormay, withthe consent of thecourt, withdraw theremaining charge orcharges orthe court, of its own motion,may stay the trial of the charge or charges.
 
@@ -3044,7 +3044,7 @@ Withdrawal of remaining charges onconviction on one of several charges
 
 ### PART -24- PREVIOUS ACQUITTALSOR CONVICTION
 
-Defendant convicted or acquitted notto be tried again for same or kindred offence
+### Defendant convicted or acquitted notto be tried again for same or kindred offence
 
 238.(1) Without prejudice to section226 ofthis Act, adefendant charged with an offence is not liable to betried for that offence where it is shownthat he haspreviously been:
 
@@ -3056,23 +3056,23 @@ Defendant convicted or acquitted notto be tried again for same or kindred offenc
 
 (2) Nothing insubsection (1) of this section shall prejudice the operation of a lawgiving power to a court, on anappeal, to set aside averdict or finding of another court andorder a re-trial.
 
-A defendant may be tried again onseparate charge in certain cases
+### A defendant may be tried again onseparate charge in certain cases
 
 239. A defendant acquitted orconvicted of an offence may afterwardsbe tried fora distinct offence for which a separate charge might have been made against him on theprevious trial under the provisions of section 211 of this Act.
 
-Consequences supervening or not knownat previous trial
+### Consequences supervening or not knownat previous trial
 
 240. A defendant acquitted or convicted of an offence constitutedby an act oromission causing consequences which together with that act oromission constitute adifferent offence from that for which he was acquittedor convicted, may afterwards be triedfor the last-mentioned offence if the consequences had nothappened or were riot known tothe court to have happened at the time when he was acquittedor convicted when the consequences create theoffence of murder or manslaughter.
 
 ### PART - 25 -WITNESSES: COMPELLINGATTENDANCE ANDTAKING OFOATH OR MAKING OF AFFIRMATION
 
-Issueof summons for witnesses
+### Issueof summons for witnesses
 
 241.(1) The court may, on an application of the prosecution or the defence, issue asummon or writof subpoena on a witness requiring him toattend courtto giveevidence in respect of the case, and tobring with him any specified documentsor things and anyother document or thingrelating to them whichmay be in hispossession or power or under his control.
 
 (2) Where the prosecutoris not a public officer the personto whom the summonsis addressed is not bound toattend unlesshis travelling expenses are paid to him.
 
-Service of summons and otherprocesses on witnesses
+### Service of summons and otherprocesses on witnesses
 
 242. (1) A court with criminaljurisdiction shall have a processserver specifically assigned to it.
 
@@ -3086,7 +3086,7 @@ Service of summons and otherprocesses on witnesses
 
 (6) Proof of service of aprocess ordocument shall be endorsed by the process server effecting theservice, andshall be filed in the court's file.
 
-Warrant for witness after summons
+### Warrant for witness after summons
 
 243. Where a witness summoned to giveevidence doesnot:
 
@@ -3100,7 +3100,7 @@ Issues of warrant
 
 244. Where the court is satisfied in thefirst instance, by proof on oath, that a person likelyto give material evidence, either for the prosecution or for thedefence, will not attendto give evidence without being compelled to do so, then, instead of issuing asummons, it may issue awan-ant for the arrest of the person.
 
-Mode of dealing with witness arrestedunder warrant
+### Mode of dealing with witness arrestedunder warrant
 
 245.(1) A witness arrested under awarrant shall, ifpracticable and where the hearingof the case for which hisevidence isrequired is fixed for atime which is more than 24hours after the arrest, be taken before aMagistrate andthe Magistrate:
 
@@ -3112,7 +3112,7 @@ Mode of dealing with witness arrestedunder warrant
 
 (3) Awitness arrested or detained underthis section shall not bekept inthe sameroom or place as the defendant, if the defendant is incustody andthe defendantshall not be allowed to make any contact with thewitness.
 
-Penalty on witnesses refusing toattend
+### Penalty on witnesses refusing toattend
 
 246. (1) A witness who:
 
@@ -3124,19 +3124,19 @@ is liable on summary conviction, to a fine not exceeding N10,000.00 or toimpriso
 
 (2) A complaint shall not bemade foran offence under this section exceptby theorder of the court made duringthe hearing ofthe case forwhich the evidenceof the witness is required.
 
-Non-attendance of witnesses onadjourned hearings
+### Non-attendance of witnesses onadjourned hearings
 
 247. A witness who is present when thehearing or further hearing of acase is adjourned, or who has been duly notified of the time andplace to which the hearing orfurther hearing is so adjourned, shallattend any subsequent hearing and ifhe defaults, he may be dealt with in the samemanner asif he had refused or neglected to attend the courtin obedience to a witness summons.
 
-Persons in court may be required togive evidence though not summoned
+### Persons in court may be required togive evidence though not summoned
 
 248. A person present in court and compellable as awitness., whether a party or not in a cause,may be compelled by a court to give evidence, andproduce anydocument in his possession, or inhis power, inthe same manner and subject to the same rules as if hehad been summoned to attend and give evidence, or to produce thedocument and may be punished in like manner for anyrefusal to obey the order of the court.
 
-Manner of taking oath or affirmation
+### Manner of taking oath or affirmation
 
 249. A witness stall take an oath or make a solemn affirmation in such a manneras the court considers binding on hisconscience.
 
-Witnesses refusing to be sworn orproduce documents
+### Witnesses refusing to be sworn orproduce documents
 
 250.(1) When a person attending courtand who is required to giveevidence, withoutany sufficient excuse orreason:
 
@@ -3156,7 +3156,7 @@ the court may adjourn the hearing ofthe case and may in the meantime bywarrant, 
 
 ### PART-26- WITESSES:EXPENSES
 
-Expenses of witnesses for prosecution
+### Expenses of witnesses for prosecution
 
 251. Where a person attends court as a state witness, the witness shall be entitled topayment of such reasonable expenses as maybe prescribed.
 
@@ -3172,7 +3172,7 @@ Ascertainment of witnesses expenses
 
 254. The amount of the expenses payable to awitness pursuant to sections 251 and 252 of thisAct shall beprocessed andpaid bythe Registrar of the Court to the witness out of therelevant vote as appropriated by the Judiciary.
 
-### PART 27 - EXAMINATION OFWITNESSES
+## PART 27 - EXAMINATION OFWITNESSES
 
 Application of the Evidence Act
 
@@ -3286,7 +3286,7 @@ Position in court
 
 269. Where a defendant appears before acourt on a summons, he shall be required to enter the dock, tostanding or sit in it, except where circumstancesdo not permit, as may bedirected by the court.
 
-### PART 28 - PLEA BARGAINAND PLEA GENERALLY
+## PART 28 - PLEA BARGAINAND PLEA GENERALLY
 
 Plea bargain guidelines
 
@@ -3418,11 +3418,11 @@ Proof of previous conviction
 
 272. Where the fact of a previous conviction of a defendant is a fact in issue, theprosecution shall prove the same inaccordance withthe provisions of the Evidence Act.
 
-Effect of plea of not guilty
+### Effect of plea of not guilty
 
 273. A defendant who pleads not guilty shall bedeemed tohave put himself to trial.
 
-Effect of plea of guilty
+### Effect of plea of guilty
 
 274.(1) Where a defendant pleads guiltyto an offence with which he is charged, the court shall:
 
@@ -3436,11 +3436,11 @@ Effect of plea of guilty
 
 (3) Wherethe defendant pleads guilty to a capital offence, a plea of notguilty shallbe recorded for him.
 
-Amending charge where defendantpleads guilty to offence not charged
+### Amending charge where defendantpleads guilty to offence not charged
 
 275. Without prejudice to other provisions ofthis Act, where the defendant pleads guilty to an offence not contained in the charge orinformation onwhich hewas arraigned, the Court shall direct theprosecution to amend the chargeor information accordingly to include the admitted offence, in which case, a fresh plea of the defendantshall betaken onthe amended charge or information.
 
-Failure to plead due to malice orotherwise
+### Failure to plead due to malice orotherwise
 
 276. (1) 'Where the defendant, when called upon to pleadremains silent or refuses toanswer, the Court shall enter aplea of not guilty on his behalf.
 
@@ -3450,7 +3450,7 @@ Failure to plead due to malice orotherwise
 
 (4) Where the court finds that the defendantis of unsound mind, the provisions of this Act in relation topersons of unsound mind shall apply.
 
-Pleas: autrefois acquit or convictpardon
+### Pleas: autrefois acquit or convictpardon
 
 277. - (1) Adefendant against whom a charge orinformation is filed may plead that
 
@@ -3462,9 +3462,9 @@ Pleas: autrefois acquit or convictpardon
 
 (3) Where the Court holds that the facts alleged by the defendant do not prove the bailor requiring a greater amount, a court may, on application being made by theAttorney-General of the Federation, issue awarrant for the arrest of the defendant and, aftergiving the defendant an opportunity of being heard,may commit himto prison to await trial, or admit him to bail forthe same or an increased amount.
 
-### PART 29 - PERSONS OFUNSOUND MIND
+## PART 29 - PERSONS OFUNSOUND MIND
 
-Procedure when defendant is suspectedto be of unsound mind
+### Procedure when defendant is suspectedto be of unsound mind
 
 278.(1) Where in the course of acriminal trial, the court has reason to suspectthe mental capacity or soundness of mind of adefendant, byvirtue of which he is unable to standtrial or defend himself, the Court shallorder the medical examination of the defendant's mental state orsoundness of mind.
 
@@ -3488,7 +3488,7 @@ Report from medical officer
 
 2 79. Where the medical officer or such officer in charge of the asylum or other suitable place to whichthe defendant is referred forobservation under the provisions of this section fails tosubmit a report as provided in section 278 (4) and(7) of this Act within the period stipulated inthose sub sections, the court may discharge the person, or shallrelease him on bail in accordance with theprovisions ofthis Act relating to bail.
 
-Certificate of medical officer
+### Certificate of medical officer
 
 280. (1) Where the medical officercertifies thatthe defendant is of:
 
@@ -3518,47 +3518,47 @@ Release of defendant of unsound mindpending investigation or trial
 
 (5) Pending the orderof the Attorney-General of the Federation, thedefendant, maybe committed to an asylum or other suitable placeof custody for safe custody.
 
-Resumption of proceedings or trial
+### Resumption of proceedings or trial
 
 282. Where a proceeding or trial is postponedunder section 278 or 279 of this Act, thecourt may at any time re-open the proceeding orre-commence the trial and require thedefendant to appear or be brought before the court,
 
-Resumption of proceedings afterrelease under section 281
+### Resumption of proceedings afterrelease under section 281
 
 283. Where the defendant has been released under section 281 ofthis Act, the court may at any time require the defendant to appear or be brought before it and may againproceed with the proceeding ortrial.
 
-Where defendant appears to have beenof unsound mind
+### Where defendant appears to have beenof unsound mind
 
 284. Where the defendantappears tobe ofunsound mind at thetime of any remandor similarpre-trial proceedings before acourt, andthe issue ofthe state of soundness of mind of the defendant isin issue, being a defence to the main offence for which he is mindarrested relating to insanity or intoxication, the court shall proceedto deal with thedefendant inaccordance with sections 278 to291 ofthis Act andshall not make anyfinding offact inrelation tosuch defence that the defendant is open to plead at histrial for the offence.
 
-Safe custody of defendant discharged
+### Safe custody of defendant discharged
 
 285. Where the finding statesthat the defendant committed the act alleged, the court beforewhich thetrial has been held shall,where the actwould have but forthe finding ofincapacity constitutedan offence, order theperson tobe kept insafe custody in such place and manner as the courtthinks fitand shall, within 31 daysof the order, report the case for an order of theAttorney-General of the Federation.
 
-Order of the Attorney-General inpursuance to section 285
+### Order of the Attorney-General inpursuance to section 285
 
 286.(1)The Attorney-General of theFederation may at his discretionorder the defendantto be confined pursuance to section 285 in a mental health asylum,prison or other suitable place of safecustody.
 
 (2) In exercising thisdiscretion, theAttorney-General of the Federation shall ensure that the defendantis placed insuch facilityas to afford himadequate care at theexpense of the State.
 
-Observation of prisoners of unsoundmind
+### Observation of prisoners of unsoundmind
 
 287. Where a defendant is confined undersections 281 (3) and (5), 285or 286 of this Act, the medical officerof the prison, where such defendantis confined ina prison, orthe medical officerattached to the asylum or otherfacility, where he is confined in any asylum or such facility shall keep him under observationin order to ascertain hisstate of mind and such medical officer shall make aspecial report for theinformation of the Attorney-General of the Federation as tothe state of mind of suchdefendant atthat time or times as the Attorney-General of theFederation shall require.
 
-Procedure when defendant of unsoundmind is reported to be able to make his defence
+### Procedure when defendant of unsoundmind is reported to be able to make his defence
 
 288. Where a defendant is, under theprovisions of section 279 of thisAct, confined in a prison, asylum or other facility and is certified by the medicalofficer towhom thecase is referred for his report to be capable ofmaking his defence, the defendant shall be takenbefore the court at such time as thecourt appoints, and the court shallproceed with the trial orproceeding, asthe case may be, and the certificate shall bereceivable as evidence.
 
-Procedure where defendant of unsoundmind is reported fit for discharge
+### Procedure where defendant of unsoundmind is reported fit for discharge
 
 289.(1) Where the medical officer ofa prison or the medical officerattached to an asylum or other facility in which adefendant is confined under sections 281, 285 or286 of this Act certifies that the defendant inhis judgment may be discharged withoutthe danger of him causing injury to himself or toany other person, the Attorney- General of the Federationmay, on the receipt of that report, order thedefendant to be discharged or to be detained incustody or in prison or to be in custody or betransferred to an asylum where he has not alreadybeen sent to an asylum.
 
 (2) Where the Attorney-General of theFederation orders a defendant to betransferred to an asylum, he may appoint twomedical officers to report on the state of mind ofthe defendant and on any other facts thecourt may require, and on receipt of thereport, the court may order his discharge ordetention as it thinks fit.
 
-Transfer from one place of custody toanother
+### Transfer from one place of custody toanother
 
 290. Where a defendant is confined in a prisonor an asylum, the Attorney-General of theFederation may direct his transfer from one prisonor asylum to any other prison or asylum as often as may be necessary or mayat any time orderfor his releasefrom detention as he may consider necessary.
 
-Delivery of defendant of unsound mindto care of relative
+### Delivery of defendant of unsound mindto care of relative
 
 291.(1)Where a relative or friend ofa defendant confined under section 281 or 286 ofthis Act desires that the defendant be deliveredover to his care and custody, the court may, onthe application of the relative orfriend and on his giving security to thesatisfaction of the court that the defendantdelivered shall be:
 
@@ -3572,17 +3572,17 @@ in its discretion, orderthe defendant to be delivered to the relative orfriend o
 
 (3) Sections 281 and 287 of this Act shallapply, with necessary modifications, to adefendant delivered to the care and custody of arelative or friend under thissection.
 
-Removal to another State
+### Removal to another State
 
 292. Where it is necessary to remove a prisonerto a prison or asylum under the provisions of thisPart, an order for the removal givenunder the provisions of this Part shall be sufficient authority for theremoval andthe detention of the prisoner in anyprison orsuch other place of detention within theFederation.
 
-### PART 30-DETENTION TIME LIMITS
+## PART 30 -DETENTION TIME LIMITS
 
-Application for remand or otherinterlocutory proceedings
+### Application for remand or otherinterlocutory proceedings
 
 293. (1) Asuspect arrestedfor an offence which a magistrate court has nojurisdiction to try shall, within a reasonable time ofarrest, bebrought before a magistrate courtfor remand.
 
-First Schedule
+## First Schedule
 
 (2) An application for remand under thissection shall be made ex parte and shall:
 
@@ -4730,7 +4730,7 @@ Default in payment of fine
 
 (a) the amount of the fine shall be at the discretion of the courtbut shallnot exceed the maximumfine authorised to be imposed by theMagistrate or underthe law by virtue of which he was appointed aMagistrate; and
 
-Fourth Schedule
+## Fourth Schedule
 
 (b) a term of imprisonment imposed indefault of payment of the fine shallnot exceed the maximum fixed in relation to theamount ofthe fine by thescale specified in the Fourth Schedule of thisAct.
 
@@ -4904,7 +4904,7 @@ Conditions attached to detention in asafe custody or suitable place other than p
 
 (3) The Attorney-General of the Federation mayat any time revoke or vary alicence and where a licence has beenrevoked, theperson to whom the licence relates shall proceed to such place as theAttorney-General of the Federation may directand if he fails to do so may be arrested withoutwarrant and taken to the place.
 
-### PART 42-DEPORTATION
+### PART 42 -DEPORTATION
 
 Meaning of deport
 
@@ -5210,7 +5210,7 @@ Confinement in rehabilitation andCorrectional Centre
 
 (3) A court may make an order directing that a child standing criminal trial beremanded atRehabilitation and Correctional Centre.
 
-### PART 45-PAROLE
+### PART 45 -PAROLE
 
 Court may direct release of prisonerbefore completion of sentence
 
@@ -5616,7 +5616,7 @@ Citation
 
 495. This Act may be cited as the Administrationof Criminal Justice Act, 2015.
 
-FIRST SCHEDULE
+## First Schedule
 
 FORMS
 
@@ -5852,9 +5852,7 @@ A. LIST OF ITEMS DETAINEDAND PLACE OF SUCH DETENTION
 
 9.
 
-10.
-
-B. LIST OF ITEMS RELEASEDTO THE OWNER(S)
+10. B. LIST OF ITEMS RELEASEDTO THE OWNER(S)
 
 1.
 
@@ -5874,9 +5872,7 @@ B. LIST OF ITEMS RELEASEDTO THE OWNER(S)
 
 9.
 
-10.
-
-WITNESSES
+10. WITNESSES
 
 ....................................
 
@@ -6330,7 +6326,7 @@ A. B. Take notice that you will betried onthe information of which this is a tru
 
 Also find attached is the"Information on Legal Representation" Form which you must completeand return to the Registry of thiscourt within 14 daysof service on you of this notice oftrial.
 
-SECOND SCHEDULE
+## Second Schedule
 
 CHARGES
 
@@ -6394,13 +6390,9 @@ Alternative charges on section 287,312 or317
 
 (3) That you on or about the............. day of ..........................at..................... committed theft bystealing ahorse theproperty of A. B. and thereby committed anoffence punishableunder section 287 of the Penal Code.
 
-(or)
+(or) Thatyou onor about the................day of .......................... 20........... at ........................ being entrustedwiththe said horse committed criminalbreach oftrust dishonestlymisappropriating it and therebycommitted anoffence punishable under section 312 of thePenal Code
 
-Thatyou onor about the................day of .......................... 20........... at ........................ being entrustedwiththe said horse committed criminalbreach oftrust dishonestlymisappropriating it and therebycommitted anoffence punishable under section 312 of thePenal Code
-
-(or)
-
-That you on or about the......... day of .......... 20.......................... at dishonestly receivedthe said horse knowing orhaving reason to believe that it was stolenproperty and therebycommitted an offence punishable under section317 of the Penal Code.
+(or) That you on or about the......... day of .......... 20.......................... at dishonestly receivedthe said horse knowing orhaving reason to believe that it was stolenproperty and therebycommitted an offence punishable under section317 of the Penal Code.
 
 UNDER CRIMINAL CODE 'WITH ONE HEAD
 
@@ -6482,7 +6474,7 @@ Secondly – That you, on the......................... day of...................
 
 Thirdly – That you, on the.......................day of..............................................at.......................stole(statethe thing stolen) which had been received by youfor and on account of C.D and thereby committed anoffence punishable under section(8) of theCriminal Code.
 
-THIRD SCHEDULE
+## Third Schedule
 
 INFORMATION PRECEDENT
 
@@ -6722,7 +6714,7 @@ A.B., on the ................... dayof ................... 20 ........ in the di
 
 Prior to the commission of the said offence, the said A.B. has been previously convicted ofburglary on the ...................dayof.............20........, at the Sessions held at...................
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 Section 420 (2) (b), 347 (I) (b), 413 (1), 425 and434 (b)
 

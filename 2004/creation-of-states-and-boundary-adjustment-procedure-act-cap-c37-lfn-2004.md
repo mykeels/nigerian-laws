@@ -4,7 +4,7 @@ CAP. C37 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Request and proposal
 
@@ -36,7 +36,7 @@ ARRANGEMENTOF SECTIONS
 
 11. Short title.
 
-SCHEDULE
+### Schedule
 
 Direction to hold a referendum to ascertain the wishes of personsin the area where the request for creation of a new State originated
 
@@ -48,11 +48,11 @@ An Act to regulate the procedure for the creation of new States and boundary adj
 
 [15th November, 1982] [Commencement. ]
 
-### PART I
+## PART I
 
 Request and proposal
 
-1. Requests
+### 1. Requests
 
 (1) A request for the creation of a new State or boundary adjustment within the Federal
 
@@ -74,7 +74,7 @@ Republic of Nigeria shall be in writing and shall be submitted to either the Pre
 
 (4) Notwithstanding the foregoing provisions, a request for the creation of a new State received prior to the commencement of this Act and accepted by the National Assembly as having satisfied the requirements of the Constitution shall be deemed to have been made in accordance with the provisions of this Act.
 
-2. Directions to Independent National Electoral Commission
+### 2. Directions to Independent National Electoral Commission
 
 (1) The National Assembly shall, where it is satisfied that a request so received has complied with section 8 (1) (a) of the Constitution of the Federal Republic of Nigeria 1999, direct the Independent National Electoral Commission by resolution to conduct a referendum of the area (where the demand for the creation of the new State originated) with respect to the said proposal.
 
@@ -86,17 +86,17 @@ Republic of Nigeria shall be in writing and shall be submitted to either the Pre
 
 [Form 1. Schedule.]
 
-### PART II
+## PART II
 
 Referendum
 
-3. Supervision of referendum
+### 3. Supervision of referendum
 
 (1) When the Independent National Electoral Commission receives the direction aforesaid it shall within three months there from, organise and supervise a referendum in the area demanding the creation of a new State.
 
 (2) The Independent National Electoral Commission shall make regulations with respect to the general conduct and regulation of a referendum under the provisions of this Act.
 
-4. Date and time of referendum
+### 4. Date and time of referendum
 
 (1) Subject to the provisions of this Act, the referendum shall be held on a day appointed by the Independent National Electoral Commission by notice published in the Gazette and in any other news media and the day so appointed (referred to as "the appointed day") shall not be before the expiration of one month beginning with the day of the first publication of the notice.
 
@@ -104,33 +104,33 @@ Referendum
 
 (3) For the purposes of the referendum, it shall be lawful to use the current register of voters in existence at the time of such referendum.
 
-5. Form of question at referendum
+### 5. Form of question at referendum
 
 The sole matter on which a voter shall be invited to cast his vote at the referendum shall be the question as to whether or not he agrees to the proposal to create the new State.
 
-6. Independent National Electoral Commission to issue certificate
+### 6. Independent National Electoral Commission to issue certificate
 
 (1) After the referendum has been held and the result ascertained, the Chairman of the Independent National Electoral Commission shall forthwith issue a certificate as prescribed in Form 2 in the Schedule to this Act, certifying the result of the referendum to the Clerk of the National Assembly.
 
 (2) The Independent National Electoral Commission shall also forthwith cause the result of the referendum to be published in the Gazette and in any other news media.
 
-7. Jurisdiction of State High Court
+### 7. Jurisdiction of State High Court
 
 (1) A State High Court shall have original jurisdiction to determine any question arising from or in connection with the organisation, conduct or result of the referendum.
 
 (2) For speedy disposal of such matters and any appeals arising there from, the Chief Justice of Nigeria may make special rules of court for the exercise of the jurisdiction conferred by this section.
 
-8. Expenses
+### 8. Expenses
 
 Any expenses certified by the Chairman of the Independent National Electoral Commission to be expenses incurred in respect of any referendum conducted under this Act, shall be charged upon the
 
 ConsolidatedRevenue Fund of the Federation.
 
-### PART III
+## PART III
 
 Transmission of certificate of result
 
-9. Transmission of certificate of results to States
+### 9. Transmission of certificate of results to States
 
 (1) Upon receipt of the certificate of a result of the referendum from the Independent National Electoral Commission and if the result shows that the proposal for the creation of the new State has been approved by at least a two-thirds majority of the people of the area who actually voted, then the
 
@@ -146,11 +146,11 @@ Federationwho shall cause it to be laid before the House for its consideration.
 
 (5) If the resolution is passed by two-thirds majority of members of each House of the National Assembly, the National Assembly shall proceed to enact a law creating the new State.
 
-### PART IV
+## PART IV
 
 Miscellaneous
 
-10. Interpretation
+### 10. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -166,11 +166,11 @@ In this Act, unless the context otherwise requires-
 
 "State"means a State of the Federal Republic of Nigeria.
 
-11. Short title
+### 11. Short title
 
 This Act may be cited as the Creation of States and Boundary Adjustments (Procedure) Act.
 
-SCHEDULE
+## Schedule
 
 [Section 2 (3).]
 
@@ -252,7 +252,7 @@ CREATION OF STATES AND BOUNDARY ADJUSTMENTS
 
 (PROCEDURE) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

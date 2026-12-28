@@ -4,151 +4,85 @@ CAP. P2 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
 Patents
 
-1.
+1. Patentable inventions
 
-Patentable inventions
+2. Right to patent
 
-2.
+3. Patent applications
 
-Right to patent
+4. Examination of application and grant of patent
 
-3.
+5. Form of grant, registration and publication
 
-Patent applications
+6. Rights conferred by patent
 
-4.
+7. Duration and lapse of patent
 
-Examination of application and grant of patent
+8. Surrender of patent
 
-5.
+9. Nullity of patent
 
-Form of grant, registration and publication
+10. Licences of right
 
-6.
-
-Rights conferred by patent
-
-7.
-
-Duration and lapse of patent
-
-8.
-
-Surrender of patent
-
-9.
-
-Nullity of patent
-
-10.
-
-Licences of right
-
-11.
-
-Compulsory licences and official use
+11. Compulsory licences and official use
 
 Designs
 
-12.
+12. Nature of industrial design
 
-Nature of industrial design
+13. Registrable designs
 
-13.
+14. Right to registration
 
-Registrable designs
+15. Applications for registration
 
-14.
+16. Examination of applications for registration
 
-Right to registration
+17. Registration and publication
 
-15.
+18. Applications under sealed cover
 
-Applications for registration
+19. Rights conferred by registration
 
-16.
+20. Duration and renewal of registration
 
-Examination of applications for registration
+21. Renunciation of registration
 
-17.
-
-Registration and publication
-
-18.
-
-Applications under sealed cover
-
-19.
-
-Rights conferred by registration
-
-20.
-
-Duration and renewal of registration
-
-21.
-
-Renunciation of registration
-
-22.
-
-Nullity of registration
+22. Nullity of registration
 
 General
 
-23.
+23. Contractual licences
 
-Contractual licences
+24. Assignments, transfers and joint ownership
 
-24.
+25. Infringement of rights
 
-Assignments, transfers and joint ownership
+26. Legal proceedings
 
-25.
+27. Foreign priority
 
-Infringement of rights
+28. Registration: miscellaneous provisions
 
-26.
+29. Effect against the State
 
-Legal proceedings
+30. Rules
 
-27.
+31. Repeals, and transitional and saving provisions
 
-Foreign priority
+32. Interpretation
 
-28.
+33. Short title
 
-Registration: miscellaneous provisions
-
-29.
-
-Effect against the State
-
-30.
-
-Rules
-
-31.
-
-Repeals, and transitional and saving provisions
-
-32.
-
-Interpretation
-
-33.
-
-Short title
-
-First Schedule
+### First Schedule
 
 Compulsory Licences and use of patents for service of government agencies
 
-Second Schedule
+### Second Schedule
 
 Transitional and saving provisions
 
@@ -696,7 +630,7 @@ Provided that, if there is no such direction in force, any matter required by th
 
 First Schedule Compulsory Licences and use of patents for service of government agencies
 
-### Part I
+## Part I
 
 Compulsory Licences
 
@@ -764,7 +698,7 @@ Compulsory Licences
 
 (c) the use in manufacture of a patented machine, by an effective and serious establishment existing in Nigeria on a scale which is adequate and reasonable in the circumstances.
 
-### Part II
+## Part II
 
 Use of Patents for service of government agencies
 
@@ -840,7 +774,7 @@ Use of Patents for service of government agencies
 
 "War" includes civil war.
 
-Second Schedule
+## Second Schedule
 
 Transitional and saving provisions
 
@@ -876,7 +810,7 @@ Transitional and saving provisions
 
 8. In this Schedule, "the former patents law" means the Registration of United Kingdom Patents Act.
 
-Subsidiary Legislation
+## Subsidiary Legislation
 
 1. Patents and Designs (Convention Countries) Order
 

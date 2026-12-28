@@ -4,7 +4,7 @@ CAP. N28 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the National Directorate of Employment.
 
@@ -62,11 +62,11 @@ An Act to establish the National Directorate of Employment and to charge it with
 
 [19th October, 1989] [Commencement.]
 
-1. Establishment of the National Directorate of Employment
+## 1. Establishment of the National Directorate of Employment
 
 There is hereby established a Directorate to be known as the National Directorate of Employment (in this Act referred to as “the Directorate”), which under that name shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Objectives of the Directorate
+## 2. Objectives of the Directorate
 
 The objectives of the Directorate shall be to—
 
@@ -78,7 +78,7 @@ The objectives of the Directorate shall be to—
 
 (d) implement any other policy as may be laid down, from time to time, by the Board established under section 3 of this Act.
 
-3. Establishment, membership and functions of the Board
+## 3. Establishment, membership and functions of the Board
 
 (1) There shall be constituted for the Directorate, a management board (in this Act referred to as “the Board”), which shall give guidelines for the management of the affairs of the Directorate.
 
@@ -130,7 +130,7 @@ The objectives of the Directorate shall be to—
 
 [Schedule.]
 
-4. Establishment of National Advisory Council for the Directorate
+## 4. Establishment of National Advisory Council for the Directorate
 
 (1) There is hereby established for the Directorate, a Council to be known as the National Advisory Council for the Directorate (in this Act referred to as “the Council”).
 
@@ -178,7 +178,7 @@ The objectives of the Directorate shall be to—
 
 (7) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters mentioned therein.
 
-5. Establishment, membership and functions of the State Advisory Committees
+## 5. Establishment, membership and functions of the State Advisory Committees
 
 (1) There shall be established to assist the Directorate in each State of the Federation, a State Advisory Committee of the Directorate (in this Act referred to as “the State Advisory Committee”).
 
@@ -206,7 +206,7 @@ The objectives of the Directorate shall be to—
 
 Director-General and other staff of the Directorate
 
-6. Director-General of the Directorate
+## 6. Director-General of the Directorate
 
 (1) There shall be an officer of the Directorate, to be known as the Director-General, who shall be appointed by the President on the recommendation of the Minister.
 
@@ -214,7 +214,7 @@ Director-General and other staff of the Directorate
 
 (3) The Director-General shall hold office on such terms and conditions as may be specified in his letter of appointment and on such other terms as may be determined, from time to time, by the President.
 
-7. Appointment of other staff of the Directorate
+## 7. Appointment of other staff of the Directorate
 
 (1) Without prejudice to section 6 of this Act, the Board may employ such other staff as may be required for the performance of the functions of the Directorate.
 
@@ -222,7 +222,7 @@ Director-General and other staff of the Directorate
 
 (3) The Board may, subject to such conditions as it may think fit, delegate any of its powers relating to the appointment of or the exercise of disciplinary control (including dismissal) over its employees to the Director-General or any employee of the Directorate.
 
-8. Provision of office facilities, etc.
+## 8. Provision of office facilities, etc.
 
 (1) The Directorate shall establish and maintain its headquarters in the Federal Capital Territory, Abuja, and offices in the capitals of the States.
 
@@ -232,13 +232,13 @@ Director-General and other staff of the Directorate
 
 Financial provisions
 
-9. Power to accept gifts
+## 9. Power to accept gifts
 
 (1) The Directorate may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Directorate shall not accept any gift if the conditions attached by the person or organisation making the gift to the acceptance thereof, are inconsistent with the functions of the Directorate.
 
-10. Borrowing power
+## 10. Borrowing power
 
 (1) The Directorate may, with the consent of the Minister or in accordance with the general authority issued in that behalf by the Minister, borrow, by way of loan or overdraft from any source, any monies required by the Directorate for meeting its obligations and discharging its functions under this Act.
 
@@ -246,7 +246,7 @@ Financial provisions
 
 (3) The terms and conditions of lending any money under subsection (2) of this section shall be as approved by the Board, from time to time.
 
-11. Establishment of fund of the Directorate
+## 11. Establishment of fund of the Directorate
 
 (1) The Directorate shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Directorate.
 
@@ -258,17 +258,17 @@ Financial provisions
 
 (c) all monies raised by the Directorate by way of loan or overdraft in accordance with section 10 of this Act.
 
-12. Power to invest funds
+## 12. Power to invest funds
 
 The Directorate may, with the prior approval of the Minister, invest in any manner authorised by law, such of its funds as is not immediately required for its use.
 
-13. Annual estimates, accounts and audit
+## 13. Annual estimates, accounts and audit
 
 (1) The Board shall cause to be prepared and submitted to the Minister not later than 30 September in each year or such other time as maybe directed by the Minister, an estimate of the expenditure and revenue of the Directorate during the next succeeding financial year.
 
 (2) The Directorate shall cause to be kept proper accounts and proper records in relation thereto and when certified by the Board, such accounts shall be audited by an auditor appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-14. Annual reports
+## 14. Annual reports
 
 (1) The Board shall, not later than 30 July in each year, submit to the Minister a report on the activities of the Directorate and its administration during the immediately preceding year and shall include in such report the audited accounts of the Directorate and the auditor’s report thereon.
 
@@ -276,23 +276,23 @@ The Directorate may, with the prior approval of the Minister, invest in any mann
 
 Miscellaneous and supplementary provisions
 
-15. Power of the Minister to give direction
+## 15. Power of the Minister to give direction
 
 The Minister may give to the Board direction of a general nature with respect to any of the functions of the Board or the Directorate, and it shall be the duty of the Board to comply with such directions or cause them to be complied with.
 
-16. Special committee of the Directorate
+## 16. Special committee of the Directorate
 
 (1) The Minister may, from time to time, constitute a committee to be known as the special committee of the Directorate for deliberation on special matters.
 
 (2) The Board shall prescribe the allowances payable to the organisations and persons elected as members of the special committee of the Directorate.
 
-17. Transitional provisions
+## 17. Transitional provisions
 
 (1) There shall, by virtue of this Act and without further assurance, be vested in the Directorate at the commencement of this Act all rights, interests, obligations and liabilities which immediately before the commencement of this Act were vested in an unincorporated body known as the National Directorate of Employment.
 
 (2) Any proceeding or cause of action pending or existing immediately before the commencement of this Act on behalf of or against the Directorate in respect of any right, interest, obligation or liability of the Directorate, may be commenced, continued or enforced for or against the Directorate to the same extent as if this Act had not been made.
 
-18. Application of Pensions Act
+## 18. Application of Pensions Act
 
 (1) It is hereby declared that service in the Directorate shall be approved service for the purposes of the Pensions Act, and accordingly, officers and other persons employed in the Directorate, shall in respect of their services in the Directorate be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension, gratuity or other retirement benefits in respect of that office.
 
@@ -300,7 +300,7 @@ The Minister may give to the Board direction of a general nature with respect to
 
 (2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by the Minister or other authority of the Government of the Federation (not being power to make regulations under section 23 thereof), is hereby vested in and shall be exercisable by the Directorate and not by any other person or authority.
 
-19. Interpretation
+## 19. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -318,11 +318,11 @@ In this Act, unless the context otherwise requires—
 
 “State Advisory Committees” means the State Advisory Committees of the Directorate, established in each of the States of the Federation and in the Federal Capital Territory, Abuja.
 
-20. Short title
+## 20. Short title
 
 This Act may be cited as the National Directorate of Employment Act.
 
-Schedule
+## Schedule
 
 PROCEEDINGS OF THE BOARD
 
@@ -398,7 +398,7 @@ Proceedings of the Council
 
 NATIONAL DIRECTORATE OF EMPLOYMENT ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

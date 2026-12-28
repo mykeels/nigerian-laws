@@ -4,7 +4,7 @@ CAP. F21 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Establishment of the Federal School of Surveying, etc.
 
@@ -72,7 +72,7 @@ Financial provisions
 
 23. Short title.
 
-SCHEDULE
+### Schedule
 
 FEDERAL SCHOOL OF SURVEYING ACT
 
@@ -82,15 +82,15 @@ An Act to establish the Federal School of Surveying to provide courses of instru
 
 [25th June, 1990] [Commencement.]
 
-### PART I
+## PART I
 
-1. Establishment of the Federal School of Surveying, etc.
+### 1. Establishment of the Federal School of Surveying, etc.
 
 (1) There is hereby established a school to be known as the Federal School of Surveying (in this Act referred to as the "School").
 
 (2) The School shall have perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Establishment and Composition of the Council of the School
+### 2. Establishment and Composition of the Council of the School
 
 (1) There is hereby established for the School a governing body which shall be known as the Council of the Federal School of Surveying (in this Act referred to as "the Council").
 
@@ -126,7 +126,7 @@ Surveyors-General of the States of the Federation;
 
 [Schedule.]
 
-3. Tenure of office
+### 3. Tenure of office
 
 (1) A member of the Council, other than an ex-officio member, may, by notice ad- dressed to the Council, resign his appointment.
 
@@ -136,11 +136,11 @@ Surveyors-General of the States of the Federation;
 
 (4) Members of the Council who are not public officers shall be paid out of moneys at the disposal of the Council such travelling and other expenses as the Council may, from time to time, with the approval of the Minister, determine.
 
-### PART II
+## PART II
 
 Functions and powers
 
-4. Functions of the School
+### 4. Functions of the School
 
 The functions of the School shall be to-
 
@@ -156,13 +156,13 @@ The functions of the School shall be to-
 
 (f) perform such other functions as in the opinion of the Council are necessary to promote the objectives of the School.
 
-5. Functions of the Council
+### 5. Functions of the Council
 
 (1) Subject to the provisions of this Act, the Council shall be responsible for the general management of the affairs of the School and in particular, for the control of the property and finances of the School.
 
 (2) The Council may do anything which in its opinion is calculated to facilitate the performance of its functions under this Act.
 
-6. Powers of the School
+### 6. Powers of the School
 
 The School shall have power to-
 
@@ -178,15 +178,15 @@ The School shall have power to-
 
 (f) accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift: Provided that the School shall not accept any gifts if the terms and conditions attached thereto are inconsistent with its functions under this Act.
 
-7. Directives by the Minister
+### 7. Directives by the Minister
 
 The Minister may give to the School directives of a general character or relating generally to matters of policy with regard to the exercise by the School of its functions under this Act and it shall be the duty of the School to comply with such directives.
 
-### PART III
+## PART III
 
 Staff of the School
 
-8. Appointment of the Rector of the School
+### 8. Appointment of the Rector of the School
 
 (1) The Minister shall appoint for the School a Rector who shall be the chief academic and administrative officer of the School.
 
@@ -200,7 +200,7 @@ Staff of the School
 
 (3) The Rector shall hold office on such terms and conditions as may be determined by the Minister and set out in his letter of appointment.
 
-9. Registrar and other staff of the School
+### 9. Registrar and other staff of the School
 
 (1) The Council shall appoint a Registrar who shall be the secretary to the Council and attend all the meetings of the Council.
 
@@ -212,7 +212,7 @@ Staff of the School
 
 (5) The power to appoint other categories of staff of the School shall be exercised by the Rector with the assistance of such committee as he may constitute for the purpose.
 
-10. Staff regulations
+### 10. Staff regulations
 
 (1) The Council may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the staff of the School and, without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -222,7 +222,7 @@ Staff of the School
 
 (2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the President and when so approved, they need not be published in the Gazette but the Council shall cause them to be brought to the notice of all affected persons in such a manner as it may, from time to time, determine.
 
-11. Pensions
+### 11. Pensions
 
 (1) Service in the School shall be approved service for the purposes of the Pensions Act.
 
@@ -230,11 +230,11 @@ Staff of the School
 
 (3) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Council and not by any other person or authority.
 
-### PART IV
+## PART IV
 
 Discipline
 
-12. Removal from office of staff of the School
+### 12. Removal from office of staff of the School
 
 (1) If it appears to the Council that the Rector, Deputy Rector or any other member of the academic or senior administrative or technical staff of the School should be removed from office or employment on the ground of misconduct or inability to perform the functions of his office, the Council shall make a recommendation to that effect to the Minister and, if the Minister approves the recommendation, the Council shall remove the person concerned from his office or employment.
 
@@ -242,7 +242,7 @@ Discipline
 
 (3) Other categories of staff shall, for the purposes of discipline, be subject to the authority of the Rector, so however that no member of such staff (except members who are daily paid) shall be removed from office without the approval of the Council and in exercise of his authority under this section, the Rector shall have power to appoint, in any case where he considers it appropriate so to do, a disciplinary panel of such number of members of the staff of the School as he may in his discretion determine for the purpose of advising him on any particular matter relating to discipline.
 
-13. Discipline of students
+### 13. Discipline of students
 
 (1) The Council may make rules providing for the Rector to conduct enquiries into alleged breaches of discipline (including lack of diligence) by students and such rules may make different provisions for different circumstances.
 
@@ -272,11 +272,11 @@ Discipline
 
 (10) In all cases under this section, the decision of the Council shall be final, unless reversed by the Minister, on appeal by the student.
 
-### PART V
+## PART V
 
 Academic Board
 
-14. Establishment of an Academic Board for the School
+### 14. Establishment of an Academic Board for the School
 
 (1) There is hereby established as an integral part of the School an Academic Board which shall consist of-
 
@@ -304,11 +304,11 @@ Academic Board
 
 (5) Subject to subsection (4) of this section, the Academic Board shall have the power to regulate its own procedure.
 
-### PART VI
+## PART VI
 
 Financial provisions
 
-15. Fund of the School
+### 15. Fund of the School
 
 (1) The School shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the School in the performance of its functions under this Act.
 
@@ -326,17 +326,17 @@ Financial provisions
 
 (f) donations and legacies accruing to the School from any source, for the general or special purposes of the School.
 
-16. Donations for particular purpose
+### 16. Donations for particular purpose
 
 (1) Donations of money to be applied for any particular purpose shall be placed to the credit of a special reserve account and may be invested in such securities or other investments as may be approved by the Minister, until such time as they may be expended in fulfilment of such purpose: Provided that the School shall not accept a donation for a particular purpose, if the terms and conditions attaching to such donation are inconsistent with the functions of the School under this Act.
 
 (2) The interest derived from the investments referred to in subsection (1) of this section, unless the terms of the donation otherwise require, shall be deemed to be revenue of the School.
 
-17. Payment into bank
+### 17. Payment into bank
 
 All sums of money received on account of the School shall be paid into such bank as may be approved by the Council for the credit of the School's general, current or deposit account; so however that the Council may invest, as it deems fit, any money not required for immediate use other than donations of money referred to in subsection (1) of section 16 of this Act.
 
-18. Annual estimate accounts and audit
+### 18. Annual estimate accounts and audit
 
 (1) The Council shall cause to be prepared, not later than 30 September in each year, an estimate of the expenditure and income of the School during the next succeeding year, and when prepared, they shall be submitted to the President.
 
@@ -344,15 +344,15 @@ All sums of money received on account of the School shall be paid into such bank
 
 (3) The accounts of the School shall be audited within six months after the end of each year by auditors appointed by the Council from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation; and the fees and expenses of the auditors generally shall be paid from the funds of the School.
 
-19. Annual report
+### 19. Annual report
 
 The Council shall, not later than 31 December in each year, submit to the President a report, in such form as the President may, from time to time, direct, on the activities of the School during the preceding year and shall include in such report the audited accounts of the School.
 
-### PART VII
+## PART VII
 
 Miscellaneous
 
-20. Power to make bye-laws
+### 20. Power to make bye-laws
 
 (1) The Council may, within the scope of its authority under this Act, make bye-laws relating to any internal domestic matters placed by this Act under its control and superintendence other than matters for which provision is to be made by standing orders under paragraph 1 (1) of the Schedule to this Act or in pursuance of paragraph 2 (2) of the said Schedule.
 
@@ -362,7 +362,7 @@ Miscellaneous
 
 (3) Nothing in subsection (2) of this section shall make it obligatory for the Council to publish any of the said bye-laws in the Gazette.
 
-21. Regulations
+### 21. Regulations
 
 The Council may, with the approval of the Minister, make regulations for giving effect to the provisions of this Act and without prejudice to the foregoing, regulations shall provide-
 
@@ -372,7 +372,7 @@ The Council may, with the approval of the Minister, make regulations for giving 
 
 (c) the certificates and diplomas which may be awarded by the School.
 
-22. Interpretation
+### 22. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -390,11 +390,13 @@ In this Act, unless the context otherwise requires-
 
 "staff'’ means all persons employed by the Council to serve at the School.
 
-23. Short title
+### 23. Short title
 
 This Act may be cited as the Federal School of Surveying Act.
 
-SCHEDULE [Section 2 (4).]
+## Schedule
+
+[Section 2 (4).]
 
 Proceedings of the Board
 
@@ -434,7 +436,7 @@ Miscellaneous
 
 FEDERAL SCHOOL OF SURVEYING ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

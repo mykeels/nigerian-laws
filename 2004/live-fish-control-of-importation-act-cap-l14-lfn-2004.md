@@ -4,7 +4,7 @@ CAP. L14 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Control of import of live fish.
 
@@ -24,7 +24,7 @@ An Act to regulate the importation of live fish; and for purposes connected ther
 
 [1st February, 1965] [Commencement.]
 
-1. Control of import of live fish
+## 1. Control of import of live fish
 
 No person shall import any live fish into Nigeria except-
 
@@ -34,7 +34,7 @@ No person shall import any live fish into Nigeria except-
 
 (c) in such other circumstances (if any) as may be prescribed.
 
-2. Licences
+## 2. Licences
 
 (1) The Minister may, on an application made in the prescribed manner and on payment of the prescribed fee, grant to the applicant a licence under this Act.
 
@@ -42,7 +42,7 @@ No person shall import any live fish into Nigeria except-
 
 (3) A licence shall not be transferable and may at any time be revoked, suspended or have its suspension removed by the Minister in the prescribed manner; but the revocation or suspension of a licence shall not affect the application of any conditions of the licence to any fish previously imported in accordance with the licence.
 
-3. Enforcement
+## 3. Enforcement
 
 (1) Any person who-
 
@@ -56,7 +56,7 @@ No person shall import any live fish into Nigeria except-
 
 (3) Any superior police officer or any officer of the Nigerian Custom Service not below the rank of Collector may, if he has reason to believe that an offence under this section has been committed with respect to any fish, seize and detain the fish with a view to instituting proceedings in respect of the offence; and any fish seized and detained in pursuance of this subsection shall be dealt with in the prescribed manner.
 
-4. Compensation
+## 4. Compensation
 
 (1) A person who suffers damage by reason of the seizure or detention of any fish or the dealing with it in the prescribed manner shall, unless the fish or the substance into which it has been converted is, or but for its destruction would have been, forfeited in pursuance of this Act, be entitled to receive adequate compensation from the Minister in respect of the damage; but except as provided by this subsection no compensation or damages shall be recoverable by such a person in consequence of the exercise of any power conferred by this Act.
 
@@ -64,7 +64,7 @@ No person shall import any live fish into Nigeria except-
 
 (3) Any sums required by the Minister for the purpose of paying compensation under this section shall be defrayed out of moneys provided by the National Assembly.
 
-5. Interpretation and saving, etc.
+## 5. Interpretation and saving, etc.
 
 (1) In this Act, unless the context otherwise requires-
 
@@ -82,7 +82,7 @@ This Act may be cited as Live Fish (Control of Importation) Act.
 
 LIVE FISH (CONTROL OF IMPORTATION) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

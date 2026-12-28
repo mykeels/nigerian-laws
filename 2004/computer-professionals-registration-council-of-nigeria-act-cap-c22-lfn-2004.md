@@ -4,9 +4,9 @@ CAP. C22 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I: Establishment, etc., of the Computer Professionals (Registration Council of Nigeria)
+### PART I : Establishment, etc., of the Computer Professionals (Registration Council of Nigeria)
 
 1. Establishment of the Computer Professionals (Registration Council of Nigeria).
 
@@ -16,11 +16,11 @@ ARRANGEMENT OF SECTIONS
 
 4. Membership of the Council.
 
-### PART II: Financial provisions
+### PART II : Financial provisions
 
 5. Fund of the Council.
 
-### PART III: The Registrar and the register
+### PART III : The Registrar and the register
 
 6. Registrarand other staff of the Council.
 
@@ -28,7 +28,7 @@ ARRANGEMENT OF SECTIONS
 
 8. Publicationof register and lists of corrections.
 
-### PART IV: Registration
+### PART IV : Registration
 
 9. Registration of members of the profession.
 
@@ -40,13 +40,13 @@ ARRANGEMENT OF SECTIONS
 
 13. Power to grant diplomas, etc.
 
-### PART V: Discipline
+### PART V : Discipline
 
 14. Establishmentof Disciplinary Committee and Investigating Panel.
 
 15. Penalties for unprofessional conduct, etc.
 
-### PART VI: Miscellaneous and general
+### PART VI : Miscellaneous and general
 
 16. Application of Act to certain persons.
 
@@ -66,7 +66,7 @@ ARRANGEMENT OF SECTIONS
 
 24. Short title.
 
-SCHEDULES
+### Schedules
 
 FIRST SCHEDULE: Supplementary provisions relating to the Council, qualification and tenure of office of members
 
@@ -80,7 +80,7 @@ An Act to establish the Computer Professionals (Registration Council of Nigeria)
 
 COMMENCEMENT [10th June, 1993]
 
-### PART I: Establishment, etc., of the Computer Professionals (Registration Council of Nigeria)
+## PART I : Establishment, etc., of the Computer Professionals (Registration Council of Nigeria)
 
 1 . Establishmentof the Computer Professionals (Registration Council of Nigeria)
 
@@ -90,7 +90,7 @@ COMMENCEMENT [10th June, 1993]
 
 (3) The Council shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Functionsof the Council
+### 2. Functionsof the Council
 
 (1) It shall be the duty of the Council to-
 
@@ -160,7 +160,7 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (c) Associate of the Computer Professionals (Registration Council of Nigeria) shall be "ACPN".
 
-3. Election of President and Vice-President of the Council
+### 3. Election of President and Vice-President of the Council
 
 (1) There shall be a President and a Vice-President of the Council, who shall be fellows of the profession, to be elected by the registered members and shall each hold office for a term of two years from the date of election.
 
@@ -170,7 +170,7 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (4) If the President or the Vice-President ceases to be a registered member of the profession he shall ipso facto cease to hold any office designated under this section.
 
-4. Membershipof the Council
+### 4. Membershipof the Council
 
 (1) The Council shall consist of the following members, being fellows, members, and associate members appointed, or elected as the case may be, as follows, that is-
 
@@ -194,9 +194,9 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (3) Regulationsmade by the Council with the approval of the Minister may provide for an increase or reduction in the membership of the Council and may make such amendments of subsection (1) of this section and the First Schedule to this Act as the Minister considers expedient for the purposes of or in consequence of the increase or reduction.
 
-### PART II: Financial provisions
+## PART II : Financial provisions
 
-5. Fund of the Council
+### 5. Fund of the Council
 
 (1) There shall be established for the Council a fund which shall be managed and controlled by the Council.
 
@@ -220,9 +220,9 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (6) The Council shall prepare and submit to the Minister not later than twelve months after its establishment and once in each year thereafter, a report on its activities during the last preceding year and shall include in the report a copy of the audited accounts of the Council for that year and of the auditor's report thereon.
 
-### PARTIII: The Registrar and the register
+## PART III : The Registrar and the register
 
-6. Registrarand other staff of the Council
+### 6. Registrarand other staff of the Council
 
 (1) It shall be the duty of the Council to appoint a fit and proper person, who shall be a registered member with not less than ten years' post-call experience, to be the Registrar for the purposes of this Act, and such other persons as the Council may, from time to time, think necessary.
 
@@ -236,7 +236,7 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (6) The Registrar and other staff of the Council shall hold office on such terms and conditions as the Council may determine.
 
-7. Registrationof members
+### 7. Registrationof members
 
 (1) It shall be the duty of the Registrar to prepare and maintain, in accordance with rules made by the Council, a register of names, addresses and approved qualifications and of such other particulars as may be specified in the rules of all persons who are entitled, in accordance with the provisions of this Act, to be registered as members of the profession.
 
@@ -286,7 +286,7 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (b) upon the expiration of that period sends in the like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the register but the Council may for any reason which seems to it to be sufficient direct the Registrar to restore to the appropriate part of the register any particulars removed there from under this subsection.
 
-8. Publication of register and lists of corrections
+### 8. Publication of register and lists of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -302,9 +302,9 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (3) Where, in accordance with subsection (2) of this section, a person is in any proceedings shown to have been or not to have been registered at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be or not to be so registered.
 
-### PARTIV: Registration
+## PART IV : Registration
 
-9. Registration of members of the profession
+### 9. Registration of members of the profession
 
 (1) Subject to rules made under section 7 of this Act, a person shall be entitled to be registered as a member of the profession if-
 
@@ -328,7 +328,7 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (5) The Council shall, from time to time, publish in the Gazette particulars of qualifications for the time being acceptable for registration by the Council.
 
-10. Approval of qualifications, etc.
+### 10. Approval of qualifications, etc.
 
 (1) The Council may approve for the purposes of section 9 of this Act-
 
@@ -352,7 +352,7 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (b) not later than seven days before its publication, send a copy of the instrument to the Minister.
 
-11. Supervisionof instruction, etc.
+### 11. Supervisionof instruction, etc.
 
 (1) It shall be the duty of the members of the Council to keep themselves informed of the nature of-
 
@@ -366,17 +366,17 @@ Provided that the Council shall have power, from time to time, in its discretion
 
 (4) Notwithstanding the provisions of this section of this Act, the Council shall have responsibility to conduct its professional examinations.
 
-12. Signatoriesto certificates
+### 12. Signatoriesto certificates
 
 The President and the Registrar shall be joint signatories to a certificate awarded by the Council.
 
-13. Power to grant diplomas, etc.
+### 13. Power to grant diplomas, etc.
 
 The Council may arrange for the grant of diplomas, certificates and awards and for the participation in any scheme for the grant thereof jointly with other professional bodies.
 
-### PART V: Discipline
+## PART V : Discipline
 
-14. Establishmentof Disciplinary Committee and Investigating Panel
+### 14. Establishmentof Disciplinary Committee and Investigating Panel
 
 (1) There shall be established a body to be known as the Computer Professionals Disciplinary Committee (in this Act referred to as "the Disciplinary Committee") which shall be charged with the duty of considering and determining any case referred to it by the Investigating Panel established under subsection (3) of this section, and any other case of which the Disciplinary Committee has cognisance under the following provisions of this Act.
 
@@ -394,7 +394,7 @@ The Council may arrange for the grant of diplomas, certificates and awards and f
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-15. Penalties for unprofessional conduct, etc.
+### 15. Penalties for unprofessional conduct, etc.
 
 (1) Where-
 
@@ -428,15 +428,15 @@ The Council may arrange for the grant of diplomas, certificates and awards and f
 
 (10) A direction under this section for the removal of a person's name from the register, may prohibit an application under subsection (9) of this section by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) or as may be specified in the direction.
 
-### PART VI: Miscellaneous and general
+## PART VI : Miscellaneous and general
 
-16. Applicationof Act to certain persons
+### 16. Applicationof Act to certain persons
 
 (1) Any person not being a member of the Association who, but for this Act, would have been qualified to apply for and obtain membership of the Association may, within the period of six months from the commencement of this Act, apply to be registered as a member of the profession in such a manner as may be prescribed by the Council.
 
 (2) Where an application under subsection (1) of this section is approved by the Council, the applicant shall be registered, as the case may be, according to his qualification.
 
-17. When persons are deemed to practice as registered members of the profession
+### 17. When persons are deemed to practice as registered members of the profession
 
 Subject to paragraph (b) of this section, a person shall be deemed to practice as a registered member of the profession if, in consideration of remuneration received or to be received, and whether by himself or in partnership with any person, he-
 
@@ -446,7 +446,7 @@ Subject to paragraph (b) of this section, a person shall be deemed to practice a
 
 (c) renders any other service which may by regulations made by the Council, with the approval of the Minister, be designated as service constituting practice as a registered member of the profession.
 
-18. Rules as to articles, etc.
+### 18. Rules as to articles, etc.
 
 The Council may make rules for-
 
@@ -454,7 +454,7 @@ The Council may make rules for-
 
 (b) thesupervision and regulation of the engagement, training and transfer of such persons.
 
-19. Provision of the library facilities, etc.
+### 19. Provision of the library facilities, etc.
 
 (1) The Council shall-
 
@@ -464,7 +464,7 @@ The Council may make rules for-
 
 (2) It shall be the duty of the person in charge of each university or other institution of higher learning in Nigeria having a faculty by whatever name called, at which there is held a course of training in computer science or computer technology for persons who are seeking to become registered under this Act to furnish to the Registrar, not later than the 31st day of March in every year, a list of the names, and such other particulars as the Council may specify, of all persons who attended any such courses at the institution in question at any time during the last preceding year.
 
-20. Powers of the Minister to give directives to the Council
+### 20. Powers of the Minister to give directives to the Council
 
 (1) The Minister may give to the Council directives of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions and it shall be the duty of the Council to comply with the directives.
 
@@ -480,13 +480,13 @@ The Council may make rules for-
 
 (3) Rules, when made, shall, if the President of the Council so directs, be published in the Federal Gazette.
 
-21. Regulations
+### 21. Regulations
 
 (1) Any regulations, made under this Act shall be published in the Federal Gazette as soon as may be after they are made; and a copy of any such regulations shall be sent to the Minister not later than seven days before they are so published.
 
 (2) Rules made for the purposes of this Act, shall be subject to confirmation by the registered members at its next general meeting or at any special meeting of the registered members convened for the purpose, and if then annulled shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rules.
 
-22. Offencesand penalties
+### 22. Offencesand penalties
 
 (1) Any person who, for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -512,7 +512,7 @@ The Council may make rules for-
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to have committed that offence and shall be liable to be proceeded against and punished accordingly.
 
-23. Interpretation
+### 23. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -536,13 +536,15 @@ In this Act, unless the context otherwise requires-
 
 "Register" means the register maintained in pursuance of section 6 of this Act.
 
-24. Short title
+### 24. Short title
 
 This Act may be cited as the Computer Professionals (Registration Council of Nigeria)Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 4 (2).]
+## First Schedule
+
+[Section 4 (2).]
 
 Supplementary provisions relating to the Council, qualifications and tenure of office of members
 
@@ -620,7 +622,7 @@ Miscellaneous
 
 10. Any member of the Council, and any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Councilor a committee thereof, shall forthwith disclose his interest to the President of the Council, as the case may be, and shall not vote on any question relating to the contract orarrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 14 (5).]
 
@@ -682,7 +684,7 @@ Miscellaneous
 
 10. Any expenses of the Disciplinary Committee or the Investigating Panel shall be defrayed by the Council.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 NoSubsidiary Legislation
 

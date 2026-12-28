@@ -4,7 +4,7 @@ CAP. N38 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Establishment, etc., of the National Eye Centre
 
@@ -70,15 +70,15 @@ An Act to establish the National Eye Centre at Kaduna for the prevention and cur
 
 [20th August, 1979] [Commencement.]
 
-Establishment, etc. of the National Eye Centre
+## Establishment, etc. of the National Eye Centre
 
-1. Establishment of the National Eye Centre
+## 1. Establishment of the National Eye Centre
 
 (1) There is hereby established at Kaduna, a centre by the name of the National Eye Centre (in this Act referred to as “the Centre”), which shall be a body corporate with perpetual succession and a common seal.
 
 (2) The Centre shall be a hospital, specialising in ophthalmology, with facilities for the training of ophthalmic personnel at all levels.
 
-2. Functions of the Centre
+## 2. Functions of the Centre
 
 (1) The functions of the Centre shall be to provide as part of the hospital and specialist services, services in connection with the diagnosis and treatment of diseases or defects of the eye, supply of optical appliances and other supplementary ophthalmic services.
 
@@ -106,7 +106,7 @@ Establishment, etc. of the National Eye Centre
 
 (d) do anything in connection with or incidental to the functions conferred on it by this Act.
 
-3. Constituent parts of the Centre
+## 3. Constituent parts of the Centre
 
 The Centre shall be constituted as follows, that is to say—
 
@@ -120,7 +120,7 @@ The Centre shall be constituted as follows, that is to say—
 
 (e) all students of the Centre.
 
-4. The Management Board
+## 4. The Management Board
 
 (1) There is hereby established for the Centre, a board to be known as the National Eye Centre Management Board (in this Act referred to as “the Board”), which shall have general responsibility for the government of the Centre and shall consist of—
 
@@ -146,7 +146,7 @@ The Centre shall be constituted as follows, that is to say—
 
 [Schedule.]
 
-5. Tenure of office of the Chairman and members of the Board
+## 5. Tenure of office of the Chairman and members of the Board
 
 (1) The Chairman and any other member of the Board (not being an ex-officio member), shall hold office for a period of three years and shall be eligible for re-appointment for a further period of three years:
 
@@ -174,7 +174,7 @@ Provided that members of the Board appointed under paragraph (d) of section 4 (1
 
 (6) Any member of the Board other than an ex-officio member may, by notice to the Board, resign his appointment.
 
-6. General duty of the Board
+## 6. General duty of the Board
 
 (1) The Board shall be the governing body of the Centre and shall be charged with the general control and superintendence of the policy, finances and property of the Centre, including its public relations.
 
@@ -192,13 +192,13 @@ Provided that members of the Board appointed under paragraph (d) of section 4 (1
 
 (5) Subject to this Act, the Board shall have power to do anything, which in its opinion, is calculated to facilitate the carrying out of its functions under this Act.
 
-7. Powers of the Board in relation to management, etc., of the Centre staff
+## 7. Powers of the Board in relation to management, etc., of the Centre staff
 
 The Board shall be responsible for laying down general policies and guidelines relating to the management of the affairs of the Centre, including the management of the hospital and the provision of facilities relating to the training of all categories of ophthalmic personnel and it shall be the duty of the Director to execute such policies and to keep within such guidelines.
 
 Staff
 
-8. The Director
+## 8. The Director
 
 (1) Subject to the provisions of this section, the Director shall be appointed or removed from his office by the President.
 
@@ -210,7 +210,7 @@ Staff
 
 (5) Subject to this section, the Director shall be the chief executive officer of the Centre and in addition to any other function conferred on him by this Act, have the general function of directing the day-to-day activities of the Centre.
 
-9. Appointment, etc., of other staff
+## 9. Appointment, etc., of other staff
 
 (1) The senior members of the clinical, administrative and technical staff of the Centre shall be appointed by the Board on the recommendation of a committee, to be known as the Appointments and Promotions Committee, set up under the provisions of paragraph 4 (3) of the Schedule to this Act.
 
@@ -220,7 +220,7 @@ Staff
 
 (3) The power to appoint all other categories of staff to hold or act in offices in the Centre (including power to make appointments on promotion and transfer and to confirm, dismiss or exercise other disciplinary control over persons holding or acting in such offices), shall be exercised by the Director acting on the recommendation of the Junior Staff Appointments and Promotions Committee, constituted under paragraph 4 (4) of the Schedule to this Act.
 
-10. Composition of the education committee
+## 10. Composition of the education committee
 
 The education committee shall consist of—
 
@@ -230,7 +230,7 @@ The education committee shall consist of—
 
 (c) the persons for the time being holding such offices in the Centre, as the Director may specify.
 
-11. Functions of the education committee
+## 11. Functions of the education committee
 
 The education committee shall have responsibility for the running of the academic affairs of the Centre including—
 
@@ -242,17 +242,17 @@ The education committee shall have responsibility for the running of the academi
 
 (d) effecting the affiliation of the Centre with universities and institutions, for the award of degrees, diplomas or fellowship to students, on the successful completion of the relevant courses.
 
-12. Candidacy for admission
+## 12. Candidacy for admission
 
 Where a candidate offers himself for admission as a postgraduate medical student under this Act, he shall satisfy the Board that he is a registered medical practitioner or that he is on the temporary or provisional register of medical practitioners of the Nigeria Medical Council.
 
-13. Power of the Minister to give directions
+## 13. Power of the Minister to give directions
 
 The Minister may give to the Board directions of a general character or relating generally to particular matters (but not to any individual person or case), with regard to the exercise by the Board of its functions under this Act, and it shall be the duty of the Board to comply with the directions, but no direction shall be given which is inconsistent with the duties of the Board under this Act.
 
 Finance and discipline
 
-14. Financial provisions
+## 14. Financial provisions
 
 (1) The Board shall establish a fund into which it shall pay—
 
@@ -266,17 +266,17 @@ Finance and discipline
 
 (4) The Centre shall keep proper accounts in respect of each financial year and proper records in relation to those accounts and shall cause its accounts to be audited as soon as may be, after the end of the financial year to which the accounts relate by a firm of auditors appointed, as respects that year, by the Board from the list and in accordance with the guidelines supplied by the Auditor-General of the Federation.
 
-15. Fees for services
+## 15. Fees for services
 
 The Board may, with the approval of the Minister, prescribe the scale of fees chargeable for hospital services provided by the Centre.
 
-16. Power to accept gifts
+## 16. Power to accept gifts
 
 (1) The Centre may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Board shall not accept any gift if the conditions attached by the person making the gift are inconsistent with the functions of the Board under this Act.
 
-17. Discipline of students
+## 17. Discipline of students
 
 (1) Subject to the provisions of this section, where it appears to the Director that any student of the Centre has been guilty of misconduct, the Director may, without prejudice to any other disciplinary powers conferred on him by regulations, direct—
 
@@ -300,7 +300,7 @@ The Board may, with the approval of the Minister, prescribe the scale of fees ch
 
 (7) Nothing in this section shall affect the provisions of any enactment relating to the discipline of medical practitioners, pharmacists, nurses or members of any other profession or calling.
 
-18. Removal and discipline of clinical, administrative and technical staff
+## 18. Removal and discipline of clinical, administrative and technical staff
 
 (1) If it appears to the Board that there are reasons for believing that any person employed as a member of the clinical, administrative or technical staff of the Centre, other than the Director, should be removed from his office or employment, the Board shall require the Director to—
 
@@ -344,7 +344,7 @@ The Board may, with the approval of the Minister, prescribe the scale of fees ch
 
 (7) Regulations made under subsection (6) of this section, need not be published in the Federal Gazette, but the Board shall bring them to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-19. Discipline of junior staff
+## 19. Discipline of junior staff
 
 (1) If any junior staff is accused of misconduct or inefficiency, the Director may suspend him for not more than three months and forthwith shall direct the Junior Staff Appointments and Promotion Committee appointed under the provisions of paragraph 3 (b) of the Schedule to this Act—
 
@@ -362,17 +362,17 @@ The Board may, with the approval of the Minister, prescribe the scale of fees ch
 
 Miscellaneous and supplementary
 
-20. Exclusion of discrimination on account of religion, race, etc.
+## 20. Exclusion of discrimination on account of religion, race, etc.
 
 No person shall be required to satisfy requirements as to any of the following matters, that is to say, race (including ethnic grouping), sex, place of birth or of family origin, or religious or political persuasion, as a condition to becoming or continuing to be a student at the Centre, the holder of any appointment or employment at the Centre or a member of anybody established by virtue of this Act; and no person shall be subjected to any disadvantage or accorded any advantage in relation to the Centre, by reference to any of those matters:
 
 Provided that nothing in this section shall be construed as preventing the Centre from imposing any disability or restriction on any of the aforementioned persons, where such person wilfully refuses or fails, on grounds of religious belief to undertake any duty generally and uniformly imposed on all such persons or any group of them which duty, having regard to its nature and the special circumstances pertaining thereto, is in the opinion of the Centre reasonably justifiable in the national interest.
 
-21. Annual reports
+## 21. Annual reports
 
 The Board shall prepare and submit to the President, through the Minister, not later than 30 June in each year, a report in such form as the Minister may direct on the activities of the Board during the immediately preceding year and shall include in such report a copy of the audited accounts of the Centre for that year and of the auditors’ report thereon.
 
-22. Interpretation
+## 22. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -386,11 +386,11 @@ In this Act, unless the context otherwise requires—
 
 “Student” means a person enrolled at an institution controlled by the Board, for the purpose of pursuing a course of instruction at the institution.
 
-23. Short title
+## 23. Short title
 
 This Act may be cited as the National Eye Centre Act.
 
-Schedule
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE BOARD, THE
 
@@ -460,7 +460,7 @@ Education Committee
 
 NATIONAL EYE CENTRE ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

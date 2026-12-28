@@ -4,111 +4,67 @@ CAP. L13 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-1.
+1. Establishment of the Librarians (registration, etc.) Council of Nigeria.
 
-Establishment of the Librarians (registration, etc.) Council of Nigeria.
+2. Functions of the Council.
 
-2.
+3. Membership of the Council.
 
-Functions of the Council.
+4. Qualifications and tenure of office of members.
 
-3.
+5. Financial provisions.
 
-Membership of the Council.
-
-4.
-
-Qualifications and tenure of office of members.
-
-5.
-
-Financial provisions.
-
-6.
-
-Power of Minister to give directives to the Council.
+6. Power of Minister to give directives to the Council.
 
 The Register
 
-7.
+7. Appointment of the registrar, preparation and maintenance of the register.
 
-Appointment of the registrar, preparation and maintenance of the register.
-
-8.
-
-Publication of register and list of corrections
+8. Publication of register and list of corrections
 
 Registration
 
-9.
+9. Registration of librarians.
 
-Registration of librarians.
+10. Approval of institutions and courses of training and qualification by the Council.
 
-10.
+11. Appeal to the Federal High Court.
 
-Approval of institutions and courses of training and qualification by the Council.
+12. Supervision of instruction and examinations leading to approved qualifications.
 
-11.
+13. Certificate of experience.
 
-Appeal to the Federal High Court.
+14. Certificate by the registrar to be evidence of registration, etc.
 
-12.
-
-Supervision of instruction and examinations leading to approved qualifications.
-
-13.
-
-Certificate of experience.
-
-14.
-
-Certificate by the registrar to be evidence of registration, etc.
-
-15.
-
-Registrar to notify the Association of entries in register.
+15. Registrar to notify the Association of entries in register.
 
 Professional Discipline
 
-16.
+16. Establishment of the Librarians Disciplinary Committee, etc.
 
-Establishment of the Librarians Disciplinary Committee, etc.
-
-17.
-
-Penalty for unprofessional conduct, etc.
+17. Penalty for unprofessional conduct, etc.
 
 Miscellaneous
 
-18.
+18. Offences.
 
-Offences.
+19. Entitlement to practice, etc.
 
-19.
+20. Regulations.
 
-Entitlement to practice, etc.
+21. Interpretation.
 
-20.
+22. Short title.
 
-Regulations.
+### Schedule
 
-21.
-
-Interpretation.
-
-22.
-
-Short title.
-
-Schedule
-
-First Schedule
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-Second Schedule
+### Second Schedule
 
 Supplementary provisions relating to the Disciplinary Committee and Investigating Panel
 
@@ -420,7 +376,7 @@ Miscellaneous
 
 22. This Act may be cited as the Librarians (Registration, etc.) Council of Nigeria Act.
 
-First Schedule
+## First Schedule
 
 Supplementary Provisions relating to the Council
 
@@ -460,7 +416,7 @@ Miscellaneous
 
 8. A person shall not, by reason only of his membership of the Council be treated as holding an office in the public service of the Federation or of any State thereof.
 
-Second Schedule
+## Second Schedule
 
 Supplementary Provisions relating to the Disciplinary Committee and Investigating Panel
 

@@ -4,7 +4,7 @@ CAP. E9 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Prohibition of hunting of or trading in wild animals.
 
@@ -24,13 +24,13 @@ ARRANGEMENT OF SECTIONS
 
 9. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Animals in relation to which international trade is absolutely prohibited
 
-SECOND SCHEDULE
+### Second Schedule
 
 Animals in relation to which international trade may only be conducted under licence
 
@@ -40,13 +40,13 @@ An Act to provide for the conservation and management of Nigeria's wild life and
 
 [20th April, 1985] [Commencement.]
 
-1. Prohibition of hunting of or trading in wild animals
+## 1. Prohibition of hunting of or trading in wild animals
 
 (1) As from the commencement of this Act, the hunting or capture of or trade in, the animal species specified in the First Schedule to this Act (being animal species threatened with extinction) is absolutely prohibited.
 
 (2) As from the commencement of this Act, no person shall hunt, capture, trade in or otherwise deal with an animal species specified in the Second Schedule to this Act (being animals which, though not necessarily now threatened with extinction, may become so threatened unless trade in respect of such species is controlled) except where he is in possession of a licence issued under this Act.
 
-2. Regulation of export and import of species specified in the Second Schedule
+## 2. Regulation of export and import of species specified in the Second Schedule
 
 (1) No person shall trade in any animal specified in the Second Schedule to this Act except where he complies with the following provisions, that is to say‐
 
@@ -84,7 +84,7 @@ An Act to provide for the conservation and management of Nigeria's wild life and
 
 (c) thespecimen shall not be used for a primarily commercial purpose.
 
-3. Permits and certificates
+## 3. Permits and certificates
 
 (1) A permit or certificate issued under the provisions of this Act shall be in such form as the Minister may prescribe and shall remain in force for a period of six months or such other period from the date of issue as the Minister may prescribe.
 
@@ -92,7 +92,7 @@ An Act to provide for the conservation and management of Nigeria's wild life and
 
 (3) A separate permit shall be required for each consignment of any specimen imported, exported or re‐exported under this Act.
 
-4. Alteration of Schedules and exemptions
+## 4. Alteration of Schedules and exemptions
 
 (1) TheMinister may by an order publish in the Federal Gazette‐
 
@@ -104,7 +104,7 @@ An Act to provide for the conservation and management of Nigeria's wild life and
 
 (3) In this section "captivity" includes confinement in any of the following places, that is, a laboratory, zoo or wild life rescue centre established under section 5 (3) of this Act.
 
-5. Penalties, forfeitures, etc.
+## 5. Penalties, forfeitures, etc.
 
 (1) Any person who, in contravention of the provisions of this Act, trades in, or is in possession of or otherwise deals with a specimen specified in the First and Second Schedules to this Act, shall be guilty of an offence and liable on conviction‐
 
@@ -150,7 +150,7 @@ An Act to provide for the conservation and management of Nigeria's wild life and
 
 (g) theuse of missiles containing detonators.
 
-6. Records
+## 6. Records
 
 The Minister shall cause to be maintained records of trade in any specimen in the First and Second Schedules to this Act and such records shall include‐
 
@@ -162,7 +162,7 @@ The Minister shall cause to be maintained records of trade in any specimen in th
 
 (d) whereapplicable, the size and sex of the specimens in question.
 
-7. Power to make regulations
+## 7. Power to make regulations
 
 The Minister may make regulations for all or any of the following purposes‐
 
@@ -184,7 +184,7 @@ The Minister may make regulations for all or any of the following purposes‐
 
 (i) generally for giving effect to the provisions of this Act.
 
-8. Interpretation
+## 8. Interpretation
 
 In this Act, unless the context otherwise requires‐
 
@@ -216,15 +216,15 @@ In this Act, unless the context otherwise requires‐
 
 (d) any animal or plant other than domesticated animals or usually cultivated plants.
 
-9. Short title
+## 9. Short title
 
 This Act may be cited as the Endangered Species (Control of International Trade and Traffic) Act.
 
 _______________
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 Form (CCB. 1)
 
@@ -478,7 +478,7 @@ EAGLES
 
 Falcons, kites, eagles, buzzards, sparrow-hawks and harriers
 
-SECOND SCHEDULE
+## Second Schedule
 
 Animals in relation to which international trade may only be conducted under licence
 
@@ -630,7 +630,7 @@ Family otidae
 
 ENDANGERED SPECIES (CONTROL OF INTERNATIONAL TRADE AND TRAFFIC) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

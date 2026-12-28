@@ -4,11 +4,11 @@ CAP. N54 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act [which Section 4 has been repealed by the Insurance Act, 2004] was enacted to establish the National Insurance Corporation of Nigeria, set out its functions, regulate its management and provide for other matters ancillary thereto.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Constitution and Functions of the Corporation
 
@@ -106,7 +106,7 @@ An Act to establish the National Insurance Corporation of Nigeria, set out its f
 
 Constitution and Functions of the Corporation
 
-Establishment and constitution of the Corporation.
+## Establishment and constitution of the Corporation.
 
 1. (1) There shall be for the purposes of this Act, a corporation to be known as the National Insurance Corporation of Nigeria (hereinafter in this Act referred to as "the Corporation") which shall be constituted in accordance with and shall have such powers and duties as are conferred on it by, or by virtue of the following provisions of this Act.
 
@@ -114,7 +114,7 @@ Establishment and constitution of the Corporation.
 
 (3) The Corporation may sue or be sued in its corporate name and may hold, acquire, and dispose of any property movable or immovable.
 
-Board of Directors.
+## Board of Directors.
 
 2. (1) The governing body of the Corporation shall be a the Board of Directors (hereinafter in this Act referred to as "the Board") which, subject to this Act, shall consist of not less than seven or more than nine directors of whom one director shall be appointed Chairman and one other director shall be the Managing Director appointed under section 21 of this Act, but in no circumstances shall the position of Chairman be held by the Managing Director.
 
@@ -124,7 +124,7 @@ Board of Directors.
 
 (4) TheBoard shall be responsible for the determination of the overall policy of the Corporation, and in particular with regard to the financial, economic and operational programs of the Corporation, and for ensuring the implementation of such policy; but the Board shall not in implementing such policy have or exercise any of the executive functions of the Corporation vested in the Managing Director pursuant to section 21 of this Act.
 
-Composition of the Board of Directors, etc.
+## Composition of the Board of Directors, etc.
 
 3. (1) The membership of the Board shall comprise-
 
@@ -166,25 +166,25 @@ Section 4 - Repealed by the Insurance Act, 2014
 
 (6) In this section, the expression "statutory corporation" means any body corporate (including a company in respect of which any government in Nigeria, Federal or State, holds a majority of shares, but excluding any other company incorporated under the Companies and Allied Matters Act or any enactment thereby repealed) established directly by or under any law in force in the Federation.]
 
-Corporation not to be exempt from taxation, etc.
+## Corporation not to be exempt from taxation, etc.
 
 5. (1) It is hereby declared that, subject to subsection (2) of this section, the Corporation shall be liable for taxation of any description (including liability for any duty, rate, levy or other charge whatsoever whether general or local, properly levied and payable).
 
 (2) Nothingin this section shall be construed to impose liability for company income tax upon the Corporation until such time as the amount in the general reserve fund of the Corporation is for the first time equal to twice the amount of the paid-up capital of the Corporation.
 
-General directions.
+## General directions.
 
 6. (1) The Minister may give to the Board directives of a general or of a special nature with regard to the exercise of the functions of the Corporation; and as the case may require, it shall be the duty of the Chairman, the Board and the Managing Director to comply with the directives unless matters of policy are in dispute and subsection (2) of this section applies.
 
 (2) In the application of subsection (1) of this section, where the Minister intends to initiate a policy affecting the exercise of the functions of the Corporation, he shall consult with the Chairman, and in the event of disagreement between the Minister and the Chairman over the implementation of that policy, the policy and any directive issued in that respect, shall stand suspended, so however that if any part of the policy so in dispute is severable from any other aspects of the policy not in dispute, the policy or the directive issued shall be suspended only in respect of the part in dispute; and thereafter the policy, or the part in dispute, so suspended shall, upon its being referred by the Minister to the National Council of Ministers, be affirmed, modified, or rejected by that Council, and the Council may give such directions thereon as it thinks fit.
 
-Corporation deemed to be a registered insurer.
+## Corporation deemed to be a registered insurer.
 
 7. (1) Without prejudice to subsections (1) and (2) of section 1 of this Act, and subject as hereinafter in this Act provided, the Corporation shall be deemed to be a company registered under the Insurance Act.
 
 (2) Accordingly,and in so far as the provisions of the Insurance Act are not inconsistent with those of this Act, the Corporation shall comply with the requirements of the Act aforesaid as if the Corporation were a company so registered, and that Act shall, in relation to the Corporation, have effect and be construed accordingly.
 
-Duty of registered insurer to furnish information.
+## Duty of registered insurer to furnish information.
 
 8. (1) It shall be the duty of every registered insurer to produce to any person authorised by the Registrar of Insurance, on production by that person, if so required, of a duty authenticated document showing his authority, such books of accounts, records and documents, and to supply copies of and extracts from such books, records and documents and to furnish such other information, as may reasonably be required for purposes of this Act.
 
@@ -192,7 +192,7 @@ Duty of registered insurer to furnish information.
 
 General financial provisions
 
-Share capital of the Corporation, etc.
+## Share capital of the Corporation, etc.
 
 9. (1) The share capital of the Corporation shall, subject to subsection (2) of this section, be Two Million Naira divided into Twenty Thousand shares of One Hundred Naira each, and the said shares shall on the commencement of this Act be deemed to be subscribed for, issued, and called up in full; and payment in respect of such call up shall be made by the holder of the shares at such times and in such manner as the National Council of Ministers may direct.
 
@@ -202,11 +202,11 @@ Share capital of the Corporation, etc.
 
 (4) The Accountant-General of the Federation shall, when authorised under this subsection by the Minister of Finance and Economic Development, charge to and issue out of the Consolidated Revenue Fund of the Federation (hereinafter in this Act referred to as "the Consolidated Revenue Fund") any sum required for making payment for shares in the Corporation taken up by the Federal Government.
 
-Liability of shareholder limited.
+## Liability of shareholder limited.
 
 10. The liability of any holder of shares in the Corporation shall be limited to the amount, if any, unpaid on the shares held by the holder.
 
-Declaration of dividend.
+## Declaration of dividend.
 
 11. No dividend shall be declared by the Board unless-
 
@@ -214,23 +214,23 @@ Declaration of dividend.
 
 (b) such dividend has been earned and has been approved by the Minister.
 
-Loan of Two Hundred Thousand Naira to the Corporation.
+## Loan of Two Hundred Thousand Naira to the Corporation.
 
 12. (1) The initial expenses and working capital of the Corporation shall be provided out of a loan to be granted to the Corporation by the Federal Government; and for that purpose, where the Minister of Finance and Economic Development is satisfied as to the amount he may authorise an advance by way of loan not exceeding Two Hundred Thousand Naira from the Contingency Fund of the Federation or such other fund as the Minister aforesaid may direct and the loan when so made shall bear interest at such rate as the Minister aforesaid may approve or require.
 
 (2) The Accountant-General of the Federation shall, as directed by the Minister of Finance and Economic Development under this section, issue out of the relevant fund of the Federation sums necessary for making the loan of Two Hundred Thousand Naira to the Corporation under subsection (1) of this section.
 
-Repayment of loan of Two Hundred Thousand Naira.
+## Repayment of loan of Two Hundred Thousand Naira.
 
 13. (1) The Corporation shall at such times and in such manner as the Minister of Finance and Economic Development with the approval of the National Council of Ministers may direct, repay the loan made to the Corporation under section 12 of this Act, together with interest at the rate prescribed.
 
 (2) Anysums received by way of repayment of the said loan or of interest thereon shall be paid into the Consolidated Revenue Fund.
 
-Borrowing powers.
+## Borrowing powers.
 
 14. Subject to any restriction imposed by this Act as to the amount thereof, the Corporation may, with the consent of the Minister given either generally or in any particular case, borrow by way of temporary accommodation from the Federal Government such sums as the Corporation may require in the exercise of its functions under this Act.
 
-Limit on borrowing.
+## Limit on borrowing.
 
 15. (1) Subject to the following provisions of this section, the Minister may by order direct that the aggregate of the amount outstanding in respect of the principal of any moneys borrowed by the Corporation shall not at any time exceed One Hundred Thousand Naira; and while such an order is in force, that aggregate amount shall not, except with the approval of the National Council of Ministers, exceed the sum so specified.
 
@@ -238,11 +238,11 @@ Limit on borrowing.
 
 (3) A person lending money to the Corporation shall not be bound to enquire whether the borrowing is within the power of the Corporation.
 
-General reserve fund.
+## General reserve fund.
 
 16. Without prejudice to the provisions of any enactment requiring the establishment of technical reserves by a registered insurer, the Corporation shall establish and maintain a general reserve fund out of the profits of the Corporation for meeting contingencies, depreciation of assets, for the liquidation of any debt or liability of the Corporation and for such other purposes as the Board may consider necessary for the proper functioning of the Corporation under this Act.
 
-Application of profits.
+## Application of profits.
 
 17. The profits of the Corporation in any financial year shall be applied in such manner as the Board may, with the approval of the Minister direct, and dividends on the shares of the Federal Government in the Corporation shall be paid into the Consolidated Revenue Fund.
 
@@ -250,13 +250,13 @@ Provisions relating to staff
 
 Provisions relating to staff
 
-Officers and servants of the Corporation, etc.
+## Officers and servants of the Corporation, etc.
 
 18. (1) Subject to sections 19 and 20 of this Act, there shall be in the employ of the Corporation such number of officers and servants as may appear expedient and necessary to the Board for the proper and efficient conduct of the business and functions of the Corporation.
 
 (2) Unlessotherwise precluded by this Act, the Corporation may exercise any of the powers and perform any of the functions and duties conferred and imposed on the Corporation by this Act through or by any of its officers and servants duly authorised by the Corporation in that behalf.
 
-Managing Director of the Corporation.
+## Managing Director of the Corporation.
 
 19. (1) There shall be an officer of the Corporation, to be known as the Managing Director who shall be appointed by the Minister, subject to the approval of the National Council of Ministers and the person so appointed shall-
 
@@ -266,7 +266,7 @@ Managing Director of the Corporation.
 
 (2) TheManaging Director shall be the chief executive of the Corporation and shall be responsible for the general administration of the Corporation, the execution of the policy of the Corporation and the transaction of its day-to-day business.
 
-Secretary of the Corporation.
+## Secretary of the Corporation.
 
 20. There shall be appointed by the Minister, subject to the approval of the National Council of Ministers, an officer of the Corporation to be known as the Secretary.
 
@@ -280,7 +280,7 @@ Secretary of the Corporation.
 
 (d) arranging for payment of fees and allowances, of meetings and all other matters affecting members of the Board, and he shall perform all other duties affecting the Corporation as may be specifically assigned to him by the Managing Director.
 
-Retirement benefit fund for employees of the Corporation.
+## Retirement benefit fund for employees of the Corporation.
 
 21. (1)The Board shall make rules for the establishment and maintenance of a fund to be known as the "National Insurance Corporation of Nigeria Pension and Welfare Fund" for providing pensions to employees of the Corporation, and in the case of injuries or death of such employees, for providing benefits to them or their dependents.
 
@@ -292,7 +292,7 @@ Accounts, Returns and Information
 
 Accounts, Returns and Information
 
-Accounts and audit.
+## Accounts and audit.
 
 22. (1) The Corporation shall keep proper accounts and proper records in relation thereto and shall, in respect of each financial year, prepare a balance sheet, a profit and loss account, revenue accounts, and other statements and abstracts, in accordance with the requirements of the Insurance Act.
 
@@ -304,7 +304,7 @@ Accounts and audit.
 
 (b) a detailed report (elsewhere in this Act referred to as "the full report") which shall set out detailed observations and recommendations of the auditors on all aspects of the operations of the Corporation for that year.
 
-Power of National Council of Ministers to give directions to auditors, etc.
+## Power of National Council of Ministers to give directions to auditors, etc.
 
 23. The National Council of Ministers may, in respect of any particular audit under this Act, if of opinion that it is in the public interest so to do, from time to time, give directions-
 
@@ -316,7 +316,7 @@ Power of National Council of Ministers to give directions to auditors, etc.
 
 and it shall be the duty of the auditors or other persons directed as aforesaid, to comply with those directions and to report to the Board accordingly.
 
-Returns by the Corporation.
+## Returns by the Corporation.
 
 24. (1) The Corporation shall within six months after the close of each financial year, furnish to the Minister and to the Registrar of Insurance-
 
@@ -336,57 +336,57 @@ and the Minister shall, as soon as may be after receipt thereof, lay before the 
 
 Legal proceedings
 
-25. Powerto call for information from the Corporation.
+## 25. Powerto call for information from the Corporation.
 
 Legal proceedings
 
-Limitation of suits against the Corporation, etc.
+## Limitation of suits against the Corporation, etc.
 
 26. (1) Notwithstanding anything in any other enactment, no suit against the Corporation, a director or any officer or servant of the Corporation for any act done in pursuance or execution or intended execution of any enactment or law, or of any public duties or authority, or in respect of any alleged neglect or default in the execution of such enactment or law, duties or authority, shall lie or be instituted in any court unless it is commenced within twelve months next after the act, neglect or default complained of or, in the case of a continuance of damage or injury, within twelve months next after the ceasing thereof.
 
 (2) No suit shall be commenced against the Corporation before the expiration of a period of one month after written notice of intention to commence the suit shall have been served upon the Corporation by the intending plaintiff or his agent; and the notice shall clearly and explicitly state the cause of action, the particulars of the claim, the name and place of abode of the intending plaintiff and the relief which he claims.
 
-Service of documents.
+## Service of documents.
 
 27. The notice referred to in section 26(2) of this Act and any summons, notice or other document required or authorised to be served upon the Corporation under the provisions of this Act or any other enactment or law may be served by delivering the same to the Chairman or the Managing Director of the Corporation, or by sending it by registered post addressed to the Managing Director at the principal office of the Corporation.
 
-Restriction on execution against the property of the Corporation
+## Restriction on execution against the property of the Corporation
 
 28. In any action or suit against the Corporation no execution or attachment or process in the nature thereof shall be issued against the Corporation, but any sums of money which may by the judgment of the court be awarded against the Corporation shall, subject to any directions given by the court where notice of appeal has been given by the- Corporation in respect of the said judgment, be paid by the Corporation from the general reserve fund of the Corporation.
 
-Indemnity of officers and servants of the Corporation.
+## Indemnity of officers and servants of the Corporation.
 
 29. Every director, agent, auditor, secretary, and other officer or servant for the time being of the Corporation shall be indemnified out of the assets of the Corporation against any liability incurred by him in defending any proceedings, whether civil or criminal, in which judgment is given in his favour, or in which he is acquitted, if any such proceeding is brought against him in his capacity as such director, agent, auditor, secretary or other officer or servant as aforesaid.
 
 Miscellaneous and General
 
-False information.
+## False information.
 
 30. If any person in giving any information for the purposes of this Act or any regulation thereunder, makes any statement which he knows to be false in a material particular, or recklessly makes any statement which is false in a material particular, he shall be guilty of an offence and liable on conviction to imprisonment for a term not exceeding Five years or to a fine of One Thousand Naira or to both such imprisonment and fine.
 
-Offences by body corporate.
+## Offences by body corporate.
 
 31. (1) Where an offence under this Act committed by any body corporate, including a registered insurer is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary or other similar officer of the body corporate, or any person who was purporting to act in any such capacity, he, as well as the body corporate, shall be guilty of that offence and liable to be proceeded against and punished accordingly.
 
 (2) Wherethe affairs of a body corporate established under any enactment are managed by its members, with or without directors, the expression "director" as used in subsection (1) of this section shall in proper case include any such member.
 
-Penalty for offences for which no other penalty is provided.
+## Penalty for offences for which no other penalty is provided.
 
 32. Any person who is guilty of an offence under this Act, or who contravenes or fails to comply with any provision of this Act, for which no other penalty is specifically provided, shall be liable on conviction to a fine not exceeding Five Thousand Naira and, if the default in respect of which he is so convicted is continued after the conviction he shall be liable to a further sum of Fifty Naira for each and every day during which the contravention or default continues and liability for such further sum shall commence from the day following the conviction, or from such day thereafter as the court may order.
 
-Application of Companies and Allied Matters Act.
+## Application of Companies and Allied Matters Act.
 
 33. The Minister may, from time to time, by order published in the Federal Gazette, apply to the Corporation any of the provisions of the Companies and Allied Matters Act not inconsistent with this Act, with any necessary modifications as he may prescribe, but otherwise nothing in the Companies and Allied Matters Act or any Act thereby repealed shall apply to the Corporation.
 
-Winding up of the Corporation.
+## Winding up of the Corporation.
 
 34. The Corporation shall not be wound up except by or under the authority of an Act.
 
-Regulations.
+## Regulations.
 
 35. Without prejudice to any other power of the Minister under this Act to make regulations for any special purposes, regulations may be made by the Minister generally for the purposes of this Act.
 
-Power of Board to make rules and by-laws.
+## Power of Board to make rules and by-laws.
 
 36. (1) The Board may make rules or bye-laws, not inconsistent with this Act or any regulations made there-under, for the general and efficient conduct of the business of the Corporation as an insurer, and without prejudice to the generality of the power so conferred rules or bye-laws may-
 
@@ -564,7 +564,7 @@ Miscellaneous
 
 17. A person shall not by reason only of his membership of the Board be treated as holding an office of emolument under the Government of the Federation or the Government of any State therein.
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 Exemption of Certain Classes of Insurance Business Order - under section 8(4)
 

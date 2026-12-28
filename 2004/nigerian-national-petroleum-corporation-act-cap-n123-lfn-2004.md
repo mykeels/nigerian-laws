@@ -4,11 +4,11 @@ CAP. N123 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to dissolve the Nigerian National Oil Corporation and to establish the Nigerian National Petroleum Corporation empowered to engage in all commercial activities relating to the Petroleum industry and to enforce all regulatory measures relating to the general control of the Petroleum sector through its Petroleum Inspectorate department.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### Part I - Establishment of the corporation
 
@@ -30,7 +30,7 @@ ARRANGEMENT OF SECTIONS
 
 9. Disposal of surplus funds.
 
-### Part II- Petroleum Inspectorate
+### Part II - Petroleum Inspectorate
 
 10. Petroleum Inspectorate.
 
@@ -64,11 +64,11 @@ ARRANGEMENT OF SECTIONS
 
 23. Short title and repeal.
 
-First Schedule
+### First Schedule
 
 Supplementary provisions relating to tenure of office, etc. of members of the board
 
-Second Schedule
+### Second Schedule
 
 Transitional provisions
 
@@ -82,11 +82,11 @@ An Act to dissolve the Nigerian National Oil Corporation and to establish the Ni
 
 [COMMENCEMENT 1st April 1977]
 
-### Part I - Establishmentof the Corporation.
+## Part I - Establishmentof the Corporation.
 
 Establishment of the corporation
 
-Establishment of the Nigerian National Petroleum Corporation.
+### Establishment of the Nigerian National Petroleum Corporation.
 
 1. (1) There shall be established a corporation by the name of the Nigerian National Petroleum Corporation (hereinafter in the Act referred to as "the Corporation") which shall be a body corporate with perpetual succession and a common seal and may sue or be sued in its corporate name.
 
@@ -104,7 +104,7 @@ Establishment of the Nigerian National Petroleum Corporation.
 
 (4) Thesupplementary provisions set out in the First Schedule to this Act shall have effect with respect to the tenure of office of the members of the Board (other than the Chairman), proceedings of the Board, certain duties of the members thereof and the other matters mentioned therein.
 
-Alternate Chairman.
+### Alternate Chairman.
 
 2. (1) There may be appointed by the President an Alternate Chairman who may, pursuant to any general or special delegation given in that behalf by the Minister exercise the powers conferred upon the Minister or Chairman under this Act:
 
@@ -112,13 +112,13 @@ Provided that nothing in the foregoing shall be construed as preventing the exer
 
 (2) Theprovisions of the Ministers' Statutory Powers and Duties (Miscellaneous Provisions) Act shall not apply to any delegation made under this section and the question whether any delegation has been made hereunder shall not be inquired into except at the instance of the Minister.
 
-Managing Director and Secretary.
+### Managing Director and Secretary.
 
 3. (1) There shall be appointed by the National Council of Ministers, a Managing Director of the Corporation who shall be the chief executive officer of the Corporation and shall, subject to Part II of this Act, be responsible for the execution of the policy of the Corporation and the day-to-day running of the Corporation's activities and its associated services.
 
 (2) Thereshall be appointed by the Corporation a Secretary to the Corporation who shall not be a member of the Board and who shall keep the records and conduct the correspondence of the Board and perform such other duties as the Chairman or Managing Director may from time to time direct.
 
-Staff generally.
+### Staff generally.
 
 4. (1) Subject to this Act, the Corporation may appoint staff such persons as members of staff of the Corporation as it generally considers necessary and may approve conditions of service, including provision for the payment of pensions.
 
@@ -128,7 +128,7 @@ Staff generally.
 
 (4) A person seconded under subsection (2) of this section may elect to be transferred to the staff of the Corporation, in which case any previous service in the public service concerned shall count as service for the purposes of pensions subsequently payable by the Corporation.
 
-General duties of the Corporation.
+### General duties of the Corporation.
 
 5. (1) Subject to the provisions of this Act, the Corporation shall be charged with the duty of-
 
@@ -198,7 +198,7 @@ General duties of the Corporation.
 
 9. The National Council of Ministers may issue to the Corporation such directions as it may think necessary as to the disposal of any surplus funds of the Corporation, and subject to any such directions, the Corporation may invest its funds and maintain a general reserve.
 
-### Part II - Petroleum Inspectorate
+## Part II - Petroleum Inspectorate
 
 10. (1) There shall be established a department to be known as the Petroleum Inspectorate which shall, subject to the other provisions of this Part, be an integral part of the Corporation.
 
@@ -220,7 +220,7 @@ and notwithstanding the foregoing, any regulatory function conferred on the Mini
 
 (2) Thereshall be appointed by the Corporation such other employees as may be necessary to assist the chief executive officer in the efficient discharge of the functions conferred on him under or pursuant to this Act.
 
-### Part III - Legal Proceedings
+## Part III - Legal Proceedings
 
 12. (1) Notwithstanding anything in any other enactment, no suit against the Corporation, a member of the Board or any employee of the Corporation for any act done in pursuance or execution of any enactment or law, or of any public duties or authority, or in respect of any alleged neglect or default in the execution of such enactment or law, duties or authority, shall lie or be instituted in any court unless it is commenced within twelve months next after the act, neglect or default complained of or, in the case of a continuance of damage or injury, within twelve months next after the ceasing thereof.
 
@@ -232,7 +232,7 @@ and notwithstanding the foregoing, any regulatory function conferred on the Mini
 
 15. Every member of the Board, agent, auditor or employee for the time being of the Corporation shall be indemnified out of the assets of the Corporation against any liability incurred by him in defending any proceedings whether civil or criminal, if any such proceeding is brought against him in his capacity as such member, agent, auditor or employee as aforesaid.
 
-### Part IV: Miscellaneous and Supplementary
+## Part IV : Miscellaneous and Supplementary
 
 16. (1) Oil pipelines and other installations belonging to the Corporation shall not be regarded as hereditaments or tenements to be valued for rating purposes; and for the purposes of this subsection, the expression "oil pipelines and other installations" includes oil rigs, refineries, power generating plants, pumping stations, tank farms and similar installations but does not include office or residential buildings.
 
@@ -392,7 +392,7 @@ Transitional provisions relating to the employees, assets and liabilities of the
 
 4. Notwithstandingthe dissolution of the old Corporation by section 23 of this Act but subject to such directions as may be issued by the Board, any person who immediately before the appointed day held office under the old Corporation shall, on the appointed day, be deemed to have been transferred to the new Corporation on terms and conditions not less favourable than those obtaining immediately before the appointed day; and service under the old Corporation shall be deemed to be service under the new Corporation for pensions purposes.
 
-### Part C: General
+## Part C : General
 
 5. Within the twelve months next after the making of this Act the Minister, if he thinks fit, may by order in the Federal Gazelle make additional transitional or saving provisions for the better carrying out of the objectives of this Schedule.
 

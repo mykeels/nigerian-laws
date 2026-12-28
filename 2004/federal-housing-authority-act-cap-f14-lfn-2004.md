@@ -4,7 +4,7 @@ CAP. F14 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment, etc., of Federal Housing Authority.
 
@@ -34,7 +34,7 @@ ARRANGEMENT OF SECTIONS
 
 14. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the powers, proceedings, etc., of the Board
 
@@ -44,13 +44,13 @@ An Act to establish the Federal Housing Authority as a Statutory Corporation and
 
 [1st October, 1973] [Commencement. ]
 
-1. Establishment, etc., of Federal Housing Authority
+## 1. Establishment, etc., of Federal Housing Authority
 
 (1) There is hereby established a body by the name of the Federal Housing Authority (hereinafter referred to as "the Authority") which shall be a body corporate with perpetual succession and a common seal.
 
 (2) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Authority and the other matters therein mentioned.
 
-2. Composition, etc., of Board of Directors of the Authority
+## 2. Composition, etc., of Board of Directors of the Authority
 
 (1) The affairs of the Authority shall be conducted by a board of directors of the Authority (hereinafter referred to as "the Board") which shall consist of the following-
 
@@ -64,7 +64,7 @@ An Act to establish the Federal Housing Authority as a Statutory Corporation and
 
 (2) A reference to a representative of a member of the Board in subsection (1) of this section shall be construed as a reference to any person duly appointed by that member to represent him at a meeting of the Board.
 
-3. Functions of the Authority
+## 3. Functions of the Authority
 
 The functions of the Authority shall be as follows-
 
@@ -74,7 +74,7 @@ The functions of the Authority shall be as follows-
 
 (c) the execution of such housing programmes as may be approved by the Government.
 
-4. Powers of the Authority
+## 4. Powers of the Authority
 
 (1) Subject to this Act, the Authority shall have power to do anything which in its opinion is calculated to facilitate the carrying out of its functions including (without prejudice to the generality of the foregoing) the power to-
 
@@ -100,13 +100,13 @@ The functions of the Authority shall be as follows-
 
 (3) The powers conferred on the Authority under this Act may be exercised by or through any employee or agent of the Authority authorised in that behalf by the Authority.
 
-5. Appointment of General Manager and Secretary
+## 5. Appointment of General Manager and Secretary
 
 (1) There shall be a General Manager of the Authority who shall be appointed by the President and shall be the Chief Executive Officer of the Authority and, subject to the directions of the Board, shall be responsible for the execution of the Authority's policies and the administration of its day-to-day business.
 
 (2) The Board may appoint a Secretary who shall not be a member of the Board and who shall keep the records and conduct the correspondence of the Board and perform such other duties of a similar nature as the Board or, as the case may be, the General Manager may, from time to time, direct.
 
-6. Staff
+## 6. Staff
 
 (1) The Board shall, subject to the provisions of this Act, have power-
 
@@ -128,11 +128,11 @@ The functions of the Authority shall be as follows-
 
 (b) that Act shall have effect as if that person's subsequent service with the Authority were service in that public service.
 
-7. Power of Minister to give directions to the Board
+## 7. Power of Minister to give directions to the Board
 
 The Minister may give to the Board directives of a general or special nature with respect to any of the functions of the Authority under this Act and it shall be the duty of the Board to comply with such directions.
 
-8. Financial provisions
+## 8. Financial provisions
 
 (1) The Authority shall maintain a fund which shall consist of such moneys as may-
 
@@ -146,11 +146,11 @@ The Minister may give to the Board directives of a general or special nature wit
 
 (4) The Authority shall as soon as may be after the end of the financial year to which the accounts relate, cause the accounts to be audited by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-9. Annual report
+## 9. Annual report
 
 The Authority shall submit to the President not later than 30 June in each financial year, a report of its activities during the preceding financial year, which shall include a copy of the audited accounts of the Authority for that year and a copy of the auditor's report thereon.
 
-10. Compulsory acquisition of land
+## 10. Compulsory acquisition of land
 
 (1) Whenever there is any hindrance to the acquisition by the Authority of any land required for any purpose of the Authority under this Act (including any failure by the Authority to reach agreement as to the amount to be paid in respect of the acquisition), the President, on the application of the Authority and after such enquiry as it may think fit, may declare that the land is required for the service of the Authority.
 
@@ -186,7 +186,7 @@ The Authority shall submit to the President not later than 30 June in each finan
 
 (b) in the case of customary land, the Governor of the State in which the land is situated, mortgage, charge, assign or otherwise alienate any land or any right of occupancy or other right in land vested in it under this section.
 
-11. Protection of land vested in the Authority
+## 11. Protection of land vested in the Authority
 
 (1) Property vested in the Authority shall not be liable to be acquired compulsorily under any enactment; and notwithstanding anything in any other enactment, no mining operations shall be carried on, in or under any land vested in the Authority or any land over which the Authority is entitled to rights of support for benefit of lands so vested, except with the prior approval in writing of the President.
 
@@ -200,11 +200,11 @@ In this subsection, "mining operations" includes prospecting for minerals, the g
 
 (3) This section binds the Government of the Federation and the Government of any State in the Federation.
 
-12. Protection of employees of the Authority
+## 12. Protection of employees of the Authority
 
 The Public Officers Protection Act shall apply to employees of the Authority in respect of anything done or omitted to be done in the course of their employment by the Authority.
 
-13. Interpretation
+## 13. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -224,11 +224,11 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with responsibility for Works and Housing.
 
-14. Short title
+## 14. Short title
 
 This Act may be cited as the Federal Housing Authority Act.
 
-SCHEDULE
+## Schedule
 
 [Section 1 (2).]
 
@@ -282,7 +282,7 @@ Supplementary provisions relating to the powers, proceedings, etc., of the Board
 
 FEDERAL HOUSING AUTHORITY ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

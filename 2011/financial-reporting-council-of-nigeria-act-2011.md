@@ -2,13 +2,13 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act repeals the Nigerian Accounting Standards Board Act, No.22 of 2003 and enacts the Financial Reporting Council of Nigeria charged with the responsibility for, among other things, developing and publishing accounting and financial reporting standards to be observed in the preparation of financial statement of public entities in Nigeria.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I—ESTABLISHMENT OF THE FINANCIAL REPORTING COUNCIL OF NIGERIA
+### PART I —ESTABLISHMENT OF THE FINANCIAL REPORTING COUNCIL OF NIGERIA
 
 1. Establishment of the Financial Reporting Council of Nigeria.
 
@@ -48,7 +48,7 @@ ARRANGEMENT OF SECTIONS
 
 19. Indemnity of Board members.
 
-### PART II—STAFF OF THE COUNCIL
+### PART II —STAFF OF THE COUNCIL
 
 20. Executive Secretary and other staff of the Council.
 
@@ -58,7 +58,7 @@ ARRANGEMENT OF SECTIONS
 
 23. Establishment of Directorate.
 
-### PART III—DIRECTORATES
+### PART III —DIRECTORATES
 
 24. Directorate of Accounting Standard-Private Sector.
 
@@ -78,7 +78,7 @@ ARRANGEMENT OF SECTIONS
 
 32. Memorandum of understanding and co-operation mechanism.
 
-### PART IV—FINANCIAL PROVISIONS
+### PART IV —FINANCIAL PROVISIONS
 
 33. Establishment of Fund of the Council.
 
@@ -96,7 +96,7 @@ ARRANGEMENT OF SECTIONS
 
 40. Exemption from tax.
 
-### PART V—REGISTRATION OF PROFESSIONALS
+### PART V —REGISTRATION OF PROFESSIONALS
 
 41. Registration of professionals.
 
@@ -114,7 +114,7 @@ ARRANGEMENT OF SECTIONS
 
 48. Sanctions on registered professionals.
 
-### PART VI—DIRECTORATE OF CORPORATE GOVERNANCE
+### PART VI —DIRECTORATE OF CORPORATE GOVERNANCE
 
 49. Establishment of Directorate of Corporate Governance.
 
@@ -122,7 +122,7 @@ ARRANGEMENT OF SECTIONS
 
 51. Functions of the Directorate of Corporate Governance.
 
-### PART VII—REVIEW AND MONITORING OF STANDARDS
+### PART VII —REVIEW AND MONITORING OF STANDARDS
 
 52. Review and monitoring of accounting and financial reporting standards.
 
@@ -156,7 +156,7 @@ ARRANGEMENT OF SECTIONS
 
 67. Referral to appropriate authorities.
 
-### PART VIII—LEGAL PROCEEDINGS
+### PART VIII —LEGAL PROCEEDINGS
 
 68. Limitation of suits against the officers of the Council.
 
@@ -166,7 +166,7 @@ ARRANGEMENT OF SECTIONS
 
 71. Indemnity of officers.
 
-### PART IX—MISCELLANEOUS
+### PART IX —MISCELLANEOUS
 
 72. Publication of Official Bulletin.
 
@@ -178,13 +178,13 @@ ARRANGEMENT OF SECTIONS
 
 76. Oath.
 
-### PART X—INTERPRETATIONS
+### PART X —INTERPRETATIONS
 
 77. Interpretation.
 
 78. Citation.
 
-SCHEDULE
+### Schedule
 
 FINANCIAL REPORTING COUNCIL OF NIGERIA ACT, 2011 ACT No. 6
 
@@ -194,9 +194,9 @@ Commencement: [3rd Day of June, 2011]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria—
 
-### PART I—ESTABLISHMENT OF THE FINANCIAL REPORTING COUNCIL OF NIGERIA
+## PART I —ESTABLISHMENT OF THE FINANCIAL REPORTING COUNCIL OF NIGERIA
 
-Establishment of the Financial Reporting Council of Nigeria.
+### Establishment of the Financial Reporting Council of Nigeria.
 
 1.—(1) There is established the Financial Reporting Council of Nigeria (in this Act referred to as “the Council”).
 
@@ -208,7 +208,7 @@ Establishment of the Financial Reporting Council of Nigeria.
 
 (3) The Council may acquire, hold or dispose of any property, moveable or immoveable, for the purpose of carrying out its functions.
 
-Establishment and Membership of the Board.
+### Establishment and Membership of the Board.
 
 2.—(1) There is established for the Council, a Board (in this Act referred to as “the Board”) which shall have overall control of the Council.
 
@@ -258,7 +258,7 @@ Establishment and Membership of the Board.
 
 (e) the Executive Secretary of the Council.
 
-Appointment and tenure of office of Chairman and members of the Board.
+### Appointment and tenure of office of Chairman and members of the Board.
 
 3.—(1) The Chairman shall be appointed by the President, on the recommendation of the Minister and the members shall be recommended by their various professional or statutory bodies to the Minister for appointment by the President.
 
@@ -270,7 +270,7 @@ Appointment and tenure of office of Chairman and members of the Board.
 
 provided that in appointing the Chairman and the Executive Secretary, due cognizance shall be taken to ensure fair representation of accounting bodies established by Acts of National Assembly.
 
-Disqualification from Membership.
+### Disqualification from Membership.
 
 4. A person shall not be appointed or continue to hold office as a member of the Board if—
 
@@ -284,7 +284,7 @@ Disqualification from Membership.
 
 (e) in the case of a person who possessed professional qualifications, he is disqualified or suspended, other than at his own request, from practicing his profession in any part of the world by an order of a competent authority made in respect of that member.
 
-Vacation of office.
+### Vacation of office.
 
 5.—(1) The seat of a member shall become vacant if—
 
@@ -302,13 +302,13 @@ Vacation of office.
 
 (2) A member of the Board may resign his appointment by a notice in writing, addressed to the President, and that member shall, on the date of receipt of the notice by the President, cease to be a member of the Board, or if the President is satisfied that it is not in the interest of the Board or in the interest of the public for the person appointed to continue in office, the president may on the recommendation of the Minister, notify the person in writing to that effect.
 
-Filling of vacancies.
+### Filling of vacancies.
 
 6.—(1) A vacancy of the seat of a member created by virtue of sections 4 and 5 shall be filled not later than 30 days from the date of the occurrence of the vacancy.
 
 (2) A person appointed under sub-section (1) of this section shall hold office for the remainder of the term for which the vacating member was appointed.
 
-Power of the Council.
+### Power of the Council.
 
 7.—(1) The Council shall have powers to do all things necessary for or in connection with the performance of its functions.
 
@@ -332,7 +332,7 @@ Power of the Council.
 
 (i) pronounceforfeiture, by Chief Executive Officers and Chief Financial Officers, of certain bonuses received from the company and profits realized from the sale of company shares owned by them, where the company is required to prepare an accounting restatement.
 
-Functions of the Council.
+### Functions of the Council.
 
 8.—(1) The Council shall—
 
@@ -374,11 +374,11 @@ Functions of the Council.
 
 (2) The Council may issue rules and guidelines for the purpose of implementing auditing and accounting standards.
 
-Emoluments.
+### Emoluments.
 
 9. The Chairman and members of the Board shall be paid such emoluments, allowances and benefits as the president may from time to time direct.
 
-Functions of the Board.
+### Functions of the Board.
 
 10. The Board shall—
 
@@ -398,7 +398,7 @@ Functions of the Board.
 
 (h) undertakeannual evaluation of its own performance, and that of its committees and operating bodies, against its objectives, including a review of the schedule of matters reserved to the Board.
 
-Objects of the Council.
+### Objects of the Council.
 
 11. The objects of the Council shall be to—
 
@@ -412,7 +412,7 @@ Objects of the Council.
 
 (e) harmonizeactivities of relevant professional and regulatory bodies as relating to Corporate Governance and Financial Reporting.
 
-Meetings of the Board.
+### Meetings of the Board.
 
 12.—(1) The Board shall meet at least once every 3 months and at such time and place as the Chairman shall determine subject to 14 days notice.
 
@@ -424,17 +424,17 @@ Meetings of the Board.
 
 (5) The Board shall set up such Committees for its efficient and effective functioning.
 
-Quorum for Board meetings.
+### Quorum for Board meetings.
 
 13.—(1) The quorum at a meeting of the Board shall not be less than one-third of the total number of members of the Board as at the date of the meeting.
 
 (2) The quorum of any Committee set up by the Board (except the Technical and Oversight Committee and the Finance and General Purposes Committee) shall be as may be determined by the Governing Board.
 
-Co-option into the Board.
+### Co-option into the Board.
 
 14. Where the Board desires to obtain the advice of any person on a particular matter, the Board may co-opt him into the Board for such period as it deems fit; but a person who is a member by virtue of this section shall not be entitled to vote at any meeting of the Board and shall not count towards a quorum.
 
-Establishment of Committees for the Council.
+### Establishment of Committees for the Council.
 
 15.—(1) There is established for the Council 3 Standing Committees and any other committee the Board may deem necessary—
 
@@ -508,7 +508,7 @@ Establishment of Committees for the Council.
 
 (10) A decision of a committee established under this section shall be of no effect until it is confirmed by the Board.
 
-Affixing of Seal.
+### Affixing of Seal.
 
 16.—(1) The fixing of the seal of the Board shall be authenticated by the signature of the Chairman and any other person generally or specifically authorized by Board to act for that purpose and that of the Executive Secretary.
 
@@ -516,7 +516,7 @@ Affixing of Seal.
 
 (3) Any document purporting to be a contract instrument or other document duly signed or sealed on behalf of the Board shall be received in evidence and shall, unless the contrary is proved, be presumed without further proof to have been signed or sealed.
 
-Validity of Proceedings.
+### Validity of Proceedings.
 
 17. The validity of any proceeding of the Board or any of its Committees shall not be affected by—
 
@@ -526,17 +526,17 @@ Validity of Proceedings.
 
 (c) the fact that any person not entitled to do so, took part in the proceedings of the Board or Committee.
 
-Disclosure of personal Interest.
+### Disclosure of personal Interest.
 
 18. A member of the Board or any Committee who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or the Committee shall forthwith disclose his interest to the Board or the Committee in writing and shall excuse himself from the deliberations and the vote relating to the contract or arrangement.
 
-Indemnity of Board members.
+### Indemnity of Board members.
 
 19. Every member of the Board shall be indemnified by the Council for any act or omission done or made in good faith while engaged in the business of the Council.
 
-### PART II—STAFF OF THE COUNCIL
+## PART II —STAFF OF THE COUNCIL
 
-Executive Secretary and other Staff of the Council.
+### Executive Secretary and other Staff of the Council.
 
 20.—(1) There shall be for the Council an Executive Secretary who shall—
 
@@ -566,7 +566,7 @@ Pensions. Act No. 2, 2004.
 
 21. The service in the Council shall be approved service for the purpose of the Pensions Reforms Act and accordingly, employees of the Board shall be entitled to pensions, gratuities and other retirement benefits as are prescribed under the Pensions Reform Act.
 
-Staff Regulations.
+### Staff Regulations.
 
 22. Subject to the provisions of this Act, the Board may make staff regulations relating generally to the conditions of service of the staff and without prejudice to the generality of the foregoing, such regulations may provide for—
 
@@ -574,9 +574,9 @@ Staff Regulations.
 
 (b) appeals by staff or employees against dismissal or other disciplinary measures which shall be in accordance with staff regulations as made by the Council and until such regulations are made, any instrument relating to conditions of service in the public service of the Federal Government shall be applicable, with such modifications as may be necessary, to the employees of the Council.
 
-### PART III—DIRECTORATES
+## PART III —DIRECTORATES
 
-Establishment of Directorates.
+### Establishment of Directorates.
 
 23. The Council shall, for the purpose of this Act, establish the following Directorates and any other Directorate the Council may deem necessary—
 
@@ -594,7 +594,7 @@ Establishment of Directorates.
 
 (g) Directorate of Corporate Governance;
 
-Directorate of Accounting Standard- Private Sector.
+### Directorate of Accounting Standard- Private Sector.
 
 24. The Directorate of Accounting Standards-Private Sector shall—
 
@@ -612,7 +612,7 @@ Directorate of Accounting Standard- Private Sector.
 
 (g) perform such other duties which in the opinion of the Board are necessary or expedient to ensure the efficient performance of the functions of the Council.
 
-Directorate of Accounting Standards- Public Sector.
+### Directorate of Accounting Standards- Public Sector.
 
 25. The Directorate of Accounting Standards-Public Sector shall—
 
@@ -628,7 +628,7 @@ Directorate of Accounting Standards- Public Sector.
 
 (f) perform such other duties which in the opinion of the Board are necessary or expedient to ensure the efficient performance of the functions of the Council.
 
-Directorate of Auditing Practices Standards.
+### Directorate of Auditing Practices Standards.
 
 26. Directorate of Auditing Practices Standards shall, for the Council—
 
@@ -648,9 +648,9 @@ Directorate of Auditing Practices Standards.
 
 (h) perform such other duties which in the opinion of the Board are necessary or expedient to ensure the efficient performance of external auditors.
 
-Directorate of Actuarial Standards.
+### Directorate of Actuarial Standards.
 
-27. Directorate of Actuarial Standard shall—
+### 27. Directorate of Actuarial Standard shall—
 
 (a) develop an appropriate conceptual framework to guide the setting of relevant actuarial standards, including the explicit objectives and characteristics of such standards;
 
@@ -666,9 +666,9 @@ Directorate of Actuarial Standards.
 
 (g) perform such other duties which in the opinion of the Board are necessary or expedient to ensure the efficient performance of the functions of the Council.
 
-Directorate of Inspection and Monitoring.
+### Directorate of Inspection and Monitoring.
 
-28.—(1) Directorate of Inspection and Monitoring shall—
+### 28. —(1) Directorate of Inspection and Monitoring shall—
 
 (a) monitorcompliance with auditing, accounting, actuarial and valuation standards and guidelines reviewed and adopted by the Council;
 
@@ -686,9 +686,9 @@ Directorate of Inspection and Monitoring.
 
 (b) by notice in writing require any person to furnish in such form as may be directed any information on such matters as may be specified in the notice and such person shall comply.
 
-Directorate of Valuation Standards.
+### Directorate of Valuation Standards.
 
-29. Directorate of Valuation Standards shall—
+### 29. Directorate of Valuation Standards shall—
 
 (a) develop an appropriate conceptual framework to guide the setting of relevant valuation standards, including the explicit objectives and characteristics of such standards;
 
@@ -704,23 +704,23 @@ Directorate of Valuation Standards.
 
 (g) perform such other duties which in the opinion of the Board are necessary or expedient to ensure the efficient performance of the functions of the Council.
 
-Rules and Codes of Practice.
+### Rules and Codes of Practice.
 
 30.—(1) The Council shall make and issue such rules or ethical codes of practice to establish its procedures and policies for the purpose of monitoring registered auditors and other professionals rendering services to public interest entities.
 
 (2) The Council may revise such rules or codes by revoking, varying or adding to provisions of the rules or codes of practice, as the case may be.
 
-Codes of Ethics.
+### Codes of Ethics.
 
 31. The Council shall adopt a Code of Ethics to be observed by every member of the Board, Directorates, Committees, employees or consultants to the Council, in the discharge of their functions and duties.
 
-Memorandum of Understanding and Cooperation Mechanism.
+### Memorandum of Understanding and Cooperation Mechanism.
 
 32. The Council may enter into a Memorandum of Understanding with such professional or regulatory body as it considers appropriate in order to exchange or share information for the purpose of discharging its functions under this Act.
 
-### PART IV—FINANCIAL PROVISIONS
+## PART IV —FINANCIAL PROVISIONS
 
-Establishment of Fund of the Council.
+### Establishment of Fund of the Council.
 
 33.—(1) The Council shall establish and maintain a fund into which shall be paid all incomes accruing from annual levies charged from—
 
@@ -766,7 +766,7 @@ Establishment of Fund of the Council.
 
 (c) in addition, in the case of a company, the chief executive officer of the company shall be liable to a fine of not more than N500,000.00 or imprisonment for a term not exceeding 6 months.
 
-Expenditure of the Council.
+### Expenditure of the Council.
 
 34. The Council may, from time to time, apply the proceeds of the Fund established under section 33 of this Act—
 
@@ -782,17 +782,17 @@ Expenditure of the Council.
 
 (f) for and in connection with all or any of its functions under this Act.
 
-Annual Estimate.
+### Annual Estimate.
 
 35. The Council shall, not later than 30th September of each year, submit its budget proposals for the next succeeding year to the Minister of Commerce and Industry.
 
-Power to accept Gifts.
+### Power to accept Gifts.
 
 36.—(1) The Council may accept any gift of land, money or other property subject to the provisions of sub-section (2) of this section.
 
 (2) The Council shall not accept any gift if the conditions attached by the person or organization making the gift or the quantum of the gift could impair the independence of the Council and are inconsistent with the objectives of the Council under this Act.
 
-Borrowing powers, investments and records of accounts.
+### Borrowing powers, investments and records of accounts.
 
 37.—(1) The Board may, with the consent of the Minister or in accordance with any general authority given in that behalf by the Federal Government, borrow by way of loan or overdraft from any source any sum required by the Board for meeting its obligations and discharging its functions under this Act.
 
@@ -800,7 +800,7 @@ Borrowing powers, investments and records of accounts.
 
 (3) The Board shall cause to be kept proper books of accounts and records in relation thereto and present such accounts for audit as provided in section 38 (2) of this Act.
 
-Audits and Annual Reports of the Council.
+### Audits and Annual Reports of the Council.
 
 38.—(1) The financial year-end of the Council shall be 31st December.
 
@@ -822,15 +822,15 @@ Investment and Security Act, 1999.
 
 39. The Council may, subject to the provisions of this Act and the conditions of any trust created in respect of any property, invest all or any of its funds in any securities prescribed by the Investment and Securities Act, Cap. 124 LFN, 2004 or in such other securities as may, from time to time, be approved by the Board.
 
-Exemption from tax.
+### Exemption from tax.
 
 40.—(1) The Council shall be exempted from the payment of income tax on any income accruing from investments made by the Council.
 
 (2) The provisions of any enactment relating to the taxation of companies or trust funds shall not apply to the Council.
 
-### PART V—REGISTRATION OF PROFESSIONALS
+## PART V —REGISTRATION OF PROFESSIONALS
 
-Registration of professionals.
+### Registration of professionals.
 
 41.—(1) The Council shall maintain a register of professionals.
 
@@ -844,7 +844,7 @@ Registration of professionals.
 
 (6) A person who contravenes sub-section (2) of this section commits an offence and is liable on conviction, to a fine not exceeding N500,000.00 or to imprisonment for a term not exceeding 6 months or both.
 
-Duration of Registration.
+### Duration of Registration.
 
 42.—(1) Every registration made under section 41 shall be valid for a period of 2 years.
 
@@ -852,11 +852,11 @@ Duration of Registration.
 
 (3) Where the Council is satisfied that the applicant continues to meet the requirements under section 41 (2) (5) of this Act, the Council shall renew the registration.
 
-Practice by suspended professionals.
+### Practice by suspended professionals.
 
 43. No registered professional shall employ a person who has been suspended from practice, unless the Council has consented to such employment.
 
-Report and Opinion.
+### Report and Opinion.
 
 44.—(1) Where a professional accountant makes a report on the financial statements of an entity which he has audited, he shall express a clear written opinion in his report, giving details as to whether—
 
@@ -900,13 +900,13 @@ Material irregularity.
 
 (2) Notwithstanding sub-section (1) of this section, where a registered professional has committed a breach of any rule made by the Council, the Council may issue a warning to the professional.
 
-### PART VI—DIRECTORATE OF CORPORATE GOVERNANCE
+## PART VI —DIRECTORATE OF CORPORATE GOVERNANCE
 
-Establishment of Directorate of Corporate Governance.
+### Establishment of Directorate of Corporate Governance.
 
 49. There is established for the purpose of this Act the Directorate of Corporate Governance.
 
-Objectives of the Directorate of Corporate Governance.
+### Objectives of the Directorate of Corporate Governance.
 
 50. The objectives of the Directorate of Corporate Governance shall be to—
 
@@ -924,7 +924,7 @@ Objectives of the Directorate of Corporate Governance.
 
 (g) ensure that audit committees of public interest entities keep under review the scope of the audit and its cost effectiveness, the independence and objectivity of the auditors.
 
-Functions of the Directorate of Corporate Governance.
+### Functions of the Directorate of Corporate Governance.
 
 51. The Committee on Corporate Governance shall—
 
@@ -938,21 +938,21 @@ Functions of the Directorate of Corporate Governance.
 
 (e) establish links with regional and international institutions engaged in promoting corporate governance.
 
-### PART VII—REVIEW AND MONITORING OF STANDARDS
+## PART VII —REVIEW AND MONITORING OF STANDARDS
 
-Review and monitoring of accounting and financial reporting standards.
+### Review and monitoring of accounting and financial reporting standards.
 
 52.—(1) The Council shall adopt and keep up-to-date accounting and financial reporting standards, and ensure consistency between standards issued under the International Financial Reporting Standards.
 
 (2) The Council shall specify, in the accounting and financial reporting standards, the minimum requirements for recognition, measurement, presentation and disclosure in annual financial statements, group annual financial statements or other financial reports which every public interest entity shall comply with, in the preparation of financial statements and reports.
 
-Review and monitoring of auditing standards.
+### Review and monitoring of auditing standards.
 
 53.—(1) The Council shall develop or adopt and keep up-to-date auditing standards issued by relevant professional bodies and ensure consistency between the standards issued and the auditing standards and pronouncements of the International Auditing and Assurance Standards Board.
 
 (2) The Council may issue rules and guidelines for the purpose of implementing auditing and accounting standards.
 
-Compliance with Auditing Standards.
+### Compliance with Auditing Standards.
 
 54. Every registered professional accountant shall, in the practice of his profession, comply with—
 
@@ -960,7 +960,7 @@ Compliance with Auditing Standards.
 
 (b) any rule and guideline issued under this Act.
 
-Procedure for setting standards.
+### Procedure for setting standards.
 
 55.—(1) In the exercise of its powers for developing and issuing standards, a Directorate of the Council shall adopt the following procedures—
 
@@ -976,7 +976,7 @@ Procedure for setting standards.
 
 (3) Each Directorate shall appoint working groups in order to accomplish its objectives and where appropriate, in consultation with the Chairman of the Council.
 
-Amendments to Councils pronouncements.
+### Amendments to Councils pronouncements.
 
 56.—(1) Where the Council has cause to seek amendment to any of its pronouncements, it shall do so in consultation with the relevant standards setting bodies and shall cause a notice to be published in—
 
@@ -988,11 +988,11 @@ Amendments to Councils pronouncements.
 
 (3) The Council shall, in deciding whether to consider the standards or their amendments shall have regard to any comment submitted under subsection (2) of this Section.
 
-Compliance by public interest entities.
+### Compliance by public interest entities.
 
 57. Where any public interest entity is required to prepare any financial statement or report under any enactment, it shall ensure that the financial statements or reports is in compliance with the accounting and financial reporting standards developed by the Council under this Act.
 
-Monitoring of financial statements and reports.
+### Monitoring of financial statements and reports.
 
 58.—(1) Where any public interest entity is required under any enactment to file its financial statements and reports with a government department or authority, the Council or any officer authorised by it in writing, may review the financial statements and reports of an entity filed with the government department or authority to determine whether the financial statements and reports are in compliance with this Act.
 
@@ -1008,7 +1008,7 @@ Monitoring of financial statements and reports.
 
 (3) Where a public interest entity files any financial statements and report with any government department or authority, the entity shall also file a copy of the financial statements and reports with the Council within 30 days, in such manner as may be set out in the rules of the Council.
 
-Preparation of Financial Reports in accordance with Standards.
+### Preparation of Financial Reports in accordance with Standards.
 
 59.—(1) The accounts, financial reports or annual returns and other documents required under the following Acts, or the amendments thereafter, shall be adopted for that purpose by the Council—
 
@@ -1028,7 +1028,7 @@ Preparation of Financial Reports in accordance with Standards.
 
 (2) Where there is any conflict between the financial reports or annual returns and other documents required or prepared in fulfillment of the relevant Sections of the Acts listed in sub-section (1) of this Section and other Acts which deal with financial reporting, the standards and guidelines adopted for that purpose by the Council shall to the extent of that inconsistency, prevail.
 
-Practice Review of professional Accountants.
+### Practice Review of professional Accountants.
 
 60. The Council, or any officer authorised by it, in writing may review the practice of an auditor and may, for that purpose—
 
@@ -1036,7 +1036,7 @@ Practice Review of professional Accountants.
 
 (b) seekinformation or clarification from any partner or employee of the professional.
 
-Frequency of practice reviews.
+### Frequency of practice reviews.
 
 61.—(1) Annual quality reviews (inspections) shall be conducted for professional accountants that audit more than 20 public interest entities; all others shall be conducted every three years and the Council may order a special inspection of any professional accountant at any time.
 
@@ -1044,7 +1044,7 @@ Frequency of practice reviews.
 
 (3) The Council shall require evidence of a second partner review and audit approach that registered professional accountants adopted on quality control.
 
-Power of investigation by Council.
+### Power of investigation by Council.
 
 62.—(1) The Council may investigate or cause to be investigated—
 
@@ -1068,13 +1068,13 @@ Power of investigation by Council.
 
 (3) Every public interest entity, professional or professional accountant shall produce any relevant book, record or document (hard copy or electronic) in their or under their control to the Council where the Council is conducting an investigation for the purpose of sub-section (1) of this section.
 
-Obstruction of an inspector.
+### Obstruction of an inspector.
 
 63.—(1) Any person who willfully obstructs or delays an inspector in the exercise of any power conferred upon him under section 28(3) of this Act or fails to comply with the requisition of an inspector pursuant to the said section or to produce any document or furnish any information which he is required by inspector, or pursuant to the provisions of this Act to produce or furnish, willfully withholds any information, that person shall be deemed to have obstructed an inspector in the execution of his duties under this Act.
 
 (2) A person who obstructs an Inspector in the execution of his powers or duties under the provisions of this Act commits an offence and is liable on conviction to a fine not exceeding N500,000.00 or to imprisonment for a term not exceeding 6 months or to both.
 
-Sanctions for noncompliance.
+### Sanctions for noncompliance.
 
 64.—(1) Any person who fails to comply with the prescribed statement of accounting and financial reporting standards developed by the Council or any decision of the Council to the effect that a public interest entity has failed to comply with any of its pronouncements under this Act, and with such other accounting and financial reporting standards as may be specified under the relevant enactments, commits an offence and is liable on conviction to a fine of not exceeding N10,000,000.00 or imprisonment for a term not exceeding 2 years or both, provided that the Council shall bring such non-compliance to the notice of the preparers of such financial statements.
 
@@ -1086,7 +1086,7 @@ Sanctions for noncompliance.
 
 (5) Any professional, auditor or preparer of financial statements found liable under this Act commits an offence and shall, in addition to the fine and imprisonment provided for in sub-section (1) of this Section be de-listed from the register of Professionals by the Council.
 
-Sanctions on public interest entities.
+### Sanctions on public interest entities.
 
 65.—(1) Where the Council reaches a final decision under section 57, to the effect that a public interest entity has failed to comply with any of its decisions under this Act, and with such other financial reporting, accounting, auditing and financial reporting standards as may be specified under the relevant enactments, the Council shall serve a notice on the entity for an immediate restatement of its financial statements.
 
@@ -1094,7 +1094,7 @@ Sanctions on public interest entities.
 
 (3) Any public interest entity which fails to comply with the notice referred to in sub-section (2) of this section commits an offence and shall, on conviction be liable to a fine not exceeding N10,000,000.00 and be required to restate the said financial statements within 30 days thereafter and the Council shall require such entity to disclose same in the following year’s financial statements.
 
-Grievances procedure.
+### Grievances procedure.
 
 66.—(1) The Council shall encourage resolution of grievances by public interest entities and all professional accountants and other professionals registered with it.
 
@@ -1104,31 +1104,31 @@ Grievances procedure.
 
 (4) All the methods of grievance resolution as stated in sub-section (2) and (3) of this section shall be exhausted before any external resolution is sought.
 
-Referrals to appropriate authorities.
+### Referrals to appropriate authorities.
 
 67. Without prejudice to the powers of the Council under this Act, where an investigation carried out by, or on behalf of the Council, reveals that an offence may have been committed, the matter under investigation may be referred to the appropriate authorities.
 
-### PART VIII—LEGAL PROCEEDINGS
+## PART VIII —LEGAL PROCEEDINGS
 
-Limitation of suits against the officers of the Council.
+### Limitation of suits against the officers of the Council.
 
 68. Subject to the provisions of this Act, the provision of the Public Officers Protection Act shall apply in relation to any suit instituted against an officer or employee of the Council.
 
-Service of documents.
+### Service of documents.
 
 69. Notices, summons or other documents required or authorised to be served on the Council under the provision of this Act or any other law or enactment may be served by delivering it to the Executive Secretary or by sending it by registered post addressed to the Executive Secretary at the principal office of the Council.
 
-Execution against properties of the Council.
+### Execution against properties of the Council.
 
 70. Any sum of money which by judgment of any court has been awarded against the Council shall, subject to any direction given by the Court, where no notice of appeal against the judgment has been given, be paid from the funds of the Council.
 
-Indemnity of officers.
+### Indemnity of officers.
 
 71. A member of the Board, the Executive Secretary or any officer or employee of the Council shall be indemnified out of the assets of the Council against any liability suffered or incurred by him in defending any proceedings, whether civil or criminal, brought against him in his capacity, in pursuance or in execution of this Act, as a member of the Board, Executive Secretary, officer or employee of the Council.
 
-### PART IX—MISCELLANEOUS
+## PART IX —MISCELLANEOUS
 
-Publication of Official Bulletin.
+### Publication of Official Bulletin.
 
 72.—(1) The Council shall—
 
@@ -1142,7 +1142,7 @@ Publication of Official Bulletin.
 
 (2) The Council may cause to be published in the Gazette, national newspapers and electronic media its findings or decisions under sections 60 and 61 of this Act.
 
-Power to make Regulations.
+### Power to make Regulations.
 
 73. The Minister may, on the advice of the Council, make such regulations as in his opinion are necessary or expedient for giving full effect to the provisions of this Act and for the due administration of its provisions.
 
@@ -1154,13 +1154,13 @@ Schedule.
 
 75. Any reference made to the Nigerian Accounting Standards Board as provided under Section 335 (1) of the Companies and Allied Matters Act, and any other related or relevant legislation shall be construed to refer to the Financial Reporting Council established under Section 1 (1) of this Act.
 
-Oath.
+### Oath.
 
 76. The Chairman, a member of the Board, Committee, Panel Experts, Executive Secretary or an employee shall swear to or affirm the Oath of Confidentiality in the Schedule to this Act.
 
-### PART X—INTERPRETATIONS
+## PART X —INTERPRETATIONS
 
-Interpretations.
+### Interpretations.
 
 77. In this Act—
 
@@ -1206,7 +1206,7 @@ Interpretations.
 
 “Qualified report” has the same meaning given to it by IFAC.
 
-Citation.
+### Citation.
 
 78. This Act shall be cited as the Financial Reporting Council of Nigeria Act, 2011.
 

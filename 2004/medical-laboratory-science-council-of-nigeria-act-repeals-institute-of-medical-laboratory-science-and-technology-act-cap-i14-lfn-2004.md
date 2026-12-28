@@ -4,11 +4,11 @@ CAP. I14 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to establish the Medical Laboratory Science Council of Nigeria, repeal the Institute of Medical Laboratory Technology Act, Cap. 114 Laws of the Federation of Nigeria 2004; and for related matters.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Repealof L.F.N. 2004 Cap. I14.
 
@@ -72,7 +72,7 @@ Miscellaneous and General
 
 30. Citation.
 
-SCHEDULES
+### Schedules
 
 FIRST SCHEDULE - Supplementary Provisions relating to the Board
 
@@ -86,17 +86,17 @@ An Act to establish the Medical Laboratory Science Council of Nigeria, repeal th
 
 [26th June, 2003] [Commencement. ]
 
-1. Repeal of L.N.F. 2004 Cap. 114
+## 1. Repeal of L.N.F. 2004 Cap. 114
 
 The Institute of Medical Laboratory Science and Technology Act is repealed.
 
-2. Establishment of the Medical Laboratory Science Council of Nigeria
+## 2. Establishment of the Medical Laboratory Science Council of Nigeria
 
 (1) There is established a body to be known as the Medical Laboratory Science Council of Nigeria (in this Act referred to as "the Council") to regulate the practice of Medical Laboratory Science.
 
 (2) The Council shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-3. Establishment and membership of the Governing Board
+## 3. Establishment and membership of the Governing Board
 
 (1) There is established for the Council a Governing Board (in this Act referred to as "the Board") consisting of-
 
@@ -342,11 +342,11 @@ the Committee may, if it thinks fit, give a direction reprimanding that person a
 
 Miscellaneous and General
 
-17. Application of this Act to un-enrolled persons
+## 17. Application of this Act to un-enrolled persons
 
 A person not being a member of the Council, who but for this Act would have been qualified to apply for and obtain membership of an approved Council outside Nigeria may within the period of three months apply for the membership of the Council in such manner as may be subscribed by rules made by the Council, and if approved, he shall be registered according to his qualification.
 
-18. When a person is deemed to practise as a member of the profession
+## 18. When a person is deemed to practise as a member of the profession
 
 (1) Subject to subsection (2) of this section, a person shall be deemed to be actively engaged as a member of the Council if, in consideration of remuneration received or to be received, and whether by himself or in partnership with any other person-
 
@@ -360,7 +360,7 @@ A person not being a member of the Council, who but for this Act would have been
 
 (2) Subject to the provision of this Act, no person not being a fully registered medical laboratory scientist under this Act shall be entitled to hold any appointment in the Public Service of the Federation or State or any public or private establishment, body or institution, if the holding of such appointment involves the performance by him in Nigeria of any act pertaining to the profession of medical laboratory sciences for gain.
 
-19. Rules as to practice, etc.
+## 19. Rules as to practice, etc.
 
 (1) TheBoard may make rules for-
 
@@ -382,7 +382,7 @@ A person not being a member of the Council, who but for this Act would have been
 
 (3) The rules, when made, shall, if the Board so directs, be published in Federal Gazette.
 
-20. Provision of library facilities, etc.
+## 20. Provision of library facilities, etc.
 
 (1) TheCouncil shall-
 
@@ -390,13 +390,13 @@ A person not being a member of the Council, who but for this Act would have been
 
 (b) encourage research into medical laboratory sciences and allied subject to the extent that the Council may, from time to time, consider necessary.
 
-21. Publication of rules
+## 21. Publication of rules
 
 (1) The rules made under this Act shall be published in the Federal Gazette as soon as they are made.
 
 (2) The rules made for the purpose of this Act shall be subject to confirmation by the Council at its general meeting or at any special general Council meeting convened for the purpose and if then annulled shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rule.
 
-22. Offences
+## 22. Offences
 
 (1) A person shall not-
 
@@ -434,11 +434,11 @@ A person not being a member of the Council, who but for this Act would have been
 
 (b) in the case of a second or subsequent offence, to a fine not less than three times the prescribed practising fee, and if the scientist is in the employment of any person, that person commits an offence and shall be punished in like manner as the scientist unless he proves that the failure to pay the practising fee was without his knowledge, consent or connivance.
 
-23. Direction by the Minister
+## 23. Direction by the Minister
 
 The Minister may give to the Council directions of general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions and the Council shall comply with the direction.
 
-24. Fund of the Council
+## 24. Fund of the Council
 
 (1) The Council shall establish and maintain a fund into which shall be paid and credited-
 
@@ -448,27 +448,27 @@ The Minister may give to the Council directions of general character or relating
 
 (c) all subscriptions, fees and charges for services rendered by the Council and all other sums that may accrue to the Council from any source.
 
-25. Estimate of revenue and expenditure of the Council
+## 25. Estimate of revenue and expenditure of the Council
 
 The Council shall submit to the Minister in each financial year an estimate of its revenue and expenditure.
 
-26. Accounts
+## 26. Accounts
 
 (1) The Council shall keep proper accounts and proper records in relation thereto and shall prepare in respect of each financial year a statement of accounts in such form as the Minister may direct.
 
 (2) The Council shall as soon as may be after the end of the financial year to which the accounts relate cause its accounts to be audited by qualified auditors approved by the Minister from the list of Auditors, and in accordance with guidelines, supplied by the Auditor-General of the Federation.
 
-27. Annual reports
+## 27. Annual reports
 
 (1) The Council shall prepare and submit to the Minister not later than 30th June in each financial year, a report in such form as the Minister may direct on the activities of the Council during the immediate preceding financial year and shall include in the report a copy of the audited account of the Council for that year and of the Auditor's report on the accounts.
 
 (2) The Minister shall submit the report and any recommendation made by him to the Federal Executive Council.
 
-28. Third Schedule
+## 28. Third Schedule
 
 The provisions of the Third Schedule to this Act shall have effect with respect to matters arising from the transfer by this section to the Council, of the property of the Institute of Medical Laboratory Technology and with respect to the other matters mentioned therein.
 
-29. Interpretation
+## 29. Interpretation
 
 In this Act-
 
@@ -504,13 +504,15 @@ In this Act-
 
 "scientist" means a person qualified for enrolment with the Council as a Fellow or as an Associate, as the case may be, but does not include any person entitled in an honorary capacity.
 
-30. Citation
+## 30. Citation
 
 This Act may be cited as the Medical Laboratory Science Council of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 3 (3).]
+## First Schedule
+
+[Section 3 (3).]
 
 Supplementary Provisions relating to the Board
 
@@ -568,7 +570,7 @@ The Board shall meet for not less than four times in any financial year and subj
 
 (6) A person shall not by reason only of his membership of the Board be treated as holding an office of emolument with the Civil Service of the Federation.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 15 (5).]
 
@@ -628,7 +630,9 @@ The quorum of the Panel shall be three.
 
 8. The Committee or the Panel may act notwithstanding any vacancy in its membership and the proceedings of either body shall not be invalidated by any irregularity in the appointment of a member of that body, or (subject to paragraph 7 (2) above) by reason of the fact that any person who was not entitled to do so took part in the proceedings of that body.
 
-THIRD SCHEDULE [Section 28.]
+## Third Schedule
+
+[Section 28.]
 
 Transitional and Saving Provisions
 
@@ -648,7 +652,7 @@ Transitional and Saving Provisions
 
 3. All regulations, rules and similar instruments for the purpose of the Committee that were in force immediately before the making of this Act shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect, with any necessary modification, as if duly made for the corresponding purposes of the Council.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

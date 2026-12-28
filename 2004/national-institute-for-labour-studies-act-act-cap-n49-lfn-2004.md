@@ -4,7 +4,7 @@ CAP. N49 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Establishment, etc., of the National Institute for Labour Studies
 
@@ -46,7 +46,7 @@ Miscellaneous
 
 16. Short title.
 
-Schedule
+### Schedule
 
 NATIONAL INSTITUTE FOR LABOUR STUDIES ACT
 
@@ -54,15 +54,15 @@ An Act to establish the National Institute for Labour Studies and its governing 
 
 [Commencement.] [27th September, 1984]
 
-Establishment, etc., of the National Institute for Labour Studies
+## Establishment, etc., of the National Institute for Labour Studies
 
-1. Establishment of the National Institute for Labour Studies
+## 1. Establishment of the National Institute for Labour Studies
 
 (1) There is hereby established a body to be known as the National Institute for Labour Studies (in this Act referred to as “the Institute”).
 
 (2) The Institute shall be a body corporate with perpetual succession and a common seal and may sue or be sued in its corporate name.
 
-2. Objects of the Institute
+## 2. Objects of the Institute
 
 The objects of the Institute shall be-
 
@@ -80,7 +80,7 @@ The objects of the Institute shall be-
 
 (g) to undertake and provide for publication of journals, research papers and books in furtherance of the aforesaid objects.
 
-3. Membership of the Governing Council of the Institute
+## 3. Membership of the Governing Council of the Institute
 
 (1) The Institute shall be governed by a Governing Council (in this Act referred to as “the Council”), which shall consist of a chairman, to be appointed by the President, on the recommendation of the Minister and the following other members, that is to say-
 
@@ -114,11 +114,11 @@ The objects of the Institute shall be-
 
 Functions and powers
 
-4. Functions of the Council
+## 4. Functions of the Council
 
 Subject to the provisions of this Act, the Council shall have responsibility for the general management of the affairs of the Institute and, in particular, the general control of the Institute.
 
-5. Powers of the Council
+## 5. Powers of the Council
 
 Without prejudice to the generality of the provisions of section 4 of this Act, the Council shall have power-
 
@@ -140,19 +140,19 @@ Without prejudice to the generality of the provisions of section 4 of this Act, 
 
 (i) to do anything which in its opinion is calculated to facilitate the carrying out of the objects of the Institute and to promote its best interest.
 
-6. Delegation of powers by the Council
+## 6. Delegation of powers by the Council
 
 (1) The Council may, subject to such conditions as it may think fit, delegate any or all the powers conferred on it by this Act (including its powers to appoint and exercise disciplinary control over members of staff of the Institute), to its committees or the Director.
 
 (2) Nothing in this section shall prevent the Council from exercising any of the powers so delegated.
 
-7. Power of the Minister to give directives to the Council
+## 7. Power of the Minister to give directives to the Council
 
 The Minister may give to the Council directives of a general character relating generally to particular matters, with regard to the exercise by the Council of its functions and it shall be the duty of the Council to comply with the directives.
 
 Staff of the Institute
 
-8. Director and his functions
+## 8. Director and his functions
 
 (1) There shall be a Director who shall be appointed by the President on the recommendation of the Minister.
 
@@ -170,13 +170,13 @@ Staff of the Institute
 
 (f) exercise and perform such other powers and duties as may be conferred or imposed upon him by the Council.
 
-9. Secretary to the Council
+## 9. Secretary to the Council
 
 (1) The registrar of the Institute shall be the secretary to the Council, and shall attend all meetings of the Council and its committees.
 
 (2) The registrar and any other academic and senior administrative staff shall be appointed by the Council.
 
-10. Pensions
+## 10. Pensions
 
 (1) It is hereby declared that service in the Institute shall be public service for the purposes of the Pensions Act and, accordingly, officers and other staff of the Institute shall in respect of their service in the Institute be entitled to such pensions, gratuities and other retirement benefits as are prescribed thereunder, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
@@ -184,7 +184,7 @@ Staff of the Institute
 
 Miscellaneous
 
-11. Financial provisions
+## 11. Financial provisions
 
 (1) The funds of the Institute shall consist of grants made to it by the Federal Government and such other sums as may accrue to it, from time to time, as provided for by the provisions of this Act.
 
@@ -204,7 +204,7 @@ Miscellaneous
 
 (b) detailed observations and the recommendations of the auditors on all aspects of the finances of the Institute for that year.
 
-12. Power to accept gifts
+## 12. Power to accept gifts
 
 (1) Subject to subsection (2) of this section, the Institute may with the consent of the Minister, accepts gifts of land, money or other property, upon such terms or conditions, if any, as may be specified by the donor.
 
@@ -212,15 +212,15 @@ Miscellaneous
 
 (3) Nothing in this section shall be construed as authorising the Institute to accept any gift from any foreign body, person or organisation.
 
-13. Report of activities of the Institute
+## 13. Report of activities of the Institute
 
 The Council shall, as soon as possible after the end of the each year, submit to the Minister a report on the activities of the Institute and of any research conducted under the administration of the Council during the last preceding year.
 
-14. Regulations
+## 14. Regulations
 
 The Council may make regulations generally for the purpose of this Act and regulations made hereunder shall not have effect until they are approved by the Minister, and when so approved, they shall be published in the Federal Gazette.
 
-15. Interpretation
+## 15. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -236,11 +236,11 @@ In this Act, unless the context otherwise requires-
 
 “Minister” means the Minister charged with responsibility for labour matters.
 
-16. Short title
+## 16. Short title
 
 This Act may be cited as the National Institute for Labour Studies Act.
 
-SCHEDULE
+## Schedule
 
 Meetings of the Council
 
@@ -282,7 +282,7 @@ Seal
 
 NATIONAL INSTITUTE FOR LABOUR STUDIES ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

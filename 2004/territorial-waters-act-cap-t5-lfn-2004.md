@@ -4,7 +4,7 @@ CAP. T5 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Extension of limits of territorial waters.
 
@@ -20,7 +20,7 @@ An Act to determine the limits of the territorial waters of Nigeria and for othe
 
 [8th April, 1967] [Commencement.]
 
-1. Extension of limits of territorial waters
+## 1. Extension of limits of territorial waters
 
 (1) The territorial waters of Nigeria shall for all purposes include every part of the open sea within twelve nautical miles of the coast of Nigeria (measured from low water mark) or of the seaward limits of inland waters.
 
@@ -68,7 +68,7 @@ An Act to determine the limits of the territorial waters of Nigeria and for othe
 
 "ship" includes floating craft and floating structures of every description.
 
-3. Restriction on trial of persons other than Nigerian citizens for offences committed in territorial waters
+## 3. Restriction on trial of persons other than Nigerian citizens for offences committed in territorial waters
 
 (1) Subject to the provisions of this section, a Nigerian court shall not try a person who is not a citizen of Nigeria for any offence committed on the open sea within the territorial waters of Nigeria unless before the trial the Attorney-General of the Federation has issued a certificate signifying his consent to the trial of that person for that offence.
 
@@ -92,11 +92,11 @@ An Act to determine the limits of the territorial waters of Nigeria and for othe
 
 (6) In this section, "offence" means any act or omission which by virtue of section 2 of this Act or any other enactment is an offence under the law of Nigeria or any part thereof.
 
-4. Short title
+## 4. Short title
 
 (1) This Act may be cited as the Territorial Waters Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act seeks to enhance the powers of the Fiscal Responsibility Commission to discharge its function and boost the fiscal profile of the country through ensuring proper remittance of operating surplus of corporations to the Consolidated Revenue Fund of the Federation.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Amendment of FRC Act, 2007.
 
@@ -130,7 +130,7 @@ Estimated revenue shall be broken down by the corporations into monthly collecti
 
 55A. The Federal High Court shall have exclusive jurisdiction to try offences under this Act.
 
-9. Amendment of the Schedule.
+## 9. Amendment of the Schedule.
 
 TheSchedule to this Act is amended by-
 

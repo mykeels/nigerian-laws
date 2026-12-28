@@ -4,7 +4,7 @@ CAP. N64 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -56,7 +56,7 @@ SECTION
 
 Miscellaneous
 
-SCHEDULE
+### Schedule
 
 Proceedings of the Board
 
@@ -68,11 +68,11 @@ An Act to establish the National Orientation Agency to, among other things, re-o
 
 [23rd August, 1993] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the National Orientation Agency, etc.
+### Establishment of the National Orientation Agency, etc.
 
-1. Establishment of the National Orientation Agency
+### 1. Establishment of the National Orientation Agency
 
 (1) There is hereby established a body to be known as the National Orientation Agency (in this Act referred to as "the Agency") which shall have the functions assigned to it by this Act.
 
@@ -84,7 +84,7 @@ Establishment of the National Orientation Agency, etc.
 
 (3) The Agency shall be organised as a parastatal under the Federal Ministry of Information and National Orientation.
 
-2. Membership of the Board of the Agency
+### 2. Membership of the Board of the Agency
 
 (1) The Agency shall have a governing board (in this Act referred to as "the Board") which shall comprise the following-
 
@@ -124,7 +124,7 @@ Establishment of the National Orientation Agency, etc.
 
 (3) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and other matters contained therein.
 
-3. Functions of the Agency
+### 3. Functions of the Agency
 
 (1) The Agency shall-
 
@@ -150,7 +150,7 @@ Establishment of the National Orientation Agency, etc.
 
 (l) sensitise, induct and equip all Nigerians to fight against all forms of internal and external domination of resources by a few individuals or groups.
 
-4. Objectives of the Agency
+### 4. Objectives of the Agency
 
 It shall be the objectives of the Agency to—
 
@@ -180,7 +180,7 @@ It shall be the objectives of the Agency to—
 
 (m) foster respect for constituted authority.
 
-5. Tenure of office of members, etc.
+### 5. Tenure of office of members, etc.
 
 (1) The chairman and members of the Board shall be part-time members and shall each hold office for a period of three years renewable for a further period of three years only.
 
@@ -196,11 +196,11 @@ It shall be the objectives of the Agency to—
 
 (4) Where a member shall be removed before the expiration of his tenure on the Board, the President may appoint such other member for the remainder of the term of office of that member in so far as the new member represents the same interest for which the first member was appointed.
 
-### PART II
+## PART II
 
 Staff of the Agency
 
-6. Appointment of the Director-General
+### 6. Appointment of the Director-General
 
 (1) There shall be appointed for the Agency, a Director-General who shall be responsible for the execution of the policies of the Agency and its day-to-day administration.
 
@@ -210,23 +210,23 @@ Staff of the Agency
 
 (4) Subject to this section, the Director-General shall hold office on such terms as to emolument and otherwise as may be specified in his letter of appointment and as may, from time to time, be approved by the President.
 
-7. Appointment of the staff of the Agency
+### 7. Appointment of the staff of the Agency
 
 (1) The Board may, subject to subsection (2) of this section, appoint a secretary to the Board, who shall be a member of the Board, keep proper record of the Board, conduct the correspondence of the Board and perform such other duties of a similar nature as the Board or the Director-General may, from time to time, direct.
 
 (2) The Board may appoint such other employees to assist the Director-General in the exercise of his functions under this Act,
 
-8. Conditions of service
+### 8. Conditions of service
 
 The Board shall develop and submit to the President appropriate conditions of service covering remuneration, fringe benefits, pensions scheme and other benefits which would enable it attract and retain high quality manpower.
 
-9. Service in the Agency to be pensionable
+### 9. Service in the Agency to be pensionable
 
 (1) Notwithstanding the provisions of the Pensions Act, service in the Agency shall be approved services for the purpose of that Act and accordingly, officers and other persons employed in the Agency shall in respect of their service in the Agency be entitled to pensions, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the civil service of the Federation, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 
 (2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by the Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Board and not by any other person or authority.
 
-### PART III
+## PART III
 
 Relationship with other bodies
 
@@ -242,7 +242,7 @@ The Agency shall have power to-
 
 Subject to the provisions of this Act, the Minister may give the Board directives of a special or general character relating to particular matters with regard to the exercise by the Board of its functions under this Act and it shall be the duty of the Board to comply with such directives.
 
-### PART IV
+## PART IV
 
 Establishment of State Directorates of the Agency, etc.
 
@@ -298,7 +298,7 @@ Subject to this Act, the Local Government Formation shall be responsible for-
 
 (e) the provision of advice on major issues affecting or relevant to the implementation of the Agency's programmes at the grassroots level.
 
-### PART V
+## PART V
 
 Financial provisions
 
@@ -342,11 +342,11 @@ The Board may, with the consent of the Minister, borrow on such terms and condit
 
 (2) The Board shall keep proper accounts in respect of each year and proper records in relation thereto and shall cause its accounts to be audited not less than six months after the end of each year by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-21. Annual report
+### 21. Annual report
 
 The Board shall prepare and submit to the Minister not later than 30 June in each year, a report in such form as he may direct on the activities of the Agency during the immediate preceding year, and shall include in such report a copy of the audited accounts of the Agency for that year and the Auditor-General's report thereon.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
@@ -404,7 +404,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Orientation Agency Act.
 
-SCHEDULE [Section 2 (3).]
+## Schedule
+
+[Section 2 (3).]
 
 Proceedings of the Board
 
@@ -434,7 +436,7 @@ Committees
 
 6. Any member of the Board and any person holding office on a committee of the Board, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or a committee thereof, shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

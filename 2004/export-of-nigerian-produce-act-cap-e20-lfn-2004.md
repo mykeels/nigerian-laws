@@ -4,7 +4,7 @@ CAP. E20 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title and commencement.
 
@@ -34,11 +34,11 @@ An Act to repeal the Nigerian Central Marketing Board Act and to make new provis
 
 [Commencement.]
 
-1. Short title and commencement
+## 1. Short title and commencement
 
 This Act may be cited as the Export of Nigerian Produce Act, and shall come into force on a date (in this Act referred to as the appointed day) to be appointed by the President by notice in the Federal Gazette.
 
-2. Interpretation
+## 2. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -64,7 +64,7 @@ In this Act, unless the context otherwise requires-
 
 "State marketing law" means any law establishing a commodity board in each State of the Federation.
 
-3. Power of Minister
+## 3. Power of Minister
 
 The Minister shall have power-
 
@@ -78,13 +78,13 @@ The Minister shall have power-
 
 (c) to require any holder of a licence for the export of produce and any commodity board and the servants or agents of any such holder or board, to furnish him with such statistics, estimates, returns or other information relating to produce as in his opinion are necessary for the discharge of his functions under this Act.
 
-4. Duty of consultation
+## 4. Duty of consultation
 
 (1) Before exercising the powers conferred on him by paragraph (a) of section 3 of this Act, the Minister shall consult with, and obtain the advice of the Company, the Produce Inspection Board and the commodity boards.
 
 (2) Before exercising any of the powers conferred on him by paragraphs (b) and (c) of section 3 of this Act, and as often as he shall deem necessary thereafter, the Minister shall consult with the State Government from which produce with respect to which the power is to be exercised is derived, as to the general principles on which the Minister is to act in the exercise of the said powers.
 
-5. Powers relating to grant of licences to export produce
+## 5. Powers relating to grant of licences to export produce
 
 It shall be lawful for the Minister-
 
@@ -92,7 +92,7 @@ It shall be lawful for the Minister-
 
 (b) to attach to a licence or export produce such conditions as he may think fit, and in particular to specify the territory or territories to which the licence shall authorise produce to be exported.
 
-6. Prohibition of export of produce without licence
+## 6. Prohibition of export of produce without licence
 
 (1) From and after the appointed day, no person shall export any produce except under and in accordance with the terms of a licence granted by the Minister.
 
@@ -100,7 +100,7 @@ It shall be lawful for the Minister-
 
 (3) Where an offence mentioned in subsection (2) of this section is committed by a body corporate and such offence has been committed on the direction of or with the consent or approval of any director, manager, secretary or other officer of such body corporate, that individual, as well as such body corporate, shall be guilty of that offence and may be proceeded against and, if convicted, be punished accordingly.
 
-7. Power of delegation
+## 7. Power of delegation
 
 (1) The Minister may designate any of the following officers by name or office, subject to such conditions, exceptions and qualifications as the Minister may prescribe, to sign any licence or other document issued in exercise of the powers conferred upon the Minister by section 3 of this Act-
 
@@ -112,7 +112,7 @@ It shall be lawful for the Minister-
 
 (2) Any delegation made under the provisions of subsection (1) of this section shall be revocable at will and no delegation shall prevent the exercise of any power by the Minister.
 
-8. Power to make regulations
+## 8. Power to make regulations
 
 The Minister may make regulations prescribing-
 
@@ -124,7 +124,7 @@ The Minister may make regulations prescribing-
 
 (d) any other matter which is by this Act required to be prescribed.
 
-9. Transfer of assets and liabilities of Board
+## 9. Transfer of assets and liabilities of Board
 
 (1) Upon the appointed day all the assets and liabilities of the Board, wherever situate, other than the assets referred to in subsection (2) of this section, shall be transferred to and shall vest in the Company by virtue of this section and without further assurance.
 
@@ -132,7 +132,7 @@ The Minister may make regulations prescribing-
 
 (3) All deeds, bonds, instruments and contracts subsisting immediately before the appointed day to which the Board is a party, shall be as of full force and effect against or in favour of the Company, and enforceable as fully and effectually as if, instead of the Board, the Company had been party thereto.
 
-10. Repeal
+## 10. Repeal
 
 (1) The Nigerian Central Marketing Board Act is repealed with effect from the appointed day, with the exception of Part VII thereof and the Fourth Schedule thereto (in this Act referred to as the winding-up provisions).
 
@@ -140,7 +140,7 @@ The Minister may make regulations prescribing-
 
 EXPORT OF NIGERIAN PRODUCE ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

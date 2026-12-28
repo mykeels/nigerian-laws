@@ -4,7 +4,7 @@ CAP. O3 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Protection of official information, etc.
 
@@ -32,7 +32,7 @@ An Act to make further provision for securing public safety; and for purposes co
 
 [13th September, 1962] [Commencement.]
 
-1. Protection of official information, etc.
+## 1. Protection of official information, etc.
 
 (1) Subject to subsection (3) of this section, a person who-
 
@@ -50,7 +50,7 @@ is guilty of an offence.
 
 (b) when he knew or could reasonably have been expected to believe that the matter was classified matter, he forthwith placed his knowledge of the case at the disposal of the Nigerian Police Force.
 
-2. Protection of defence establishments, etc.
+## 2. Protection of defence establishments, etc.
 
 (1) A person who, for any purpose prejudicial to the security of Nigeria-
 
@@ -64,13 +64,13 @@ is guilty of an offence.
 
 (2) A person charged with an offence under the foregoing subsection shall, unless the contrary is proved, be deemed to have acted for a purpose prejudicial to the security of Nigeria if from his character or general conduct and from all the circumstances of the case it appears that he acted for such a purpose; but nothing in this subsection shall be construed as precluding the giving in evidence of matters tending to show that the accused acted for such a purpose.
 
-3. Restrictions on photography, etc., during periods of emergency
+## 3. Restrictions on photography, etc., during periods of emergency
 
 (1) The President may, during any period of emergency within the meaning of section 305 of the Constitution of the Federal Republic of Nigeria, by order provide that during the continuance of that period no person shall, without permission in writing given by the President, photograph, sketch, or in any other manner whatsoever make a record of the description of, such things designed or adapted for use for defence purposes as may be specified by the order.
 
 (2) A person who contravenes the provisions of an order under this section is guilty of an offence.
 
-4. Control of mail forwarding agencies, etc.
+## 4. Control of mail forwarding agencies, etc.
 
 (1) The Minister may make regulations-
 
@@ -82,7 +82,7 @@ is guilty of an offence.
 
 (3) Regulations under this section shall not come into force until they are approved by resolution of each House of the National Assembly.
 
-5. Power to require information as to offences under this Act
+## 5. Power to require information as to offences under this Act
 
 (1) Where an officer of the Nigerian Police Force not below the rank of an Assistant Commissioner suspects that an offence under section 1, 2 or 3 of this Act has been committed and that a particular person is likely to be able to furnish information with respect to the suspected offence, he may, after obtaining the consent in writing of the Minister for the issue of a warrant under this subsection in respect of that person, issue a warrant to any superior police officer of that force authorising him-
 
@@ -100,13 +100,13 @@ is guilty of an offence.
 
 he is guilty of an offence.
 
-6. Search warrants
+## 6. Search warrants
 
 (1) Where an officer of the Nigerian Police Force not below the rank of an Assistant Commissioner has reasonable cause to believe that an offence under section 1, 2 or 3 of this Act has been committed and that matter relating to the offence is likely to be found on particular premises, he may issue a warrant to any superior police officer of that force authorising him, and such other police officers as may accompany him, to enter and search those premises and to seize and remove any matter found on the premises which the superior police officer considers is evidence of an offence under any of those sections.
 
 (2) A police officer may use such force as may be reasonably necessary for the purpose of executing a warrant issued under this section.
 
-7. Penalties, and legal proceedings
+## 7. Penalties, and legal proceedings
 
 (1) A person who commits an offence under section 1, 2 or 3 of this Act is liable-
 
@@ -120,7 +120,7 @@ he is guilty of an offence.
 
 (4) Nothing in subsection (3) of this section shall be construed as preventing the detention of any person with a view to the taking of proceedings against him.
 
-8. Supplementary provisions as to offences
+## 8. Supplementary provisions as to offences
 
 (1) Without prejudice to any other provisions relating to the matters mentioned in the following paragraphs or cognate matters, a person who-
 
@@ -138,7 +138,7 @@ is liable to be proceeded against and punished as a principal offender; and refe
 
 (3) Without prejudice to any other power of arrest, a police officer may arrest without warrant any person whom he finds committing an offence under section 1, 2 or 3 of this Act, or whom he reasonably suspects of having committed such an offence.
 
-9. Interpretation, etc.
+## 9. Interpretation, etc.
 
 (1) In this Act, unless the context otherwise requires, the following expressions have the meanings hereby assigned to them respectively, that is to say-
 
@@ -160,7 +160,7 @@ and includes a part of a protected place within the meaning of paragraph (a) or 
 
 (2) For the purposes of this Act, classified matter remains classified matter notwithstanding that it is properly transmitted to, or obtained from, or otherwise dealt with, by a person acting on behalf of the Government of a State.
 
-10. Short title, extent and repeal
+## 10. Short title, extent and repeal
 
 (1) This Act may be cited as the Official Secrets Act.
 
@@ -172,7 +172,7 @@ and includes a part of a protected place within the meaning of paragraph (a) or 
 
 (5) Nothing in this section shall affect any power of the Legislature of a State to make laws with respect to public safety which are not inconsistent with the provisions of the Act and, in particular, to make laws repealing the former legislation in so far as it has effect as part of the Law of the State.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

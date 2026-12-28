@@ -4,7 +4,7 @@ CAP. M23 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Designation of the National Insurance Corporation of Nigeria as the Nigerian National Bureau.
 
@@ -28,7 +28,7 @@ AND WHEREAS the Protocol now signed and ratified by the required number of membe
 
 AND WHEREAS under the provisions of the Protocol aforesaid it is necessary for Member States of the Community to enact legislation to give municipal effect to the protocol within their respective countries.
 
-1. Designation of the National Insurance Corporation of Nigeria as the Nigerian National Bureau
+## 1. Designation of the National Insurance Corporation of Nigeria as the Nigerian National Bureau
 
 (1) Notwithstanding anything to the contrary contained in any other enactment, and in accordance with the provisions of Article 5 of the Protocol, the National Insurance Corporation of Nigeria is hereby designated as the Nigerian National Bureau for the purposes of the Protocol.
 
@@ -50,7 +50,7 @@ AND WHEREAS under the provisions of the Protocol aforesaid it is necessary for M
 
 (4) No insurer shall participate in the scheme unless he has entered into an agreement with the National Bureau pursuant to section I (2) (f) of this Act.
 
-2. Modification of existing laws
+## 2. Modification of existing laws
 
 (1) The provisions of any existing law relating to Motor Vehicles Third Party Insurance or any other matter to which this Act relates, shall have effect with such modification as may be necessary to bring it into conformity with the provisions of this Act.
 
@@ -64,11 +64,11 @@ AND WHEREAS under the provisions of the Protocol aforesaid it is necessary for M
 
 (d) all regulations, orders and instruments made under the aforementioned enactments.
 
-3. Penalty
+## 3. Penalty
 
 Any person from any member country of the Economic Community of West African States who uses or drives any motor vehicle on a Nigerian road without the possession of a valid ECOWAS Brown Card issued by a National Bureau of the member country is guilty of an offence and liable on conviction to a fine of five hundred naira or to imprisonment for fifteen months or to both such fine and imprisonment.
 
-4. Interpretation
+## 4. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -80,13 +80,13 @@ In this Act, unless the context otherwise requires-
 
 "Protocol" means the Protocol on the Establishment of ECOWAS Brown Card Scheme relating to Third Party Liability Insurance (No. A/PI/5/82) signed and ratified by Member States.
 
-5. Short title
+## 5. Short title
 
 This Act may be cited as the Motor Vehicles (Third Part Liability Insurance) (Ecowas Brown Card Scheme) Act.
 
 MOTOR VEHICLES (THIRD PARTY LIABILITY INSURANCE) (ECOWAS BROWN CARD SCHEME) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

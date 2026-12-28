@@ -4,7 +4,7 @@ CAP. N23 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -92,17 +92,17 @@ An Act to provide for the establishment of the National Commission for Women and
 
 [7th December, 1989] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the National Commission for Women
+### Establishment of the National Commission for Women
 
-1. Establishment of the National Commission for Women
+### 1. Establishment of the National Commission for Women
 
 (1) There is hereby established a body to be known as the National Commission for Women (in this Act referred to as “the National Commission”).
 
 (2) The National Commission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Objectives of the National Commission
+### 2. Objectives of the National Commission
 
 The objectives of the National Commission shall be to—
 
@@ -138,7 +138,7 @@ The objectives of the National Commission shall be to—
 
 (j) work towards total elimination of all social and cultural practices tending to discriminate against and de-humanise womanhood.
 
-3. Establishment, membership and functions of the National Advisory Council
+### 3. Establishment, membership and functions of the National Advisory Council
 
 (1) There is hereby established for the National Commission a National Advisory Council which shall consist of—
 
@@ -156,11 +156,11 @@ The objectives of the National Commission shall be to—
 
 [Schedule.]
 
-4. Tenure of office
+### 4. Tenure of office
 
 Subject to the provisions of this Act, a member of the National Advisory Council appointed under section 3 (1) (b) of this Act, other than an ex-officio member, shall hold office for a term of three years from the date of his appointment and shall be eligible for re-appointment for a further period of three years.
 
-5. Removal from office
+### 5. Removal from office
 
 (1) The office of a member of the National Advisory Council shall become vacant if—
 
@@ -170,11 +170,11 @@ Subject to the provisions of this Act, a member of the National Advisory Council
 
 (2) Where a vacancy occurs in the membership of the National Advisory Council, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of her predecessor, so however that the successor shall represent the same interest and shall be appointed by the President.
 
-### PART II
+## PART II
 
 Functions
 
-6. Special functions of the National Commission
+### 6. Special functions of the National Commission
 
 Without prejudice to the provisions of section 2 of this Act, the functions of the National Commission shall be to—
 
@@ -200,11 +200,11 @@ Without prejudice to the provisions of section 2 of this Act, the functions of t
 
 (h) carry out all other functions as are conducive to the objectives of the National Commission as stipulated in section 2 of this Act.
 
-### PART III
+## PART III
 
 Staff of the National Commission
 
-7. Appointment of the executive chairman, etc.
+### 7. Appointment of the executive chairman, etc.
 
 (1) There shall be appointed by the President for the National Commission an executive chairman.
 
@@ -216,7 +216,7 @@ Staff of the National Commission
 
 (3) The executive chairman shall hold office for a term of three years and shall be eligible for re-appointment for one further term of three years.
 
-8. Director-General and other employees of the National Commission
+### 8. Director-General and other employees of the National Commission
 
 (1) There shall be appointed for the National Commission, a Director-General who shall be appointed by the President and who shall have such qualifications and experience as are appropriate for a person required to perform the functions of that office under this Act.
 
@@ -236,7 +236,7 @@ Staff of the National Commission
 
 (b) to pay to persons so employed such remuneration (including allowances) as the National Commission may, after consultation with the Federal Civil Service Commission, determine.
 
-9. Service in the National Commission to be pensionable
+### 9. Service in the National Commission to be pensionable
 
 (1) Service in the National Commission shall be approved service for the purposes of the Pension Act.
 
@@ -248,11 +248,11 @@ Staff of the National Commission
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the National Commission and not by any other person or authority.
 
-### PART IV
+## PART IV
 
 Financial provisions
 
-10. Fund, etc.
+### 10. Fund, etc.
 
 (1) The National Commission shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the National Commission.
 
@@ -266,15 +266,15 @@ Financial provisions
 
 (4) The accounts of the National Commission shall be audited by an auditor appointed by the National Commission from the list and in accordance with guidelines supplied by the Auditor-General for the Federation.
 
-11. Annual report
+### 11. Annual report
 
 The National Commission shall cause to be prepared and submitted to the President, not later than 30 July in each year a report on the activities of the National Commission during the immediately preceding year and shall include in the report the audited accounts of the National Commission and the Auditor-General’s report thereon.
 
-### PART V
+## PART V
 
 Establishment of State and Federal Capital Territory Commission, etc.
 
-12. Establishment of State and Federal Capital Territory Commission for Women, etc.
+### 12. Establishment of State and Federal Capital Territory Commission for Women, etc.
 
 There is hereby established for each State of the Federation and the Federal Capital Territory a State Commission for Women, respectively, each of which shall be charged with responsibility for—
 
@@ -288,7 +288,7 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (e) performing such other duties as the National Commission may, from time to time, delegate to it.
 
-13. Membership of the State Advisory Council
+### 13. Membership of the State Advisory Council
 
 (1) There is hereby established for the State Commission a State Advisory Council which shall consist of—
 
@@ -300,7 +300,7 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (3) The State Advisory Council shall be charged with responsibility for advising, guiding and monitoring the activities of the State Commission on such State policies and programmes as may be referred to it, from time to time.
 
-14. Proceedings of the State Advisory Council
+### 14. Proceedings of the State Advisory Council
 
 (1) The State Advisory Council shall have power to regulate its proceedings and may make standing orders for such purpose and subject to any such standing orders and to subsection (2) of this section, may function notwithstanding—
 
@@ -314,7 +314,7 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (3) The State Advisory Council shall meet at least two times in a year or at such other times as the chairperson of the State Advisory Council may, from time to time, determine so however that the State Advisory Council shall not meet more than four times in a year.
 
-15. Removal from office
+### 15. Removal from office
 
 (1) The office of a member of the State Advisory Council shall become vacant if—
 
@@ -324,7 +324,7 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (2) Where a vacancy occurs in the membership of the State Advisory Council it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of her predecessor, so however that the successor shall represent the same interest and shall be appointed by the Governor.
 
-16. Director-General and other employees of the State Commission
+### 16. Director-General and other employees of the State Commission
 
 (1) There shall be appointed by the Governor of the State for the State Commission a Director-General who shall—
 
@@ -348,7 +348,7 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (b) to pay to persons so employed such remuneration (including allowances) as the State Commission may, after consultation with the State Civil Service Commission, determine.
 
-17. Establishment and membership of the Federal Capital Territory Advisory Council
+### 17. Establishment and membership of the Federal Capital Territory Advisory Council
 
 (1) There is hereby established for the Federal Capital Territory Commission for Women, a Federal Capital Territory Advisory Council which shall be charged with the responsibility of monitoring and advising that branch on such policies and programmes as may be referred to it from time to time.
 
@@ -362,7 +362,7 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (4) The provisions of sections 14 and 15 of this Act shall apply mutatis mutandis to the Federal Capital Territory Advisory Council.
 
-18. Director and other employees of the Federal Capital Territory Commission for Women
+### 18. Director and other employees of the Federal Capital Territory Commission for Women
 
 (1) There shall be appointed for the Federal Capital Territory Commission for Women a Director who shall be appointed by the Minister of the Federal Capital Territory and shall have such qualifications and experience as are appropriate for a person required to perform the functions of that office under this Act.
 
@@ -382,7 +382,7 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (b) to pay to persons so employed such remuneration (including allowances) as the Minister may, after consultation with the Federal Civil Service Commission, determine.
 
-19. Establishment and membership of the Local Government Women Development Unit
+### 19. Establishment and membership of the Local Government Women Development Unit
 
 (1) There is hereby established for each local government area in the Federation, a Local Government Women Development Unit for the furtherance of the objectives of the National Commission specified under this Act.
 
@@ -408,15 +408,15 @@ There is hereby established for each State of the Federation and the Federal Cap
 
 (e) performing such other duties as the National Commission or the State Commission may, from time to time, delegate to it.
 
-### PART VI
+## PART VI
 
 General
 
-20. Power of the President to give directives
+### 20. Power of the President to give directives
 
 The President may give to the National Commission directives of a general nature with respect to any of the functions of the National Commission and it shall be duty the of the National Commission to comply with such directives or cause them to be complied with.
 
-21. Power of Governor, Minister, etc., to give directives
+### 21. Power of Governor, Minister, etc., to give directives
 
 (1) The Governor of a State may give to the State Commission for Women directives of a general nature with respect to any of the functions of the State Commission and it shall be the duty of the State Commission to comply with the directives or cause them to be complied with.
 
@@ -424,15 +424,15 @@ The President may give to the National Commission directives of a general nature
 
 (3) The chairman of a local government may give directives of a general nature to the Local Government Women Development Unit and it shall be the duty of the Local Government Women Development Unit to comply with such directives or cause them to be complied with.
 
-22. Regulations
+### 22. Regulations
 
 The National Commission acting through the National Advisory Council may, with the approval of the President, make regulations for carrying into effect the provisions of this Act.
 
-23. Repeal of Cap. 246 L.F.N. 1990
+### 23. Repeal of Cap. 246 L.F.N. 1990
 
 The National Commission for Women Act is hereby repealed.
 
-24. Savings and transfer of liabilities, staff, etc.
+### 24. Savings and transfer of liabilities, staff, etc.
 
 (1) Accordingly, the statutory functions, rights, interests, obligations and liabilities of the National Commission, existing before the commencement of this Act under any contract or instrument, or in law or in equity apart from any contract or instrument shall, by virtue of this Act, be deemed to have been assigned to and vested in the National Commission established by this Act.
 
@@ -446,7 +446,7 @@ The National Commission for Women Act is hereby repealed.
 
 (6) Any person who immediately before the coming into force of this Act is the holder of any office in the National Commission existing before the commencement of this Act shall, on the commencement of this Act, continue in office and be deemed to have been appointed to his office by the National Commission established by this Act unless the authority by which the person was appointed terminates the appointment.
 
-25. Interpretation
+### 25. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -456,11 +456,11 @@ In this Act, unless the context otherwise requires—
 
 “National Commission” means the National Commission for Women established by section 1 of this Act.
 
-26. Short title
+### 26. Short title
 
 This Act may be cited as the National Commission for Women Act.
 
-Schedule
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE NATIONAL ADVISORY COUNCIL
 
@@ -512,7 +512,7 @@ Miscellaneous
 
 NATIONAL COMMISSION FOR WOMEN ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -2,7 +2,7 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 The Act, amongst other things, provides for-
 
@@ -14,9 +14,9 @@ The Act, amongst other things, provides for-
 
 (d) a set of new market infrastructures and wide-ranging system of regulation of investment and securities business in Nigeria, especially in the area of Mergers, Acquisitions and Take-Over, and collective Investment Schemes, where new provisions were made.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I— ESTABLISHMENT AND MANAGEMENT OF THE SECURITIES AND EXCHANGE COMMISSION
+### PART I — ESTABLISHMENT AND MANAGEMENT OF THE SECURITIES AND EXCHANGE COMMISSION
 
 1. Establishment of the securities and exchange Commission.
 
@@ -82,7 +82,7 @@ ARRANGEMENT OF SECTIONS
 
 29. Conditions for registration. No 1 of 1990.
 
-### PART V: REGISTRATION AND REGULATION OF SECURITIES EXCHANGES, CAPITAL TRADE POINTS AND OTHER SELF REGULATORY ORGANIZATIONS
+### PART V : REGISTRATION AND REGULATION OF SECURITIES EXCHANGES, CAPITAL TRADE POINTS AND OTHER SELF REGULATORY ORGANIZATIONS
 
 30. Revocation of certificate of a securities exchange or capital trade point.
 
@@ -100,7 +100,7 @@ ARRANGEMENT OF SECTIONS
 
 37. Securities exchange, etc. to maintain proper books of account.
 
-### PART VI: REGISTRATION AND REGULATION OF CAPITAL MARKET OPERATORS
+### PART VI : REGISTRATION AND REGULATION OF CAPITAL MARKET OPERATORS
 
 38. Registration of capital market operators.
 
@@ -116,7 +116,7 @@ ARRANGEMENT OF SECTIONS
 
 44. Right to copies of book entries of transactions and to inspect contract notes.
 
-### PART VII: INSPECTIONS AND INVESTIGATIONS
+### PART VII : INSPECTIONS AND INVESTIGATIONS
 
 45. Designation of officers of the Commission for supervision of certain capital market operators.
 
@@ -136,7 +136,7 @@ ARRANGEMENT OF SECTIONS
 
 53. Application to the Federal High Court for winding up.
 
-### PART VIII: REGULATION OF SECURITIES
+### PART VIII : REGULATION OF SECURITIES
 
 A— REGISTRATION OF SECURITIES
 
@@ -170,7 +170,7 @@ C — IN GENERAL
 
 66. Contravention of part VIII by bodies corporate.
 
-### PART IX: PUBLIC OFFER AND SALE OF SECURITIES AND INVITATIONS TO THE PUBLIC
+### PART IX : PUBLIC OFFER AND SALE OF SECURITIES AND INVITATIONS TO THE PUBLIC
 
 67. Control of invitations to the public.
 
@@ -232,7 +232,7 @@ C — IN GENERAL
 
 96. Return of surplus monies to subscribers, etc.
 
-### PART X: CONDUCT OF SECURITIES BUSINESS
+### PART X : CONDUCT OF SECURITIES BUSINESS
 
 97. Prohibition of certain cash transactions.
 
@@ -250,7 +250,7 @@ C — IN GENERAL
 
 104. Securities lending and margin requirements.
 
-### PART XI: TRADING IN SECURITIES
+### PART XI : TRADING IN SECURITIES
 
 105. False trading and market rigging transactions.
 
@@ -276,7 +276,7 @@ C — IN GENERAL
 
 116. Compensation to be determined by the Commission or Tribunal.
 
-### PART XII: MERGERS, TAKE-OVERS AND ACQUISITIONS
+### PART XII : MERGERS, TAKE-OVERS AND ACQUISITIONS
 
 117. Meaning of certain words used in this part.
 
@@ -348,7 +348,7 @@ C — IN GENERAL
 
 151. Offences in relation to take-over bids.
 
-### PART XIII: COLLECTIVE INVESTMENT SCHEMES
+### PART XIII : COLLECTIVE INVESTMENT SCHEMES
 
 A— GENERAL
 
@@ -442,7 +442,7 @@ A— GENERAL
 
 196. Supplemental investigations.
 
-### PART XIV: INVESTORS PROTECTION FUND
+### PART XIV : INVESTORS PROTECTION FUND
 
 197. Establishment of an investors protection fund.
 
@@ -494,7 +494,7 @@ A— GENERAL
 
 221. Interpretation.
 
-### PART XV: BORROWING BY FEDERAL, STATE, AND LOCAL GOVERNMENTS AND THEIR AGENCIES.
+### PART XV : BORROWING BY FEDERAL, STATE, AND LOCAL GOVERNMENTS AND THEIR AGENCIES.
 
 222. Bodies to which this Part applies.
 
@@ -600,7 +600,7 @@ A— GENERAL
 
 273. Interpretation of certain words used in this part.
 
-### PART XVI: ESTABLISHMENT, JURISDICTION, AUTHORITY AND PROCEDURE OF THE INVESTMENTS AND SECURITIES TRIBUNAL
+### PART XVI : ESTABLISHMENT, JURISDICTION, AUTHORITY AND PROCEDURE OF THE INVESTMENTS AND SECURITIES TRIBUNAL
 
 274. Establishment of the Investments and Securities Tribunal.
 
@@ -650,7 +650,7 @@ A— GENERAL
 
 297. Further appeals.
 
-### PART XVII: MISCELLANEOUS
+### PART XVII : MISCELLANEOUS
 
 298. Power of Minister to issue directives.
 
@@ -686,7 +686,7 @@ A— GENERAL
 
 314. Repeals and savings.
 
-### PART XVIII: INTERPRETATION AND CITATION
+### PART XVIII : INTERPRETATION AND CITATION
 
 315. Interpretation.
 
@@ -704,7 +704,7 @@ Commencement [25th Day of June, 2007]
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
-### PART I: ESTABLISHMENT AND MANAGEMENT OF THE SECURITIES AND EXCHANGE COMMISSION
+## PART I : ESTABLISHMENT AND MANAGEMENT OF THE SECURITIES AND EXCHANGE COMMISSION
 
 Establishment of the securities and exchange Commission.
 
@@ -714,7 +714,7 @@ Establishment of the securities and exchange Commission.
 
 (3) TheCommission shall have power to acquire, hold or dispose of any property, movable or immovable for the purpose of carrying out any of its functions under this Act.
 
-Head office of the Commission.
+### Head office of the Commission.
 
 2. The Commission shall have its head office in a location which is by law designated as the Capital of the Federal Republic of Nigeria and may establish zonal offices in any part of Nigeria in accordance with the decision of the Board of the Commission.
 
@@ -774,11 +774,11 @@ Appointment and tenure of office of members of the board.
 
 (5) Notwithstandingthe provisions of subsections (1) and (2) of this section, the President may extend the tenure of office of the Director-General and any of the Commissioners whose term of office has expired until a successor to such Director-General or Commissioner is appointed.
 
-Director-General and full time Commissioners to be fully devoted to the service of the Commission.
+### Director-General and full time Commissioners to be fully devoted to the service of the Commission.
 
 6. The Director-General and the full time Commissioners shall devote their full time to the service of the Commission and while holding office shall not hold any other office or employment except where appointed by virtue of their office in the Commission into the membership of the Board of any agency of the government in Nigeria or any international organization to which the Commission is a member or an affiliate.
 
-Management of the Commission.
+### Management of the Commission.
 
 7. The Director-General or, in his absence, one of the Commissioners nominated by the Director-General shall be responsible for the day to day management and administration of the Commission and shall be answerable to the Board of the Commission.
 
@@ -816,7 +816,7 @@ Meetings of the board of the Commission.
 
 (4) Unlessas otherwise provided in this Act, decisions shall be by a simple majority of the vote of the members present but, in case of equality of vote, the presiding chairman shall have a casting vote.
 
-First Schedule
+## First Schedule
 
 (5) Thesupplementary provisions set out in the first schedule to this Act shall have effect with respect to the proceedings of the Board of the Commission and the other matters contained therein.
 
@@ -838,7 +838,7 @@ Code of ethics for members of the Board.
 
 12. The members of the Board of the Commission shall subscribe to, and be bound by a code of ethics to be approved by the Minister.
 
-### PART II: FUNCTIONS AND POWERS OF THE COMMISSION
+### PART II : FUNCTIONS AND POWERS OF THE COMMISSION
 
 Functions and powers of the Commission.
 
@@ -910,7 +910,7 @@ Powers to establish departments.
 
 14. The Commission may establish specialised departments for the purpose of regulating and developing the Nigerian capital market.
 
-### PART III: STAFF OF THE COMMISSION
+### PART III : STAFF OF THE COMMISSION
 
 Appointment of the Secretary and other staff of the Commission.
 
@@ -944,7 +944,7 @@ Service in the Commission to be pensionable.
 
 (2) Nothingin this section shall prevent the appointment of a person to any office on such terms and conditions, which preclude the grant of pension and other retirement benefits.
 
-### PART IV: FINANCIAL PROVISIONS
+### PART IV : FINANCIAL PROVISIONS
 
 Funds of the Commission.
 
@@ -1012,7 +1012,7 @@ Annual report.
 
 27. The Commission, shall not later than three months after the end of each year, submit to the Minister and the National Assembly, a report on the activities and administration of the Commission during the immediately preceding year and, shall include in such reports, audited accounts of the Commission and the report of the Auditor on the accounts.
 
-### PART V: REGISTRATION AND REGULATION OF SECURITIES EXCHANGES, CAPITAL TRADE POINTS AND OTHER SELF REGULATORY ORGANIZATIONS
+### PART V : REGISTRATION AND REGULATION OF SECURITIES EXCHANGES, CAPITAL TRADE POINTS AND OTHER SELF REGULATORY ORGANIZATIONS
 
 Registration of securities exchanges and capital trade points.
 
@@ -1132,7 +1132,7 @@ Securities exchange, etc. to maintain proper books of account.
 
 37. A securities exchange, capital trade point or any other self regulatory organisation shall maintain proper books of account and records relating to its operations which shall be made available for inspection by the Commission.
 
-### PART VI: REGISTRATION AND REGULATION OF CAPITAL MARKET OPERATORS
+### PART VI : REGISTRATION AND REGULATION OF CAPITAL MARKET OPERATORS
 
 Registration of capital market operators.
 
@@ -1250,7 +1250,7 @@ Right to copies of book entries of transactions and to inspect contract notes.
 
 (2) A client or any person authorised by the client shall be entitled at any time, free of charge either personally or by his agent, to inspect any contract notes and vouchers relating to the said transaction.
 
-### PART VII: INSPECTIONS AND INVESTIGATIONS
+### PART VII : INSPECTIONS AND INVESTIGATIONS
 
 Designation of officers of the Commission for supervision of certain capital market operators.
 
@@ -1374,7 +1374,7 @@ Application to the Federal High Court for winding up.
 
 (5) Theliquidator of a registered capital market operator shall forward to the Commission copies of any returns which he is required to make under the Companies and Allied Matters Act 1990.
 
-### PART VIII: REGULATION OF SECURITIES
+### PART VIII : REGULATION OF SECURITIES
 
 A — REGISTRATION OF SECURITIES
 
@@ -1514,7 +1514,7 @@ C — IN GENERAL
 
 (2) TheCommission may administratively apply any of the penalties prescribed for the contravention of any of the provisions of this part.
 
-### PART IX: PUBLIC OFFER AND SALE OF SECURITIES AND INVITATIONS TO THE PUBLIC
+### PART IX : PUBLIC OFFER AND SALE OF SECURITIES AND INVITATIONS TO THE PUBLIC
 
 Control of invitations to the public.
 
@@ -1600,7 +1600,7 @@ Effective date of a prospectus.
 
 Contents of a prospectus.
 
-Schedule
+## Schedule
 
 73 (1) Subject to the provisions of section 76 of this Act, every prospectus issued by or on behalf of a company, or by or on behalf of any person who is or has been engaged or interested in the formation of the company, shall state the matters specified in part I of the third Schedule to this Bill and set out the reports specified in part II of that Schedule and parts I and II shall have effect subject to the provisions contained in that Schedule.
 
@@ -1992,7 +1992,7 @@ Return of surplus monies to subscribers, etc.
 
 (4) A person who fails to comply with the provisions of this section is liable to a penalty of N1,000,000 and a further sum of not less than x50,000 for every day the violation continues.
 
-### PART X: CONDUCT OF SECURITIES BUSINESS
+### PART X : CONDUCT OF SECURITIES BUSINESS
 
 Prohibition of certain cash transactions.
 
@@ -2128,7 +2128,7 @@ Securities lending and margin requirements.
 
 (2) TheCommission may also make regulations for securities lending transactions by securities dealers.
 
-### PART XI: TRADING IN SECURITIES
+### PART XI : TRADING IN SECURITIES
 
 False trading and market rigging transactions.
 
@@ -2292,7 +2292,7 @@ Compensation to be determined by the Commission or Tribunal.
 
 (2) Theamount of compensation for which a person is liable under subsection (1) of this section is the amount of the loss sustained by the person claiming the compensation or any other amount as may be determined by the Commission or the Tribunal.
 
-### PART XII: MERGERS, TAKE-OVERS AND ACQUISITIONS
+### PART XII : MERGERS, TAKE-OVERS AND ACQUISITIONS
 
 Meaning of certain words used in this part.
 
@@ -3026,7 +3026,7 @@ Offences in relation to takeover bids.
 
 (6) TheCommission may in addition impose administrative sanctions on any person or persons contravening any of the provisions of this part of this Act.
 
-### PART XIII: COLLECTIVE INVESTMENT SCHEMES
+### PART XIII : COLLECTIVE INVESTMENT SCHEMES
 
 A — GENERAL
 
@@ -3734,7 +3734,7 @@ Supplemental investigations.
 
 (b) cause the report to be published.
 
-### PART XIV: INVESTORS PROTECTION FUND
+### PART XIV : INVESTORS PROTECTION FUND
 
 Establishment of an investors protection fund.
 
@@ -3972,7 +3972,7 @@ exchange or capital trade point pursuant to the provisions of this part to mitig
 
 "securities exchange or capital trade point" in relation to a protection fund, means the securities exchange or capital trade point which established the fund.
 
-### PART XV: BORROWING BY FEDERAL, STATE, AND LOCAL GOVERNMENTS AND THEIR AGENCIES.
+### PART XV : BORROWING BY FEDERAL, STATE, AND LOCAL GOVERNMENTS AND THEIR AGENCIES.
 
 Bodies to which this part applies.
 
@@ -4436,7 +4436,7 @@ registrar for purposes of this part of this Act;
 
 "trustee" means the trustee appointed under the provisions of this part of this Act.
 
-### PART XVI: ESTABLISHMENT, JURISDICTION, AUTHORITY AND PROCEDURE OF THE INVESTMENTS AND SECURITIES TRIBUNAL
+### PART XVI : ESTABLISHMENT, JURISDICTION, AUTHORITY AND PROCEDURE OF THE INVESTMENTS AND SECURITIES TRIBUNAL
 
 Establishment of the Investments and Securities Tribunal.
 
@@ -4660,7 +4660,7 @@ Further appeals.
 
 297. An appeal against the decision of the Court of Appeal at the instance of either party or the Commission shall lie to the Supreme Court.
 
-### PART XVII: MISCELLANEOUS
+### PART XVII : MISCELLANEOUS
 
 Power of Minister to issue directives.
 
@@ -4898,7 +4898,7 @@ Repeals and savings.
 
 (3) Everyorder, requirement, certificate, notice, direction, decision, authorisation, consent, application, request or thing made, issued, given or done under the enactment repealed by this Act shall, if in force at the commencement of this Act, continue in force and have effect as if made, issued, given or done under the corresponding provisions of this Act.
 
-### PART XVIII: INTERPRETATION AND CITATION
+### PART XVIII : INTERPRETATION AND CITATION
 
 Interpretation.
 
@@ -5120,7 +5120,7 @@ Citation.
 
 316. This Act may be cited as the Investments and Securities Act, 2007.
 
-SCHEDULES
+## Schedules
 
 FIRST SCHEDULE Section 2 (4)
 
@@ -5150,13 +5150,13 @@ Committees
 
 3. Any member of the Commission and any person holding office on a committee of the Commission who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Commission or a committee thereof shall forthwith disclose his interest to the Commission and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Section 304
 
 INVESTMENTS AND INVESTMENT BUSINESS
 
-### PART I: TYPES OF INVESTMENTS
+### PART I : TYPES OF INVESTMENTS
 
 Investments include-
 
@@ -5208,7 +5208,7 @@ Futures
 
 9. Or any other forms of investment or capital instrument within the meaning of investment generally.
 
-### PART II: ACTIVITIES CONSTITUTING INVESTMENT BUSINESS
+### PART II : ACTIVITIES CONSTITUTING INVESTMENT BUSINESS
 
 Dealing in Securities
 
@@ -5240,13 +5240,13 @@ Establishing, etc, Collective Investment Schemes
 
 6. Any other activity falling within the definition of activities constituting investment business.
 
-THIRD SCHEDULE
+## Third Schedule
 
 Sections 64 (1), 67 (1)]
 
 MANDATORY CONTENTS OF PROSPECTUS
 
-### PART I: MATTERS TO BE STATED
+### PART I : MATTERS TO BE STATED
 
 The Company’s Proprietorship, Management and its Capital Requirement
 
@@ -5380,7 +5380,7 @@ Other Matters
 
 15. In the case of a company which has been carrying on business or of a business which has been carried on for less than three years, the prospectus shall state the length of time during which the business of the company (or the business to be acquired, as the case may be) has been carried on.
 
-### PART II: AUDITORS’ AND ACCOUNTANTS’ REPORTS TO BE SET OUT IN PROSPECTUS
+### PART II : AUDITORS’ AND ACCOUNTANTS’ REPORTS TO BE SET OUT IN PROSPECTUS
 
 Sections 64 (1), 67 (1)
 
@@ -5450,13 +5450,13 @@ Provisions Interpreting Preceding Paragraphs and Modifying them in Certain Cases
 
 (3) Theaccountant making any report for purposes of paragraph 17 or 18 of this Schedule shall be named in the prospectus.
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 Sections 75, 83 (1)
 
 FORM OF STATEMENT IN LIEU OF PROSPECTUS TO BE DELIVERED TO THE COMMISSION BY A COMPANY UNDER SECTIONS 64, 56 OR 561 OF THE COMPANIES AND ALLIED MATTERS ACT 1990 AND REPORTS TO BE SET OUT IN IT
 
-### PART I: FORM OF STATEMENT AND PARTICULARS TO BE CONTAINED IN IT
+### PART I : FORM OF STATEMENT AND PARTICULARS TO BE CONTAINED IN IT
 
 Statement in lieu of prospectus delivered for registration by ……………………………
 
@@ -5632,7 +5632,7 @@ Rates of dividends ……………………………………………………�
 
 Date........................................................................................................
 
-### PART II: REPORTS TO BE SET OUT
+### PART II : REPORTS TO BE SET OUT
 
 1. Where it is proposed to acquire a business, there shall be set out a report made by accountants (who shall be named in the statement) upon:-
 
@@ -5666,7 +5666,7 @@ Date............................................................................
 
 (f) individually with the assets and liabilities of each subsidiary; and shall indicate as respects the assets and liabilities of the subsidiaries the allowance to be made for persons other than members of the company.
 
-### PART II: PROVISIONS APPLYING TO PART I AND II OF THIS SCHEDULE
+### PART II : PROVISIONS APPLYING TO PART I AND II OF THIS SCHEDULE
 
 4. In this Schedule the expression “vendor” includes a vendor as defined in paragraph 9 of the third Schedule of this Act.
 

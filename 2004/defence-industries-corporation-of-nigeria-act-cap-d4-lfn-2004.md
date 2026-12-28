@@ -4,7 +4,7 @@ CAP. D4 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Defence Industries Corporation of Nigeria.
 
@@ -34,7 +34,7 @@ ARRANGEMENT OF SECTIONS
 
 14. Short title.
 
-SCHEDULE
+### Schedule
 
 Constitution, etc., of the Corporation
 
@@ -44,7 +44,7 @@ An Act to establish a corporation to operate, maintain and control factories for
 
 [1st August, 1964] [Commencement. ]
 
-1. Defence Industry Corporation of Nigeria
+## 1. Defence Industry Corporation of Nigeria
 
 (1) On the appointed day, the assets of the Government of the Federation in any land or any building thereon erected or in course of erection as an ordnance factory (as hereafter referred to in this section) and so designated in such order as to sufficient identity shall vest in and be operated, maintained and controlled by the corporation hereafter mentioned.
 
@@ -58,7 +58,7 @@ An Act to establish a corporation to operate, maintain and control factories for
 
 (3) The provisions of the Schedule to this Act shall have effect as regards the membership, proceedings and contractual powers of the Corporation.
 
-2. Corporation to act under directions of Minister
+## 2. Corporation to act under directions of Minister
 
 (1) The Minister may for all or any of the purposes of this Act initiate or approve policy; and accordingly the Minister may give to the Corporation directions of a general or special nature as to-
 
@@ -70,7 +70,7 @@ and it shall be the duty of the Corporation to give effect to any such direction
 
 (2) No policy initiated by the Corporation shall be implemented without prior reference to an approval by the Minister, and the Minister may, if he thinks it necessary, consult with the Corporation before approving any policy, but the question whether there was any such consultation or what was decided shall not be inquired into by any court.
 
-3. Appointment and powers of Director-General
+## 3. Appointment and powers of Director-General
 
 (1) The Minister may from time to time appoint a military officer of the rank of Brigadier or above to be Director-General of the Corporation.
 
@@ -90,7 +90,7 @@ and it shall be the duty of the Corporation to give effect to any such direction
 
 (c) the preparation for approval of sectional programmes and plans necessary to carry into effect approved policy or any directions of the Corporation.
 
-4. Staff
+## 4. Staff
 
 (1) Subject to the provisions of this section, the Corporation may appoint such persons as members of its staff as it considers necessary and may approve conditions of service, including provisions for the payment of pensions:
 
@@ -106,7 +106,7 @@ Provided that no pension scheme shall be put into operation without the prior ap
 
 (6) Where any member of the civil service is transferred to the Corporation, his former service with the civil service of the Federation shall be taken into account when computing any requirements of the Pensions Act, and where the Federation Civil Service Commission approves, the said Commission shall do all things necessary and that Act shall be construed and have effect as if the service with the Corporation thereafter of the person so transferred were service with such civil service of the Federation.
 
-5. Operation of ordnance factories
+## 5. Operation of ordnance factories
 
 (1) The Corporation shall operate any ordnance factory under its control on a sound commercial basis and so as to fill the normal defence requirements of the armed forces; and shall plan its activities so far as may be necessary to meet other needs, from time to time, as prescribed by the President.
 
@@ -118,7 +118,7 @@ Provided that no pension scheme shall be put into operation without the prior ap
 
 (5) For all or any of the purposes of this section, the Corporation may, in its discretion, institute a system of technical standards of classes of materials, structures and machines.
 
-6. Funds of the Corporation
+## 6. Funds of the Corporation
 
 The Funds of the Corporation shall consist of-
 
@@ -128,7 +128,7 @@ The Funds of the Corporation shall consist of-
 
 (c) moneys received from the process of any sale or hire.
 
-7. Accounts and records to be kept
+## 7. Accounts and records to be kept
 
 (1) The Corporation shall keep proper accounts and other records and shall not later than the thirtieth day of September in each year prepare estimates of receipts and expenditure of the Corporation for the next ensuing financial year and shall submit the estimates for the approval of the Minister.
 
@@ -138,29 +138,29 @@ The Funds of the Corporation shall consist of-
 
 (4) The accounts of the Corporation shall be audited by auditors to be appointed annually by the corporation from among the list of auditors and in accordance with guidelines prepared by the Auditor-General for the Federation.
 
-8. Interest of members to be disclosed on any contract
+## 8. Interest of members to be disclosed on any contract
 
 (1) A member of the Corporation who has any interest in any company or concern with which the Corporation proposes to make any contract or any interest in such contract, shall disclose to the Corporation the fact of such interest and the nature thereof, and such disclosures shall be recorded in the minutes of the Corporation.
 
 (2) A member having any such interest shall take no part in any deliberation or decision of the Corporation relating to such contract.
 
-9. Restricted application of Firearms Act
+## 9. Restricted application of Firearms Act
 
 (1) Nothing in the Firearms Act shall be construed to preclude the importation by the Corporation of any firearm as therein defined or ammunition, or the manufacture, assembly, repair, or disposal of any such firearm or ammunition in an ordnance factory.
 
 (2) Every ordnance factory under the control of the Corporation shall, for the purposes of the Firearms Act, be deemed to have been recognised as a public armory without further authority than this Act; but firearms and ammunition therein may be held by the Corporation for such period as it thinks fit, anything in the Firearms Act to the contrary notwithstanding.
 
-10. Applicationof Factories Act
+## 10. Applicationof Factories Act
 
 In the application of the Factories Act, it shall not be necessary to register any ordnance factory; and powers of entry and inspection shall be exercisable during the hours of daylight and then only at such time or times as may be convenient to the Director-General, after taking into consideration the nature of the work, or the part of the ordnance factory to be inspected.
 
 [Cap. Fl.]
 
-11. Taking part in any strike, an offence
+## 11. Taking part in any strike, an offence
 
 It shall be an offence punishable on conviction by a fine of not less than one hundred naira (N100) or more than two hundred naira (N100) or by imprisonment for a term of one month, or both, for any person employed by the Corporation in any capacity, and whether or not a member of a trade union, to engage or take part in any strike.
 
-12. Regulations
+## 12. Regulations
 
 (1) The Minister may make regulations generally for the purposes of this Act.
 
@@ -172,7 +172,7 @@ It shall be an offence punishable on conviction by a fine of not less than one h
 
 (c) for prescribing danger zones within or outside an ordnance factory.
 
-13. Interpretation
+## 13. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -190,11 +190,11 @@ In this Act, unless the context otherwise requires-
 
 "ordnance factory" subject to the Defence Industries Corporation of Nigeria (Exclusion of Armed Forces Armament Depot) Act means any public establishment for the manufacture, storage and disposal of ordnance and ancillary stores and materiel intended for or capable of being used by the armed forces, and includes the manufacture of any other thing that may be approved under this Act.
 
-14. Short title
+## 14. Short title
 
 This Act may be cited as the Defence Industries Corporation of Nigeria Act.
 
-SCHEDULE
+## Schedule
 
 [Section 1 (3).]
 

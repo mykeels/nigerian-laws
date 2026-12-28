@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 ThisAct amends the Telecommunications and postal offences Act Cap. T4. Laws of the Federation of Nigeria, 2004 by reviewing the penalty provisions under the Act.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 Section:
 
@@ -38,11 +38,11 @@ AnAct to amend the Telecommunications and Postal Offences Act Cap. T4, Laws of t
 
 ENACTEDby the National Assembly of the Federal Republic of Nigeria-
 
-Amendmentof Cap.T4, LFN, 2004
+## Amendmentof Cap.T4, LFN, 2004
 
 1. The Telecommunications and Postal Offences Act Cap. T4. Laws of the Federation of Nigeria, 2004 (in this Act referred to as “the Principal Act”) is amended as set out in this Act.
 
-Amendmentof section 2
+## Amendmentof section 2
 
 2. Section 2 of the Principal Act is amended in-
 
@@ -54,7 +54,7 @@ Amendmentof section 2
 
 (b) subsection (3) (b), by substituting for the expression, “not less than N500, 000”, the expression, N5,000,000.00”.
 
-Amendmentof section 5
+## Amendmentof section 5
 
 3. Section 5 of the Principal Act is amended in-
 
@@ -62,7 +62,7 @@ Amendmentof section 5
 
 (b) subsection (2), by inserting, after the word, “who”, in line 1, the word, knowingly”.
 
-Amendmentof section 12 (1)
+## Amendmentof section 12 (1)
 
 4. Section 12 (1) of the Principal Act is amended in-
 
@@ -70,7 +70,7 @@ Amendmentof section 12 (1)
 
 (b) Paragraph (b), by substituting for the expression, N500,000”, the expression, ”N500,000”, the expression, “N5,000,000.00”.
 
-Amendmentof section 13
+## Amendmentof section 13
 
 5. Section 13 of the Principal act is amended in-
 
@@ -78,11 +78,11 @@ Amendmentof section 13
 
 (b) paragraph (b) (ii), by deleting the words, not less than”, in line 6.
 
-Amendmentof section 24
+## Amendmentof section 24
 
 6. Section 24 of the Principal Act is amended by substituting for the expression, “not less than N100, 000”, in line 4, the expression, “N1,000,000.00”.
 
-Amendmentof section 30 (1)
+## Amendmentof section 30 (1)
 
 7. Section 30 (1) of the Principal Act is amended in-
 
@@ -90,11 +90,11 @@ Amendmentof section 30 (1)
 
 (b) paragraph (b) (ii), by substituting for the expression, “N500,000”, the expression, “N5,000,000.00”.
 
-Amendmentof section 35
+## Amendmentof section 35
 
 8. Section 35 of the Principal Act is amended by substituting for the word, “without”, in lines 5 and 6, the words, “with a”.
 
-Amendmentof section 37
+## Amendmentof section 37
 
 9. Section 7 of the Principal Act is amended in-
 
@@ -104,7 +104,7 @@ Amendmentof section 37
 
 (b) paragraph (b), by substituting for the expression, “N500,000”, the expression, “N2,000,000.00”.
 
-Citation
+## Citation
 
 10. This Act may be cited as the Telecommunication and Postal Offences (Amendment) Act, 2016.
 

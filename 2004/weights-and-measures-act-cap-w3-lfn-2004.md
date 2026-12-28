@@ -4,7 +4,7 @@ CAP. W3 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -154,17 +154,17 @@ facilitate the change-over to the metric system.
 
 [Commencement.]
 
-### PART I
+## PART I
 
 Units and standards of measurement
 
-1. Units of measurement
+### 1. Units of measurement
 
 (1) Themetre shall be the unit of measurement of length and the kilogramme shall be the unit of measurement of mass by reference to which any measurement involving a measurement of length or mass shall be made in Nigeria.
 
 (2) TheFirst Schedule to this Act shall have effect for defining for the purposes of measurements falling to be made in Nigeria the units of measurement in that Schedule; and for the purposes of any measurement of weight falling to be so made, the weight of any thing may be expressed, by reference to the units of measurement set out in Part V of that Schedule, in the same terms as its mass.
 
-2. Primary standards
+### 2. Primary standards
 
 (1) TheMinister shall by an order cause to be provided, maintained or replaced standards of the metre and kilogramme which shall be the primary standards by reference to which, in Nigeria, all other standards of those units and of any other unit of measurement derived wholly or partly from any of those units shall be maintained.
 
@@ -178,7 +178,7 @@ Units and standards of measurement
 
 (4) TheSixth Schedule to this Act shall, until revoked pursuant to section 52 (2), have effect for defining for the purpose of measurements the units of measurement in that Schedule.
 
-3. Nigerian trade standards
+### 3. Nigerian trade standards
 
 (1) TheMinister shall maintain secondary and tertiary standards in accordance with the provisions of this section which shall be known collectively as “the Nigerian trade standards”.
 
@@ -194,7 +194,7 @@ Units and standards of measurement
 
 (5) Anymetric standard of any measure or weight provided under any enactment repealed by this Act and in use as a secondary standard in the Federal Ministry of Commerce immediately before the date of the commencement of this section, shall be deemed for the purposes of this Act, to be a secondary standard provided under this section.
 
-4. Working standards
+### 4. Working standards
 
 (1) TheMinister shall provide for use by inspectors under this Act and cause to be maintained or from time to time replaced such standards (in this Act referred to as “working standards”) of such of the measures and weights set out in the Third Schedule to this Act, together with such testing equipment and stamping equipment as he may from time to time approve or require as being proper and sufficient for the efficient discharge by inspectors of their functions under this Act.
 
@@ -212,7 +212,7 @@ Units and standards of measurement
 
 (4) Anymetric working standard or testing or stamping equipment lawfully in use by inspectors immediately before the commencement of this section, shall be deemed, for the purposes of this Act, to have been provided under this section.
 
-5. Testing of other standards and equipment
+### 5. Testing of other standards and equipment
 
 The superintendent may if he thinks fit, on the application of any authority or person and on payment of such fees as may be prescribed, accept for testing as to accuracy or for report or both—
 
@@ -220,7 +220,7 @@ The superintendent may if he thinks fit, on the application of any authority or 
 
 (b) any weighing or measuring equipment.
 
-6. Units of measurement, weights and measures lawful for use for trade
+### 6. Units of measurement, weights and measures lawful for use for trade
 
 (1) Subject to the provisions of this section, no person shall—
 
@@ -258,7 +258,7 @@ The superintendent may if he thinks fit, on the application of any authority or 
 
 (8) Inall matters relating to aviation and mineral oil, the provisions of this section shall be subject to any generally accepted international convention and usage for the time being.
 
-7. Weighing or measuring equipment for use for trade
+### 7. Weighing or measuring equipment for use for trade
 
 (1) Theprovisions of this section shall apply to the use for trade of weighing or measuring equipment of such classes or descriptions as may be prescribed, and regulations by virtue of this subsection may be made with respect to equipment, whatever the nature of the measurement made thereby (including measurement in
 
@@ -282,7 +282,7 @@ terms of number), and whether or not the equipment is constructed to give an ind
 
 (7) A weighing or measuring instrument constructed to read imperial units shall not be lawful for use during the transitional period unless it is adapted to weigh or measure in metric units; or the product of such machine is given in metric terms. For this purpose, a conversion factor necessary for the clear understanding of the quantity weighed or measured shall be prominently displayed in a permanent form on the instrument. If any person contravenes this subsection, he shall be guilty of an offence.
 
-8. Regulations relating to weighing or measuring for trade
+### 8. Regulations relating to weighing or measuring for trade
 
 (1) For the purposes of this Act, the Minister may make regulations with respect to—
 
@@ -304,7 +304,7 @@ terms of number), and whether or not the equipment is constructed to give an ind
 
 (3) Wherein the circumstances of any particular case it appears to be impracticable or unnecessary that any requirement of any regulations made under this section should be complied with, the superintendent may, if he thinks fit, dispense with the observance of that requirement subject to compliance with such condition, if any, as he thinks fit to impose; and if any person knowingly contravenes any condition imposed with respect to any equipment by virtue of this subsection, he shall be guilty of an offence and the equipment shall be liable to be forfeited.
 
-9. Keepers of public equipment to hold certificate
+### 9. Keepers of public equipment to hold certificate
 
 (1) Noperson shall attend to any weighing or measuring by means of weighing or measuring equipment available for use by the public being a weighing or measuring demanded by a member of the public and for which a charge is made, other than a weighing or measuring of a person, unless he holds a certificate from the superintendent that he has sufficient knowledge and skill for the proper performance of his duties.
 
@@ -314,7 +314,7 @@ terms of number), and whether or not the equipment is constructed to give an ind
 
 (4) Anyperson who contravenes, or who causes or permits any other person to contravene subsection (1) of this section, shall be guilty of an offence.
 
-10. Offences in connection with public equipments
+### 10. Offences in connection with public equipments
 
 (1) Thissection shall apply where any article, vehicle, wagon or animal has been delivered for weighing or measuring by means of weighing or measuring equipment which is available and for use by the public and is provided for the purpose of weighing and measuring articles, vehicle, wagon or animal.
 
@@ -340,11 +340,11 @@ terms of number), and whether or not the equipment is constructed to give an ind
 
 (b) ifany person wilfully destroys or defaces any such record before the expiration of two years from the date it was made, that person shall be guilty of an offence.
 
-### PART II
+## PART II
 
 Administration
 
-11. Appointment of superintendent and other officers
+### 11. Appointment of superintendent and other officers
 
 (1) Subjectto subsections (2) and (3) of this section, there shall be appointed a fit person to be superintendent of weights and measures who shall be charged with administration of this Act, and such number of other fit persons as deputy superintendents and inspectors as may from time to time be required to assist the superintendent under this Act, and to be subject to his direction and control.
 
@@ -358,19 +358,19 @@ Administration
 
 (4) Wherein the special circumstances of a particular case, the Minister is satisfied that any power delegated to any local council or local authority under the Act repealed by this Act, is not being properly exercised or has been abused, the Minister may by order revoke that power.
 
-12. Provision of weighing and measuring instruments for use by inspectors
+### 12. Provision of weighing and measuring instruments for use by inspectors
 
 (1) TheMinister shall from time to time provide such weighing instruments and measuring instruments for use by inspectors as he may consider necessary for the purposes of their duties under this Act.
 
 (2) Weighinginstruments and measuring instruments for use by inspectors shall be verified at such time and in such manner as the superintendent may in writing from time to time direct.
 
-13. Repair or adjustment of weights, etc.
+### 13. Repair or adjustment of weights, etc.
 
 (1) Subjectto the provisions of this section, no inspector shall repair, alter or adjust any weight, measure, weighing instrument or measuring instrument.
 
 (2) Ifthe superintendent is satisfied that it is in the public interest that an inspector should be allowed to adjust weights, measures, weighing instruments and measuring instruments within the inspectorial district to which he is assigned, the superintendent may authorise the inspector to act as an adjuster accordingly; and it shall be an offence for an inspector so authorised to adjust any weight, measures, weighing instrument or measuring instrument without payment of the prescribed fee.
 
-14. Examination of weights, etc.
+### 14. Examination of weights, etc.
 
 (1) Thesuperintendent may from time to time require any inspector to attend with his working standards and other equipment (if any) at such time and place as the superintendent may direct. An inspector shall attend where so required and examine and, if necessary, verify any weight or measure brought to him or otherwise made available for inspection by him in the locality. If the inspector is satisfied that any weight or measure when produced to or inspected by him is accurate, or is otherwise within the requirements as prescribed, he shall verify the same by means of a stamp, and shall issue to the person entitled a certificate of verification in the form set out in the Fourth Schedule to this Act or to the like effect; and the certificate of verification shall, unless extended under this section, remain in force for a period of twelve months.
 
@@ -380,7 +380,7 @@ Administration
 
 (4) Forthe purposes of this section, “weight or measure” includes any weighing instrument or measuring instrument; and for the avoidance of doubt a certificate of verification issued under any enactment repealed by this Act shall in respect of any period unexpired on the commencement of this section continue in force for the unexpired period, as if it had been issued under this section.
 
-15. Additional functions by inspectors
+### 15. Additional functions by inspectors
 
 Without prejudice to the owners and duties of inspectors under any other provision of this Act, an inspector may, at the request of any person and subject to the payment by that person of such fee, if any, as may be prescribed, carry out and submit to that person a report on—
 
@@ -388,7 +388,7 @@ Without prejudice to the owners and duties of inspectors under any other provisi
 
 (b) a test of the accuracy of any weighing or measuring equipment so submitted.
 
-16. General powers of inspection and sealing of premises
+### 16. General powers of inspection and sealing of premises
 
 (1) Subjectto the production of his credentials, if requested, an inspector may within the area for which he was appointed—
 
@@ -434,7 +434,7 @@ Provided that where goods are disposed of by sale, the proceeds of such sale sha
 
 (9) Nothing in this section shall authorise an inspector to stop any vehicle on a highway.
 
-17. Obstruction of inspectors
+### 17. Obstruction of inspectors
 
 (1) Any person who—
 
@@ -448,7 +448,7 @@ Provided that where goods are disposed of by sale, the proceeds of such sale sha
 
 (3) Nothingin this section shall be construed as requiring a person to answer any question or give any information if to do so might incriminate him.
 
-18. Offence by inspectors and others
+### 18. Offence by inspectors and others
 
 (1) Any inspector who—
 
@@ -460,31 +460,31 @@ Provided that where goods are disposed of by sale, the proceeds of such sale sha
 
 (2) Anyperson who without proper authority, acts or purports to act as an inspector whether for the purposes of subsection (1) of the section or not, shall be guilty of an offence.
 
-19. Fraud in use of weights, etc.
+### 19. Fraud in use of weights, etc.
 
 Where any fraud is wilfully committed in the use of any weight, measure, weighing or measuring instrument for trade, the person committing such fraud, and every person party to such fraud, shall be guilty of an offence and such weight, measure, weighing instrument or measuring instrument shall be liable to forfeiture.
 
-20. Refusal to produce weights, etc., an offence
+### 20. Refusal to produce weights, etc., an offence
 
 Any person who refuses when requested by an inspector to produce to the inspector any weight, measure, weighing instrument or measuring instrument in his possession or custody or obstructs, or hinders any inspector in any examination under this Act of any weight, measure, weighing instrument or measuring instrument, shall be guilty of an offence.
 
-21. Importation, etc., of unjust weights and measures
+### 21. Importation, etc., of unjust weights and measures
 
 (1) Anyperson who imports, makes or sells or causes to be imported, made or sold any unjust weight, measure, weighing instrument, measuring instrument or goods, shall be guilty of an offence and shall be liable on summary conviction in respect of a first offence to a fine of not less than N100 and, in respect of a second or any subsequent offence, to a fine of not less than N200 or more than N300 or to imprisonment for a term of twelve months.
 
 (2) Anyperson who imports, makes or sells or causes to be imported, made or sold any weight, measure, weighing measuring instrument or goods or equipment which is not in metric units or specifications shall be guilty of an offence.
 
-22. Forgery, etc., of stamp or mark
+### 22. Forgery, etc., of stamp or mark
 
 (1) Anyperson who forges or counterfeits or causes to be forged or counterfeited or knowingly assists in forging or counterfeiting, any stamp or mark used for stamping or marking any weight, measure, weighing instrument or measuring instrument under this Act, shall be guilty of an offence and shall on summary conviction be liable to a fine of not less than N100 or more than N200 or to imprisonment for a term of six months.
 
 (2) Anyperson who wilfully destroys a seal, mark or stamp on or in a weighing or measuring instrument as evidence of passing as fit for use for trade or of rejection for such use, shall be guilty of an offence and such weighing or measuring instrument shall be liable to forfeiture.
 
-23. Sale of weights, etc., with forged stamp
+### 23. Sale of weights, etc., with forged stamp
 
 Any person who knowingly sells, uses or disposes of any weight, measure, weighing instrument or measuring instrument with any forged or counterfeited stamp or mark thereon resembling or intended to resemble any stamp or mark used under this Act, shall be guilty of an offence and such weighing or measuring instrument shall be liable to forfeiture.
 
-24. Alteration of stamped or marked weight, etc.
+### 24. Alteration of stamped or marked weight, etc.
 
 Any person who, with intent to defraud—
 
@@ -492,15 +492,15 @@ Any person who, with intent to defraud—
 
 (b) usesin any sale, contract, or other dealing any such altered weight, measure, weighing instrument or measuring instrument, shall be guilty of an offence.
 
-25. Delivery on sale by false weight, etc.
+### 25. Delivery on sale by false weight, etc.
 
 Any person who sells any article by weight, measure, or number and delivers or causes to be delivered to the purchaser a less weight, measure, or number, as the case may be, than is purported to be sold or than corresponds with the price charged, shall be guilty of an offence.
 
-26. Misrepresentation
+### 26. Misrepresentation
 
 Any person who, in connection with the sale or the exposing or offering for sale of anything, makes any misrepresentation howsoever or does or omits any act, matter or thing calculated or likely to mislead the seller or purchaser or prospective seller or purchaser as the case may be, as to its weight or measure, or if sold or offered for sale by number, as to the number sold or offered for sale, shall be guilty of an offence.
 
-27. Sale of bread not by net weight an offence
+### 27. Sale of bread not by net weight an offence
 
 (1) Subject to subsection (3) of this section, every person shall be guilty of an offence who—
 
@@ -520,7 +520,7 @@ Any person who, in connection with the sale or the exposing or offering for sale
 
 “bread” means bread in any form other than bread-crumbs and includes the following, and any part of any of the following, that is to say, fancy loaves and milk loaves; and “loaf” includes a roll and a bap and any pre-packed sliced loaf of bread shall be deemed to be a whole loaf of bread and the pre-packing of sliced bread in any quantity by net weight shall be deemed to be the making for sale of whole loaf, of bread of that net weight.
 
-28. Sale of pre-packed goods
+### 28. Sale of pre-packed goods
 
 (1) A person shall not sell or have in his possession for sale any pre-packed article, whether or not contained in the Eighth Schedule to this Act, unless the wrapper or container bears thereon, or on a label securely attached thereto, a true statement in plain characters of the minimum net weight or measure of the article contained therein.
 
@@ -550,13 +550,13 @@ Provided that where the outermost wrapper or container is of a transparent natur
 
 (9) Beforemaking any order under this section, the Minister shall consult with and consider any representations with respect to the subject-matter of the order made to him by such organisations as appear to him to be representative of interest substantially affected by the order
 
-29. Sale of certain meat and fish not by net weight an offence
+### 29. Sale of certain meat and fish not by net weight an offence
 
 (1) Subjectto the provisions of this Act as to the use of any indigenous weight or measure, any person who sells any butchers’ meat or fresh fish otherwise than by net weight shall be guilty of an offence.
 
 (2) Nothingin this section shall apply to the sale or offer for sale of fresh fish on any beach, riverside or any other waterside or to the sale or offer for sale anywhere of shellfish.
 
-30. Use of false or unjust weights, etc.
+### 30. Use of false or unjust weights, etc.
 
 Subject to the provisions of this section, any person who for the purposes of any sale, contract or other dealing uses or has in his possession for use—
 
@@ -564,37 +564,37 @@ Subject to the provisions of this section, any person who for the purposes of an
 
 (b) anyweight, measure, weighing instrument or measuring instrument not stamped or marked as required by this Act, or in respect of which no certificate of verification is in force, shall be guilty of an offence.
 
-31. Refusal to weigh or measure goods delivered
+### 31. Refusal to weigh or measure goods delivered
 
 Any person who sells goods by weight or measure for himself or on behalf of any other person in any warehouse, market, store or other public place and when required by the person to whom the goods are delivered refuses to weigh or measure the goods in the presence of the person to whom they are delivered, shall be guilty of an offence.
 
-### PART III
+## PART III
 
 Miscellaneous and general
 
-32. Avoidance of sale
+### 32. Avoidance of sale
 
 (1) Wherethere is a sale by weight or measure and the weighing or measurement is to be done by any weight or measure prohibited by this Act, the sale shall be void.
 
 (2) In this section, “sale” includes any contract or other transaction whatsoever.
 
-33. Offences by bodies corporate
+### 33. Offences by bodies corporate
 
 (1) Wherean offence under this Act committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of, any director, manager, secretary or other similar officer of the body corporate, or any person who was purporting to act in any such capacity, any such director or other person mentioned in this subsection as the case may be, as well as the body corporate shall be deemed to be guilty of that offence, and shall be liable to be proceeded against and punished accordingly.
 
 (2) Forthe purposes of this section, the expression “director” in relation to any body corporate established by or under any enactment for the purpose of carrying on under national ownership any industry or part of an industry or undertaking, being a body corporate whose affairs are managed by the member thereof, means a member of that body corporate.
 
-34. Loss by evaporation, etc., as a defence in special cases
+### 34. Loss by evaporation, etc., as a defence in special cases
 
 In any proceedings under this Act in respect of an alleged deficiency in the weight of any article delivered to a purchaser, it shall be a good defence in any prosecution if the defendant proves to the satisfaction of the court that the alleged deficiency was due to unavoidable evaporation or drainage, and that he took all reasonable care to avoid such deficiency.
 
-35. Offence by person other than defendant
+### 35. Offence by person other than defendant
 
 (1) Anyperson prosecuted for an offence under this Act, on giving to the prosecution three clear days’ notice of his requirement and with the leave of the court, shall be entitled to have brought before the court in the proceedings any other person to whose act or default the defendant alleges responsibility for the commission of the offence. If on proof of commission of the offence, the original defendant proves that its commission was due to the act or default of the other person brought before the court and that the original defendant took all reasonable care to avoid the commission of the offence by him or by any person under his control, he shall be acquitted and discharged; and the court, if it thinks fit, may enter a conviction against the other person brought before the court.
 
 (2) Whereit appears to any authority by or on whose behalf proceedings may be instituted that an offence under this Act has been committed and that authority is reasonably satisfied that the offence was due to any act or default of some other person, the authority may cause proceedings to be taken against that other person alone; and in any such proceedings that other person may be charged with and may be convicted of that offence, notwithstanding the failure to prosecute the first mentioned person.
 
-36. Exemption for sale in containers
+### 36. Exemption for sale in containers
 
 Unless otherwise prescribed by regulations under this Act, nothing in this Act shall—
 
@@ -602,53 +602,53 @@ Unless otherwise prescribed by regulations under this Act, nothing in this Act s
 
 (b) subjectany person to a penalty under this Act for the possession of any such container where the court or an inspector, as the case may be, is satisfied that the container was not intended for use as a measure.
 
-37. Saving for civil remedies
+### 37. Saving for civil remedies
 
 The fact that any act or omission is an offence under this Act for which a person may be prosecuted shall not affect any civil remedy to which a person aggrieved by the offence may be entitled.
 
-38. Transactions to be in accordance with Act
+### 38. Transactions to be in accordance with Act
 
 (1) Unlessotherwise prescribed by this Act, every transaction of what nature soever in any State involving the use of any weight or measure not in accordance with this Act shall be void, and any person who uses any such weight or measure shall be guilty of an offence against this Act.
 
 (2) Alltolls and duties charged or collected according to weight or measure shall be charged and collected according to one of the weights or measure under this Act or to some part or multiple thereof.
 
-39. Power to forfeit and dispose of certain weights, etc.
+### 39. Power to forfeit and dispose of certain weights, etc.
 
 Any weight, measure, weighing instrument, measuring instrument or goods which is the subject matter of any proceeding leading to conviction for an offence under this Act may, unless otherwise prescribed by this Act, be forfeited and may be broken up or otherwise disposed of as the court may direct.
 
-40. Use of weights, etc., in relation to wages
+### 40. Use of weights, etc., in relation to wages
 
 The provisions of this Act and of any other enactment for the time being in force in Nigeria relating to weights, measures, weighing instruments or measuring instruments used for the purposes of any sale, contract or dealing shall extend to any weight, measure, weighing instrument or measuring instrument used in any factory or workshop for the purpose of checking or ascertaining the wages of any person employed therein in like manner as if they were used for the purpose of any sale, contract or dealing under this Act.
 
-41. Use of marked or stamped weights, etc.
+### 41. Use of marked or stamped weights, etc.
 
 No weight, measure, weighing instrument or measuring instrument marked or stamped by an inspector under this Act shall, during the currency of any certificate of verification given in respect thereof, be objected to unless the superintendent is satisfied on reasonable grounds that the certificate of verification was issued under a mistake of fact, or that the weight, measure, weighing instrument or measuring instrument when checked with the appropriate standard is incorrect.
 
-42. Presumption of possession of weights, etc.
+### 42. Presumption of possession of weights, etc.
 
 Where any weight, measure, weighing instrument measuring instrument or goods is found in the possession of any person upon premises of any description used for trade, that person shall be deemed to be in possession of the weight, measure, weighing instrument, measuring instrument or goods for use for trade until the contrary is proved.
 
-43. Power to make test purchases
+### 43. Power to make test purchases
 
 In pursuance of the duties imposed on him by or in pursuance of this Act, any inspector shall have power to make such purchases of goods as may appear expedient for the purpose of determining whether or not the provisions of this Act are being complied with.
 
-44. Onus of proof of knowledge, etc., in any offence
+### 44. Onus of proof of knowledge, etc., in any offence
 
 Unless otherwise prescribed for an offence under this Act, it shall not be necessary on any prosecution to prove knowledge or intent; but where the prosecution is in respect of an offence of doing anything knowingly or with a specified intent, the onus of disproving that he did such thing knowingly or with such intent shall be on the defendant.
 
-45. Reference of certain cases to superintendent
+### 45. Reference of certain cases to superintendent
 
 Where there is a dispute between an inspector and any person as to the method of testing or verifying any weight, measure, weighing instrument or measuring instrument, the matter in dispute shall at the request of either party to the dispute be determined by the superintendent, whose decision thereon shall be final.
 
-46. Limitation of actions
+### 46. Limitation of actions
 
 Actions and other proceedings by an inspector for things done or omitted under this Act shall be commenced within four months after the matter complained of was done or omitted and not later; and notice in writing of any such action or other proceeding with full particulars of the cause thereof, shall be given to the defendant seven days at least before the commencement of such action or proceedings.
 
-### PART IV
+## PART IV
 
 Supplementary
 
-47. Regulations
+### 47. Regulations
 
 (1) The Minister may make regulations generally for the purposes of this Act.
 
@@ -666,13 +666,13 @@ Supplementary
 
 (f) prescribing articles not elsewhere included in this Act which are not to be sold otherwise than by weight, measure or number.
 
-48. Fees
+### 48. Fees
 
 (1) The fees in the Fifth Schedule to this Act shall be the prescribed fees for the purposes of this Act.
 
 (2) TheMinister may by order from time to time amend, vary, add to or replace the Fifth Schedule. Any order made under this section shall be subject to the approval of the President.
 
-49. Penalties
+### 49. Penalties
 
 (1) Anyperson guilty of an offence under any provision of this Act shall, unless otherwise prescribed, be liable on conviction—
 
@@ -684,7 +684,7 @@ Supplementary
 
 (3) Allpenalties imposed under this Act shall, when recovered, be paid into the Consolidated Revenue Fund of the Federation.
 
-50. Restriction on operation of Act
+### 50. Restriction on operation of Act
 
 (1) Nothing in this Act shall—
 
@@ -700,7 +700,7 @@ Supplementary
 
 (2) Forthe purposes of this section, “dealing with land” includes the survey or other measurement of land whether or not in respect of any sale, lease or mortgage thereof.
 
-51. Interpretation
+### 51. Interpretation
 
 (1) In this Act, unless the context otherwise requires—
 
@@ -756,17 +756,17 @@ Supplementary
 
 (5) A statement as to the weight or measure of a pre-packed article shall, unless otherwise specified thereon, be deemed to be a statement of the net weight or measure of such article.
 
-52. Exclusive use of metric units
+### 52. Exclusive use of metric units
 
 (1) Asfrom 1 January 1979 it shall be unlawful for any person in Nigeria to have in his possession for the purposes of trade or any other commercial transaction and, in particular, to have in his possession for sale, or to use or cause to be used for selling, any commodity or to import any weights, measures, weighing instruments, measuring instruments or goods which are in imperial units or in any other units other than in exclusively metric units.
 
 (2) Any person who contravenes subsection (1) of this section shall be guilty of an offence under this Act.
 
-53. Short title
+### 53. Short title
 
 This Act may be cited as the Weights and Measures Act.
 
-First Schedule
+## First Schedule
 
 DEFINITIONS OF METRIC UNITS OF MEASUREMENT
 
@@ -866,7 +866,7 @@ Megawatt: one million watts.
 
 \
 
-Second Schedule
+## Second Schedule
 
 EXISTING NIGERIAN PRIMARY STANDARDS
 
@@ -886,7 +886,7 @@ Description of Nigerian primary standard of the kilogramme
 
 The Nigerian copy of the prototype kilogramme being a solid cylinder of nonmagnetic stainless steel of height equal to its diameter being approximately 5.5 centimetres each marked “FNI 1kg.”
 
-Third Schedule
+## Third Schedule
 
 [Sections 3 (2) and 4 (1).]
 
@@ -976,7 +976,7 @@ Weights of—
 
 3 grammes
 
-Fourth Schedule
+## Fourth Schedule
 
 FORM OF CERTIFICATE OF VERIFICATION
 
@@ -994,7 +994,7 @@ Dated at………………..this…………………day of…………………
 
 Inspector of Weights and Measures
 
-Fifth Schedule
+## Fifth Schedule
 
 TABLE OF FEES (In Naira and Kobo)
 
@@ -1168,7 +1168,7 @@ Clocking machine - 500.00
 
 Gaming machine - 500.00
 
-Sixth Schedule
+## Sixth Schedule
 
 DEFINITIONS OF UNITS OF MEASUREMENT OF IMPERIAL UNITS
 
@@ -1270,7 +1270,7 @@ Drachm 1/8 ounce apothecaries
 
 Scruple 1/3 drachm
 
-Seventh Schedule
+## Seventh Schedule
 
 IMPERIAL MEASURES AND WEIGHTS LAWFUL FOR USE FOR TRADE
 
@@ -1350,7 +1350,7 @@ any multiple of 1 gallon
 
 1 fluid drachm
 
-Eighth Schedule
+## Eighth Schedule
 
 STANDARD METRIC QUANTITIES FOR PRE-PACKED GOODS
 
@@ -1460,9 +1460,9 @@ Note.—packaged goods under 50 grammes shall be prepacked only if the quantity 
 
 WEIGHTS AND MEASURES ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Weights and Measures Regulations.
 
@@ -1476,9 +1476,9 @@ List of Subsidiary Legislation
 
 Weights and measures regulations
 
-ARRANGEMENT OF REGULATIONS
+### Arrangement of Regulations
 
-### PART I
+#### PART I
 
 General provisions
 
@@ -1526,7 +1526,7 @@ General provisions
 
 22. Power of inspector to stamp and issue certificates contrary to Regulations.
 
-### PART II
+#### PART II
 
 Weights
 
@@ -1536,7 +1536,7 @@ Weights
 
 25. Stamping of weights.
 
-### PART III
+#### PART III
 
 Measures of length
 
@@ -1546,7 +1546,7 @@ Measures of length
 
 28. Stamping of measures.
 
-### PART IV
+#### PART IV
 
 Liquid measures of capacity
 
@@ -1556,7 +1556,7 @@ Liquid measures of capacity
 
 31. Stamping of liquid measures of capacity.
 
-### PART V
+#### PART V
 
 Dry measures of capacity (other than indigenous measures)
 
@@ -1566,7 +1566,7 @@ Dry measures of capacity (other than indigenous measures)
 
 34. Stamping of dry measures of capacity.
 
-### PART VI
+#### PART VI
 
 Weighing instruments: general
 
@@ -1576,7 +1576,7 @@ Weighing instruments: general
 
 37. Stamping of weighing instruments.
 
-### PART VII
+#### PART VII
 
 Beam scales
 
@@ -1588,7 +1588,7 @@ Beam scales
 
 41. Stamping of beam scales.
 
-### PART VIII
+#### PART VIII
 
 Simple counter machines
 
@@ -1602,7 +1602,7 @@ Simple counter machines
 
 46. Stamping of simple counter machines.
 
-### PART IX
+#### PART IX
 
 Self-indicating and semi-self-indicating counter machines
 
@@ -1614,7 +1614,7 @@ Self-indicating and semi-self-indicating counter machines
 
 50. Stamping of self-indicating and semi-self-indicating machines.
 
-### PART X
+#### PART X
 
 Spring balances
 
@@ -1626,7 +1626,7 @@ Spring balances
 
 54. Stamping of spring balances.
 
-### PART XI
+#### PART XI
 
 Steelyards
 
@@ -1638,7 +1638,7 @@ Steelyards
 
 58. Stamping of steelyards.
 
-### PART XII
+#### PART XII
 
 Dead weight machines
 
@@ -1650,7 +1650,7 @@ Dead weight machines
 
 62. Stamping of dead weight machines.
 
-### PART XIII
+#### PART XIII
 
 Platform scales
 
@@ -1662,7 +1662,7 @@ Platform scales
 
 66. Stamping of platform scales.
 
-### PART XIV
+#### PART XIV
 
 Crane weighing machines
 
@@ -1676,7 +1676,7 @@ Crane weighing machines
 
 71. Stamping of crane machines.
 
-### PART XV
+#### PART XV
 
 Automatic weighing installations
 
@@ -1690,7 +1690,7 @@ Automatic weighing installations
 
 76. Stamping of automatic weighing installations.
 
-### PART XVI
+#### PART XVI
 
 Liquid fuel and lubricating oil instruments
 
@@ -1702,7 +1702,7 @@ Liquid fuel and lubricating oil instruments
 
 80. Stamping of liquid fuel, etc., instruments.
 
-### PART XVII
+#### PART XVII
 
 Offences
 
@@ -1730,19 +1730,19 @@ under section 47
 
 General provisions
 
-1. Qualification for appointment of superintendent and deputy superintendent
+#### 1. Qualification for appointment of superintendent and deputy superintendent
 
 No person shall be appointed superintendent of weights and measures or deputy superintendent of weights and measures unless he has passed a qualifying examination set by the Board of Trade in England or an examination deemed to be equivalent thereto.
 
-2. Qualification for appointment of inspectors
+#### 2. Qualification for appointment of inspectors
 
 No person shall be appointed inspector of weights and measures unless he has passed the Testamur Examination of the Institute of Weights and Measures Administration or an examination deemed to be equivalent thereto.
 
-3. Register of stamps, etc.
+#### 3. Register of stamps, etc.
 
 A register of all stamps, brands, seals and certificates of verification forms issued to inspectors shall be kept by the superintendent of weights and measures. All such stamps, brands, seals and documents issued to an inspector shall be kept by him under lock and key when not actually being used; and upon his ceasing to hold office an inspector shall surrender the same to the superintendent.
 
-4. Duty of inspector to check stock
+#### 4. Duty of inspector to check stock
 
 An inspector shall at least once in every month check the stock of stamps, brands,
 
@@ -1750,19 +1750,19 @@ seals and documents in his possession and shall report immediately any deficienc
 
 loss to the superintendent of weights and measures.
 
-5. Monthly report of fees and inspections
+#### 5. Monthly report of fees and inspections
 
 An inspector shall report to the superintendent every month the fees collected and inspections carried out on such forms as may be from time to time approved by the superintendent of weights and measures.
 
-6. Quarterly examination of standards, etc.
+#### 6. Quarterly examination of standards, etc.
 
 An inspector shall at least once in every three months, make a careful examination of the standards and instruments in his custody and shall report immediately to the superintendent of weights and measures any deficiency or damage.
 
-7. Half-yearly tests of working standards
+#### 7. Half-yearly tests of working standards
 
 An inspector shall once every six months, or more often as the superintendent may direct, test or cause to have tested, all working standards under his control. Working standards shall be adjusted to agree with working standards more recently tested, or Nigerian trade standards, as the case may be.
 
-8. Duty of inspector before stamping, etc.
+#### 8. Duty of inspector before stamping, etc.
 
 Before stamping any weight, measure or instrument or issuing any certificate of verification in respect thereof an inspector shall—
 
@@ -1770,21 +1770,21 @@ Before stamping any weight, measure or instrument or issuing any certificate of 
 
 (b) verifythe same in a manner prescribed by these Regulations and ascertain that it is correct within the limits of error specified.
 
-9. Certificate to be delivered upon payment of fees
+#### 9. Certificate to be delivered upon payment of fees
 
 An inspector shall not deliver a certificate of verification m respect of any weight, measure or instrument to the owner or user thereof except upon payment of the appropriate fee as specified in the Fifth Schedule to the Weights and Measures Act.
 
 Where the owner or user has made a request in writing for the inspector to attend his premises, the person requesting may be required to pay, in addition to statutory fees the reasonable travelling expenses of the inspector and the cost of conveying the standards and equipment consequent upon such attendance.
 
-10. Charge of fees on inspector declining to stamp or issue a certificate
+#### 10. Charge of fees on inspector declining to stamp or issue a certificate
 
 Where an inspector declines to stamp or issue a certificate of verification in respect of any weight, measure or instrument on the grounds that it does not comply with the requirements of these Regulations or is not within the specified limits of error, he shall charge the appropriate fee, except that the fee may be waived in cases where the inspector’s decision to refuse to issue a certificate of verification was reached as a result of visual examination only.
 
-11. Form of stamp
+#### 11. Form of stamp
 
 For the purpose of stamping any weight, measure or instrument an inspector shall use only a stamp issued to him by the superintendent of weights and measures.
 
-12. Obliteration of stamps and cancellation of certificates
+#### 12. Obliteration of stamps and cancellation of certificates
 
 An inspector shall obliterate the stamp and cancel the certificate of verification in respect of any weight, measure or instrument when the weight, measure or instrument is found—
 
@@ -1798,33 +1798,33 @@ Regulations;
 
 Provided that where, in the opinion of the inspector, the incorrectness or noncompliance is not such as to justify the immediate obliteration of the stamp and cancellation of the certificate of verification, he may leave with the trader a written notice calling upon him to have the weight, measure or instrument corrected within a stated period not exceeding four calendar months; the inspector shall obliterate the stamp and cancel the certificate of verification if the correction has not been made within such period.
 
-13. Kind of punch for obliteration
+#### 13. Kind of punch for obliteration
 
 For the purpose of obliterating the stamp under regulation 12, the inspector shall use a punch of six-pointed star design. No other method of obliteration shall be used nor shall it be lawful for any other person than an inspector acting in pursuance of these Regulations to obliterate a stamp.
 
-14. Reference of weights, etc., not covered by regulations to superintendent
+#### 14. Reference of weights, etc., not covered by regulations to superintendent
 
 Where a weight, measure or instrument embodies a feature or principle of construction not covered by these Regulations or embodies some feature likely to render it unsuitable for trade use, the inspector shall refer the matter to the superintendent of weights and measures for a decision as to whether or not it is acceptable for verification.
 
-15. Non-stamping of certain weights
+#### 15. Non-stamping of certain weights
 
 No inspector shall stamp or certificate any weight, measure or instrument which is not sufficiently strong to withstand ordinary use in trade.
 
-16. Prohibition of stamping, etc., weights and measures of unspecified denomination
+#### 16. Prohibition of stamping, etc., weights and measures of unspecified denomination
 
 (1) Noweight or measure shall be stamped or certificated by an inspector unless it is of one of the denominations specified in the Third Schedule to the Act.
 
 (2) Wherethe denomination or capacity of a weight, measure or instrument is not marked in full, it shall be marked only by one of the abbreviations set out in Table I to these Regulations.
 
-17. Inspector not to stamp or certificate incomplete instrument
+#### 17. Inspector not to stamp or certificate incomplete instrument
 
 An inspector shall not stamp or certificate any weight, measure or instrument unless it is complete in itself. No weight, measure or instrument shall bear a manufacturer’s or maker’s mark which might be mistaken for an inspector’s stamp.
 
-18. Examination of weights, measures and instruments
+#### 18. Examination of weights, measures and instruments
 
 An inspector shall first examine weights, measures and instruments in the condition in which they are being used, with a view to seeing they are not unjust. When satisfied, the inspector shall test weights, measures and instruments in a clean condition, and if necessary, he may call on the owner or user to clean them.
 
-19. Limitation of the authority of inspector under section 8 of the Act
+#### 19. Limitation of the authority of inspector under section 8 of the Act
 
 (1) Wherean inspector is authorised under section 8 of the Act by the superintendent of weights and measures to adjust weights, measures and instruments, such authority shall be confined to—
 
@@ -1838,11 +1838,11 @@ An inspector shall first examine weights, measures and instruments in the condit
 
 (2) Anyauthorisation granted by the superintendent under the said section 8 shall be issued to individual inspectors by name and shall not permit adjusting to be undertaken by their assistants.
 
-20. Waiver of requirements of Regulations
+#### 20. Waiver of requirements of Regulations
 
 Where it appears to an inspector in any special circumstances that it is impracticable or unreasonable for the owner or user of any weight, measure or instrument, to comply literally with any requirement of these Regulations, he shall consult the superintendent with a view to referring the matter to the Director-General, Ministry of Trade, who may if he thinks fit dispense with the observance of such requirements upon such conditions as he thinks fit in the special circumstances referred to him.
 
-21. Exemption from Regulations
+#### 21. Exemption from Regulations
 
 These Regulations shall not apply to the following, that is to say—
 
@@ -1850,7 +1850,7 @@ These Regulations shall not apply to the following, that is to say—
 
 (b) instrumentsor installations incorporating load cells or other electrical devices for the measurement of weight. Such instruments and installations shall be stamped and certificated by inspectors only on the instructions of the superintendent who shall in each case decide after due consultation with the manufacturers and users of the instrument or installation what tests and allowances shall be applied.
 
-22. Power of inspector to stamp and issue certificates contrary to Regulations
+#### 22. Power of inspector to stamp and issue certificates contrary to Regulations
 
 (1) Aninspector may at any time during the period of two years immediately following the date of the commencement of these Regulations, stamp, or issue a certificate of verification in respect of, any weight, measure or instrument notwithstanding that such weight, measure or instrument does not comply with the requirements of these Regulations:
 
@@ -1868,7 +1868,7 @@ Provided that such weight, measure or instrument—
 
 Weights
 
-23. Examination of weights, and conditions for acceptance for verification
+#### 23. Examination of weights, and conditions for acceptance for verification
 
 (1) Allweights accepted for verification shall be made in one piece entirely of some solid metal other than lead except where lead is inserted for the purpose of adjustment. Weights made of soft metals or soft alloys, e.g. tin or solder, shall not be accepted.
 
@@ -1892,13 +1892,13 @@ Avoirdupois weights shall not be made of aluminium or other metals of low densit
 
 (10) Metric weights other than iron metric weights, avoirdupois stainless steel weights, troy weights and apothecaries’ weights may be accepted for verification without adjusting holes, but if adjusting holes are provided they shall comply with the conditions specified in paragraph (8) of this regulation.
 
-24. Verification of weights
+#### 24. Verification of weights
 
 (1) Every weight submitted for stamping shall be tested by comparison with a valid standard.
 
 (2) Theerrors permissible on the verification of weights shall be those specified in Tables II to VII to these Regulations.
 
-25. Stamping of weights
+#### 25. Stamping of weights
 
 Weights shall be stamped on the lead in the adjusting hole and the size of the stamp used shall be such as to cover the whole of the surface of the lead as far as practicable.
 
@@ -1908,7 +1908,7 @@ Weights not provided with adjusting holes shall be stamped on the under surface.
 
 Measures of length
 
-26. Examination of measures of length, and conditions for acceptance for verification
+#### 26. Examination of measures of length, and conditions for acceptance for verification
 
 (1) Imperialmeasures of length of one yard and under and metric measures of length of one metre and under accepted for verification and intended for use in markets and retail shops shall be end measures made of rust-proof steel, brass, hard wood or other material approved by the superintendent of weights and measures. The measures shall be straight from end to end, free from flaws and cracks and of sufficient strength to resist bending in normal trade use. Wooden measures shall have both ends neatly tipped with brass and the tips shall be rivetted. Jointed or folding measures shall be acceptable for verification if in the inspector’s opinion the measure is not such as to facilitate fraud and there is no undue looseness in the hinged joints.
 
@@ -1916,7 +1916,7 @@ Measures of length
 
 (3) Everymeasure of length shall be clearly denominated and no wooden measure of length of one metre or less shall be denominated or graduated in both metric and imperial units.
 
-27. Verification of measures of length
+#### 27. Verification of measures of length
 
 (1) Everymetal measure of length shall be tested by comparison with a valid standard at or near normal temperature. A yard or metre measure intended for use in markets or retail shops may be tested by comparison with a valid working standard steel tape.
 
@@ -1926,7 +1926,7 @@ Measures of length
 
 Table VIII to these Regulations.
 
-28. Stamping of measures
+#### 28. Stamping of measures
 
 (1) Measuresof length shall be stamped as near as possible to the beginning of the measure and if practicable at the end of the measure. Yard or metre measures intended for use in markets or retail shops having not more than three subdivisions shall be stamped at or near each subdivision and at each end.
 
@@ -1936,7 +1936,7 @@ Table VIII to these Regulations.
 
 Liquid measures of capacity
 
-29. Examination of liquid measures of capacity, and conditions for acceptance for verification
+#### 29. Examination of liquid measures of capacity, and conditions for acceptance for verification
 
 (1) A liquid measure of capacity accepted for verification may be made of glass, any metal or alloy of metals, or any one of the group of materials commonly known as “plastics”.
 
@@ -1962,7 +1962,7 @@ Liquid measures of capacity
 
 (f) that it is not subdivided unless it is for the measurement of drugs or medicines or intended for laboratory use.
 
-30. Verification of liquid measures of capacity
+#### 30. Verification of liquid measures of capacity
 
 (1) Liquidmeasures shall be tested wherever practicable by filling the standard with water and emptying the contents into the measure under test.
 
@@ -1972,7 +1972,7 @@ Liquid measures of capacity
 
 (4) Theerrors permissible on the verification of liquid measures of capacity shall be those specified in Table IX to these Regulations.
 
-31. Stamping of liquid measures of capacity
+#### 31. Stamping of liquid measures of capacity
 
 (1) Metalmeasures shall be stamped wherever practicable by impressing the stamp on molten solder or soft metal which is securely fixed to the measure; on measures having a lip or rim the stamp shall be placed at the bottom of the inside of the lip or rim, and on other metal measures the stamp shall be on the outside of the measure as near to the denomination as possible.
 
@@ -1982,7 +1982,7 @@ Liquid measures of capacity
 
 Dry measures of capacity (other than indigenous measures)
 
-32. Examination of dry measures of capacity and conditions for acceptance for verification
+#### 32. Examination of dry measures of capacity and conditions for acceptance for verification
 
 (1) Drymeasures of capacity accepted for verification shall be made wholly of metal of sufficient gauge and strength to withstand ordinary wear and tear in use for trade.
 
@@ -1992,11 +1992,11 @@ Measures of one gallon and over, and five litres and over shall have one strengt
 
 (3) The denomination shall be clearly and permanently marked on the outside of the body of the measure.
 
-33. Verification of dry measures of capacity
+#### 33. Verification of dry measures of capacity
 
 The errors permissible on the verification of dry measures of capacity are specified in Table X to these Regulations.
 
-34. Stamping of dry measures of capacity
+#### 34. Stamping of dry measures of capacity
 
 Dry measures shall be stamped by impressing the stamp on a pad of molten solder or soft metal which is securely fixed near the brim of the measure.
 
@@ -2004,7 +2004,7 @@ Dry measures shall be stamped by impressing the stamp on a pad of molten solder 
 
 Weighing instruments: general
 
-35. Examination of weighing instruments, and general conditions for acceptance for verification
+#### 35. Examination of weighing instruments, and general conditions for acceptance for verification
 
 (1) Everyweighing instrument accepted for verification shall be clearly and permanently marked with its capacity and the name of the manufacturer.
 
@@ -2020,7 +2020,7 @@ Weighing instruments: general
 
 (7) Noweighing instrument of any type having a wooden platform, scaleboard or framework shall be accepted for verification.
 
-36. Verification of weighing instruments
+#### 36. Verification of weighing instruments
 
 (1) Everyweighing instrument not exceeding 5 cwt. (or in the case of a metric instrument 250 kg.) in capacity shall be tested by the inspector up to its full capacity. In the case of instruments exceeding 5 cwt. (or 250 kg.), the inspector may call upon the owner or user to provide such load as may be reasonably available for test purposes and may use the method of substitution.
 
@@ -2032,7 +2032,7 @@ Weighing instruments: general
 
 (5) Weighinginstruments in which the indications are given on a chart or dial shall not be tested for sensitiveness. Sensitiveness on other weighing instruments shall be tested by loading the instrument with the maximum test load, and with the beam or steelyard in a horizontal position, ascertaining that the addition of the amount shown in the table for sensitiveness causes the beam or steelyard to rise or fall to the limit of its range of movement. In the case of beam scales, the allowances shall cause an appreciable movement of the beam.
 
-37. Stamping of weighing instruments
+#### 37. Stamping of weighing instruments
 
 All weighing instruments except beam scales specifically exempted by regulation 41 shall contain a plug or stud of soft metal made irremovable by undercutting or otherwise.
 
@@ -2040,11 +2040,11 @@ All weighing instruments except beam scales specifically exempted by regulation 
 
 Beam scales
 
-38. Application of Part VII
+#### 38. Application of Part VII
 
 This part of these Regulations shall apply to “beam scales,” that is to say, any equal armed weighing instrument, the pans of which are suspended below the beam.
 
-39. Examination of beams scales, and conditions for acceptance for verification
+#### 39. Examination of beams scales, and conditions for acceptance for verification
 
 (1) Inno case shall the capacity of a hand beam scale accepted for verification be less than 1 lb. (or ½ kg. metric weight) or more than 4 lb. (or 2 kg. metric weight). The types of hand beam scale used by itinerant and street traders shall be specifically approved for the purpose by the superintendent.
 
@@ -2052,7 +2052,7 @@ This part of these Regulations shall apply to “beam scales,” that is to say,
 
 (3) Anyattachment for adjusting the balance of beam scales shall be permanently fastened, and, where a balance ball or box is used it shall be so fixed that it cannot readily be tampered with. Balancing flags or screws which can be adjusted by hand shall not be allowed except where the beam scale is enclosed in a glass case.
 
-40. Verification of beam scales
+#### 40. Verification of beam scales
 
 (1) Beamscales shall for the purposes of testing be divided into the following three classes, that is to say— Class A. Fine balances, bullion and assay balances, having means for relieving all the knife-edges and bearings; Class B. Chemists’, druggists’, jewellers’ and gold buyers’ beam scales and any beam scales for laboratory use which are submitted for stamping; Class C. Beam scales other than those specified in Class A or B.
 
@@ -2064,7 +2064,7 @@ This part of these Regulations shall apply to “beam scales,” that is to say,
 
 (5) The errors permissible on beam scales are as specified in Tables XI to XIV to these Regulations.
 
-41. Stamping of beam scales
+#### 41. Stamping of beam scales
 
 Beam scales shall be stamped on a lead plug or stud securely inserted in the beam. This shall not apply to Class A beam scales or any beam scales where small size or delicate construction renders it impracticable. In such cases, stamping shall be in such manner as the superintendent may approve.
 
@@ -2072,15 +2072,15 @@ Beam scales shall be stamped on a lead plug or stud securely inserted in the bea
 
 Simple counter machines
 
-42. Application of Part VIII
+#### 42. Application of Part VIII
 
 This Part of these Regulations shall apply to simple counter machines.
 
-43. Definition of “counter machine”
+#### 43. Definition of “counter machine”
 
 The expression “simple counter machine” means an equal-armed weighing instrument not exceeding 112 lb. or 50 kg. in capacity, the pans of which are above the beam, and designed for use on a counter, bench or table.
 
-44. Examination of simple counter machines, and conditions for acceptance for verification
+#### 44. Examination of simple counter machines, and conditions for acceptance for verification
 
 (1) Thebeam shall be rigid and where the beam or body has two sides they shall be connected by two cross bars. Centre forks shall be fixed so that they cannot twist or get out of place.
 
@@ -2094,7 +2094,7 @@ The expression “simple counter machine” means an equal-armed weighing instru
 
 (6) Noinstrument of the Beranger type shall be accepted for verification unless it is of a type approved by the superintendent and no type of Beranger balance shall be approved unless the working parts are adequately enclosed in, and protected by, a box or frame.
 
-45. Verification of simple counter machines
+#### 45. Verification of simple counter machines
 
 (1) Thebeam shall have fall both ways from the horizontal. The minimum fall in each direction from the horizontal shall be—
 
@@ -2138,7 +2138,7 @@ In applying this test, the inspector shall not allow the weights to overhang the
 
 (c) atfull load, the error and sensitivity allowances shall not exceed the limits specified in Table XV to these Regulations.
 
-46. Stamping of simple counter machines
+#### 46. Stamping of simple counter machines
 
 The stamp in respect of simple counter machines shall be impressed on a conspicuous part of the main beam of the instrument.
 
@@ -2146,11 +2146,11 @@ The stamp in respect of simple counter machines shall be impressed on a conspicu
 
 Self-indicating and semi-self-indicating counter machines
 
-47. Application of Part IX
+#### 47. Application of Part IX
 
 This part of these Regulations shall apply to weighing machines designed for counter use (other than spring balances) of less than 1 cwt. or 50 kg. capacity which have visual indicating devices for automatically showing the weight in whole or in part of the article weighed. Instruments having difference charts and instruments designed to calculate and indicate the price of the article weighed are included.
 
-48. Examinationof self-indicating and semi-self-indicating counter machines, and conditions for acceptance for verification
+#### 48. Examinationof self-indicating and semi-self-indicating counter machines, and conditions for acceptance for verification
 
 (1) Exceptwhere the instrument is “level proof”, all instruments accepted for verification shall be fitted with an adequate spirit-level and levelling feet with locknuts and have instructions as to the use of the instruments clearly marked in English with a warning that the instruments must be kept level.
 
@@ -2194,7 +2194,7 @@ Above 20 kg. to 50 kg. 100 grammes
 
 (9) Theonly permitted balancing device shall be one balance box to hold loose lead not in excess of one per cent of the marked capacity of the scale. The balance box shall be secured by not less than two screws.
 
-49. Verification of self-indicating and semi-self-indicating machines
+#### 49. Verification of self-indicating and semi-self-indicating machines
 
 (1) Fromthe extreme positions from which it is possible to read the indication without distortion, the difference in reading shall not exceed the value of the smallest subdivision.
 
@@ -2204,7 +2204,7 @@ Above 20 kg. to 50 kg. 100 grammes
 
 (4) Inthe case of instruments designed to calculate and indicate the price in money the inspector shall, in addition to the tests specified in regulation 45, ascertain that the price is indicated correctly. All numbered graduations on the price charge shall be tested.
 
-50. Stamping of self-indicating and semi-self-indicating machines
+#### 50. Stamping of self-indicating and semi-self-indicating machines
 
 (1) Stamping shall be on a lead plug on a conspicuous part of the housing.
 
@@ -2214,11 +2214,11 @@ Above 20 kg. to 50 kg. 100 grammes
 
 Spring balances
 
-51. Application of Part X
+#### 51. Application of Part X
 
 This part of these Regulations shall apply to spring balances, that is to say, weighing instruments in which the load is carried by one or more springs by themselves or in combination with a system of levers, stays or struts except precision platform weighing machines in which a spring resistant indicating device is incorporated and having not less than four hundred divisions on the dial.
 
-52. Examination of spring balances, and conditions for acceptance for verification
+#### 52. Examination of spring balances, and conditions for acceptance for verification
 
 (1) “Straight-down”spring balances in which all the indications are on a vertical scale shall not be accepted for verification but spring balances in which part of the load is indicated on a vertical slide and part on a circular dial may be accepted.
 
@@ -2256,7 +2256,7 @@ This part of these Regulations shall apply to spring balances, that is to say, w
 
 Capacities between one and one hundred pounds and one and fifty kilogrammes other than those included in the above table shall not be permitted.
 
-53. Verification of spring balances
+#### 53. Verification of spring balances
 
 (1) Balancingdevices shall be capable of operation only by means of a key or screwdriver and the range of adjustment shall not exceed one per cent of the capacity of the instrument. Where an adjustable indicator is provided, the range of adjustment shall not exceed one per cent of the capacity of the instrument.
 
@@ -2280,7 +2280,7 @@ In applying this test, the inspector shall not allow the weight to overhang the 
 
 Regulations.
 
-54. Stamping of spring balances
+#### 54. Stamping of spring balances
 
 Every spring balance submitted for stamping shall be fitted with a lead plug or seal to receive the inspector’s stamp and such plug or seal shall effectively seal the dial to the frame of the instrument and shall absolutely prevent any tampering or internal adjustment of the machine without destroying the inspector’s stamp.
 
@@ -2288,13 +2288,13 @@ Every spring balance submitted for stamping shall be fitted with a lead plug or 
 
 Steelyards
 
-55. Application of Part XI
+#### 55. Application of Part XI
 
 (1) This part of these Regulations shall apply to steelyards.
 
 (2) Theexpression “steelyard” means a simple unequal, armed weighing instrument intended for use suspended and having the goods hook hanging below the lever.
 
-56. Examination of steelyards, and conditions for acceptance for verification
+#### 56. Examination of steelyards, and conditions for acceptance for verification
 
 (1) Theshank of a steelyard accepted for verification shall be rigid and perfectly straight and shall not flex when the instrument is loaded to full capacity.
 
@@ -2314,7 +2314,7 @@ Steelyards
 
 (c) any steelyard for use on a counter, table or bench.
 
-57. Verification of steelyards
+#### 57. Verification of steelyards
 
 (1) Theinspector shall test each numbered graduation and the instrument shall be correct whether the test is made forwards or backwards.
 
@@ -2322,7 +2322,7 @@ Steelyards
 
 (3) At full load, error and sensitivity shall be within the limits specified in Table XVII to these Regulations.
 
-58. Stamping of steelyards
+#### 58. Stamping of steelyards
 
 Steelyards shall be stamped on a plug or stud of soft metal securely inset in the shoulder of the steelyard.
 
@@ -2330,13 +2330,13 @@ Steelyards shall be stamped on a plug or stud of soft metal securely inset in th
 
 Dead weight machines
 
-59. Application of Part XII
+#### 59. Application of Part XII
 
 (1) This part of these Regulations shall apply to dead weight machines.
 
 (2) “Deadweight machine” means a weighing instrument similar in principle of construction to a simple counter machine, but having a capacity of 112 lbs. avoirdupois or 50 kg. metric or over, including low pattern instruments with the connecting stays and hooks above the weighing platform and high pattern instruments with the weighing platform at a convenient height and the stays and hooks below the beam or a combination of high and low patterns.
 
-60. Examination of dead weight machines, and conditions for acceptance for verification
+#### 60. Examination of dead weight machines, and conditions for acceptance for verification
 
 (1) Theweighing platforms of dead weight machines accepted for verification shall not exceed in length the length of the beam and in width double the width of the beam. Where folding wings are fitted they shall not increase such dimensions by more than one third in either direction.
 
@@ -2346,7 +2346,7 @@ Dead weight machines
 
 (4) Thebearing surfaces and points of contact of all stays, hooks, loops and adjustable slides shall be of hard steel.
 
-61. Verification of dead weight machines
+#### 61. Verification of dead weight machines
 
 (1) Instrumentsto which this section applies shall not be stamped or certificated unless they satisfy the following test, that is to say—
 
@@ -2372,7 +2372,7 @@ W & G: 3 & 5:2 & 8
 
 (4) The error and sensitivity shall be within the limits specified in Table XVIII to these Regulations.
 
-62. Stamping of dead weight machines
+#### 62. Stamping of dead weight machines
 
 Subject to regulation 61, the stamp in respect of dead weight machines shall be impressed on a plug or stud of soft metal conspicuously attached to the main beam of the instrument.
 
@@ -2380,7 +2380,7 @@ Subject to regulation 61, the stamp in respect of dead weight machines shall be 
 
 Platform scales
 
-63. Application of Part XIII
+#### 63. Application of Part XIII
 
 This part of these Regulations shall apply to the following instruments having a capacity of 1 cwt. (or 50 kg.) and above, that is to say—
 
@@ -2392,7 +2392,7 @@ This part of these Regulations shall apply to the following instruments having a
 
 (iv) personalplatform weighing scales including coin freed scales.
 
-64. Examination of platform scales, and conditions for acceptance for verification
+#### 64. Examination of platform scales, and conditions for acceptance for verification
 
 (1) Allthe instruments specified in paragraphs (i), (ii) and (iii) of regulation 63 shall have a balancing device capable of operation only with a detachable key. The range of balance shall not exceed one per cent of the maximum capacity of the machine except in the case of weighbridges for cattle weighing when the range may be two per cent.
 
@@ -2422,7 +2422,7 @@ This part of these Regulations shall apply to the following instruments having a
 
 (7) Divisionson the dials and tickets of personal platform weighing instruments shall be at least 1.6 mm. apart and shall not exceed ½ kg. or 1 lb. in value. The inspector shall ascertain as far as possible that personal weighing machines are not used for buying or selling.
 
-65. Verification of platform scales
+#### 65. Verification of platform scales
 
 (1) Theinspector shall test loose counterpoises and all major numbered graduations on instruments to which this part of these Regulations applies.
 
@@ -2442,7 +2442,7 @@ In applying this test, the inspector shall not allow the weight to overhang the 
 
 (4) Atfull load, the error or sensitivity shall not exceed the limits specified in Tables XIX and XX to these Regulations.
 
-66. Stamping of platform scales
+#### 66. Stamping of platform scales
 
 (1) Stampingof a weighing instrument to which this part of these Regulations applies shall be on a plug securely inserted in the steelyard or dial housing.
 
@@ -2456,15 +2456,15 @@ In applying this test, the inspector shall not allow the weight to overhang the 
 
 Crane weighing machines
 
-67. Application of Part XIV
+#### 67. Application of Part XIV
 
 This Part of these Regulations shall apply to crane weighing machines.
 
-68. Definition of crane weighing machines
+#### 68. Definition of crane weighing machines
 
 In this part, the expression “crane weighing machine” means a weighing instrument designed for use in connection with a crane or other lifting apparatus and having the hook suspended below the weighing mechanism.
 
-69. Examination of crane machines, and conditions for acceptance for verification
+#### 69. Examination of crane machines, and conditions for acceptance for verification
 
 (1) Instrumentsaccepted for verification may be constructed on the spring, lever, hydraulic or other principle approved by the superintendent of weights and measures.
 
@@ -2476,13 +2476,13 @@ In this part, the expression “crane weighing machine” means a weighing instr
 
 (5) Craneweighing machines constructed upon the hydraulic principle in the use of which it is necessary to twist the load hook in order to get a correct indication of weight, shall have a prominent notice to that effect permanently affixed to the machine.
 
-70. Verification of crane machines
+#### 70. Verification of crane machines
 
 (1) Wherepracticable, each numbered division up to the full weighing capacity shall be tested.
 
 (2) Atfull load the error, and in the case of lever machines the sensitivity, shall not exceed the limits specified in Table XXI to these Regulations.
 
-71. Stamping of crane machines
+#### 71. Stamping of crane machines
 
 Stamping of weighing instruments to which this Part applies shall be on a plug or stud inset in the steelyard or dial of the instrument.
 
@@ -2490,7 +2490,7 @@ Stamping of weighing instruments to which this Part applies shall be on a plug o
 
 Automatic weighing installations
 
-72. Application of Part XV
+#### 72. Application of Part XV
 
 (1) Subjectto paragraph (2) of this regulation, this part shall apply to automatic weighing installations, that is to say, installations in which self-acting machinery is introduced to effect one or more of the following processes—
 
@@ -2504,15 +2504,15 @@ Automatic weighing installations
 
 (2) Installationsin which the loads are ascertained by reference to volume and in which there is no measurement of weight shall be excluded from the application of this Part of these Regulations.
 
-73. Duty of owner of automatic weighing installations
+#### 73. Duty of owner of automatic weighing installations
 
 The owner or user of an automatic weighing installation for the weighing of predetermined loads shall keep and maintain in accurate condition an independent weighing instrument suitable for check weighing the output of the installation.
 
-74. Examination of automatic weighing installations
+#### 74. Examination of automatic weighing installations
 
 The adjusting mechanism shall be suitably secured or protected so that it cannot be readily tampered with.
 
-75. Verification of automatic weighing installations
+#### 75. Verification of automatic weighing installations
 
 (1) Theweighing mechanism of an automatic weighing installation shall be tested, where practicable, in accordance with the requirements of these Regulations, but in any case, the accuracy of an automatic weighing installation shall be ascertained by the inspector under practical working conditions.
 
@@ -2522,7 +2522,7 @@ The adjusting mechanism shall be suitably secured or protected so that it cannot
 
 (4) Theerrors permissible on the verification of automatic weighing installations shall be specified in each case by the superintendent who shall have regard to the purposes for which the installation is designed and the materials handled. The superintendent shall also direct the inspector as to the method of testing to be applied.
 
-76. Stamping of automatic weighing installations
+#### 76. Stamping of automatic weighing installations
 
 (1) Subjectto paragraph (2) of this regulation, automatic machines shall be stamped on the beam, shank or dial of the instrument, or where this is impracticable on some conspicuous part of the installation as near as possible to the indicator or recorder.
 
@@ -2532,11 +2532,11 @@ The adjusting mechanism shall be suitably secured or protected so that it cannot
 
 Liquid fuel and lubricating oil instruments
 
-77. Application of Part XVI
+#### 77. Application of Part XVI
 
 This Part of these Regulations shall apply to all measuring instruments used for the measurement of liquid fuel and lubricating oils in individual quantities not exceeding 100 gallons or 500 litres.
 
-78. Examination of liquid fuel, etc., instruments, and conditions for acceptance for verification
+#### 78. Examination of liquid fuel, etc., instruments, and conditions for acceptance for verification
 
 (1) Allmeasuring instruments accepted for verification shall be so disposed that the purchaser can obtain a clear and unobstructed view of all the operations of measurement and delivery.
 
@@ -2560,7 +2560,7 @@ This Part of these Regulations shall apply to all measuring instruments used for
 
 (7) Nomeasuring instrument used for the measurement of petrol in the presence of a purchaser shall be arranged to deliver measured quantities at more than one outlet.
 
-79. Verification of liquid fuel, etc., instruments
+#### 79. Verification of liquid fuel, etc., instruments
 
 (1) Everymeasuring instrument shall be tested under practical working conditions with the liquid fuel or oil that the instrument is intended to deliver.
 
@@ -2580,7 +2580,7 @@ This Part of these Regulations shall apply to all measuring instruments used for
 
 (9) Aninspector shall forthwith return any liquid fuel or lubricating oil withdrawn from any tank or container for the purposes of his tests to the tank or container from which it was withdrawn, or any other container nominated by the owner or user of the instrument and if he is requested, he shall furnish to the person in charge of the instrument a signed statement of the quantities so withdrawn and returned.
 
-80. Stamping of liquid fuel, etc., instruments
+#### 80. Stamping of liquid fuel, etc., instruments
 
 (1) Whena measuring instrument complies with the requirements of this Part of these Regulations an inspector shall fix his stamp in such a manner as to seal all measure adjusting devices and such other parts of the instrument as may be directed by the superintendent of weights and measures.
 
@@ -2590,23 +2590,23 @@ This Part of these Regulations shall apply to all measuring instruments used for
 
 Offences
 
-81. Forgery
+#### 81. Forgery
 
 Any person who replaces or transfers a stamp affixed by an inspector of weights and measures shall be deemed to have committed an offence of forgery under section 16
 
 of the Act.
 
-82. Removal of stamps
+#### 82. Removal of stamps
 
 Where any weighing or measuring instrument is required to be stamped in more than one place, the removal or destruction of any of the stamps shall render the instrument unstamped contrary to paragraph (b) of subsection (1) of section 23 of the Act.
 
-83. Obstruction of inspector
+#### 83. Obstruction of inspector
 
 Any person who refuses an inspector the use of liquid fuel or lubricating oil necessary for the purpose of testing any measuring instrument, or fails to unlock any tank or container connected with the measuring instrument, shall be guilty of an offence of obstruction contrary to section 11 of the Act.
 
 Miscellaneous
 
-84. Interpretation
+#### 84. Interpretation
 
 In these Regulations unless the context otherwise requires—
 
@@ -2620,7 +2620,7 @@ In these Regulations unless the context otherwise requires—
 
 “instrument” means a weighing instrument or a measuring instrument.
 
-85. Revocation, short title and extent
+#### 85. Revocation, short title and extent
 
 (1) TheWeights and Measures Regulations 1922 No. 24 are hereby revoked.
 
@@ -2660,9 +2660,7 @@ oz. tr.
 
 Metre
 
-m.
-
-Ounce (Apothecaries)
+m. Ounce (Apothecaries)
 
 oz. Apoth.
 
@@ -5076,29 +5074,29 @@ Weights and measures (primary standards) order
 
 (2) Thesaid Nigerian primary standards of the metre, kilogramme, pound and yard shall be under the custody of the Director-General of the Ministry of Trade and Tourism.
 
-Schedule
+### Schedule
 
 THE NIGERIAN PRIMARY STANDARDS
 
-### PART I
+#### PART I
 
 The Nigerian primary standard of the metre
 
 A bar of nickel steel of “H”-section about 103 centimetres in length and 24 millimetres square in overall section marked “SIP GENEVE No. 12202 20°C NI 58%.” The upper surface of the web of the “H” is chromed and highly polished and is engraved with a main scale of fine transverse lines 1 centimetre apart numbered “0” to “100”, the spaces between these lines being further divided by shorter transverse lines 1 millimetre apart. This scale is cut by two longitudinal fine lines parallel to the axis of the bar. The length of the Nigerian Primary Standard Metre shall be measured between those two fine transverse lines of the main scale which are marked “0” and “100”, the plane of measurement to be co-incidental with the upper surface of the web of the “H” and the line of measurement to be halfway between the two fine longitudinal lines and parallel thereto. Measurement shall be made at a temperature of 20° Celsius, the bar being supported on rollers approximately 1 centimetre in diameter at the points indicated by the arrows on one flank of the bar.
 
-### PART II
+#### PART II
 
 The Nigerian primary standard of the kilogramme
 
 A solid cylinder of non-magnetic stainless steel approximately 5.5 centimetres in diameter and 5.5 centimetres in height marked “FNI 1kg.”
 
-### PART III
+#### PART III
 
 The Nigerian primary standard of the pound
 
 A solid mass of non-magnetic stainless steel of cylindrical shape with a knob marked “1 lb. FN2” the cylindrical part being approximately 4 centimetres in diameter and 4 centimetres in height.
 
-### PART IV
+#### PART IV
 
 The Nigerian primary standard of the yard
 
@@ -5118,7 +5116,7 @@ This Order may be cited as the Weights and Measures (Definition of Units) Order 
 
 The metre, litre, kilogramme, ampere, ohm, volt and watt shall for the purposes of measurement falling to be made in Nigeria have the meanings respectively assigned to them in the Schedule hereto, being the meanings appearing to the Minister to reproduce in English the international definitions of those units in force at the date of the making of this Order.
 
-Schedule
+### Schedule
 
 DEFINITION OF UNITS OF MEASUREMENT
 
@@ -5184,7 +5182,7 @@ Weights and measures (revocation) order
 
 This Order may be cited as the Weights and Measures (Revocation) Order.
 
-Schedule
+### Schedule
 
 Trades and Sectors of Economy Dates of Revocation
 
@@ -5334,33 +5332,23 @@ Capacity
 
 Shape
 
-(i)
-
-250 cc.
+(i) 250 cc.
 
 Bowl shaped
 
-(ii)
-
-1 litre
+(ii) 1 litre
 
 Bowl shaped
 
-(iii)
-
-5 litres
+(iii) 5 litres
 
 Cylindrical shaped
 
-(iv)
-
-10 litres
+(iv) 10 litres
 
 Rectangular shaped
 
-(v)
-
-20 litres
+(v) 20 litres
 
 Cylindrical shaped
 
@@ -5370,39 +5358,27 @@ Capacity
 
 Shape
 
-(i)
-
-250 cc.
+(i) 250 cc.
 
 Bottle shaped
 
-(ii)
-
-1 litre
+(ii) 1 litre
 
 Bottle shaped
 
-(iii)
-
-5 litres
+(iii) 5 litres
 
 Rectangular shaped
 
-(iv)
-
-10 litres
+(iv) 10 litres
 
 Rectangular shaped
 
-(v)
-
-20 litres
+(v) 20 litres
 
 Rectangular shaped
 
-(vi)
-
-multiples of 10 litres
+(vi) multiples of 10 litres
 
 Rectangular shaped
 
@@ -5418,25 +5394,19 @@ Minimum
 
 Maximum
 
-(i)
-
-250 cc.
+(i) 250 cc.
 
 8cm
 
 8.5cm.
 
-(ii)
-
-10 litres
+(ii) 10 litres
 
 30cm.
 
 31.85cm.
 
-(iii)
-
-20 litres
+(iii) 20 litres
 
 40cm.
 
@@ -5454,33 +5424,23 @@ Capacity
 
 Error in excess or deficiency
 
-(i)
-
-250 cc
+(i) 250 cc
 
 1%
 
-(ii)
-
-10 litres
+(ii) 10 litres
 
 0.75%
 
-(iii)
-
-5 litres
+(iii) 5 litres
 
 0.3%
 
-(iv)
-
-10 litres
+(iv) 10 litres
 
 0.2%
 
-(v)
-
-20 litres
+(v) 20 litres
 
 0.125%
 
@@ -5490,33 +5450,23 @@ Capacity
 
 Error in excess or deficiency
 
-(i)
-
-250 cc
+(i) 250 cc
 
 2%
 
-(ii)
-
-1 litres
+(ii) 1 litres
 
 1.5%
 
-(iii)
-
-5 litres
+(iii) 5 litres
 
 0.6%
 
-(iv)
-
-10 litres
+(iv) 10 litres
 
 0.4%
 
-(v)
-
-20 litres
+(v) 20 litres
 
 0.25%
 

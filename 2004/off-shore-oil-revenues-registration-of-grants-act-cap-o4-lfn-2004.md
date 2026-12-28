@@ -4,7 +4,7 @@ CAP. O4 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Registration of grants in the States.
 
@@ -16,7 +16,7 @@ An Act to make provisions for all instruments relating to any lease, licence, pe
 
 [1st April, 1971] [ Commencement.]
 
-1. Registration of grants in the States
+## 1. Registration of grants in the States
 
 (1) All registrable instruments relating to any lease, licence, permit or right issued or granted to any person in respect of the territorial waters and the continental shelf of Nigeria shall, notwithstanding anything to the contrary in any enactment, continue to be registrable in the States of the Federation, respectively, which are contiguous to the said territorial waters and the continental shelf.
 
@@ -24,11 +24,11 @@ An Act to make provisions for all instruments relating to any lease, licence, pe
 
 (3) The references in this Act to the "territorial waters" and the "continental shelf' are references to those expressions as defined in the Territorial Waters Act and the Petroleum Act, respectively.
 
-2. Short title
+## 2. Short title
 
 This Act may be cited as the Off-Shore Oil Revenues (Registration of Grants) Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

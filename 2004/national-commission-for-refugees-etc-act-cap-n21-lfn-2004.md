@@ -4,7 +4,7 @@ CAP. N21 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -68,17 +68,17 @@ SECTION
 
 Miscellaneous
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Articles of conventions applicable to recognised refugees and protected persons
 
-SECOND SCHEDULE
+### Second Schedule
 
 Protocol relating to the status of refugees of 31 st January, 1967
 
-THIRD SCHEDULE
+### Third Schedule
 
 Organisation of African Unity Convention governing the specific aspects of refugee problems in Africa
 
@@ -88,11 +88,11 @@ An Act to establish the National Commission for Refugees for safeguarding the in
 
 [29th December, 1989] [Commencement.]
 
-### PART I
+## PART I
 
 Prohibition of expulsion of refugees, etc.
 
-1. Prohibition of expulsion or return of refugees
+### 1. Prohibition of expulsion or return of refugees
 
 (1) As from the commencement of this Act and notwithstanding any other law or enactment, no person who is a refugee within the meaning of this Act shall be refused entry into Nigeria, expelled, extradited or returned in any manner whatsoever, to the frontiers of any territory where-
 
@@ -110,15 +110,15 @@ Prohibition of expulsion of refugees, etc.
 
 (4) A person who has lawfully entered into or is lawfully present in Nigeria and who wishes to remain in Nigeria on the grounds that he is a refugee within the meaning of this Act, shall not be compelled to leave Nigeria unless he has found another country of asylum.
 
-2. Officeto be responsible for matters relating to refugees
+### 2. Officeto be responsible for matters relating to refugees
 
 The office of the Secretary to the Federal Government shall, subject to the provisions of this Act, be charged with responsibility for matters relating to refugees or refugee status.
 
-### PART II
+## PART II
 
-Establishment and functions of the National Commission for Refugees
+### Establishment and functions of the National Commission for Refugees
 
-3. Establishment and composition of the National Commission for Refugees
+### 3. Establishment and composition of the National Commission for Refugees
 
 (1) There is hereby established, under the supervision of the Secretary to the Federal Government, a commission to be called the National Commission for Refugees (in this Act referred to as "the Commission") which shall consist of-
 
@@ -138,7 +138,7 @@ Establishment and functions of the National Commission for Refugees
 
 (3) A member of the staff of the secretariat of the Federal Commissioner for Refugees shall perform secretarial duties during the meetings of the Commission.
 
-4. Functions of the Commission, etc.
+### 4. Functions of the Commission, etc.
 
 (1) The functions of the Commission shall be to-
 
@@ -154,11 +154,11 @@ Establishment and functions of the National Commission for Refugees
 
 (4) When there is a large scale influx of persons claiming to fall within the meaning of refugees under this Act, the Commission shall meet on an emergency basis and advise the Federal Government on the appropriate measures to be taken, including the provision of adequate facilities and services, necessary for the care of the particular group of persons affected by the influx.
 
-### PART III
+## PART III
 
 The Federal Commissioner for Refugees, etc.
 
-5. Appointment of the Federal Commissioner for Refugees
+### 5. Appointment of the Federal Commissioner for Refugees
 
 (1) There shall be appointed by the President, a Federal Commissioner for Refugees (in this Act referred to as "the Federal Commissioner") who shall-
 
@@ -174,7 +174,7 @@ The Federal Commissioner for Refugees, etc.
 
 (2) The Federal Commissioner shall perform the functions conferred upon him by this section under the supervision of the Secretary to the Federal Government, including compliance with any general instructions that may be given to him by the Secretary to the Federal Government.
 
-6. Eligibility Committee
+### 6. Eligibility Committee
 
 (1) There is hereby established, under the supervision of the Federal Commissioner, a committee to be known as the Eligibility Committee for Refugees (in this Act referred to as "the Eligibility Committee"), which shall consist of-
 
@@ -194,7 +194,7 @@ The Federal Commissioner for Refugees, etc.
 
 (c) exercise any other powers and perform any other duties that may be assigned to it, from time to time, by the Federal Commissioner for the Secretary to the Federal Government.
 
-### PART IV
+## PART IV
 
 Appeal Board
 
@@ -212,11 +212,11 @@ Appeal Board
 
 (6) The Board may invite the appellant for an oral interview and shall allow him to be represented by a legal practitioner, if he so desires.
 
-### PART V
+## PART V
 
 Procedures for seeking refugee status
 
-8. Application for refugee's status
+### 8. Application for refugee's status
 
 (1) Application for the grant of a refugee's status shall be made to the Federal Commissioner through the nearest competent officer or through the office of the United Nations High Commissioner for Refugees in Nigeria.
 
@@ -236,7 +236,7 @@ Procedures for seeking refugee status
 
 (9) If the applicant is finally refused a refugee status, he shall be given reasonable time to seek admission as a refugee into another country.
 
-9. Residence in Nigeria pending recognition as refugee or after refusal of recognition
+### 9. Residence in Nigeria pending recognition as refugee or after refusal of recognition
 
 Notwithstanding the provision of any other law, any person who has applied under section 8 of this Act for grant of refugee status and every member of his family, shall have the right to remain within Nigeria-
 
@@ -246,7 +246,7 @@ Notwithstanding the provision of any other law, any person who has applied under
 
 (c) where such person has appealed under subsection (7) of section 8 of this Act and his appeal has been unsuccessful, until such person has been allowed a reasonable time and if he is in detention, has in addition been afforded reasonable facilities to seek admission to another country of his choice.
 
-10. Cessation or stay of proceedings in respect of illegal entry by refugees and protected persons
+### 10. Cessation or stay of proceedings in respect of illegal entry by refugees and protected persons
 
 Notwithstanding the provisions of the Customs, Excise, and Tariff, etc., (Consolidation) Act, as amended, no proceedings shall be instituted or continued against any person or any member of his family in respect of his unlawful entry into or unlawful presence within Nigeria-
 
@@ -254,7 +254,7 @@ Notwithstanding the provisions of the Customs, Excise, and Tariff, etc., (Consol
 
 (b) if such person has been granted refugee status
 
-11. Residence in Nigeria of persons granted refugees status, etc.
+### 11. Residence in Nigeria of persons granted refugees status, etc.
 
 (l) Every person who has been granted refugee status under this Act and members of his family shall, subject to the provisions of this Act, be-
 
@@ -266,7 +266,7 @@ Notwithstanding the provisions of the Customs, Excise, and Tariff, etc., (Consol
 
 (2) Every refugee and members of his family lawfully staying in Nigeria shall, in accordance with Article 28 of the 1951 United Nations Refugees Convention and Article VI of the Organisation of African Unity Convention of 10th September, 1969, Governing the Specific Aspects of Refugees Problems in Africa (hereafter referred to as "the 1969 OAU Convention"), be issued with the United Nations Travel Document.
 
-12. Withdrawal of status of refugee
+### 12. Withdrawal of status of refugee
 
 (1) If, at any time, the Federal Commissioner considers that there are reasonable grounds for believing that a person who has been granted a refugee status for the purposes of this Act-
 
@@ -288,7 +288,7 @@ Notwithstanding the provisions of the Customs, Excise, and Tariff, etc., (Consol
 
 (b) shall cause the person concerned to be notified in writing of his decision on the matter.
 
-13. Right of appeal to the Secretary to the Federal Government
+### 13. Right of appeal to the Secretary to the Federal Government
 
 (1) Any person who is aggrieved by a decision of the Federal Commissioner to withdraw the grant of refugee status may, within seven days of being notified of such withdrawal, appeal in writing to the Secretary to the Federal Government.
 
@@ -308,11 +308,11 @@ Provided that, before reaching a decision on an appeal, the Secretary to the Fed
 
 (b) where the person concerned has appealed to the Secretary to the Federal Government under subsection (1) of this section, the date on which the Secretary to the Federal Government notifies the person that he confirms the decision of the Federal Commissioner: Provided that nothing contained in this section shall be construed as preventing a person who became a refugee by virtue of being a member of the family of the person concerned, from himself applying for the grant of a refugee status.
 
-### PART VI
+## PART VI
 
 Treatment of members of the family of a refugee
 
-14. Family members of refugees
+### 14. Family members of refugees
 
 The Federal Commissioner and all competent officers shall ensure that-
 
@@ -320,11 +320,11 @@ The Federal Commissioner and all competent officers shall ensure that-
 
 (b) the members of the family of a refugee are permitted to enter Nigeria and to remain therein as long as the refugee concerned is permitted to remain in Nigeria under this Act.
 
-### PART VII
+## PART VII
 
-Rights and duties of refugees
+### Rights and duties of refugees
 
-15. Rights and duties of refugees
+### 15. Rights and duties of refugees
 
 Every person granted a refugee status in Nigeria shall be entitled to the rights and subject to the duties contained in-
 
@@ -346,7 +346,7 @@ Every person granted a refugee status in Nigeria shall be entitled to the rights
 
 Subject to the provisions of relevant laws and regulations relating to naturalisation, the Federal Commissioner shall use his best endeavours to assist a refugee, who has satisfied the criteria relating to the acquisition of Nigerian nationality, to acquire the status of naturalisation under such relevant laws and regulations.
 
-### PART VIII
+## PART VIII
 
 Miscellaneous
 
@@ -440,13 +440,15 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Commission for Refugees, etc. Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 15 (a).]
+## First Schedule
+
+[Section 15 (a).]
 
 Articles of Conventions applicable to recognised refugees and protected persons
 
-CHAPTER I
+### CHAPTER I
 
 Articles of Convention relating to the status of refugees of the 28th July, 1951
 
@@ -578,7 +580,7 @@ Refugee seamen
 
 In the case of refugees regularly serving as crew members on board a ship flying the nag of a Contracting State, that State shall give sympathetic consideration to their establishment on its territory and the issue of travel documents to them or their temporary admission to its territory, particularly with a view to facilitating their establishment in another country.
 
-CHAPTER II
+### CHAPTER II
 
 Juridical status
 
@@ -618,7 +620,7 @@ Access to courts
 
 3. A refugee shall be accorded in the matters referred to in paragraph 2 in countries other than that in which he has his habitual residence, the treatment granted to a national of the country of his habitual residence.
 
-CHAPTER III
+### CHAPTER III
 
 Gainful employment
 
@@ -652,7 +654,7 @@ Liberal professions
 
 2. The Contracting States shall use their best endeavours consistently with their laws and constitutions to secure the settlement of such refugees in the territories other than the metropolitan territory, for whose international relation they are responsible.
 
-CHAPTER IV
+### CHAPTER IV
 
 Welfare ARTICLE 20
 
@@ -700,7 +702,7 @@ Labour legislation and social security
 
 4. The Contracting States will give sympathetic consideration to extending to refugees so far as possible the benefits of similar agreements which may at any time be in force between such Contracting States and non-Contracting States.
 
-CHAPTER V
+### CHAPTER V
 
 Administrative measures
 
@@ -786,7 +788,7 @@ Naturalisation
 
 The Contracting States shall as far as possible facilitate the assimilation and naturalisation of refugees. They shall in particular make every effort to expedite naturalisation proceedings and to reduce as far as possible the charges and costs of such proceedings.
 
-CHAPTER VI
+### CHAPTER VI
 
 Executory and transitory provisions
 
@@ -804,7 +806,9 @@ Co-operation of the national authorities with the United Nations
 
 (c) laws, regulations and decrees which are, or may hereafter be, in force relating to refugees.
 
-SCHEDULE [Article 28.]
+## Schedule
+
+[Article 28.]
 
 Travel document
 
@@ -838,7 +842,9 @@ Paragraph 6
 
 3. The Contracting States shall give sympathetic consideration to renewing or extending the validity of travel documents.
 
-SECOND SCHEDULE [Section 15 (b).]
+## Second Schedule
+
+[Section 15 (b).]
 
 Protocol relating to the status of refugees of 31 January, 1967
 
@@ -960,7 +966,9 @@ Considering that the Economic and Social Council, in its resolution 1186 (XII) o
 
 1495th plenary meeting, 16 December, 1966.
 
-THIRD SCHEDULE [Section 16 (c).]
+## Third Schedule
+
+[Section 16 (c).]
 
 Organisation of African Unity Convention governing the specific aspects of refugee problems in Africa
 
@@ -1158,141 +1166,73 @@ The Administrative Secretary-General of the Organisation of African Unity shall 
 
 IN WITNESS WHEREOF WE, the Heads of African State and Government, have signed this Convention.
 
-1.
+1. Algeria
 
-Algeria
+2. Botswana
 
-2.
+3. Burundi
 
-Botswana
+4. Cameroon
 
-3.
+5. Central African Republic
 
-Burundi
+6. Chad
 
-4.
+7. Congo (Brazzaville)
 
-Cameroon
+8. Congo (Kinshasa)
 
-5.
+9. Dahomey
 
-Central African Republic
+10. Equatorial Guinea
 
-6.
+11. Ethiopia
 
-Chad
+12. Gabon
 
-7.
+13. Gambia
 
-Congo (Brazzaville)
+14. Ghana
 
-8.
+15. Guinea
 
-Congo (Kinshasa)
+16. Cote D'Ivoire
 
-9.
+17. Kenya
 
-Dahomey
+18. Lesotho
 
-10.
+19. Liberia
 
-Equatorial Guinea
+20. Libya
 
-11.
+21. Madagascar
 
-Ethiopia
+22. Malawi
 
-12.
+23. Mali
 
-Gabon
+24. Mauritania
 
-13.
+25. Mauritius
 
-Gambia
+26. Morocco
 
-14.
+27. Niger
 
-Ghana
+28. Nigeria
 
-15.
+29. Rwanda
 
-Guinea
+30. Senegal
 
-16.
+31. Sierra Leone
 
-Cote D'Ivoire
+32. Somalia
 
-17.
+33. Sudan
 
-Kenya
-
-18.
-
-Lesotho
-
-19.
-
-Liberia
-
-20.
-
-Libya
-
-21.
-
-Madagascar
-
-22.
-
-Malawi
-
-23.
-
-Mali
-
-24.
-
-Mauritania
-
-25.
-
-Mauritius
-
-26.
-
-Morocco
-
-27.
-
-Niger
-
-28.
-
-Nigeria
-
-29.
-
-Rwanda
-
-30.
-
-Senegal
-
-31.
-
-Sierra Leone
-
-32.
-
-Somalia
-
-33.
-
-Sudan
-
-34.
-
-Swaziland
+34. Swaziland
 
 35
 
@@ -1322,7 +1262,7 @@ Burkina Faso
 
 Zambia
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

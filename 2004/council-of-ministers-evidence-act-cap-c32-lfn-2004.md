@@ -4,7 +4,7 @@ CAP. C32 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Evidence of actions and decisions taken by Council of Ministers.
 
@@ -20,7 +20,7 @@ An Act to provide for the proof by certificate in certain cases of actions and d
 
 [Commencement. ] [10th November, 1965]
 
-1. Evidence of actions and decisions taken by Council of Ministers
+## 1. Evidence of actions and decisions taken by Council of Ministers
 
 (1) Subject to this section, where any enactment, in whatever words expressed-
 
@@ -46,7 +46,7 @@ a certificate of the Secretary or Deputy Secretary to the Government giving part
 
 COUNCIL OF MINISTERS (EVIDENCE) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

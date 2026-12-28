@@ -4,13 +4,13 @@
 
 __________________
 
-Explanatory memoradum
+## Explanatory Memoradum
 
 This Act, Amends the Nigeria Security and Civil Defence Corps Act, 2003 in order to enhance its capacity to provide protection, crisis resolution and security to public infrastructures
 
 __________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Functions of the Corps
 

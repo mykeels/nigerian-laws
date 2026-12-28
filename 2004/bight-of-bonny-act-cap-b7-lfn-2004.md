@@ -4,19 +4,15 @@ CAP. B7 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Section
 
 Section
 
-1
+1. New name for Bight of Biafra
 
-New name for Bight of Biafra
-
-2
-
-Short Title
+2. Short Title
 
 BIGHT OF BONNY ACT
 
@@ -26,15 +22,15 @@ An Act to provide a new name for the Bight of Biafra.
 
 COMMENCEMENT: [17thJanuary, 1975]
 
-New name for Bight of Biafra
+## New name for Bight of Biafra
 
 1. The bight on the south-east coast of Nigeria hitherto known as the Bight of Biafra shall from henceforth and for all purposes be known as the Bight of Bonny, and all references to the Bight of Biafra in any law however made having effect in Nigeria or in any instrument, map or document whatsoever shall be construed as references to the Bight of Bonny.
 
-Short title
+## Short title
 
 2. This Act may be cited as the Bight of Bonny Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

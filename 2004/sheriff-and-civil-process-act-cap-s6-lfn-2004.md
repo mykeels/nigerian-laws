@@ -4,543 +4,309 @@ CAP. S6 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-### Part I: Short Title
+### Part I : Short Title
 
-1.
+1. Short title.
 
-Short title.
+### Part II : Interpretation
 
-### Part II: Interpretation
-
-2.
-
-Interpretation.
+2. Interpretation.
 
 Sheriff and Deputy Sheriffs
 
-3.
+3. Appointment of sheriff.
 
-Appointment of sheriff.
-
-4.
-
-Appointment of deputy sheriffs.
+4. Appointment of deputy sheriffs.
 
 Bailiffs
 
-5.
+5. Appointment of bailiffs.
 
-Appointment of bailiffs.
-
-6.
-
-Declaration by bailiffs.
+6. Declaration by bailiffs.
 
 Powers, Duties and Liabilities of Sheriff, Deputy Sheriffs, Bailiffs and Police Officers
 
-7.
+7. Sheriff may command person to arrest felon.
 
-Sheriff may command person to arrest felon.
+8. Sheriff to make return of writs.
 
-8.
+9. Duties at assizes.
 
-Sheriff to make return of writs.
+10. Duties as to execution of writs.
 
-9.
+11. Other duties of sheriff.
 
-Duties at assizes.
+12. Duties as to execution of sentence of death.
 
-10.
+13. Duties of deputy sheriffs.
 
-Duties as to execution of writs.
+14. Liability for wrongful imprisonment.
 
-11.
-
-Other duties of sheriff.
-
-12.
-
-Duties as to execution of sentence of death.
-
-13.
-
-Duties of deputy sheriffs.
-
-14.
-
-Liability for wrongful imprisonment.
-
-15.
-
-Duty of police officers.
+15. Duty of police officers.
 
 Protection of Sheriffs
 
-16.
+16. Protection of sheriff selling goods under execution without notice of claim by third party.
 
-Protection of sheriff selling goods under execution without notice of claim by third party.
-
-17.
-
-Protection of sheriffs.
+17. Protection of sheriffs.
 
 Fees
 
-18.
+18. Fees to form part of Consolidated Revenue Fund.
 
-Fees to form part of Consolidated Revenue Fund.
-
-### Part III: Enforcement of judgements and orders
+### Part III : Enforcement of judgements and orders
 
 Execution and Committals
 
-19.
+19. Interpretation.
 
-Interpretation.
+20. Execution of judgments or orders for sum of money.
 
-20.
+21. Execution of orders for payment by instalments.
 
-Execution of judgments or orders for sum of money.
+22. Execution to be superseded on payment.
 
-21.
+23. Power to suspend execution.
 
-Execution of orders for payment by instalments.
-
-22.
-
-Execution to be superseded on payment.
-
-23.
-
-Power to suspend execution.
-
-24.
-
-Execution of warrants of possession.
+24. Execution of warrants of possession.
 
 Seizure of Goods and Securities and Custody thereof
 
-25.
+25. Goods which may be seized.
 
-Goods which may be seized.
+26. Custody of goods seized.
 
-26.
+27. Disposal of bills of exchange, etc., seized.
 
-Custody of goods seized.
-
-27.
-
-Disposal of bills of exchange, etc., seized.
-
-28.
-
-Penalty for obstructing execution.
+28. Penalty for obstructing execution.
 
 Sale of Goods Seized
 
-29.
+29. Period to elapse before sale.
 
-Period to elapse before sale.
+30. Sales under execution to be published unless otherwise ordered.
 
-30.
-
-Sales under execution to be published unless otherwise ordered.
-
-31.
-
-Delivery of movable property in possession of judgment debtor.
+31. Delivery of movable property in possession of judgment debtor.
 
 Claims in respect of Property Seized
 
-32.
+32. Priority of writs.
 
-Priority of writs.
-
-33.
-
-Sale of property where claim made thereto.
+33. Sale of property where claim made thereto.
 
 Inter-pleader
 
-34.
-
-Interpleader by sheriff.
+34. Interpleader by sheriff.
 
 Landlord's claim for Rents
 
-35.
-
-Claims for rent where goods seized in execution.
+35. Claims for rent where goods seized in execution.
 
 Lien
 
-36.
-
-Property subject to lien.
+36. Property subject to lien.
 
 Transfer of Proceedings for Execution
 
-37.
-
-Execution out of jurisdiction of court.
+37. Execution out of jurisdiction of court.
 
 Committals
 
-38.
+38. Issue and execution of orders of committal.
 
-Issue and execution of orders of committal.
+39. Execution of committal orders out of jurisdiction of court.
 
-39.
+40. Liability of bailiff for neglect to levy an execution.
 
-Execution of committal orders out of jurisdiction of court.
+41. Irregularity in executing warrants.
 
-40.
+42. Actions against bailiffs acting under warrants.
 
-Liability of bailiff for neglect to levy an execution.
-
-41.
-
-Irregularity in executing warrants.
-
-42.
-
-Actions against bailiffs acting under warrants.
-
-43.
-
-Process evidence of authority.
+43. Process evidence of authority.
 
 Execution against Immovable Property
 
-44.
+44. Levy of execution upon immovable property.
 
-Levy of execution upon immovable property.
+45. Levy of execution upon materials used in construction of a building.
 
-45.
+46. Mode of levying execution against buildings.
 
-Levy of execution upon materials used in construction of a building.
+47. Setting aside sale for irregularity.
 
-46.
+48. When sale becomes absolute.
 
-Mode of levying execution against buildings.
+49. Return of deposit or purchase money.
 
-47.
+50. Certificate of title.
 
-Setting aside sale for irregularity.
+51. Immovable property in possession of judgment debtor.
 
-48.
+52. Obstructing purchaser in obtaining possession.
 
-When sale becomes absolute.
+53. Certificate of title to be withheld on sale to an alien or of a right of occupancy.
 
-49.
+54. Application of Islamic law in the Northern States where parties are Muslims.
 
-Return of deposit or purchase money.
+### Part IV : Judgement Summons
 
-50.
+55. Application for judgment summons for examination of judgment debtor.
 
-Certificate of title.
+56. Different names.
 
-51.
+57. Judgment against firm.
 
-Immovable property in possession of judgment debtor.
+58. Order to bring judgment debtor before court.
 
-52.
+59. Enlargement of time and conditional order.
 
-Obstructing purchaser in obtaining possession.
+60. Discovery of property.
 
-53.
+61. Adjournment of examination.
 
-Certificate of title to be withheld on sale to an alien or of a right of occupancy.
+62. Interim order for protection of property.
 
-54.
+63. Orders on close of investigation.
 
-Application of Islamic law in the Northern States where parties are Muslims.
-
-### Part IV: Judgement Summons
-
-55.
-
-Application for judgment summons for examination of judgment debtor.
-
-56.
-
-Different names.
-
-57.
-
-Judgment against firm.
-
-58.
-
-Order to bring judgment debtor before court.
-
-59.
-
-Enlargement of time and conditional order.
-
-60.
-
-Discovery of property.
-
-61.
-
-Adjournment of examination.
-
-62.
-
-Interim order for protection of property.
-
-63.
-
-Orders on close of investigation.
-
-64.
-
-Power of court during hearing of a cause.
+64. Power of court during hearing of a cause.
 
 Committal in Prison
 
-65.
-
-Power to commit debtor to prison in certain cases.
+65. Power to commit debtor to prison in certain cases.
 
 Misconduct of Judgment Debtor
 
-66.
+66. Non-attendance of judgment debtor.
 
-Non-attendance of judgment debtor.
+(a) Refusal to satisfy judgment.
 
-(a)
+(b) Fraudulent disposition.
 
-Refusal to satisfy judgment.
+(c) Debt contracted by fraud.
 
-(b)
+(d) Forbearance obtained by fraud.
 
-Fraudulent disposition.
+(e) Debt recklessly contracted.
 
-(c)
-
-Debt contracted by fraud.
-
-(d)
-
-Forbearance obtained by fraud.
-
-(e)
-
-Debt recklessly contracted.
-
-(f)
-
-Disobedience of judgment other than for money.
+(f) Disobedience of judgment other than for money.
 
 67.
 
 ### Party in default to be brought before the court.
 
-68.
+68. Commitment of party in default.
 
-Commitment of party in default.
+69. Penalty on misconduct of judgment debtor.
 
-69.
+70. Labour may be ordered in certain cases.
 
-Penalty on misconduct of judgment debtor.
+71. Labour may be specified by regulations.
 
-70.
+72. Committal for refusal to comply with order.
 
-Labour may be ordered in certain cases.
+73. Release of judgment debtor upon satisfaction.
 
-71.
+74. Application for discharge.
 
-Labour may be specified by regulations.
+75. Procedure on application for discharge.
 
-72.
+76. Imprisonment does not extinguish debt.
 
-Committal for refusal to comply with order.
-
-73.
-
-Release of judgment debtor upon satisfaction.
-
-74.
-
-Application for discharge.
-
-75.
-
-Procedure on application for discharge.
-
-76.
-
-Imprisonment does not extinguish debt.
-
-77.
-
-Subsequent imprisonment for misconduct.
+77. Subsequent imprisonment for misconduct.
 
 Subsistence of Debtor Prisoners
 
-78.
+78. Subsistence allowance to debtor prisoners.
 
-Subsistence allowance to debtor prisoners.
+79. Removal of prisoner in case of illness.
 
-79.
+80. Subsistence money added to judgment.
 
-Removal of prisoner in case of illness.
-
-80.
-
-Subsistence money added to judgment.
-
-81.
-
-Expenses of imprisonment.
+81. Expenses of imprisonment.
 
 Sequestration
 
-82.
+82. Sequestration.
 
-Sequestration.
+### Part V : Attachment of debts by Garnishee Order
 
-### Part V: Attachment of debts by Garnishee Order
+83. Debts may be garnisheed.
 
-83.
+84. Consent of appropriate officer or court necessary if money is held by public officer or the court.
 
-Debts may be garnisheed.
+85. Order for attachment to bind debt.
 
-84.
+86. Execution against garnishee.
 
-Consent of appropriate officer or court necessary if money is held by public officer or the court.
+87. Trial of liability of garnishee.
 
-85.
+88. Lien or claim of third person on debt.
 
-Order for attachment to bind debt.
+89. Order may be made if third person does not appear.
 
-86.
+90. Procedure upon appearance of claimants.
 
-Execution against garnishee.
+91. Garnishee discharged.
 
-87.
+92. Private alienation after attachment void.
 
-Trial of liability of garnishee.
-
-88.
-
-Lien or claim of third person on debt.
-
-89.
-
-Order may be made if third person does not appear.
-
-90.
-
-Procedure upon appearance of claimants.
-
-91.
-
-Garnishee discharged.
-
-92.
-
-Private alienation after attachment void.
-
-### Part VI: Forms and rules
+### Part VI : Forms and rules
 
 Forms
 
-93.
-
-Use of forms in First Schedule.
+93. Use of forms in First Schedule.
 
 Rules
 
-94.
+94. Rules of court.
 
-Rules of court.
+## Part V II: Service of the Process and Enforcement of Judgements of Courts of the Federal Capital Territory, Abuja and
 
-### Part V II: Service of the Process and Enforcement of Judgements of Courts of the Federal Capital Territory, Abuja and
+95. Interpretation.
 
-95.
+96. Writ of summons may be served in any part of Federation.
 
-Interpretation.
+97. Endorsement on writ for service outside a State.
 
-96.
+98. Concurrent writs.
 
-Writ of summons may be served in any part of Federation.
+99. Time limited for answering to summons.
 
-97.
+100. Order for plaintiff to give security for costs.
 
-Endorsement on writ for service outside a State.
+101. Proceedings where defendant does not answer to summons.
 
-98.
+102. No increased jurisdiction conferred by this Part.
 
-Concurrent writs.
-
-99.
-
-Time limited for answering to summons.
-
-100.
-
-Order for plaintiff to give security for costs.
-
-101.
-
-Proceedings where defendant does not answer to summons.
-
-102.
-
-No increased jurisdiction conferred by this Part.
-
-103.
-
-Process may be served in any part of Federation.
+103. Process may be served in any part of Federation.
 
 Enforcement of Judgments
 
-104.
+104. Certificate of judgment.
 
-Certificate of judgment.
+105. Registration of judgments and proceedings thereunder.
 
-105.
+106. Costs of proceedings.
 
-Registration of judgments and proceedings thereunder.
+107. Execution not to issue unless affidavit filed.
 
-106.
+108. Proceedings subject to control of court.
 
-Costs of proceedings.
+109. Stay of proceedings.
 
-107.
+110. Notification of proceedings and of satisfaction of judgment.
 
-Execution not to issue unless affidavit filed.
+111. Power to make rules.
 
-108.
-
-Proceedings subject to control of court.
-
-109.
-
-Stay of proceedings.
-
-110.
-
-Notification of proceedings and of satisfaction of judgment.
-
-111.
-
-Power to make rules.
-
-112.
-
-Transitional provisions.
+112. Transitional provisions.
 
 First Schedule: Forms
 
 Second Schedule: Certificate of Judgment
 
-Subsidiary Legislation
+## Subsidiary Legislation
 
 Judgments (Enforcement) Rules
 
@@ -556,11 +322,11 @@ CITATION
 
 1st day of June 1945
 
-### Part I: Short Title
+### Part I : Short Title
 
 1. (1) This Act may be cited as the Sheriffs and Civil Process Act.
 
-### Part II: Interpretation
+### Part II : Interpretation
 
 Interpretation
 
@@ -612,7 +378,7 @@ Provided that nothing in this section contained shall affect the right of any cl
 
 18. Allfees received by the sheriff, deputy sheriff or bailiff in respect of any duty performed by him in the discharge of his official duties shall be paid into and form part of the Consolidated Revenue Fund of the State or part of the Federation in respect of which the fee is prescribed.
 
-### Part III: Enforcement of judgements and orders
+### Part III : Enforcement of judgements and orders
 
 Execution and Committals
 
@@ -866,7 +632,7 @@ the court to which application is made shall be guided by the principles of Isla
 
 (2) For the purpose of this section any firm, body of persons or company, other than a company limited by shares, the members of which are all Muslims, shall be deemed to be a Muslim as if such firm, body of persons or company were an individual person.
 
-### Part IV: Judgement Summons
+### Part IV : Judgement Summons
 
 55. (1) Where a judgment debtor makes default in payment of any sum recovered against him or any instalment thereof under a judgement, the judgement creditor may apply to any court for the issue of a summons, hereinafter called a judgment summons, requiring the judgment debtor to appear and be examined on oath as to his means, and the court shall, unless it sees good reason to the contrary, issue such a summons.
 
@@ -996,7 +762,7 @@ Sequestration
 
 82. In case the person against whom an order or warrant of arrest, commitment, or imprisonment issues is not and cannot be found, or is taken and detained in custody without obeying the judgment, the court may make an order that a writ of sequestration do issue against his property, and such writ shall be issued and executed in the prescribed manner.
 
-### Part V: Attachment of debts by garnishee order
+### Part V : Attachment of debts by garnishee order
 
 83. (1) The court may, upon the exparte application of any person who is entitled to the benefit of a judgement for the recovery or payment of money, either before or after any oral examination of the debtor liable under such judgment and upon affidavit by the applicant or his legal practitioner that judgment has been recovered and that it is still unsatisfied and to what amount and that any other person is indebted to such debtor and is within the State, order that debts owing from such third person, hereinafter called the garnishee, to such debtor shall be attached to satisfy the judgment or order, together with the costs of the garnishee proceedings and by the same or any subsequent order it may be ordered that the garnishee shall appear before the court to show cause why he should not pay to the person who has obtained such judgment or order the debt due from him to such debtor or so much thereof as may be sufficient to satisfy the judgment or order together with costs aforesaid.
 
@@ -1028,7 +794,7 @@ Sequestration
 
 92. Afteran attachment shall have been made by actual seizure or by written order as aforesaid and in case of attachment by written order, after it shall have been duly intimated and made known in manner aforesaid, any alienation without leave of the court of the property attached, whether by sale, gift or otherwise and any payment of any debt or debts or dividends or shares to the judgment debtor during the continuance of the attachment shall be null and void.
 
-### Part VI: Forms and Rules
+### Part VI : Forms and Rules
 
 Forms
 
@@ -1276,13 +1042,13 @@ under Section 94
 
 Judgments (Enforcement) Rules
 
-Arrangement of Orders
+### Arrangement of Orders
 
-### Part I
+#### Part I
 
 Preliminary
 
-### Part II
+#### Part II
 
 Rules
 

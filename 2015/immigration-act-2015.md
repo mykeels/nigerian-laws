@@ -2,13 +2,13 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act [which repeals Immigration Act, Cap. I1, LFN, 2004, and the Passport (Miscellaneous Provisions) Act, Cap. P1, LFN, 2004]. sets out the provisions for matters relating to immigration, passports, visas, resident permits, work permits, and the prohibition of smuggling of migrants into and from Nigeria, and for the protection of and provision of remedies and assistance to, objects of smuggling of migrants offences in Nigeria.
 
 This Act also gives effect in the Federal Republic of Nigeria to the provisions of the Protocol Against the Smuggling of Migrants by Land, Sea and Air, supplementing the United Nations Convention Against Transnational Organised Crime.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - ESTABLISHMENT, STRUCTURE AND FUNCTIONS OF THE NIGERIA IMMIGRATION SERVICE, THE APPOINTMENT AND DUTIES OF IMMIGRATION OFFICERS
 
@@ -280,17 +280,17 @@ ARRANGEMENT OF SECTIONS
 
 117. Citation.
 
-SCHEDULE
+### Schedule
 
 IMMIGRATION ACT 2015
 
 ACTNO. 8 AN ACT to repeal to repeal the Immigration Act, Cap II, LAWS OF THE FEDERATION OF NIGERIA, 2004 and enact the IMMIGRATION ACT, 2015; AND for related matters. [COMMENCEMENT: 25th Day, of May, 2015] ENACTED by the National Assembly of the Federal Republic of Nigeria: PART I - ESTABLISHMENT, STRUCTURE, AND FUNCTIONS OF THE NIGERIAN IMMIGRATION SERVICE
 
-Establishmentof Nigeria Immigration Service
+## Establishmentof Nigeria Immigration Service
 
 1. There is established the Nigeria the Immigration Service in this Act referred to as (the Service") which shall be a body corporate with power to sue and be sued.
 
-Generalduties of the Immigration Service
+## Generalduties of the Immigration Service
 
 2. The Service shall be responsible for-
 
@@ -306,7 +306,7 @@ Generalduties of the Immigration Service
 
 (f) performance of such para-military duties within or outside Nigeria as may be required of them under the authority of this Act or any other enactment;
 
-Appointmentof Immigration Officers
+## Appointmentof Immigration Officers
 
 3. (1) The Comptroller-General of Immigration shall be appointed by the President from among the serving officers of the Service on the recommendation of the Board.
 
@@ -318,17 +318,17 @@ Appointmentof Immigration Officers
 
 (b) The Board shall appoint, from among serving officers of the Service, Comptrollers of Immigration and such other officers as may from time to time be employed to assist the Comptroller-General of Immigration under this Act and to be subject to his directive and control.
 
-Oathsand Declarations to be taken by officers on appointment
+## Oathsand Declarations to be taken by officers on appointment
 
 4.-( 1) On the appointment or promotion of any person as a member of the Service to or above the rank of Assistant Superintendent II, the provisions of the Oaths Act shall apply and such person shall take and subscribe to the Oath of Secrecy.
 
 (2). Every non-commissioned Officer shall make and subscribe to the Oath of Secrecy and the Service Declaration.
 
-Appointmentof Medical Inspectors.
+## Appointmentof Medical Inspectors.
 
 5. The Minister, in consultation with the Minister of Health shall appoint a duly qualified medical practitioner as a medical inspector for the purpose of this Act, who shall act in accordance with such instructions as may be given by the Minister of Health, from time to time.
 
-Commandstructure of the Service.
+## Commandstructure of the Service.
 
 6. The Command and structure of the Service shall comprise-
 
@@ -346,7 +346,7 @@ Commandstructure of the Service.
 
 (g) Immigration Local Government Area Officers who shall head Local Government Immigration Offices.
 
-Duties of the Deputy Comptroller General of Immigration
+## Duties of the Deputy Comptroller General of Immigration
 
 7.-(1 ) A Deputy Comptroller-General is the second in command in the Service and shall act for Comptroller in the Comptroller-Generals absence from Service Headquarters.
 
@@ -356,13 +356,13 @@ Duties of the Deputy Comptroller General of Immigration
 
 (b) all matters of importance dealt with by the Deputy Comptroller-General during the absence of the Comptroller-General shall be referred to the Comptroller-General on his for his review,
 
-Dutiesof Assistant Comptroller-General of Immigration
+## Dutiesof Assistant Comptroller-General of Immigration
 
 8. An Assistant Comptroller-General shall act for the Comptroller-General in the absence of both the Comptroller-General and the Deputy Comptroller-General and when so acting, the provisions of Section 7(2) (a) and (b) of this Act shall, with all necessary modifications apply to him.
 
-### PART11--PASSPORTS AND PASSPORTS OFFENCES
+## PART 11 --PASSPORTS AND PASSPORTS OFFENCES
 
-Powerto issue, procedure for the issuance and types of Nigeria passport.
+### Powerto issue, procedure for the issuance and types of Nigeria passport.
 
 9.- (1) The power to issue Nigerian Passports shall be vested in the Comptroller-General of Immigration.
 
@@ -430,11 +430,11 @@ commits an offence and is liable on conviction to imprisonment for a term of ten
 
 (b) any permit issued under any repealed Act and valid immediately before the commencement of this Act shall, on the commencement thereof, be deemed to have been issued under this Act for the unexpired balance of the term of the permit and may be dealt with accordingly.
 
-Liabilityof a recommender or guarantor signing application containing false declaration
+### Liabilityof a recommender or guarantor signing application containing false declaration
 
 11. A recommender or guarantor who signs any application form which contains any false declaration knowing same to be false or to hide or conceal any material information commits an offence and is liable on conviction to imprisonment for a term of six months and fine of five hundred thousand Naira.
 
-Non-Nigeriancitizen and penalties for such non-Nigerian offenders
+### Non-Nigeriancitizen and penalties for such non-Nigerian offenders
 
 12. (1) Any person not being a citizen of Nigeria, who has, holds or is in possession of any Nigerian Passport commits an offence.
 
@@ -446,7 +446,7 @@ Non-Nigeriancitizen and penalties for such non-Nigerian offenders
 
 (5) In addition to the penalties imposed under this section, the non-Nigerian citizen concerned may be deported from Nigeria.
 
-Cancellationor withdrawal of passports, etc.
+### Cancellationor withdrawal of passports, etc.
 
 13. (1) The Minister may, at any time, cancel or withdraw any passport issued to any person if-
 
@@ -456,9 +456,9 @@ Cancellationor withdrawal of passports, etc.
 
 (2) The number of the passport, name and particulars of the holder of any passport withdrawn or cancelled pursuant to the provisions of sub-section (1) of this section shall be published in the Federal Gazette.
 
-### PART III -ENTRY INTO AND DEPARTURE FROM NIGERIA
+## PART III -ENTRY INTO AND DEPARTURE FROM NIGERIA
 
-Personsliable to examination
+### Personsliable to examination
 
 14.(1) Subject to the provisions of this section, this Act applies to persons arriving or· departing Nigeria and to persons who are at any time therein after the commencement of this Act.
 
@@ -508,13 +508,13 @@ Examinationof persons entering or leaving Nigeria.
 
 (b) any permit or visa issued under any repealed Act and valid immediately before the commencement of this Act, shall on the commencement thereof be deemed to have been issued under this Act for the unexpired balance of the term of the permit.
 
-PassengerManifest and Medical Examination.
+### PassengerManifest and Medical Examination.
 
 16.- (1) Where any ship or aircraft lands in Nigeria, the master or captain, as the case may be, shall supply to the immigration officer in charge, separate list showing disembarking and transit passengers and the immigration officer may, if he thinks fit, examine transit passengers as if they were immigrants.
 
 (2) An immigration or transit passengers named in any such list whose international certificate of health fails to comply with the requirement of the Comptroller-General or whose state of health the immigration officer has cause to suspect, shall submit to such medical examination or vaccination as a medical inspector may reasonably require.
 
-Productionof travel documents
+### Productionof travel documents
 
 17.- (1) Every passenger who arrives or departs Nigeria by any means at or from any recognized port, shall produce to an immigration landing or embarkation cards in such form as the Minister or Comptroller-General may specify and shall satisfy the immigration officer that he is the holder of a valid travel document:
 
@@ -528,7 +528,7 @@ Provided that nothing in this subsection shall be construed as requiring a Niger
 
 (5) For the purposes of this section, the expression, "travel document” in the case of any member of the crew of a ship or aircraft, includes any card or other document in a form approved by or acceptable to the Comptroller-General of Immigration.
 
-Entry Requirement
+### Entry Requirement
 
 18. (1) An immigration officer shall, unless the Minister or the Comptroller-General of Immigration otherwise directs, admit into Nigeria a person who-
 
@@ -544,7 +544,7 @@ Entry Requirement
 
 (2) A resident or work permit granted to a foreign Immigrant shall be treated for purposes of entry into Nigeria as a multiple entry permit.
 
-Powerto refuse entry or to admit into Nigeria
+### Powerto refuse entry or to admit into Nigeria
 
 19.-(1) The power of an immigration officer to refuse entry or to admit into Nigeria subject to conditions, shall, unless the Minister otherwise directs, be exercised by notice in writing, and subject to sub-section (2) of this section, any such notice shall be given by being delivered by the immigration officer to the person to whom it relates.
 
@@ -566,7 +566,7 @@ Powerto refuse entry or to admit into Nigeria
 
 (d) on the advice of a medical inspector, it is undesirable for medical reasons to admit such a person.
 
-Visarequirements and conditions and power to issue via
+### Visarequirements and conditions and power to issue via
 
 20.-(1) The power to issue visa shall be vested in the Comptroller-General.
 
@@ -648,7 +648,7 @@ prohibit him from landing from the ship or other water vessel, aircraft, motor v
 
 (4) A permit under this section shall be in such form as the Minister may from time to time, prescribe and any permit issued or condition endorsed may at any time be varied or revoked by the Comptroller-General of Immigration or such officer may replace the permit in any proper case.
 
-Powerto exempt from certain entry requirements
+### Powerto exempt from certain entry requirements
 
 22.-(1) The Minister may by order in the national interest, exempt from the requirement of entry under this Act any person or class of persons and with the concurrence of the Minister of Health, may restrict the classes of cases in which medical examination of persons landing in Nigeria is required.
 
@@ -658,21 +658,21 @@ Powerof Immigration Officers to board ships
 
 23. An immigration officer or medical inspector may board any ship, aircraft or a vehicle of any description at any frontier in Nigeria for the purposes of inspection.
 
-Recognitionof Ports of Entry
+### Recognitionof Ports of Entry
 
 24. For the purpose of this Act, the Minister may by order prescribe any aerodrome, airport, seaport or control post as recognised port of entry, and may likewise permit any aircraft or ship to land in Nigeria for the purpose of immigration clearance.
 
-Arrivalelsewhere other than at a recognized port
+### Arrivalelsewhere other than at a recognized port
 
 25. Where any ship, water vessel, aircraft, motor vehicle, or any other means of transportation lands by sea or air, or arrives overland in Nigeria elsewhere than at a recognized port, the master of the ship or water vessel, the captain of the aircraft, the driver of the motor vehicle or the operator of the other means of transportation shall report to the nearest Immigration office and no person on board or in the vehicle shall leave the ship or water vessel, aircraft, motor vehicle, or other means of transportation which lands by sea or air arrives overland without the authority of an Immigration officer.
 
-### PARTIV – CONTROL OF CREWS AND STOWAYS
+## PART IV – CONTROL OF CREWS AND STOWAYS
 
-Controlof Immigrants entering Nigerian by Inland Waters
+### Controlof Immigrants entering Nigerian by Inland Waters
 
 26. A person who enters Nigeria by inland waters or overland, shall proceed to the nearest recognised port and appear before an Immigration Officer, and that Immigration officer after such examination as he may consider necessary, shall if the person appears to him to be a prohibited immigrant, detain that person, and the provisions of this Act as to deportation shall have effect accordingly.
 
-Removalof Immigrants where entry is refused
+### Removalof Immigrants where entry is refused
 
 27. (1) Wherea person arriving by ship or water vessel, aircraft, motor vehicle, or other means of transportation which lands by sea of air, or arrives overland is for any reason refused entry into Nigeria, an immigration officer may give the following directives –
 
@@ -694,7 +694,7 @@ Removalof Immigrants where entry is refused
 
 (3) An immigrant in respect of whom directives are given under this section, may be placed under the authority of an Immigration Officer on board any ship or aircraft in which he is to be removed in accordance with the directives.
 
-Determinationof nationality in special cases
+### Determinationof nationality in special cases
 
 28.(1) The Minister may give such directives as he thinks fit for the determination of the nationality of any person, or if a deportation order is in force, for the disregarding of any change of nationality and where at any time before or after entry into Nigeria the nationality of any person is or may be questioned, or after entry into Nigeria for any reason changes his nationality, the burden of proof shall in any be upon the person asserting the nationality as the case may be.
 
@@ -702,19 +702,19 @@ Determinationof nationality in special cases
 
 (3) Where a person is detained under this Act, any Immigration officer authorised by the Comptroller-General of Immigration or Minister, may do all things reasonably necessary for photographing, measuring or otherwise identifying him and to obtain his biometric data.
 
-Powerto abolish or suspend visa requirement
+### Powerto abolish or suspend visa requirement
 
 29.(1) Where the Minister is satisfied that the government of any other country or a minister thereof permits the entry of citizens of Nigeria into that country without requiring a visa by nationals of that other country without prejudice to other of this Act.
 
 (2) Notice of the making of any other order under this section shall be given to such person outside Nigeria as the Comptroller-General of Immigration may think fit as soon as practicable.
 
-Powerto prescribe entry conditions and fees
+### Powerto prescribe entry conditions and fees
 
 30.(1) The Minister may, from time to time, prescribe the conditions for entry into Nigeria and the fees payable in respect of any travel document, visa or permit and the relevant mission shall give effect in any proper case by issuance of a visa or other entry permit.
 
 (2) For the purpose of this section, “embassy” includes any Nigerian High Commission or Consulate.
 
-Powerto prohibit departure
+### Powerto prohibit departure
 
 31. (1) TheMinister, if he thinks it fit to be in the public interest, may by order prohibit the departure of any person from Nigeria.
 
@@ -726,13 +726,13 @@ Powerto prohibit departure
 
 (3) Nothing in this section shall apply to any person entitled under any rule of law or enactment to immunity in respect of things done or omitted to be done in the course of his duty.
 
-GeneralProvisions as to detained persons
+### GeneralProvisions as to detained persons
 
 32. (1) A person required or authorised to be detained under this Act may be detained in such places as the Minister may direct.
 
 (2) Where a person is detained under this Act, an Immigration officer authorised by the Comptroller-General of Immigration or Minister may do all things reasonably necessary for photographing, measuring or otherwise identifying him and to obtain his biometric data.
 
-Applicationof the Act to young persons
+### Applicationof the Act to young persons
 
 33. (1) Subject to the provisions of this Act, any person of or above the apparent age of eighteen years who is in Nigeria but is not a citizen thereof shall apply to the Comptroller-General of Immigration-
 
@@ -752,7 +752,7 @@ Applicationof the Act to young persons
 
 (7) The failure to comply with the requirement of this section shall be an offence.
 
-Admissionof mentally ill or mentally abnormal persons
+### Admissionof mentally ill or mentally abnormal persons
 
 34. (1) A person who, without the approval of the Minister given on such terms as he thinks fit, brings into Nigeria any mentally ill or mentally subnormal person, not being a citizen of Nigeria, shall be liable to pay the Minister all expense which may be incurred by the Minister in connection with the maintenance and transport of such mentally ill or mentally subnormal person and his deportation from Nigeria .
 
@@ -768,7 +768,7 @@ Admissionof mentally ill or mentally abnormal persons
 
 (3) Where the issuance of the permit is refused, an appeal shall lie to the Minister for the grant of the permit under this sub-section.
 
-### PARTV- RESIDENCE AND EMPLOYMENT OF FOREIGN NATIONALS IN NIGERIA
+## PART V - RESIDENCE AND EMPLOYMENT OF FOREIGN NATIONALS IN NIGERIA
 
 36.-(1) No person other than a citizen of Nigeria shall—
 
@@ -822,21 +822,21 @@ Provided that such citizens shall register with theService as nationals of the E
 
 (6) For the purpose of this section any person being a company or association shall be deemed to be in Nigeria if carrying out any work therein.
 
-Revocationof variation of permit
+### Revocationof variation of permit
 
 39. (1) The Comptroller-General of Immigration may at any time if he deems it to be in the public interest, revoke a resident permit or other permit under this Act or may issue a new permit on such conditions as he thinks fit and where any permit is revoked without replacement, the person affected shall be deemed to be a person seeking to enter Nigeria for the first time, and the Minister in his discretion, may issue a deportation order.
 
 (2) The Comptroller-General of Immigration may direct the holder of a permit to surrender it for replacement or he may re-issue it, with such additional or varied conditions as the circumstance may require: the failure to comply with any directives of the Comptroller-General of Immigration under this subsection shall be an offence and the offender shall be liable on conviction to imprisonment for a term of five years or a fine of One million Naira or both.
 
-### PARTVI – CONTROL OF CREW AND STOWAWAYS
+## PART VI – CONTROL OF CREW AND STOWAWAYS
 
-Examinationof Crew
+### Examinationof Crew
 
 40. (1) An Immigration Officer may examine any person who arrived at a port in Nigeria as a member of the crew of a ship or water vessel, aircraft, motor vehicle, or means of transportation whether or not he lands or seeks to land in Nigeria or comes overland into Nigeria; and the provisions of this Act shall apply to any such person accordingly.
 
 (2) The Minister may, by order, make provision for requiring masters of ships and captains of aircrafts or operators of other means of transportation arriving at ports in Nigeria to the immigration officer particulars of the members of the crew of those ships or water vessels, aircraft, motor vehicles, or other means of transportation and for enabling the immigration officer to dispense with the furnishing of such particulars.
 
-Controlof crew members in ships, aircrafts, etc.
+### Controlof crew members in ships, aircrafts, etc.
 
 41.– (1) A superior immigration officer may, by notice given at any time to any person who –
 
@@ -858,7 +858,7 @@ Controlof crew members in ships, aircrafts, etc.
 
 (b) within a specified period in accordance with arrangements for his repatriation, and where such a notice is given to any person, he shall not be treated as a person to whom admission to Nigeria has been refused unless, in the case where he is subject to conditions requiring him to leave Nigeria as aforesaid, he fails to comply or is reasonably suspected of intending to fail to comply with those conditions.
 
-Stowaways
+### Stowaways
 
 42. (1) Ifa person arrives at a port in Nigeria as a stowaway in a ship or aircraft, he shall, subject to the provisions of sub-section (2) of this Section be treated for the purpose of this Act as if he were a prohibited immigrant and be refused admission into Nigeria accordingly.
 
@@ -868,7 +868,7 @@ Stowaways
 
 (2) The provisions of this section shall extend and apply to the crew of· any ship or water vessel, aircraft, motor vehicle or other means of transportation which operates solely or mainly within the territorial waters of Nigeria.
 
-### PARTVII – DEPORTATION
+## PART VII – DEPORTATION
 
 44.-(1) A person within any of the following categories SHALL BE deemed to be a prohibited immigrant and liable to be refused admission or to be deported from Nigeria as the case may be-
 
@@ -946,7 +946,7 @@ is deemed to have committed an offence and is liable on conviction to imprisonme
 
 (b) being a citizen of any other country not otherwise exempted under this Act, he produces for inspection with his passport, a valid visa for entry into Nigeria for any purpose designated in the visa, and a residence permit.
 
-Deportationorder in special cases
+### Deportationorder in special cases
 
 45.- (1) Subject to sub-sections (2) and (3) of this Section, any person who being a prohibited immigrant enters Nigeria except in accordance with this Act commits an offence, and if convicted the court may make a recommendation for the deportation of the offender.
 
@@ -956,13 +956,13 @@ Deportationorder in special cases
 
 (4) The provision of this section shall if the Minister think fit, extend and apply to any person who having entered Nigeria at any time pursuance of a Visitor’s Permit Transit Permit remains in Nigeria beyond the time allowed by such a permit or breaks any other condition subject to which such permit was issued whether or not he has been prosecuted for an offence under this Act.
 
-Powerof the court to recommend deportation on conviction
+### Powerof the court to recommend deportation on conviction
 
 46. (1) Where the court convicts an offender under this Act or any other enactment for an offence punishable by imprisonment for a term of one year and above, the court may in addition to or in lieu of a sentence, recommend the deportation of the offender, and the Minister may order his deportation accordingly.
 
 (2) For the purpose of any enactment relating to appeals in criminal cases, a recommendation for deportation by the trial court shall be treated, for a recommendation for deportation by the trial court shall be treated, for purposes of an appeal, as if it were a sentence.
 
-DeportationOrder on recommendation by the Court
+### DeportationOrder on recommendation by the Court
 
 47.- (1) Where a court orders a deportation, the Minister shall comply with such orders requiring the offender to leave Nigeria and prohibiting him from returning to Nigeria as long as the order is in force.
 
@@ -980,7 +980,7 @@ DeportationOrder on recommendation by the Court
 
 (2) If no deportation order is made by the Minister within such period or extended period as aforesaid, the offender may be dealt with as the court thinks fit; and where a sentence of imprisonment is imposed, account shall be taken of the period during which the offender was held in custody on remand.
 
-Removalof persons subject to Deportation
+### Removalof persons subject to Deportation
 
 49.-(1) The Minister, Comptroller-General of Immigration or an officer acting under his authority and notwithstanding any other provision of this Act [may] give directives to the master of any ship or captain of any aircraft or operator of any other means of transportation which is about to leave Nigeria, requiring him to provide passage to any person against whom a deportation order is in force, and to any dependants of his specified in the directives, a passage to any port so specified being a port in a country of which that person is a citizen or a country or territory to which the Minister has reason to believe that he will be admitted and at which the ship, aircraft, or the other means of transportation is to call or land in the course of its journey and proper accommodation and maintenance during the passage.
 
@@ -1018,13 +1018,13 @@ Removalof persons subject to Deportation
 
 (8) Any person convicted of an offence under this section shall be liable to imprisonment for ten years or to a fine of Two Million Naira or both.
 
-Powerto notify cases especially liable to deportation
+### Powerto notify cases especially liable to deportation
 
 52.-(1) The Minister may from time to time by notice direct that persons within any category specified in the notice, entering Nigeria otherwise than by land, sea or air, shall be liable to deportation as prohibited immigrants without the intervention of any court: and any person in any such category may be arrested and detained by an immigration officer within a reasonable time and may, subject to sub-section (2) of this Section, be deported forthwith. If any person is to be deported under this section, the immigration officer shall report the case in writing as soon as possible to the Comptroller-General of Immigration.
 
 (2) The power to arrest or to deport under this section may be exercised by a superior immigration officer.
 
-Powerto detain lieu of deportation
+### Powerto detain lieu of deportation
 
 53. Notwithstanding any other provision of this Act or any other Act, where a deportation order has been made, the Minister shall direct the detention of the person affected for such period which, if in his opinion, the deportation is impracticable or prejudicial to the efficient prosecution of any war in which Nigeria may be engaged and the detention of the person affected by the deportation order necessary or expedient for securing public safety, the defence of Nigeria or the maintenance of public order.
 
@@ -1038,7 +1038,7 @@ Powerto detain in lieu of deportation
 
 (4) When an action, be it civil or criminal, has been brought against a master of a ship or captain or driver of a vehicle or operator of other means of transportation under the provisions of this Act, the clearance outwards of the vessel or aircraft or vehicle or other means of transportation may be refused until the case has been determined, and until such master, captain or driver or operator has complied with whatever order the Court may issue in respect of the case.
 
-Powerto appoint receiver, etc. where owner is deported
+### Powerto appoint receiver, etc. where owner is deported
 
 55.- (1) Where it appears to the Minister and it is expedient that any business previously conducted or managed by any person who has been deported, or has been detained under Section 53 of this Act, should be wound up, he may cause application to be made to the Court for the appointment of a receiver o r receiver and manager in respect of such business, and the Court shall have power to appoint a receiver or receiver and manager for such time and subject to such conditions and with such modifications, restrictions or extensions of the ordinary powers and duties of receiver or receiver and manager as the court may think fit.
 
@@ -1072,7 +1072,7 @@ Powerto appoint receiver, etc. where owner is deported
 
 (7) Where a person is charged with attempt to commit any of the offences under this Act and the evidence establishes the commission of the full offence, the offender shall not be entitled to acquittal but shall be convicted of the offence as prescribed by this Act.
 
-Offencesby individuals and penalties
+### Offencesby individuals and penalties
 
 57.- (1) The Nigerian passport of any person convicted of an offence under this Act and any other enactment shall be forfeited to the Federal Government and shall not be returned to that person unless the Minister so directs.
 
@@ -1102,11 +1102,11 @@ Offencesby immigrant employers and workers
 
 58 It is an offence under this Act for any employer of persons liable to repatriation to discharge any such persons without giving notice to the Comptroller-General of Immigration, or for any such employed person to be re-designated, or change his employment, without the approval of the Comptroller-General of Immigration, and upon conviction, the employer if not a citizen of Nigeria and the employed person, as the case may be and his dependants shall, if the Minister thinks fit, be deported and the business of the employer be wound as described by this Act.
 
-Offenceof alteration of travel documents
+### Offenceof alteration of travel documents
 
 59. A person who alters or assists another in altering his travel document, or who produces or reproduces, or assists in the production or reproduction of any such travel document without lawful authority, commits an offence and is liable on conviction to imprisonment for a term of five years or to a term of one million Naira or both.
 
-Generalpenalties proceedings
+### Generalpenalties proceedings
 
 60.-(1) A person [who] commits an offence under this Act, where no specific penalty is provided, shall be liable on conviction to imprisonment for a term of one year or a fine of one hundred thousand Naira or both and the court may if it thinks fit, recommend the deportation of the offender.
 
@@ -1118,9 +1118,9 @@ Generalpenalties proceedings
 
 (5) A power exercisable under this Act in the case of any person may be exercised notwithstanding that proceedings for an offence under this Act have been taken against him.
 
-### PARTIX – ESTABLISHMENT OF THE DIRECTORATE OF MIGRATION AND THE DIVISIONS OF REGULAR AND IRREGULAR MIGRATION, AND THE POWERS AND FUNCTIONS OF THE DIVISIONS OF IRREGULAR MIGRATION
+## PART IX – ESTABLISHMENT OF THE DIRECTORATE OF MIGRATION AND THE DIVISIONS OF REGULAR AND IRREGULAR MIGRATION, AND THE POWERS AND FUNCTIONS OF THE DIVISIONS OF IRREGULAR MIGRATION
 
-Establishmentof the Directorate of Migration and the Divisions for Regular and Irregular Migration
+### Establishmentof the Directorate of Migration and the Divisions for Regular and Irregular Migration
 
 61.– (1) There is established within the Nigeria Immigration Service, the Directorate of Migration, in addition to the existing Directorates.
 
@@ -1128,7 +1128,7 @@ Establishmentof the Directorate of Migration and the Divisions for Regular and I
 
 (3) The Division for Irregular Migration shall have responsibility for handling matters relating to smuggling of migrants and allied matters provided for under this Act and any other relevant law.
 
-Powersand Functions of the Division for Irregular Migration
+### Powersand Functions of the Division for Irregular Migration
 
 62. The Division for Irregular Migration shall be responsible for –
 
@@ -1184,7 +1184,7 @@ Powersand Functions of the Division for Irregular Migration
 
 (w) carrying out such other activities as are necessary or expedient for the full discharge of any or all of the functions conferred on it under this Act or any other relevant law.
 
-Specialpowers of the Division
+### Specialpowers of the Division
 
 63. The Division shall have the power to-
 
@@ -1200,13 +1200,13 @@ Specialpowers of the Division
 
 (f) seeking and receiving information from any person, authority, corporation or company without let or hindrance in respect of the enforcement of any of the provisions of this Act or any other relavnat law.
 
-### PARTX – PROHIBITION OF SMUGGLING OF MIGRANTS
+## PART X – PROHIBITION OF SMUGGLING OF MIGRANTS
 
 64. No person shall, for purposes of financial or any other material benefit, by means of a fraudulent travel or identity document, procure the illegal entry of a person into or the illegal stay of a person in a country of which that person is not a national or permanent resident.
 
-### PARTXI – SMUGGLING OF MIGRANTS OFFENCES
+## PART XI – SMUGGLING OF MIGRANTS OFFENCES
 
-Offencerelating to smuggling of migrants
+### Offencerelating to smuggling of migrants
 
 65.- (1) ANY person who intentionally or knowingly in order to obtain directly or indirectly, a financial or other material benefit procures the illegal entry of a person into a county of which the person is not a national or permanent resident commits an offence and is liable on conviction to imprisonment for a term of ten years or a fine of not less than One million Naira or both and is in addition, liable to refund to the migrant all monies obtained from him in the course of the commission of the offence.
 
@@ -1228,7 +1228,7 @@ Provided however that where the offence is committed in any of the circumstances
 
 Provided further that where the offence was committed against a citizen of the Economic Community of West African State, in circumstances specified in sub-section (3) of this Section, the offender is liable on conviction to imprisonment for a term of five years or a fine of not less than five hundred thousand Naira or both, and is also liable to, refund to the smuggled migrant all monies obtained from him in the course of the commission of the offence, and is in addition liable to pay compensation to the smuggled migrant as may be determined by the Court.
 
-Abuseof the vulnerability of a smuggled person
+### Abuseof the vulnerability of a smuggled person
 
 66.-(1) Any person who intentionally or knowingly, in order to obtain directly or indirectly a financial or material benefit, abuses, endangers or exploits the vulnerability of a smuggled person, commits an offence, and is liable on conviction to imprisonment for a term of fourteen years and a fine of not less than two million Naira or both, and is in addition, liable to refund to the smuggled migrant all monies obtained from him in the course of the commission of the offence, and is also liable to pay adequate compensation to him for any economic, physical, psychological, emotional, or other injury, loss or damage which he may have suffered as a result of the offence as may be determined by the Court.
 
@@ -1248,7 +1248,7 @@ Abuseof the vulnerability of a smuggled person
 
 (iv) payment of an excessive amount or with sexual services, for goods or services, including food, water, accommodation, transport, immigration and employment related services provided by the smuggler.
 
-Offencesrelating to enabling illegal residence
+### Offencesrelating to enabling illegal residence
 
 67.– (1) any person who intentionally or knowingly, in order to obtain, directly or indirectly, a financial or material benefit, enables a person who is not a national or permanent resident of a country to stay illegally in that country by means of a fraudulent identity document or any other illegal means, commits an offence, and is liable on conviction to imprisonment for a term of seven years and a fine of not less than one million Naira or both, and is in addition liable to refund to the smuggled person all monies obtained from him in the course of the commission of the offence.
 
@@ -1260,11 +1260,11 @@ Offencesagainst procurement of fraudulent traveling document or identity documen
 
 (2) Where the offence in subsection (1) of this Section is committed in circumstances which endanger the life or safety of the smuggled migrant concerned or any such other person, or entails inhuman or degrading treatment or exploitation of such migrant or such other person, or is committed by a member of a criminal group, the offender is liable on conviction to imprisonment for a term of twelve years and a fine of not less than two Million Naira or both, and in addition liable to pay compensation to the smuggled migrant as may be determined by the Court.
 
-Penaltyfor an offence under another relevant law committed for the purpose of enabling the smuggling of a migrant
+### Penaltyfor an offence under another relevant law committed for the purpose of enabling the smuggling of a migrant
 
 69. Any person who is convicted of any offence not created under this Act, but is created under nay other relevant law, and that offence is committed for the purpose of enabling the smuggling of a migrant or enabling illegal residence, notwithstanding any penalty provided for that offence in that other law, the offender is liable on conviction to imprisonment for a term of ten years or a fine of One Million Naira or both.
 
-Organisingor directing participation, aiding and abetting and preparatory acts
+### Organisingor directing participation, aiding and abetting and preparatory acts
 
 70.Any person who-
 
@@ -1282,7 +1282,7 @@ Commitsan offence and is liable on conviction to the same penalty as is provided
 
 Providedthat the penalties provided under such law is not the equivalent to or higher than the punishments provided under this Act.
 
-Conspiracyto commit an offence
+### Conspiracyto commit an offence
 
 71. Any person who conspires with another to commit an offence under this Act or any other relevant law commits an offence, and is liable –
 
@@ -1298,7 +1298,7 @@ Provided also that if the penalties provided for such offences under that releva
 
 (3) Where a person is charged with an attempt to commit an offence under this Act or any other relevant law, but the evidence establishes the commission of the full offence, the offender shall not be entitled to acquittal but shall be convicted for the commission of the offence and is liable to the penalty provided for the offence under this Act.
 
-Escapeor aiding and abetting escape
+### Escapeor aiding and abetting escape
 
 73.(1) Any person who –
 
@@ -1308,7 +1308,7 @@ Escapeor aiding and abetting escape
 
 (2) Where the offender under sub-section (1) of this Section, commits the offence in circumstances which endanger the life or safety of any law enforcement officer, other public official or witness, or which entails the subjection of such officer or official or witness to torture, cruel, inhuman or degrading treatment, or exploitation, or is committed as a member of a criminal group, the offender is liable on conviction to imprisonment for a tern, of fifteen years or to a fine of not less than three million Naira or both and is also liable to pay compensation to such officer, official or witness as may be determined by the Court, and in addition, all his assets traceable to have been derived from the commission of an offence under this Act is subject to forfeiture and shall be paid into the Objects of Smuggling of Migrants Trust Fund established under Section 97 of this Act.
 
-Tamperingwith evidence and witnesses, and obstruction of justice
+### Tamperingwith evidence and witnesses, and obstruction of justice
 
 74. (1) Any person who uses physical force, threat or intimidation, blackmail or similar acts, or the promise or offering or giving of any material or other benefit, or of an undue advantage to induce false testimony or to interfere in the giving of testimony or the production of evidence by a witness in a proceeding in relation to the commission of offences created by this Act or any other relevant law, commits an offence and is liable on conviction to imprisonment for a term of fourteen years or to a fine of not less than Two Million Naira or both. (2) A11y person who tampers with evidence 01· exhibit by falsification, conversion, destruction 01· forgery commits a11 offence and is liable 011 conviction to i111p1·iso11111e11t for a te1·111 of fourteen years or to a fine of not less than Two Million Naira or both.
 
@@ -1320,15 +1320,15 @@ Tamperingwith evidence and witnesses, and obstruction of justice
 
 (6) In addition to any other penalty provided for any offence under this Section, all the assets of the offender traceable to have been derived from the commission of an offence under this Act shall be subject to forfeiture and shall be paid into the Objects of Smuggling of Migrants Trust Fund established under Section 97 of this Act.
 
-Consentof an object of an offence
+### Consentof an object of an offence
 
 75.– (1) Without prejudice to the provisions of this Act, the consent of an object of any of the offences created under this Act or any other relevant law to the intended procurement of illegal entry into or illegal stay in a country of which he is not a national or permanent resident or to any form of exploitation punishable under the Act or any other relevant law, shall not be a defence for an offender to any offence under this Act or any other relevant laws.
 
 (2) Notwithstanding the provision of any other law to the contrary, the consent of an object of any of the offences created under this Act or any other relevant law, to or his collaboration in any such offence, shall not constitute a bar to the making of restitution or the payment of compensation or costs to him, and neither shall it constitute a bar to his instituting a civil proceeding for the purposes of his obtaining remedy for any injury, loss or damage which he may suffer as a result of the commission of the offence by the smuggler.
 
-### PARTXII – RESTITUTION AND COMPENSATION
+## PART XII – RESTITUTION AND COMPENSATION
 
-Restitutionto smuggled persons
+### Restitutionto smuggled persons
 
 76.– (1) Where any person is convicted of an offence under this Act or any other relevant law, the Court may, in addition to any penalty or measure, and irrespective of the immigration status of the smuggled person, order offender to –
 
@@ -1362,7 +1362,7 @@ Provided alsothat in any such subsequent civil proceeding the court shall take i
 
 Provided that any such unexecuted compensation order may be enforced even after the conviction has been set aside where the circumstances are such that a civil court would have ordered compensation in similar circumstances had the matter been tried before it in a civil suit.
 
-Enforcementof Restitution of Compensation Order
+### Enforcementof Restitution of Compensation Order
 
 78.(1) When an offender has been ordered to make restitution or to pay compensation upon his conviction, the court may, for the purpose of enforcing its payment, issue a warrant for the levy of the amount –
 
@@ -1376,21 +1376,21 @@ Enforcementof Restitution of Compensation Order
 
 (3) When execution of a warrant is to be enforced by attachment of debts, income or by sale of immovable property, the warrant shall be sent for execution to any court competent to execute orders for the payment of money in civil suits and such court shall follow the procedure for the time being in force for the execution of such orders .
 
-Appealagainst order of Restitution or Compensation
+### Appealagainst order of Restitution or Compensation
 
 79. An appeal shall lie against any order awarding restitution or compensation under the preceding Sections in this Part as if it were a conviction and a sentence thereupon.
 
-StateCompensation to Object of Smuggling Migrants Offences
+### StateCompensation to Object of Smuggling Migrants Offences
 
 80. Where a court which tries a smuggling of migrant offender under the provisions of this Act or any other relevant law considers the award of compensation to be appropriate in the case, and no resources or insufficient resources are available or ascertainable from the offender from which the compensation can be paid, the Court shall order the payment of the compensation from the Objects of Smuggling of Migrants Trust Fund to the smuggled person.
 
-### PART XIII – SEIZURE,ATTACHMENT AND FORFEITURE OF ASSETS
+## PART XIII – SEIZURE,ATTACHMENT AND FORFEITURE OF ASSETS
 
-Forfeitureof Passport
+### Forfeitureof Passport
 
 81. The passport of any Nigerian convicted of an offence of smuggling of migrants under this Act shall be forfeited to the Federal Government and it shall not be returned to that person unless the Minister directs otherwise or after the grant of a pardon or on the exercise of the Prerogative of Mercy under the Constitution of the Federal Republic of Nigeria.
 
-Forfeitureof assets after Conviction
+### Forfeitureof assets after Conviction
 
 82.(1) A person convicted of an offence under the Act shall forfeit to the Federal Government –
 
@@ -1406,13 +1406,13 @@ and the amount of these assets and properties shall be vested in the Federal Gov
 
 (3) In this section, the term "proceeds" means any property derived or obtained, directly or indirectly through the commission of an offence under this Act or any other relevant law, or any income accruing from such property.
 
-Seizure of Property of Arrested Persons
+### Seizure of Property of Arrested Persons
 
 83. On the arrest of a person suspected to have committed an offence
 
 under this Act or any other relevant law, the Court may, in addition to any money taken out of his possession, order the seizure and sale of any property found on him or in any place known to belong to him or to be in his possession or under his control, or any property known to belong to him (whether movable or immovable), or any property suspected to be the proceeds of or obtained through the commission of any such offence, and at the conclusion of the trial, the Court may use such property its proceeds, as appropriate, to satisfy the smuggled person, either in restitution of any money or property taken from him in the course of or as a result of the commission of such offence, or as compensation for any injury, loss or damage suffered by such smuggled person.
 
-Property within Nigeria subject to Forfeiture
+### Property within Nigeria subject to Forfeiture
 
 84. (1) Any property--
 
@@ -1436,7 +1436,7 @@ is subject to forfeiture to the Federal Government and the proceeds accruing the
 
 (c) all real property, including any right, title and interest, including any leasehold interest, in the whole or any piece or parcel of land and any improvement or appurtenance which is used or intended to be used in any manner or part to commit it or facilitate the commission of an offence under this Act or any other relevant law,
 
-Forfeiture of Foreign Assets
+### Forfeiture of Foreign Assets
 
 85. Where it is established that any convicted person has assets or properties in a foreign country, acquired as a result of any of the offences under this Act or any other relevant law, or such assets or properties, subject to any treaty or arrangement with such foreigncountry, shall be forfeited to the—
 
@@ -1444,7 +1444,7 @@ Forfeiture of Foreign Assets
 
 (b) the Service shall, through the Office of the Minister, ensure that the proceeds accruing from such forfeited assets or properties are effectively transferred and vested in the Objects of Smuggling of Migrants Trust Fund from the Consolidated Revenue Fund of the Federation into which they were initially paid.
 
-Seizure of Property Subject to Forfeiture
+### Seizure of Property Subject to Forfeiture
 
 86.-(1) Seizure of any property subject to forfeiture under this Act may be effected by the Service where the—
 
@@ -1460,11 +1460,11 @@ Seizure of Property Subject to Forfeiture
 
 (3) Propertytaken or detained under this section shall be deemed to be in the custody of the Service subject only to the order of the Court .
 
-Investigation of Assets and Property of an Arrested Person
+### Investigation of Assets and Property of an Arrested Person
 
 87. Where a person is arrested for a11 offence under this Act or any other relevant law, the Service shall immediately trace and attach all the assets and properties of the person acquired as a result of the offence.
 
-Disclosure of Assets and Property by an Arrested Person
+### Disclosure of Assets and Property by an Arrested Person
 
 88.--(1) Where a person is arrested for committing an offence under this Act or any other relevant law, it shall be obligatory for the person to make full disclosure of all his assets and properties by completing the Declaration of Assets Form A specified in the Schedule to this Act.
 
@@ -1482,11 +1482,11 @@ commits an offence and is liable on conviction to imprisonment for a term of fiv
 
 (4) Wheneverthe assets and properties of any person arrested under this Act or any other relevant law are to be attached, the Service shall apply to the Court for an Interim Attachment Order under the provisions of this Act.
 
-Interim Attachment Order after Seizure of Property
+### Interim Attachment Order after Seizure of Property
 
 89. Where any asset or property has been seized by the Service under this Act, the Service shall immediately cause an application to be made to the Court for an Interim Attachment Order and the Court shall if satisfied that there is prima facie evidence that the property concerned is liable to forfeiture make an Interim Attachment Order.
 
-Final Order of Forfeiture
+### Final Order of Forfeiture
 
 90. Where an arrested person is convicted of an offence under this Act or any other relevant law, the Service shall apply to the Court for a Final order of Forfeiture of the convicted person's assets and properties which are—
 
@@ -1496,7 +1496,7 @@ Final Order of Forfeiture
 
 (c) any property or instrumentalities used in any manner to commit or facilitate the commission of such offence not already disclosed in the Assets Declaration Form.
 
-Disposal of Forfeited Properties
+### Disposal of Forfeited Properties
 
 91. (1) A copy of every Final Order forfeiting the assets and properties of a person convicted under this Act or any other relevant law shall be forwarded to the Service.
 
@@ -1504,7 +1504,7 @@ Disposal of Forfeited Properties
 
 (3) Where any part of the property included in a final order is money in a bank or any financial institution or in the possession of any person, the Service shall cause a copy of the order to be produced and served on the manager or any person in control of the head office or branch of the bank concerned and that manager or person shall forthwith pay over the money to the Service and the Service shall pay the money received into the Consolidated Revenue Fund of the Federation, from which it shall be paid immediately into the Objects of Smuggling of Migrants Trust Fund.
 
-Offences in Relation to Forfeiture Orders
+### Offences in Relation to Forfeiture Orders
 
 92.-(1) Any person who, without due authorisation by the Service, deals with, sells or otherwise disposes of any property or asset which is the subject of attachment, seizure, Interim Attachment Order or Final Forfeiture Order, commits an offence and is liable on conviction to imprisonment for a term of fourteen years without an option of a fine and the return of a sum which is twice the amount of the value of such property' or asset.
 
@@ -1512,7 +1512,7 @@ Offences in Relation to Forfeiture Orders
 
 Provided that the bank or financial institution shall also be subject to the penalty provided for offences by bodies corporate under Section 105 (2) of this Act.
 
-Consequences of an acquittal in Respect of Confiscated Assets and Properties
+### Consequences of an acquittal in Respect of Confiscated Assets and Properties
 
 93.--(1) Where a person is discharged or acquitted by a court of an offence under this Act, the court may make an order of revocation or confirmation as the case may be, of an Interim Attachment Order made pursuant to this Act whichever order is considered just, appropriate or reasonable in the circumstances.
 
@@ -1520,7 +1520,7 @@ Consequences of an acquittal in Respect of Confiscated Assets and Properties
 
 (3) Where an Interim Order is revoked by a court under sub-section (1) of this Section, all assets and properties of the person concerned shall be released and immediately returned to him by the Service.
 
-Freezing Order on Banks or other Financial Institutions
+### Freezing Order on Banks or other Financial Institutions
 
 94.--(1) Notwithstanding anything contained in any other enactment, where any person is arrested or is under investigation for an offence under this Act or any other relevant law, the Comptroller-General of Immigration may, if satisfied that the money in the account of an arrested person is made through the commission of an offence under this Act or any other relevant law, apply to the Court ex parte for an order authorising the Service to issue or instruct a bank examiner or such other appropriate regulatory authority to issue an order as specified in Form B of the Schedule to this Act, addressed to the manager of the bank or any person in control of the financial institution where the account is or believed by him to be or the head office of the bank or other financial institution, to freeze the account:
 
@@ -1536,9 +1536,9 @@ Provided the freezing order shall not be in place for a period longer than is ne
 
 (b) the reference to an order issued includes a reference to any order direction or requirement addressed to the manager of a bank or any other officer of a bank which directs or purports to direct the manager or such officer to stop all outward payment, operations transactions in respect of any account with that bank.
 
-### PART XIV--MIGRANT REMEDY WITHOUT CRIMINAL CONVICTION
+## PART XIV --MIGRANT REMEDY WITHOUT CRIMINAL CONVICTION
 
-Migrant’s Civil Remedy
+### Migrant’s Civil Remedy
 
 95.--(1) A person who is an object of any offence of smuggling of migrants as prescribed under this Act or any other relevant law shall have the right to institute civil proceedings against any person who subjected him to the act or conduct constituting the offence, and the Court shall have jurisdiction to entertain the action, and to order the provision of appropriate material or non-material remedy, including the making of restitution or payment of appropriate compensation, or both, to such object of the offence for the economic, physical, psychological, emotional, or other injury, loss or damage, including any violence, torture, cruel, inhuman or degrading treatment or punishment, or threat to his life or safety or that of any member of his is family suffered by him as a result of his being subjected to any such act or conduct.
 
@@ -1546,9 +1546,9 @@ Migrant’s Civil Remedy
 
 (3) The immigration status or return to his home country or some other form of his absence from jurisdiction of the object of an offence created under this Act or any other relevant law shall not affect the jurisdiction of the Court to hear the case and determine the matter.
 
-### PART XV—JURISDICTION
+## PART XV —JURISDICTION
 
-Jurisdiction to try Immigration and Smuggling of Migrants Matters
+### Jurisdiction to try Immigration and Smuggling of Migrants Matters
 
 96.--(1)The Federal High Court shall have jurisdiction to hear and determine proceedings in all matters relating to immigration and smuggling of migrants under this Act, however arising, including offences relating to Nigerian passports, visas, permits or other travel, work or residence documents, and in the case of offences, whether or not an offence was commenced in Nigeria and completed outside Nigeria, or whether or not an offence was committed outside Nigeria and completed in Nigeria and the object of the offence is—
 
@@ -1564,9 +1564,9 @@ Jurisdiction to try Immigration and Smuggling of Migrants Matters
 
 (2) For the purpose of sub-section (1) of this Section, there shall be established a Division of the Federal High Court which shall be responsible for trying all matters relating to immigration and smuggling of migrants.
 
-### PART XVI OBJECTS OF SMUGGLING OF MIGRANTS TRUST FUND
+## PART XVI OBJECTS OF SMUGGLING OF MIGRANTS TRUST FUND
 
-Establishment and Management of Objects of Smuggled Migrants Trust Fund
+### Establishment and Management of Objects of Smuggled Migrants Trust Fund
 
 97.--(1) There is established the Objects of Smuggling of Migrants Trust Fund, into which all proceeds of the sale of assets and properties of smugglers shall be paid.
 
@@ -1596,7 +1596,7 @@ Establishment and Management of Objects of Smuggled Migrants Trust Fund
 
 (3) The Minister shall make regulations and issue guidelines for the management of the Fund established under sub-section (1) of this Section, or any other fund assigned to the Board for its management under this Act, and other related matters.
 
-### PART XVII - TREATMENT OF SMUGGLED MIGRANTS
+## PART XVII - TREATMENT OF SMUGGLED MIGRANTS
 
 Treatment OF Smuggled Migrants
 
@@ -1622,27 +1622,27 @@ Treatment OF Smuggled Migrants
 
 (j) a smuggled migrant and his family are protected from intimidation, threats, and reprisals from smugglers and their associates, including reprisals from persons in position of authority.
 
-Non-detention or Prosecution of Smuggled Person
+### Non-detention or Prosecution of Smuggled Person
 
 99. No smuggled migrant shall be detained or prosecuted for any of the offences created under this Act or any other relevant law simply by reason of his being an object of any of the offences created under this Act or any other relevant law.
 
-Establishment of Transit Shelters
+### Establishment of Transit Shelters
 
 100.--(1) There shall be established for the Division, transit shelters which shall be managed and supervised as facilities for caring for rescued smuggled migrants.
 
 (2) The transit shelters shall be run by appropriate staff of the Division with the aim of providing protection, assistance, counseling, rehabilitation rehabilitation and reintegration into the society.
 
-### PART XVIII- PROTECTION OF INFORMATION, INFORMANTS AND WITNESSES
+## PART XVIII - PROTECTION OF INFORMATION, INFORMANTS AND WITNESSES
 
-Protection of Information, Informants and Witnesses
+### Protection of Information, Informants and Witnesses
 
 101.--(1) Where a person volunteers to the Service or an official of the Service any information which may be useful in the investigation or prosecution of an offence under this Act or any other relevant law, the Service shall takeall reasonable measures to protect the identity of that person and the information so volunteered shall be treated as confidential.
 
 (2) In any criminal trial undertaking for the prosecution of any offence created under this Act or any other relevant law, any witness for the prosecution, and wherever necessary, members of his family shall be put under an appropriate witness protection programme which may be necessary for the protection of his life and safety, and the protection of life and safety of members of his family.
 
-### PART XIX--MISCELLANEOUS AND SUPPLEMENTAL PROVISIONS
+## PART XIX --MISCELLANEOUS AND SUPPLEMENTAL PROVISIONS
 
-Public Private Partnership and Sharing Formula
+### Public Private Partnership and Sharing Formula
 
 102.-(1) The Service shall collaborate with Public and Private sector interest groups 011 a Public-Private Partnership Platform to attract funds for acquisition, provision and development of infrastructure and equipment to enable the Service provide appropriate professional skills and modern migration management facilities.
 
@@ -1652,11 +1652,11 @@ Provided that the revenue accruing to the Service under this subsection as well 
 
 (3) There shall be defrayed out of the funds provided by the National Assembly, any expenses incurred for the purpose of this Act by the Minister and the Comptroller-General of Immigration.
 
-Refugees
+### Refugees
 
 103. The Comptroller-General of Immigration upon the recommendation of the National Commission for Refugees shall issue any relevant immigration document in respect of a refugee in Nigeria.
 
-Burden of Proof
+### Burden of Proof
 
 104. In any proceeding under this Act or Regulations made under this Burden of Act, or on examination by an immigration officer, if the question arises—
 
@@ -1666,7 +1666,7 @@ Burden of Proof
 
 (c) whetherany person is a citizen of any other country, the burden of proof that the person is in possession of a passport, visa or permit , or that he is a citizen of Nigeria, or that he is a citizen of that other country, lies on that person.
 
-Offences of a Body Corporate
+### Offences of a Body Corporate
 
 105.--(1) Where an offence under this Act or any other relevant law committed by a body corporate is proved to have been committed on the instigation or with the connivance of or is attributable to any neglect on the part of a director, manager, secretary of the body corporate, or any person purporting to act in any such capacity, the officer or person is liable on conviction to imprisonment for a term of three years or to a fine of Two Million Naira or both :
 
@@ -1710,11 +1710,11 @@ Criminal Responsibility of Ships and Airlines Operators, other Commercial Carrie
 
 Provided that where the offence committed is an offence relating to smuggling of migrants, tl1e commercial carrier, tour operator or travel agency shall be liable to a fine not exceeding ten million Naira, and the Court may issue an order to wind-up the business of the carrier, tour operator or travel agency and its assets and properties transferred to the Objects of Smuggling of Migrants Trust Fund.
 
-Evidence as to Orders
+### Evidence as to Orders
 
 107. A document purporting to be an order, notice or directives made or given by the Minister for the purposes of this Act, and to be signed by him or on his behalf, shall be received in evidence, and shall until the contrary is proved, be deemed to be made or issued by him: and prima facie evidence of any such order, notice or directive may in any legal proceedings, be given by production of a document bearing a certificate purporting to be signed by or on behalf of the Minister and stating that the document is a true copy of the order, notice or directive.
 
-Application of Certain Enactments
+### Application of Certain Enactments
 
 108. The President may, by order published in the Gazette, extend the provisions of-
 
@@ -1722,7 +1722,7 @@ Application of Certain Enactments
 
 (b) the Transfer of Convicted Offenders (Enactment and Enforcement) Act, Cap. T-16, Laws of the Federation of Nigeria, 2004, to apply to any country outside the Commonwealth and accordingly the provisions of the Acts mentioned in paragraphs (a) and (b) of this Section shall have effect in their application to this Act or any relevant law.
 
-Restriction on Legal Proceedings against the Service
+### Restriction on Legal Proceedings against the Service
 
 109.-(1) No civil action shall be commenced against the Service, or its authorised officers before the expiration of a period of 30 days after a written notice of intention to commence the suit shall have been served on the Service by the intending plaintiff or his agent, and the notice shall clearly state the-
 
@@ -1742,15 +1742,15 @@ Restriction on Legal Proceedings against the Service
 
 (b) sending it by registered post addressed to the Service Headquarters.
 
-Restriction on Execution against the Property of the Service
+### Restriction on Execution against the Property of the Service
 
 110. In any action or suit against the Service no execution shall be levied or attachment process issued against the Service unless not less than three months notice of the intention to execute or attach has been given to the Service.
 
-Indemnity of Officers of the Service
+### Indemnity of Officers of the Service
 
 111. The Comptroller-General of Immigration, or any other officer or employee of the Service shall be indemnified out of the assets of the Service against any proceedings brought against him in his capacity as the Comptroller-General of Immigration, an officer or employee of the Service where the act complained of was performed in the course of his official duties and is not unlawful or ultra vires of his powers.
 
-Regulations
+### Regulations
 
 112.-(1) The Minister may make regulations as in his opinion are necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
 
@@ -1764,21 +1764,21 @@ Regulations
 
 (d) for any other matter covered by the provisions of this Act.
 
-Power to Institute Proceedings
+### Power to Institute Proceedings
 
 113. Where by this Act, any power to institute proceedings or to recover funds is vested in the Minister, that power may be exercised in his name by any authorised immigration officer,
 
-Repeal
+### Repeal
 
 114. The Immigration Act, Cap. I1, Laws of the Federation of Nigeria, 2004, and the Passport (Miscellaneous Provisions) Act, Cap. P1, Laws of the Federation of Nigeria, 2004, are hereby repealed.
 
-Savings Provisions
+### Savings Provisions
 
 115.-(1) It is declared that, without limiting the provisions of the Interpretation Act, the repeal by this Act shall not affect any document made or anything done under the enactment so repealed .
 
 (2) Every order, requirement, certificate, notice, authorisation, consent, application, request, or things made, issued, given or done under the repealed Act, shall if in force at the commencement of this Act, and so far as it could have been made, issued, given or done under this Act continue in force and have effect as if made, issued, given or done under the corresponding provision of this Act.
 
-Interpretation
+### Interpretation
 
 116. In this Act-
 
@@ -1882,7 +1882,7 @@ and the group need not have formally defined roles for its members, continuity o
 
 “zone” means an administrative unit comprising of some State Commands headed by an Assistant Comptroller-General of Immigration Service.
 
-SCHEDULE
+## Schedule
 
 CONFIDENTIAL FORM A
 
@@ -1978,9 +1978,7 @@ If married, state date and place
 
 (iii)
 
-8.
-
-Relative, Uncle, Aunt
+8. Relative, Uncle, Aunt
 
 Next-of-kin
 
@@ -1988,9 +1986,7 @@ Uncle, Aunt
 
 Next-of-kin
 
-9.
-
-Asso-ciate
+9. Asso-ciate
 
 Persons
 
@@ -2000,9 +1996,7 @@ Address
 
 Occupation
 
-8.
-
-Relative, Uncle, Aunt
+8. Relative, Uncle, Aunt
 
 Next-of-kin
 
@@ -2010,9 +2004,7 @@ Uncle, Aunt
 
 Next-of-kin
 
-9.
-
-Asso-ciate Persons
+9. Asso-ciate Persons
 
 Names in full
 
@@ -2022,17 +2014,13 @@ Occupation
 
 Nationality
 
-10.
-
-(a) State
+10. (a) State
 
 (b) if Aliens
 
 Alien Registration Naturalized Certificate No.
 
-11.
-
-Schools attended with dates
+11. Schools attended with dates
 
 Post Primary School or Secondary, University, etc. attended
 

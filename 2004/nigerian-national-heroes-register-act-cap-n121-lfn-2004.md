@@ -4,7 +4,7 @@ CAP. N121 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Nigerian National Heroes Register
 
@@ -22,7 +22,7 @@ ARRANGEMENT OF SECTIONS
 
 8. Short title.
 
-SCHEDULE
+### Schedule
 
 Persons already declared as national heroes
 
@@ -34,19 +34,19 @@ An Act to provide for the establishment of the Nigerian National Heroes Register
 
 [10th August, 1979] [Commencement.]
 
-1. Nigerian National Heroes Register
+## 1. Nigerian National Heroes Register
 
 (1) There is hereby established a register to be known as the Nigerian National Heroes Register (in this Act referred to as "the Register") in which shall be inscribed in a permanent form, the names of citizens of Nigeria (whether alive or dead) deserving a place of honour in Nigeria's history.
 
 (2) The Register shall be kept within the premises of the National Hall and shall, subject to such conditions necessary for the securing of its safety and preservation as may be prescribed by the President, be open to inspection by members of the public.
 
-2. Chief Registrar, etc.
+## 2. Chief Registrar, etc.
 
 (1) The Secretary to the Government of the Federation shall be the Chief Registrar and shall, subject to the provisions of this Act, do or cause to be done, all such things as may be necessary for the purposes of this Act.
 
 (2) In pursuance of subsection (1) of this section, the Secretary to the Government of the Federation may designate such number of public officers to be Registrars to assist him in the discharge of his functions and the due administration of the provisions of this Act.
 
-3. Eligibility and certain restrictions on persons in Government
+## 3. Eligibility and certain restrictions on persons in Government
 
 (1) No citizen of Nigeria shall be nominated for consideration as a national hero unless the following conditions are satisfied, that is to say-
 
@@ -62,7 +62,7 @@ An Act to provide for the establishment of the Nigerian National Heroes Register
 
 Provided that where a person who ceased to hold office for such period or longer period is thereafter re-elected or, as the case may be, appointed to again hold any such office, the period of five years aforementioned shall be computed from the time he ceased finally to hold any such office.
 
-4. Procedure for nomination
+## 4. Procedure for nomination
 
 (1) The nomination for consideration of a person as a national hero may be made by any citizen of Nigeria to the Council of State.
 
@@ -76,11 +76,11 @@ Provided that where a person who ceased to hold office for such period or longer
 
 (d) such other particulars as would, in the opinion of the person making the nomination, assist the Council of State in arriving at a determination in the case.
 
-5. Power to direct registration, etc.
+## 5. Power to direct registration, etc.
 
 (1) Where the Council of State upon receipt of a nomination is of opinion that the circumstances are such as to render it expedient that the name of the person concerned should be inscribed in the Register, the Council of State shall advise the President accordingly, and the President may thereafter give such directions relative thereto, as he may, in his discretion, think fit: Provided that the President shall not direct the inclusion of the name of a living person in the Register if there are already not less than five names of other living persons in the relevant part of the Register.
 
-6. The Register and power to inscribe therein names of the first national heroes
+## 6. The Register and power to inscribe therein names of the first national heroes
 
 (1) The Register shall be divided into two parts, namely-
 
@@ -92,15 +92,17 @@ Provided that where a person who ceased to hold office for such period or longer
 
 (3) The President shall, as occasion may demand, by order published in the Federal Gazette, add to the list in the said Schedule the names of other persons who may, from time to time, be declared as national heroes and whose names have been duly inscribed in the Register.
 
-7. Regulations
+## 7. Regulations
 
 The President may, after consultation with the Council of State, make regulations as may be necessary for the purposes of this Act and the due administration thereof.
 
-8. Short title
+## 8. Short title
 
 This Act may be cited as the Nigerian National Heroes Register Act.
 
-SCHEDULE [Section 6 (2).]
+## Schedule
+
+[Section 6 (2).]
 
 Persons already declared as national heroes
 
@@ -110,7 +112,7 @@ Alhaji Abubakar Tafawa Balewa Mr Herbert Macaulay
 
 General Murtala Ramat Muhammed
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

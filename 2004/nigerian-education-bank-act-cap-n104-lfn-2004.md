@@ -4,9 +4,9 @@ CAP. N104 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I: Establishment and share capital of the Nigerian Education Bank
+### PART I : Establishment and share capital of the Nigerian Education Bank
 
 1. Establishment, etc., of the Nigerian Education Bank.
 
@@ -14,7 +14,7 @@ ARRANGEMENT OF SECTIONS
 
 3. Resources of the Bank.
 
-### PART II: Board of Directors
+### PART II : Board of Directors
 
 4. Establishment of the Board of Directors.
 
@@ -22,7 +22,7 @@ ARRANGEMENT OF SECTIONS
 
 6. Removal from office of members of the Board.
 
-### PART III: Functions and powers
+### PART III : Functions and powers
 
 7. Functions of the Bank.
 
@@ -32,17 +32,17 @@ ARRANGEMENT OF SECTIONS
 
 10. Borrowing powers of the Bank.
 
-### PART IV: Staff of the bank
+### PART IV : Staff of the bank
 
 ### PART V
 
 Students Loan Revolving Fund and general reserve fund
 
-### PART VI: Incentives and interest rates
+### PART VI : Incentives and interest rates
 
-### PART VII: Financial provisions
+### PART VII : Financial provisions
 
-### PART VIII: Miscellaneous
+### PART VIII : Miscellaneous
 
 21. Delegation of Bank's powers to directors, etc.
 
@@ -64,7 +64,7 @@ Students Loan Revolving Fund and general reserve fund
 
 30. Short title.
 
-SCHEDULE
+### Schedule
 
 Proceedings of the Board
 
@@ -76,9 +76,9 @@ An Act to establish the Nigerian Education Bank to approve and disburse loans fo
 
 [16th June, 1993] [Commencement.]
 
-### PART I: Establishment and share capital of the Nigerian Education Bank
+## PART I : Establishment and share capital of the Nigerian Education Bank
 
-1. Establishment, etc., of the Nigerian Education Bank
+### 1. Establishment, etc., of the Nigerian Education Bank
 
 (1) There is hereby established a bank to be known as the Nigerian Education Bank (in this Act referred to as "the Bank").
 
@@ -90,7 +90,7 @@ Nigerian Education Bank Act
 
 (b) for the purpose of its functions and subject to the Land Use Act, acquire, hold or dispose of property, movable or immovable.
 
-2. Share capital of the Bank, etc.
+### 2. Share capital of the Bank, etc.
 
 (1) The share capital of the Bank shall, subject to subsection (2) of this section, be N400 million divided into 400 million shares of one naira each.
 
@@ -108,7 +108,7 @@ Nigerian Education Bank Act
 
 (6) The liability of the holder of shares in the Bank shall be limited to the amount, if any, unpaid on the shares held by the holder.
 
-3. Resources of the Bank
+### 3. Resources of the Bank
 
 (1) Without prejudice to the provisions of section 2 of this Act, other resources of the Bank shall be derived from-
 
@@ -136,9 +136,9 @@ Nigerian Education Bank Act
 
 (4) The Bank shall maintain diverse and relevant information to facilitate credit verification and exchange such information with comparable organisations on a reciprocal or other agreed basis.
 
-### PART II: Board of Directors
+## PART II : Board of Directors
 
-4. Establishment of the Board of Directors
+### 4. Establishment of the Board of Directors
 
 (1) There is hereby established for the Bank a governing board to be known as the Board of Directors (in this Act referred to as "the Board").
 
@@ -162,7 +162,7 @@ Nigerian Education Bank Act
 
 (4) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
 
-5. Tenure of office
+### 5. Tenure of office
 
 (1) A member of the Board appointed, otherwise than by office, shall hold office for a term of four years, and subject to the provisions of subsection (2) of this section, shall be eligible for re-appointment for only one further term of four years.
 
@@ -172,7 +172,7 @@ Nigerian Education Bank Act
 
 (b) the Minister is satisfied that it is not in the interest of the Bank for the member to continue in office and notifies the member in writing to that effect.
 
-6. Removal from office of members of the Board
+### 6. Removal from office of members of the Board
 
 (1) If it appears to the Board that a member of the Board, other than an ex-officio member, should be removed from office on the grounds of misconduct or inability to perform the functions of his office, the Board shall make a recommendation to the President.
 
@@ -180,9 +180,9 @@ Nigerian Education Bank Act
 
 (3) Notwithstanding the provisions of subsection (I) of this section, the President may remove a member of the Board from office if he is satisfied that it is in the public interest so to do.
 
-### PART III: Functions and powers
+## PART III : Functions and powers
 
-7. Functions of the Bank
+### 7. Functions of the Bank
 
 The functions of the Bank shall be to-
 
@@ -212,7 +212,7 @@ The functions of the Bank shall be to-
 
 (k) do anything or enter into any transaction which in the opinion of the Board is necessary to ensure the proper performance of its functions under this Act.
 
-8. Functions of the Board
+### 8. Functions of the Board
 
 The Board shall, subject to the general direction of the Minister, be responsible for-
 
@@ -232,7 +232,7 @@ The Board shall, subject to the general direction of the Minister, be responsibl
 
 (h) carrying out such other activities connected with or incidental to the other functions of the Board.
 
-9. Powers of the Board
+### 9. Powers of the Board
 
 The Board shall have power-
 
@@ -244,7 +244,7 @@ The Board shall have power-
 
 (d) to do such other things as are necessary for the successful performance of its functions under this Act.
 
-10. Borrowing powers of the Bank
+### 10. Borrowing powers of the Bank
 
 (1) The Bank may, with the approval of the Minister, borrow from any source any money required for meeting its obligations and discharging its functions under this Act.
 
@@ -256,7 +256,7 @@ The Board shall have power-
 
 (3) The Federal Government may guarantee in such manner and on such terms as it may deem fit the redemption and the payment of any interest on any debenture stock or loan raised by the Bank from international development agencies.
 
-### PART IV: Staff of the Bank
+## PART IV : Staff of the Bank
 
 11. Managing Director and Executive Directors of the Bank
 
@@ -286,7 +286,7 @@ The Board shall have power-
 
 (3) The terms and conditions of service (including remuneration, allowances and pension benefits) of the secretary and other employees of the Bank shall be as may be determined by the Board.
 
-### PART V
+## PART V
 
 Students Loan Revolving Fund and general reserve fund
 
@@ -308,7 +308,7 @@ Students Loan Revolving Fund and general reserve fund
 
 (2) The general reser.ve fund shall be used for meeting contingencies, depreciation of assets, the liquidation of any debt or liability of the Bank and for such purposes as the Board may consider necessary for the proper functioning of the Bank under this Act.
 
-### PART VI: Incentives and interest rates
+## PART VI : Incentives and interest rates
 
 15. Incentives for investors
 
@@ -328,7 +328,7 @@ The Bank shall give the following incentives to investors, that is--
 
 (2) Without prejudice to subsection (I) of this section, the rate of interest on loans granted to students shall be at such rate and be subsidised by the Federal or State Government to such extent as may, from time to time, be agreed upon by the Minister and the Board.
 
-### PART VII: Financial provisions
+## PART VII : Financial provisions
 
 17. Fund of the Bank
 
@@ -370,29 +370,29 @@ The Bank may, from time to time, apply the proceeds of the fund established in p
 
 The Bank shall prepare and submit to the President through the Minister, in such form as the Minister may direct and not later than 30 June in each year, a report on the activities of the Bank during the immediately preceding year and shall include in the report a copy of the audited accounts of the Bank for that year and the Auditor-General's report thereon.
 
-### PART VIII
+## PART VIII
 
 Miscellaneous
 
-21. Delegation of Bank's powers to directors, etc.
+### 21. Delegation of Bank's powers to directors, etc.
 
 (1) Subject to the provisions of this Act, the Bank may delegate to any director, officer, employee or agent of the Bank the powers to perform on behalf of the Bank such of the Bank's functions as it may, from time to time, determine.
 
 (2) A delegation under this section may be revoked by the Bank and no delegation shall prevent the Bank from performing any function so delegated.
 
-22. Offices and branches
+### 22. Offices and branches
 
 (1) The Bank shall have its head office in Abuja and may, subject to the approval of the Board, open branches in other parts of Nigeria.
 
 (2) The Bank may operate a foreign account and appoint agents and correspondents outside Nigeria in accordance with the decisions of the Board.
 
-23. Application of Cap. B3
+### 23. Application of Cap. B3
 
 The Banks and Other Financial Institutions Act shall apply to the Bank in its commercial banking business to the same extent as it applies to banks under that Act and accordingly and in so far as the provisions of the Banks and Other Financial Institutions Act are not inconsistent with those of this Act, the Bank shall, where applicable, comply with the requirements of that Act as if the Bank were a bank to which that Act applies.
 
 [Cap. B3.)
 
-24. Service of documents
+### 24. Service of documents
 
 A summons, notice or other documents required or authorised to be served on the Bank under the provisions of this Act or any other enactment or law may be served by-
 
@@ -400,15 +400,15 @@ A summons, notice or other documents required or authorised to be served on the 
 
 (b) by sending it by registered post addressed to the Managing Director at the principal office of the Bank.
 
-25. Restriction on execution against the property of the Bank
+### 25. Restriction on execution against the property of the Bank
 
 In an action or a suit against the Bank, no execution or attachment or process in the nature thereof shall be issued against the Bank, but a sum of money which may by the judgment of a Court be awarded against the Bank shall, subject to a direction given by the Court where notice of appeal has been given by the Bank in respect of the judgment, be paid by the Bank from the general reserve fund of the Bank.
 
-26. Exclusion of enactment on the limitation of action
+### 26. Exclusion of enactment on the limitation of action
 
 The provisions of any enactment on the limitation of action shall not apply to the recovery of loans granted under this Act.
 
-27. Repeal, savings, etc.
+### 27. Repeal, savings, etc.
 
 (1) The Students Loans Board Act (in this section referred to as "the repealed enactment") is hereby repealed and the Students Loans Board established thereunder is hereby dissolved.
 
@@ -430,7 +430,7 @@ The provisions of any enactment on the limitation of action shall not apply to t
 
 (8) The Minister, if he thinks fit, may, within the twelve months after the commencement of this Act, by order published in the Gazette, make additional transitional or saving provisions for the better carrying out of the objectives of this section.
 
-28. Regulations
+### 28. Regulations
 
 The Board may, with the approval of the Minister, make regulations--
 
@@ -446,7 +446,7 @@ The Board may, with the approval of the Minister, make regulations--
 
 (f) generally for giving full effect to the provisions of this Act.
 
-29. Interpretation
+### 29. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -464,11 +464,13 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with responsibility for education.
 
-30. Short title
+### 30. Short title
 
 This Act may be cited as the Nigerian Education Bank Act.
 
-SCHEDULE [Section 2 (6).]
+## Schedule
+
+[Section 2 (6).]
 
 Proceedings of the Board
 
@@ -514,11 +516,11 @@ Miscellaneous
 
 10. A member of the Board and a person holding office on a committee of the Board, who has a personal interest in a contract or an arrangement entered into or proposed to be considered by the Board or the committee shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to that contract or arrangement.
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Nigerian Education Bank (Additional Savings Provisions) Order.
 
-NIGERIAN EDUCATION BANK (ADDITIONAL SAVINGS PROVISIONS) ORDER
+### NIGERIAN EDUCATION BANK (ADDITIONAL SAVINGS PROVISIONS) ORDER
 
 [S.I. 1 of 1994.]
 

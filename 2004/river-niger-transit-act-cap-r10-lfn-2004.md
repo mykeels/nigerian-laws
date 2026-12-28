@@ -4,7 +4,7 @@ CAP. R10 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Right of vessel and goods to pass through Nigeria in transit via the the River Niger
 
@@ -22,15 +22,15 @@ An Act to make provision for the passing of vessels and of goods in transit betw
 
 [7th August, 1924] [Commencement.]
 
-1. Right of vessels and goods to pass through Nigeria in transit via the River Niger
+## 1. Right of vessels and goods to pass through Nigeria in transit via the River Niger
 
 Vessels and goods may pass in transit between the sea and places beyond Nigeria via the River Niger or, in the case of goods, partly via the River Niger and partly by land, subject to such regulations as may for the time being be in force under this Act.
 
-2. Power to make regulations
+## 2. Power to make regulations
 
 The Minister may make regulations prescribing the conditions under which vessels and goods may pass in transit between the sea and places beyond Nigeria via the River Niger or, in the case of goods, partly via the River Niger and partly by land, and may impose a penalty not exceeding a fine of four hundred naira or imprisonment for a term of six months or both for any breach of such regulations.
 
-3. Interpretation
+## 3. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -38,11 +38,11 @@ In this Act, unless the context otherwise requires-
 
 "River Niger" includes the River Niger and all its effluents, branches and outlets within Nigeria.
 
-4. Short title
+## 4. Short title
 
 This Act may be cited as the River Niger Transit Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. C39 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Damage to telecommunication works an offence.
 
@@ -26,7 +26,7 @@ ARRANGEMENT OF SECTIONS
 
 10. Short title.
 
-SCHEDULE
+### Schedule
 
 Enactments repealed
 
@@ -36,7 +36,7 @@ An Act to provide stiffer penalties for damages to telephone communication works
 
 [Commencement.] [16th October,1975]
 
-1. Damage to telecommunication works an offence
+## 1. Damage to telecommunication works an offence
 
 (1) Any person who wilfully and unlawfully-
 
@@ -50,7 +50,7 @@ An Act to provide stiffer penalties for damages to telephone communication works
 
 (b) in the case of an offence under paragraph (b) of subsection (1), to a fine of N500 or to imprisonment for three years or to both such fine and imprisonment.
 
-2. Damage to electricity lines, etc., an offence
+## 2. Damage to electricity lines, etc., an offence
 
 (1) Any person who wilfully and unlawfully-
 
@@ -68,7 +68,7 @@ shall be guilty of an offence under this Act.
 
 (b) in the case of an offence under paragraph (c) of subsection (1), to a fine of N500 or to imprisonment for three years or to both such fine and imprisonment.
 
-3. Damage, etc., to oil pipelines an offence
+## 3. Damage, etc., to oil pipelines an offence
 
 (1) Any person who wilfully and unlawfully-
 
@@ -84,7 +84,7 @@ shall be guilty of an offence under this Act.
 
 (b) in the case of an offence under paragraph (b) of subsection (1), to a fine of N500, or imprisonment for three years or to both such fine and imprisonment.
 
-4. Ascertainment of damage under this Act
+## 4. Ascertainment of damage under this Act
 
 For the purposes of this Act, the certificate of any of the following persons shall be conclusive evidence as to any sum to be ascertained pursuant to the relevant provision hereinafter mentioned, that is to say-
 
@@ -94,7 +94,7 @@ For the purposes of this Act, the certificate of any of the following persons sh
 
 (c) in the case of section 3 (2) (a) of this Act, of the Director of Petroleum Resources.
 
-5. Punishment for parties to offences under this Act
+## 5. Punishment for parties to offences under this Act
 
 Any person who-
 
@@ -104,7 +104,7 @@ Any person who-
 
 whether or not he is present when the offence is committed, shall be deemed to be guilty of the offence as a principal offender and shall be liable to be proceeded against and punished accordingly under this Act.
 
-6. Power to arrest without warrant
+## 6. Power to arrest without warrant
 
 (1) An armed patrol may arrest, without warrant, any person reasonably suspected of having committed or of being about to commit an offence under this Act, and an armed patrol may use minimum force to effect the arrest of that person or to prevent his escape.
 
@@ -114,7 +114,7 @@ whether or not he is present when the offence is committed, shall be deemed to b
 
 (b) notwithstanding anything to the contrary in any law.
 
-7. Trials and prosecution of offences
+## 7. Trials and prosecution of offences
 
 (1) Offences under this Act shall be triable summarily by the appropriate High Court and the provisions of Chapter 4 of the Criminal Procedure Act or, where applicable, Chapter 18 of the Criminal Procedure Code Law, shall apply accordingly.
 
@@ -122,11 +122,11 @@ whether or not he is present when the offence is committed, shall be deemed to b
 
 (2) The prosecution of offences under this Act shall be at the instance of the Attorney-General of the Federation.
 
-8. Repeals
+## 8. Repeals
 
 The provisions of the enactments specified in the Schedule to this Act and in so far as those provisions are in force anywhere in Nigeria, are hereby repealed to the extent specified in that Schedule, and all other enactments to the like effect are similarly repealed.
 
-9. Interpretation
+## 9. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -148,11 +148,11 @@ In this Act, unless the context otherwise requires-
 
 (b) any apparatus for transmitting messages with or without wires.
 
-10. Short title
+## 10. Short title
 
 This Act may be cited as the Criminal Justice (Miscellaneous Provisions) Act.
 
-SCHEDULE
+## Schedule
 
 [Section 8.]
 
@@ -184,7 +184,7 @@ Section 467
 
 CRIMINAL JUSTICE (MISCELLANEOUS PROVISIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

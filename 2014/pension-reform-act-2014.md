@@ -2,13 +2,13 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 ThisAct repeals the Pension Reform Act No .2, 2004 and enacts the Pension Reform Act, 2014 to continue to govern and regulate the administration of the uniform contributory pension scheme for both the public and private sectors in Nigeria.
 
 PENSION REFORM ACT, 2014
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Section:
 
@@ -52,7 +52,7 @@ Section:
 
 16. Withdrawalfrom retirement savings account
 
-### PARTV - THE NATIONAL PENSION COMMISSION
+### PART V - THE NATIONAL PENSION COMMISSION
 
 17. Establishment of the National Pension Commission.
 
@@ -66,7 +66,7 @@ Section:
 
 22. Emoluments.
 
-### PARTVI- FUNCTIONS AND POWERS OF THE COMMISSION
+### PART VI - FUNCTIONS AND POWERS OF THE COMMISSION
 
 23. Functions of the Commission.
 
@@ -74,7 +74,7 @@ Section:
 
 25. Functions and Powers of the Board.
 
-### PARTVII - MANAGEMENT AND STAFF OF THE COMMISSION
+### PART VII - MANAGEMENT AND STAFF OF THE COMMISSION
 
 26. Appointment and tenure of the Director - General and Commissioners.
 
@@ -88,7 +88,7 @@ Section:
 
 31. Executive Committee of the Commission.
 
-### PARTVIII - FINANCIAL PROVISIONS
+### PART VIII - FINANCIAL PROVISIONS
 
 32. Fund of the Commission.
 
@@ -104,7 +104,7 @@ Section:
 
 38. Power to accept gift.
 
-### PARTIX - TRANSITIONAL PROVISIONS FOR THE PUBLIC SECTOR
+### PART IX - TRANSITIONAL PROVISIONS FOR THE PUBLIC SECTOR
 
 39. Federal Government Retirement Benefit Bond Redemption Fund.
 
@@ -130,7 +130,7 @@ PublicService of the Federation
 
 49. Cessationof the Federal Government Pension Transitional Arrangements Directorate and the Federal Capital Territory Pension Transitional Arrangements Directorate.
 
-### PARTX - TRANSITIONAL PROVISIONS FOR PRIVATE SECTOR
+### PART X - TRANSITIONAL PROVISIONS FOR PRIVATE SECTOR
 
 50. Existing pension scheme in the private sector.
 
@@ -204,7 +204,7 @@ PublicService of the Federation
 
 84. Minimumpension guarantee.
 
-### PARTXII - INVESTMENT OF PENSION FUND
+### PART XII - INVESTMENT OF PENSION FUND
 
 85. Investment of pension funds.
 
@@ -220,7 +220,7 @@ PublicService of the Federation
 
 91. Penalty of Pension Fund Administrator for non-compliance.
 
-### PARTXIII - SUPERVISION AND EXAMINATION
+### PART XIII - SUPERVISION AND EXAMINATION
 
 92. Supervisionand examination of Pension Fund Administrators and Pension Fund Custodians.
 
@@ -236,7 +236,7 @@ PublicService of the Federation
 
 98. Specialpowers of the Commission to intervene in the management of Pension Fund Administrators and Pension Fund Custodians.
 
-### PARTXIV - OOFFENCES, PENALTIES AND ENFORCEMENT POWERS
+### PART XIV - OOFFENCES, PENALTIES AND ENFORCEMENT POWERS
 
 99. Offences and penalties.
 
@@ -286,7 +286,7 @@ l 09. Limitation of legal actions.
 
 121. Citation
 
-Schedules
+### Schedules
 
 PENSIONREFORM ACT, 2014
 
@@ -296,7 +296,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 ### PART l - OBJECTIVES AND APPLICATION
 
-Objectives.
+## Objectives.
 
 1. The objectives of this Act are to -
 
@@ -314,9 +314,9 @@ Objectives.
 
 (3) Notwithstandingthe provisions of subsection (2) of this section, employees of organisations with less than three employees as well as self-employed persons shall be entitled to participate under the scheme in accordance with guidelines issued by the Commission.
 
-### PART II - ESTABLISHMENT OF A CONTRIBUTORY PENSION SCHEME
+## PART II - ESTABLISHMENT OF A CONTRIBUTORY PENSION SCHEME
 
-Establishmentof Contributory Pension Scheme.
+### Establishmentof Contributory Pension Scheme.
 
 3. (1) There is established for any employment in the Federal Republic of Nigeria, a Contributory Pension Scheme (in this Actreferred to as "the Scheme") for payment of retirement benefits of employees to whom the Scheme applies under this Act.
 
@@ -344,7 +344,7 @@ Establishmentof Contributory Pension Scheme.
 
 (7) Subjectto such guidelines as may be issued, from time totime by the Commission, the categories of persons covered under section 2(3) of this Act or persons exempted under section 5 of this Act shall be entitled to make voluntary contributions under the Scheme.
 
-Exemptionfrom the Scheme.
+### Exemptionfrom the Scheme.
 
 5. (1) The categories of persons exempted from the Contributory Pension Scheme are -
 
@@ -362,7 +362,7 @@ Exemptionfrom the Scheme.
 
 (6) Forthe .purpose of subsection (5) of this section; a properly constituted medical: · board shall advise the employer on the officer's state of incapacity.
 
-Supervisionof retirement benefits of employees exempted from the Scheme.
+### Supervisionof retirement benefits of employees exempted from the Scheme.
 
 6. (1) The administration of the retirement benefits of the categories of employees exempted from the Scheme under section 5(1)(b) of this Act shall be subject to the supervision and regulation of the Commission.
 
@@ -370,9 +370,9 @@ Supervisionof retirement benefits of employees exempted from the Scheme.
 
 (3) TheAccountant-General of the Federation and the FCT Treasury, as the case may be, subject to the framework developed jointly with the Commission, shall make payments of retirement benefits directly into individual bank accounts of retired persons covered under section 5 (1)(b) of this Act and details of such payment shall be submitted to the Commission and the Pension Transitional Arrangements Directorate of the Federation and Federal Capital Territory established under sections 42 and 44 of this Act respectively.
 
-### PARTIII - RETIREMENT BENEFITS
+## PART III - RETIREMENT BENEFITS
 
-Retirement benefits.
+### Retirement benefits.
 
 7. (1) A holder of a retirement savings account shall. upon retirement or attaining the age of 50 years, whichever is later, utilize the amount credited to his retirement savings account for the following benefits -
 
@@ -390,17 +390,17 @@ Retirement benefits.
 
 (3) Wherean employee has accessed the amount standing in his retirement savings account pursuant to subsection (2) of this section, such employee shall subsequently access the balance in the retirement savings account in accordance with subsection (1) of this section.
 
-Death of an employee.
+### Death of an employee.
 
 8. (1)Where an employee dies, his entitlements under the life insurance policy Death of an employee. maintained under section 4 (5) of this Act shall be paid by an underwriter to the named beneficiary in line with section 57 of the Insurance Act.
 
 (2) Uponreceipt of a valid Will admitted to Probate or a letter of administration confirming the beneficiaries under the estate of the deceased employee, the pension fund administrator shall, with the approval of the Commission, release the amount standing in the retirement savings account of the deceased to the personal representative of the deceased or to any other person as may be directed by a court of competent jurisdiction, in accordance with the terms of the Will or the personal law of the deceased employee, as the case may be.
 
-Missing employees.
+### Missing employees.
 
 9. Wherean employee is missing and is not found within a period of one year from Missing employees. the date he was declared missing, and a board of inquiry set up by the Commission makes a determination that having regards to available information and all relevant circumstances, it is reasonable to presume that the employee is dead, the provisions of section 8 of this Act shall apply.
 
-Exemption from taxes.
+### Exemption from taxes.
 
 10. (1) Notwithstanding the provisions of any other law, contributions to the Scheme Exemption from taxes. under this Bill t shallform part of tax deductible expenses in the computation of tax payableby an employer or employee under the relevant income tax law.
 
@@ -410,9 +410,9 @@ Exemption from taxes.
 
 (4) Withoutprejudice to the provisions of subsection (2) of this section, any income earned on any voluntary contribution made under section 4 (3) of this Act shall be subject to tax at the point of withdrawal where the withdrawal is made before the end of 5 years from the date the voluntary contribution was made.
 
-### PARTIV - RETIREMENT SAVINGS ACCOUNT
+## PART IV - RETIREMENT SAVINGS ACCOUNT
 
-Retirementsavings account and remittance of contributions.
+### Retirementsavings account and remittance of contributions.
 
 11. (1) Every employee to whom this Act applies shall maintain an account, (in this Act referred to as "Retirement Savings Account") in his name with any Pension Fund Administrator of his choice.
 
@@ -436,7 +436,7 @@ Retirementsavings account and remittance of contributions.
 
 (9) TheCommission shall determine the cost of recovery of unrernitted contributions and the sources to defray the cost, which may include the amount recovered as penalty pursuant to subsection (6) of this section.
 
-Contributionsof the Federal Government and Federal Capital Territory Administration.
+### Contributionsof the Federal Government and Federal Capital Territory Administration.
 
 12. (1) The contributions of the Federal Government to the retirement benefits of employees of the Public Service of the Federation under section 11 (3) of this Act shall be a charge on the Consolidated Revenue Fund of the Federation.
 
@@ -446,15 +446,15 @@ Contributionsof the Federal Government and Federal Capital Territory Administrat
 
 (4) TheFederal Capital Territory Treasury shall make the deductions of the contributions mentioned in subsection (2) of this section.
 
-Transferof account from one Pension Fund Administrator to another.
+### Transferof account from one Pension Fund Administrator to another.
 
 13. Subjectto guidelines issued by the Commission, a holder of a retirement savings account maintained under this Act may not, more than once in a year, transfer his account from one Pension Fund Administrator to another.
 
-Transferfrom one employment to another.
+### Transferfrom one employment to another.
 
 14. Wherean employee transfers his employment from one employer or organization to another, the same retirement savings account shall continue to be maintained by the employee or be transferred subject to section 13 of this Act.
 
-Transferof entitlement from defined benefits scheme into the Scheme.
+### Transferof entitlement from defined benefits scheme into the Scheme.
 
 15. (1) As from 25 June, 2004, being the commencement of the Pension Reform Act 2004, the accrued pension right to retirement benefits of any employee who is already under any pension scheme existing before the commencement of that Act and has over 3 years to retire shall -
 
@@ -472,7 +472,7 @@ Transferof entitlement from defined benefits scheme into the Scheme.
 
 (5) Theaccrued pension rights and entitlements of employees of the Federal Capital Territory as provided for under subsection (1) of this section shall be reviewed by the Federal Capital Territory from time to time in line with the provisions of section 173(3) of the Constitution of the Federal Republic of Nigeria 1999 (as amended), provided that the variation so derived from respective salary reviews shall be provided by the Federal Capital Territory and credited directly into retirement savings account of individual retiree.
 
-Withdrawal from retirement savings account.
+### Withdrawal from retirement savings account.
 
 16. (1) An employee shall not be entitled to make any withdrawal from his retirement savings account opened under section 11 (1) of this Act, before attaining the age of 50 years.
 
@@ -490,9 +490,9 @@ Withdrawal from retirement savings account.
 
 (5) Withoutprejudice to subsection (1) of this section, any employee who disengages or is disengaged from employment before the age of 50 yearsand is unable to secure another employment within four months of such disengagement may make withdrawal from his retirement savings account in accordance with the provisions of section 7(2) and (3) of this Act
 
-### PART V THE NATIONAL PENSION COMMISSION
+## PART V THE NATIONAL PENSION COMMISSION
 
-Establishmentof the National Pension Commission.
+### Establishmentof the National Pension Commission.
 
 17. (1) There is established the National Pension Commission (in this Act referred to as "the Commission").
 
@@ -508,7 +508,7 @@ Establishmentof the National Pension Commission.
 
 (5) TheCommission shall report directly to the President of the Federal Republic of Nigeria,
 
-Objectsof the Commission.
+### Objectsof the Commission.
 
 18. The principal objects of the Commission shall be to -
 
@@ -564,7 +564,7 @@ Objectsof the Commission.
 
 (7) Thesupplementary provisions set out in the First Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
 
-Tenure of office.
+### Tenure of office.
 
 20. (1) The Chairman and the Director-General shall hold office for a term of five years in the first instance and may be re-appointed for another term of five years and no more.
 
@@ -598,9 +598,9 @@ Tenure of office.
 
 22. TheChairman and other members of the Board shall be paid such emoluments, Emoluments. allowancesand incidental expenses as may be determined by the appropriate Agencyof the Federal Government of Nigeria, from time to time.
 
-### PART VI - FUNCTIONS AND POWERS OF THE COMMISSION
+## PART VI - FUNCTIONS AND POWERS OF THE COMMISSION
 
-Functions of the Commission.
+### Functions of the Commission.
 
 23. The Commission shall - Commission.
 
@@ -656,7 +656,7 @@ Functions of the Commission.
 
 (o) dosuch other things which in its opinion are necessary to ensure the efficient performance of the functions of the Commission under this Act.
 
-Functions and Powers of the Board
+### Functions and Powers of the Board
 
 25. (1) The Board shall -
 
@@ -674,9 +674,9 @@ Functions and Powers of the Board
 
 (c) regulateits proceedings and make standing orders with respect to the holding of its meetings, notices to be given, the keeping of minutes of its proceedings and such other matters as the Board may, from time to time determine.
 
-### PART VII - MANAGEMENT AND STAFF OF THE COMMISSION
+## PART VII - MANAGEMENT AND STAFF OF THE COMMISSION
 
-Appointmentand tenure of the Director· General and Commissioners.
+### Appointmentand tenure of the Director· General and Commissioners.
 
 26. (1) There shall be for the Commission, a Director - General who shall be appointed by the President subject to confirmation by the Senate.
 
@@ -710,7 +710,7 @@ Appointmentand tenure of the Director· General and Commissioners.
 
 (2) TheSecretary shall possess adequate professional qualifications skills and cognate experience as a legal practitioner.
 
-Otherstaff of the Commission.
+### Otherstaff of the Commission.
 
 28. (1) The Commission may, from time to time, appoint such other category of employees as mayappear to it expedient and necessary for the proper and efficient performance of its functions under this Act.
 
@@ -726,21 +726,21 @@ Otherstaff of the Commission.
 
 (c) suchother matters to ensure the efficient performance of the functions of the Commission wider this Act.
 
-Servicein the Commission.
+### Servicein the Commission.
 
 29. Servicein the Commission shall be public service for the purpose of this Act and accordingly, officers and other staff of the Commission shall, in respect of their service in the Commission, be entitled to such pension and retirement benefits as are prescribed in this Act.
 
-Establishmentof Departments, Divisions and Special Units.
+### Establishmentof Departments, Divisions and Special Units.
 
 30. Thereshall be established for the Commission Departments, Divisions and Special Units as may be approved by the Board, from time to time.
 
-ExecutiveCommittee of the Commission.
+### ExecutiveCommittee of the Commission.
 
 31. Thereshall be an Executive Committee of the Commission consisting of the Director- General and four Commissioners.
 
-### PART VIII-FINANCIAL PROVISIONS
+## PART VIII -FINANCIAL PROVISIONS
 
-Fund of the Commission
+### Fund of the Commission
 
 32. (1) The Commission shall establish and maintain a fund into which shall be paid or credited -
 
@@ -764,7 +764,7 @@ Fund of the Commission
 
 (3) TheCommission shall be exempted from the payment of income tax under the Companies Income Tax Act or any other levies, duties or contributions that may be imposed by law or regulations.
 
-Expenditures of the Commission.
+### Expenditures of the Commission.
 
 33. TheCommission may, from time to time, apply the proceeds of the fund established under section 32(1) of this Act for the following purposes-
 
@@ -788,7 +788,7 @@ Expenditures of the Commission.
 
 (4) Anyemployee or agent of the Commission who fails, without reasonable cause, to comply with a request or instruction of an auditor pursuant to subsection (3) of this section shall be guilty of an offence and is liable on conviction to a fine of N500,000.00 or 6 months imprisonment or both fine and imprisonment.
 
-Annual report.
+### Annual report.
 
 36. (1) The Commission shall, not later than four months after the end of each year, submit to the President and the Public Account Committee of the National Assembly a report on the activities and administration of the Commission during the immediately preceding year and shall include in such report the audited accounts of the Commission and the auditors' report thereon for the preceding year.
 
@@ -802,9 +802,9 @@ Annual report.
 
 (2) TheCommission shall not accept any such gift where the terms or conditions attached by theperson or organization making the gift are inconsistent with the objectives and functions of the Commission, under this Act.
 
-### PART IX - TRANSITIONAL PROVISIONS FOR THE PUBLIC SECTOR
+## PART IX - TRANSITIONAL PROVISIONS FOR THE PUBLIC SECTOR
 
-FederalGovernment Retirement Benefit Bond Redemption Fund.
+### FederalGovernment Retirement Benefit Bond Redemption Fund.
 
 39. (1) The Central bank of Nigeria shall establish, invest and manage a fund to be known as the Federal Government Retirement Benefit Bond Redemption Fund ·(in this Act referred to as "the Redemption Fund") in respect of the Federal public service.
 
@@ -818,13 +818,13 @@ FederalGovernment Retirement Benefit Bond Redemption Fund.
 
 (6) Paymentsinto the Redemption Fund shall cease after all the retirement benefit bonds issued under section 15 (1) (a) of this Act have been redeemed.
 
-Government obligation to be a charge on the Consolidated Revenue Fund.
+### Government obligation to be a charge on the Consolidated Revenue Fund.
 
 40. (1) Government obligation to theFederal Government Retirement Benefits Redemption Fund shall be a charge on the Consolidated Revenue Fund of the Federation.
 
 (2) TheAccountant-General of the Federation shall effect the deductions and payment into the Redemption Fund specified in subsection (1) of this section.
 
-Federal Capital Territory Retirement Benefits Bond Redemption fund.
+### Federal Capital Territory Retirement Benefits Bond Redemption fund.
 
 41. (1) There shall be opened in the Central Bank of Nigeria, an account for the management and investment of funds to be known as the Federal Capital Territory Retirement Benefits Bond Redemption Fund (in this Act referred to as "the Federal Capital Territory Redemption Fund") in respect of the Federal Capital Territory.
 
@@ -876,7 +876,7 @@ Miscellaneousprovisions relating to Transitional Arrangements Directorate for th
 
 ( 4) The expenses of the Pension Transitional Arrangements Directorate shall be defrayed from its fund, which shall consists of the initial take-off grant, and annual subvention from the Federal Government as well as other assets and monies that may, from time to time, accrue to it.
 
-Establishmentof Pension Transitional Arrangements Directorate for the Federal Capital Territory.
+### Establishmentof Pension Transitional Arrangements Directorate for the Federal Capital Territory.
 
 44. (1) There is established for the Federal Capital Territory, a Federal Capital Territory Pension Transitional Arrangements Directorate (in this Act referred to as "the Federal Capital Territory Pension Transitional Arrangements Directorate").
 
@@ -902,7 +902,7 @@ Establishmentof Pension Transitional Arrangements Directorate for the Federal Ca
 
 (7) Theexpenses of the Federal Capital Territory Pension Transitional Arrangement Directorate shall be defrayed from its Fund, which shall consists of the initial take-off grant and annual subvention from the Federal Capital Territory as well as other assets and monies that may, from time to time, accrue to it.
 
-Functionsof the Federal Government and Federal Capital Territory pension Transitional Arrangements Directorates.
+### Functionsof the Federal Government and Federal Capital Territory pension Transitional Arrangements Directorates.
 
 45. TheFederal Government and Federal Capital Territory Pension Transitional Arrangements Directorates shall, respectively, carry out the existing functions of the relevant pension boards or offices in the Public Service of the Federation and Federal Capital Territory and shall in particular-
 
@@ -918,7 +918,7 @@ Functionsof the Federal Government and Federal Capital Territory pension Transit
 
 (f) rendermonthly returns to the Commission on existing staff, pensioners, deceased pensioners, details of next of kin of deceased pensioners and on any other issue as may be required by the Commission, from time to time.
 
-Determination of gratuity and pension of exempted pensioners.
+### Determination of gratuity and pension of exempted pensioners.
 
 46. TheFederal Government Pension Transitional Arrangements Directorate and the Federal Capital Territory Pension Transitional Arrangements Directorate shall determine and cause to be paid gratuity and pension to the pensioners in the category of officers exempted under section 5(1)(b) of this Act, in accordance with the provisions of section 5 (2) of this Act and relevant and applicable computations under the existing Pay-As-You-Go Pension Scheme of the Public Service of the Federation and Federal Capital Territory.
 
@@ -936,11 +936,11 @@ Powerof the Commission to regulate and supervise the Federal Government and Fede
 
 (3) TheFederal Government Pension Transitional Arrangements Directorate and the Federal Capital Territory Pension Transitional Arrangements Directorate shall operate under the rules, regulations and directives issued by the Commission from time to time,
 
-Cessationof the Federal Government Pension Transitional Arrangements Directorate and the Federal Capital Territory Pension Transitional Arrangements Directorate.
+### Cessationof the Federal Government Pension Transitional Arrangements Directorate and the Federal Capital Territory Pension Transitional Arrangements Directorate.
 
 49. TheFederal Government Pension Transitional Arrangements Directorate and the Federal Capital Territory Pension Transitional Arrangements Directorate shall cease to exist after the death of the last pensioner or employee entitled to pension as specified under sections (1) (b )of this Act.
 
-### PART X - TRANSITIONAL PROVISIONS FOR PRIVATE SECTOR
+## PART X - TRANSITIONAL PROVISIONS FOR PRIVATE SECTOR
 
 50. (1) Notwithstanding any other provisions of this Act, any pension scheme in the private sector existing before the commencement of this Act may continue to exist provided that -
 
@@ -966,11 +966,11 @@ Cessationof the Federal Government Pension Transitional Arrangements Directorate
 
 (4) Themanagement and custody of the pension funds for the category of pensioners referred to in subsection ( 4) of this section shall be undertaken by licensed Pension Fund Administrators and Pension Fund Custodians respectively.
 
-Closed Pension Fund Administrator.
+### Closed Pension Fund Administrator.
 
 51. Subjectto the provisions of this Act and any regulation issued by the Commission, Closed Pension Fund Administrators licensed by the Commission before the commencement of this Act may continue to exist provided that new employees of sponsor companies shall join the Contributory Pension Scheme and open Retirement Savings Account.
 
-TheCommission to regulate closed pension administrator.
+### TheCommission to regulate closed pension administrator.
 
 52. Subjectto section 51 of this Act; every closed pension fund administrator shall be—
 
@@ -978,7 +978,7 @@ TheCommission to regulate closed pension administrator.
 
 (b) deemedto be pension fund administrator, and all provisions in this Act relating to the conduct and operations of a pension fund administrator shall apply to it.
 
-Fundswith Nigeria Social Insurance Trust Fund.
+### Fundswith Nigeria Social Insurance Trust Fund.
 
 53. (1) The Nigeria Social Insurance Trust Fund shall continue to maintain the company it established under the Pension Reform Act, 2004 to undertake the business of a PensionFund Administrator in accordance with this Act.
 
@@ -992,13 +992,13 @@ Fundswith Nigeria Social Insurance Trust Fund.
 
 (6) TheCommission shall directly supervise the transfer of funds pursuant to subsection (4) of this section and all necessary payments under this section.
 
-### PART XI - PENSION FUND ADMINISTRATORS AND PENSION FUND CUSTODIANS
+## PART XI - PENSION FUND ADMINISTRATORS AND PENSION FUND CUSTODIANS
 
-PensionFund Administrators.
+### PensionFund Administrators.
 
 54. Fromthe commencement of this Act, pension funds shall only be managed by Pension Fund Administrators licensed by the Commission under this Act.
 
-Functionsof Pension Fund Administrators.
+### Functionsof Pension Fund Administrators.
 
 55. A Pension Fund Administrator licensed under this Act shall -
 
@@ -1018,11 +1018,11 @@ Functionsof Pension Fund Administrators.
 
 (h) carryout other functions as may be directed, from time to time, by the Commission.
 
-Pensionfund Custodians.
+### Pensionfund Custodians.
 
 56. Fromthe commencement of this Act, pension funds and assets shall only be held by pension funds custodians licensed by the Commission under this Act.
 
-Functionsof Pension Fund Custodians.
+### Functionsof Pension Fund Custodians.
 
 57. A Pension Fund Custodian shall -
 
@@ -1042,13 +1042,13 @@ Functionsof Pension Fund Custodians.
 
 (h) carryout other functions as may be prescribed by regulations and guidelines issued by the Commission, from time to time.
 
-Applicationfor a licence as Pension Fund Administrator.
+### Applicationfor a licence as Pension Fund Administrator.
 
 58. (1) A person proposing to operate as a Pension Fund Administrator shall apply to the Commission for a licence in such form and with the payment of such fees as may be prescribed by the Commission from time to time.
 
 (2) TheCommission may, if satisfied that the applicant meets the requirements set out in section 60 of this Act, issue a licence to the applicant to operate as a Pension Fund Administrator subject to such terms and conditions as the Commission may consider expedient and necessary in the circumstances.
 
-Operatingas Pension Fund Administrator or Pension Fund Custodian without licence.
+### Operatingas Pension Fund Administrator or Pension Fund Custodian without licence.
 
 59. (1) A person who contravenes the provisions of sections 54 and 56 of this Act commits an offence and is liable on conviction to a fine of not less than N10,000,000.00 or to a term of not less than 10 years imprisonment or to both such fine and imprisonment; or
 
@@ -1056,7 +1056,7 @@ Operatingas Pension Fund Administrator or Pension Fund Custodian without licence
 
 (3) Inaddition to the penalty prescribed in subsections (1) and (2) of this section, the Court may order for the forfeiture of the proceeds of the contravention of the offence established under this section.
 
-Requirements for licence as a Pension Fund Administrator.
+### Requirements for licence as a Pension Fund Administrator.
 
 60. (1) An application for licence to operate as a Pension Fund Administrator shall not be granted unless the applicant -
 
@@ -1078,13 +1078,13 @@ Requirements for licence as a Pension Fund Administrator.
 
 (4) Pursuantto the provisions of section 116 of the Companies and Allied Matters Act, the voting rights of every shareholder in a Pension Fund Administrator or Pension Fund Custodian shall be proportionate to his contribution to the paid-up share capital of the Pension Fund Administrator or Pension Fund Custodian.
 
-Applicationfor licence as Pension Fund Custodian.
+### Applicationfor licence as Pension Fund Custodian.
 
 61. (1) A person proposing to act as a custodian of pension funds shall apply to the Commission for a licence in such form with the payment of such fees as may be prescribed by the Commission, from time to time.
 
 (2) TheCommission may, if satisfied that the applicant meets the requirements set out in section 62 of this Act, issue a licence to the applicant to carry out the functions of a Pension Fund Custodian prescribed under section 46 ofthis Act.
 
-Requirements for a licence as Pension Fund Custodian.
+### Requirements for a licence as Pension Fund Custodian.
 
 62. Applicationfor license to act as a Pension Fund Custodian shall not be approved by the Commission unless such applicant -
 
@@ -1100,7 +1100,7 @@ Requirements for a licence as Pension Fund Custodian.
 
 (f) satisfiessuch additional requirements as may be prescribed from time to time, by the Commission.
 
-Refusal of licence.
+### Refusal of licence.
 
 63. (1) The Commission may refuse to issue a licence to any applicant pursuant to an application made under sections 58 and 61 of this Act where it is satisfied that -
 
@@ -1112,7 +1112,7 @@ Refusal of licence.
 
 (2) Wherethe Commission refuses to register any Pension Fund Administrator or Pension Fund Custodian, it shall notify the applicant in the prescribed form, specifying the reasons for such refusal.
 
-Revocationof Licence.
+### Revocationof Licence.
 
 64. (1) Subject to subsection (2) of this section, the Commission may revoke a licence issued to a Pension Fund Administrator or Pension Fund Custodian, where it discovers that -
 
@@ -1142,11 +1142,11 @@ Revocationof Licence.
 
 (7) TheCommission shall publish by notice in the Federal Gazette, the list of the Pension Fund Administrators or Pension Fund Custodians whose licenses have been revoked.
 
-Publicationof list of Pension Fund Administrators and Pension Fund Custodians.
+### Publicationof list of Pension Fund Administrators and Pension Fund Custodians.
 
 65. TheCommission shall, at the end of each calendar year publish a list of all Pension Fund Administrators and Pension Fund Custodians licensed by it in such manner as it considers necessary.
 
-Properbooks of account and audit of the Pension Fund Administrators and Pension Fund Custodians.
+### Properbooks of account and audit of the Pension Fund Administrators and Pension Fund Custodians.
 
 66. (1) A Pension Fund Administrator or Pension Fund Custodian licensed under this Act shall cause to be kept proper books of account and records of both the pension funds and company operations.
 
@@ -1162,11 +1162,11 @@ Properbooks of account and audit of the Pension Fund Administrators and Pension 
 
 (4) Notwithstandingthe provisions of subsection (3)(b) and (c) of this section, Closed Pension Fund Administrators and sponsors of approved retirement benefit schemes shall not be required to publish or exhibit their respective approved audited accounts.
 
-Annualreports by Pension Fund Administrators.
+### Annualreports by Pension Fund Administrators.
 
 67. A Pension Fund Administrator shall, not later than four months from the end of the financial year submit to the Commission an annual report in respect of the immediate preceding year, on both the company operations and pension funds being managed by it and such report shall include the audited accounts.
 
-Externalauditor's obligation to report to the Commission.
+### Externalauditor's obligation to report to the Commission.
 
 68. (1) An external auditor engaged by a Pension .Fund Administrator or Pension Fund Custodian referred to under section 66(2) of this Act shall be responsible to theCommission for the protection of pension funds and assets managed or held by the Pension Fund Administrator or Pension Fund Custodian and shall, in the discharge of his or its duties, report to the Commission -
 
@@ -1186,7 +1186,7 @@ Externalauditor's obligation to report to the Commission.
 
 (3) Anyauditor of a fund, Pension Fund Administrator or Pension Fund Custodian who acts in contravention of or fails deliberately or negligently to comply with any of the provisions of subsection (1) of this section commits an offence and is liable on conviction to a fine of not less than N10, 000 ,000 for the firm or to a term not less than three years imprisonment for the responsible partner or principal officer or to both such fine and imprisonment.
 
-Generalobligations of the Pension Fund Administrator and Pension Fund Custodian.
+### Generalobligations of the Pension Fund Administrator and Pension Fund Custodian.
 
 69. The Pension Fund Administrator and Pension Fund Custodian shall -
 
@@ -1202,13 +1202,13 @@ Generalobligations of the Pension Fund Administrator and Pension Fund Custodian.
 
 (f) provideannual fidelity insurance cover for its staff to the full value of the pension funds and assets managed or held or as may be determined by the Commission.
 
-Specificobligation of the Pension Fund Custodian.
+### Specificobligation of the Pension Fund Custodian.
 
 70. (1) The Pension Fund Custodian shall maintain all pension funds and assets in its custody to the exclusive order of the relevant Pension Fund Administrator and the Commission.
 
 (2) ThePension Fund Custodian shall not utilise any pension fund or assets in its custodyto meet its own financial obligation to any person whatsoever.
 
-Agreementsor arrangements requiring consent of the Commission.
+### Agreementsor arrangements requiring consent of the Commission.
 
 71. Exceptwith the priorconsent of the Commission in writing, no Pension Fund Administrator or Pension Fund Custodian shall enter into any agreement or arrangement -
 
@@ -1222,15 +1222,15 @@ Agreementsor arrangements requiring consent of the Commission.
 
 (e) to employ a management agent or transfer its business to any agent.
 
-Operationof branch offices by a Pension Fund Administrator and Pension Fund Custodian.
+### Operationof branch offices by a Pension Fund Administrator and Pension Fund Custodian.
 
 72. Subjectto the approval of the Commission, a Pension Fund Administrator or Pension Fund Custodian may open or close any of its branch offices anywhere within or outside Nigeria.
 
-Returns on frauds and forgeries.
+### Returns on frauds and forgeries.
 
 73. EveryPension Fund Administrator or Pension Fund Custodian shall render to the Commission reports of any fraud, forgery or theft which occurs in its organization in a format approved by the Commission.
 
-Notificationof dismissed staff.
+### Notificationof dismissed staff.
 
 74. (1) Every Pension Fund Administrator or Pension Fund Custodian shall notify the Commission of any staff that is dismissed, his appointment terminated or advised to retire or resign on the grounds of fraud, misconduct or dishonesty.
 
@@ -1246,17 +1246,17 @@ Notificationof dismissed staff.
 
 (4) Itshall be the duty of all government appointing or screening and or confirming bodies to make sure that no person that has been indicted in any form of pension fraud or crime be allowed to serve in any pension and or finance administration in Nigeria.
 
-Prohibition of employment.
+### Prohibition of employment.
 
 75. A Pension Fund Administrator or Pension Fund Custodian shall not employ any person whose name is on the list maintained by the Commission under section 74 (2) of this Act, unless with the prior approval of the Commission.
 
-Penaltyfor non-compliance.
+### Penaltyfor non-compliance.
 
 76. (1) A Pension Fund Administrator or Pension Fund Custodian who fails to comply with any of the provisions of sections 73, 74 and 75 of this Act shall pay a penalty of N1,000,000 to the Commission for every violation.
 
 (2) Inaddition to the penalty specified in subsection (1) of this section, the Commission may impose additional penalties including removal of any top management staff of the Pension Fund Administrator or the Pension Fund Custodian who had knowledge or ought to have knowledge of the offences.
 
-Prohibited transactions.
+### Prohibited transactions.
 
 77. (1) A Pension Fund Administrator shall not hold any pension fund or asset
 
@@ -1296,7 +1296,7 @@ Prohibited transactions.
 
 (e) carryout such other functions relating to investment strategy as the board of the Pension Fund Administrator may, from time to time, determine.
 
-Appointmentof chief executive officers for Pension Fund Administrators and Pension Fund Custodians.
+### Appointmentof chief executive officers for Pension Fund Administrators and Pension Fund Custodians.
 
 79. (1) The Chief Executive Officer, Directors and Management Staff of a Pension Fund Administrator or Pension Fund Custodian shall not be appointed without the prior written approval of the Commission.
 
@@ -1304,7 +1304,7 @@ Appointmentof chief executive officers for Pension Fund Administrators and Pensi
 
 (3) Notwithstandingsubsections (1) and (2) of this section, the Commission may suspend or direct the resignation and/or sack of any Chief Executive Officer Director or Management staff of any Pension Fund Administrator or Pension Fund Custodianfound to have grossly disregarded the provisions of this Act.
 
-Compliance officer.
+### Compliance officer.
 
 80. EveryPension Fund Administrator and Pension Fund Custodian shall employ a compliance officer who shall -
 
@@ -1316,13 +1316,13 @@ Compliance officer.
 
 (d) liaisewith the Commission with regard to any matter which, in the opinion of the Commission, will enhance the compliance of the Pension Fun Administrator and Pension Fund Custodianwith the provisions of this Act and guidelines issued there under.
 
-Statutory Reserve Fund.
+### Statutory Reserve Fund.
 
 81. (1) Every Pension Fund Administrator shall maintaina Statutory Reserve Fund as contingency fund to meet any claim for which the Pension Fund Administrator may be liable as may be determined by the Commission.
 
 (2) TheStatutory Reserve Fund shall be credited annually with 12.5 percent of the net profit after tax or such other percentage of the net profit as the Commission may, from time to time, stipulate.
 
-Pension Protection Fund.
+### Pension Protection Fund.
 
 82. (1) The Commission shall establish and maintain a fund to be known as the Pension Protection Fund for the benefits of eligible pensioners covered by any pension scheme established, approved or recognized under this Act.
 
@@ -1344,7 +1344,7 @@ Pension Protection Fund.
 
 (4) TheCommission shall make regulations governing the operations of the Pension Protection Fund, fund management and custody, eligibility criteria and related matters.
 
-Pension Fund administrative expenses.
+### Pension Fund administrative expenses.
 
 83. ( 1) Allincome earned from investment of pension funds under this Act shall be credited to the individual Retirement Saving Accounts of beneficiaries.
 
@@ -1352,7 +1352,7 @@ Pension Fund administrative expenses.
 
 (3) TheCommission shall ensure that all information in brochures, advertisements, promotional materials and claims of Pension Fund Administrators are truthful in every way without omission of any fact which may make the information contained therein misleading, false or deceptive.
 
-Minimumpension guarantee.
+### Minimumpension guarantee.
 
 84. (1) All Retirement Savings Account holders who have contributed to a licensed Pension Fund Administrator for a number of years to be specified by the Commission shall be entitled to a guaranteed minimum pension as may be specified from time to time by the Commission.
 
@@ -1360,15 +1360,15 @@ Minimumpension guarantee.
 
 (3) TheNigeria Social Insurance Trust Fund Act shall be deemed amended in all particulars to bring it in full compliance with this Act.
 
-### PART XII - INVESTMENT OF PENSION FUND
+## PART XII - INVESTMENT OF PENSION FUND
 
-Investmentof pension funds.
+### Investmentof pension funds.
 
 85. (1) All contributions made under this Act shall be invested by the Pension Fund Administrators with the objectives of safety and maintenance of fair returns on amount invested.
 
 (2) Pension funds and assets shall only be invested in accordance with regulations and guidelines issued by the Commission, from time to time.
 
-Modesof investments of pension funds.
+### Modesof investments of pension funds.
 
 86. Subjectto guidelines issued by the Commission, pension funds and assets shall be invested in any of the following -
 
@@ -1390,13 +1390,13 @@ Modesof investments of pension funds.
 
 (i) specialistinvestment funds and such other financial instruments as the Commission may, from time to time, approve.
 
-Investmentoutside Nigeria.
+### Investmentoutside Nigeria.
 
 87. (1) A Pension Fund Administrator may invest the pension funds in units of any investment outside Nigeria within the categories of investments set out in section 86 of this Act.
 
 (2) Subjectto the subsisting Central Bank of Nigeria foreign exchange rules, the Commission may recommend to the President for approval, the portfolio limits for investment of pension fund or assets outside the territory of the Federal Republic of Nigeria.
 
-Restricted investment.
+### Restricted investment.
 
 88. A Pension Fund Administrator shall not invest pension fund or assets in shares or Restricted investment other securities issued by -
 
@@ -1404,7 +1404,7 @@ Restricted investment.
 
 (b) a shareholder of the Pension Fund Administrator or its Pension Fund Custodian.
 
-Restrictionon sale of pension fund assets.
+### Restrictionon sale of pension fund assets.
 
 89.(1) A Pension Fund Administrator shall not -
 
@@ -1428,7 +1428,7 @@ Restrictionon sale of pension fund assets.
 
 (2) Notwithstandingthe provision of subsection (1) (c) of this section, a Pension Fund Administrator may, subject to guidelines issued by the Commission, apply a percentage of the pension assets in the retirement savings account towards payment of equity contribution for payment of residential mortgage by a holder of Retirement Savings Account.
 
-Additionalrestriction on investments.
+### Additionalrestriction on investments.
 
 90. (1) The Commission may, by regulations, impose additional restrictions on investments by Pension Fund Administrators with the object of protecting the interest of the beneficiaries of the Retirement Savings Accounts.
 
@@ -1438,7 +1438,7 @@ Supervision and examination of Pension Fund Administrators and Pension Fund Cust
 
 91. Any PensionFund Administrator who fails to comply with any provision of this Act shall be liable to a penalty of not be less than N500, 000 for each day that the non-compliance continues and the Pension Fund Administrator shall forfeit the profit from that investment to the beneficiaries of the Retirement Savings Accounts and where the investment has Jed to a loss, the Pension Fund Administrator shall be made to make up for the loss.
 
-### PART XIII-SUPERVISION AND EXAMINATION
+## PART XIII -SUPERVISION AND EXAMINATION
 
 92. (1) The Commission shall, at least once in each year authorise an inspection or examination, as the case may be, of the -
 
@@ -1452,11 +1452,11 @@ Supervision and examination of Pension Fund Administrators and Pension Fund Cust
 
 (2) Notwithstandingthe provisions of subsection (1) of this section, the Commission may, at any time, authorise one or more of the officers of the Commission or agent to inspect, examine or investigate any aspect of the activities of any Pension Fund Administrator, Pension Fund Custodian, Federal Government Pension Transitional Arrangements Directorate, Federal Capital Territory Pension Transitional Arrangements Directorate, any pension department, board of trustee, employer or body relating to pension funds or assets.
 
-Appointmentof examiners.
+### Appointmentof examiners.
 
 93. TheCommission may appoint its officers or agent or any other qualified person as examiners as it may consider expedient to carry out duties under section 92 of this Act.
 
-Powers of examiners.
+### Powers of examiners.
 
 94. (1) In the performance of the duties imposed under this Part of this Act, the Commission or its officers or agents shall have power to -
 
@@ -1480,7 +1480,7 @@ Powers of examiners.
 
 (4) Themanagement of the Commission shall submit quarterly reports to the Board of the Commission on its findings in the performance of its function with respect to the supervision and examination of the Pension Fund Administrators and Pension Fund Custodiansor any otherperson or body relating to pension funds.
 
-Powersof the Commission to order special investigation.
+### Powersof the Commission to order special investigation.
 
 96. (1) The Commission may, at any time, order a special examination or investigation of the books, operations or affairs of a Pension Fund Administrator, Pension Fund Custodian or any other person or body in relation to pension matters where -
 
@@ -1506,11 +1506,11 @@ Powersof the Commission to order special investigation.
 
 (2) Anapplicant under subsection (1) (b) of this section shall be responsible for the cost of conducting the requested examination or investigation.
 
-Dutyto produce information to examiners.
+### Dutyto produce information to examiners.
 
 97. A Pension Fund Administrator, Pension Fund Custodian, person or body connected to pension matters, shall produce and give the examiners such books, accounts, documents, vouchers, information and explanation as the examiner may request for the purpose of this Act.
 
-Specialpowers of the Commission to intervene in the management of Pension Fund Administrators and Pension Fund Custodians.
+### Specialpowers of the Commission to intervene in the management of Pension Fund Administrators and Pension Fund Custodians.
 
 98. (1) The Commission may exercise any of the powers specified in subsection (2) of this section where:
 
@@ -1540,9 +1540,9 @@ Specialpowers of the Commission to intervene in the management of Pension Fund A
 
 (3) Theinterim board, management, chief executive officer, director, manager or officer of the Pension Fund Administrator or Pension Fund Custodian, constituted or appointed respectively pursuant to paragraph (d) of this subsection shall remain in office until such a time as it may be considered no longer necessary by the Commission.
 
-### PART XIV - OFFENCES, PENALTIES AND ENFORCEMENT POWERS
+## PART XIV - OFFENCES, PENALTIES AND ENFORCEMENT POWERS
 
-Offencesand penalties.
+### Offencesand penalties.
 
 99. (1) A person who contravenes any of the provisions of this Act commits an offence and where no penalty is prescribed, shall be liable on conviction to a fine of not less than N250,000 or to a term of not less than one year imprisonment or to both fine and imprisonment.
 
@@ -1552,7 +1552,7 @@ Offencesand penalties.
 
 (4) A Pension Fund Administrator, Pension Fund Custodian that reimburses or pays for a staff, officer or director directly or indirectly a fine imposed under this Act commits an offence and is liable on conviction to a fine of not less than N5, 000,000 and also forfeits the amount repaid or reimbursed to the staff, officer or director.
 
-Offences relating to misappropriation of pension funds.
+### Offences relating to misappropriation of pension funds.
 
 100. (1) A Pension Fund Administrator or Pension Fund Custodian or person or body who misappropriates or diverts pension funds commits an offence under this Act and is liable on conviction to a fine of an amount equal to three times the amount so misappropriated or diverted or to a term of not less than 10 years imprisonment or to both fine and imprisonment.
 
@@ -1560,7 +1560,7 @@ Offences relating to misappropriation of pension funds.
 
 (3) Whenevera person is convicted of an offence under this Act, the court, in passingsentence, shall, in addition to any punishment which the court may imposein respect of the offence, order the forfeiture to the Federal Governmentof Nigeria of any property, asset or fund with accrued interest, or the proceed of any unlawful activity under this Act and is in the possession,custody or control of the convicted person.
 
-Offencesrelating to Pension Fund Custodian.
+### Offencesrelating to Pension Fund Custodian.
 
 101. A Pension Fund Custodian who contravenes the provisions of section 70 of this Act commits an offence and is liable on conviction to a fine of not less than N10, 000,000 and each of its director or principal officers is liable to a fine of not less than N5, 000,000 or to a term of not less than 5 years imprisonment or to both such fine and imprisonment.
 
@@ -1576,7 +1576,7 @@ Offencesby corporate body
 
 (b) person whowas purporting to act in such capacity mentioned m paragraph (a) of this section, whohad knowledge or believed to have had knowledge of the commission of theoffence and who did not exercise due diligence to ensure compliance withthis Act shall be deemed to have committed the offence and shall be proceededagainst in accordance with this Act.
 
-Penalty for refusing to give information, etc.
+### Penalty for refusing to give information, etc.
 
 104. A Pension Fund Administrator, Pension Fund Custodian, any person or body who-
 
@@ -1614,9 +1614,9 @@ Jurisdiction.
 
 (c) may,subject to this Act, adopt any procedure, where it is expedient, to ensure speedy and just determination of any case before it.
 
-### PART XV-MISCELLANEOUS
+## PART XV -MISCELLANEOUS
 
-Disputes resolution.
+### Disputes resolution.
 
 106.(1) An employee or beneficiary of a Retirement Savings Account who is dissatisfied with a decision of the Pension Fund Administrator or employer in respect of pension matters under this Act, may request, in writing, that such decisions be reviewed by the Commission with a view to ensuring that such decision is made in accordance with the provisions of this Act or any regulation made there under.
 
@@ -1626,7 +1626,7 @@ Disputes resolution.
 
 (4) Notwithstandingsections 19 (2)(a) and 26 (2) and (4) of this Act, where the Board of the Commission is not yet reconstituted after six months of the dissolution of the last Board, the President of the Federal Republic may appoint fit and proper persons with pension cognate experience to constitute the Board at the first instance, subject to the confirmation by the Senate.
 
-Arbitrationand arbitral awards.
+### Arbitrationand arbitral awards.
 
 107. (1) Where either party is dissatisfied with the decision of the Commission on any matter referred to it under section I 06 of this Act, such party may refer the matter to arbitration in accordance with the Arbitration and Conciliation Act or to the National Industrial Court.
 
@@ -1636,7 +1636,7 @@ Arbitrationand arbitral awards.
 
 (4) Notwithstandingthe provision of any law, no limitation of time shall apply to actions for the recoveryof contributions, penalties and other benefits under this Act.
 
-Application of Public Officers Protection Act.
+### Application of Public Officers Protection Act.
 
 108. (1) Subject to the provisions of this Act, the provisions of the Public Officers, Application of Public OfficersProtection Act. Protection Act shall apply in relation to any suit instituted against an officeror employee of the Commission.
 
@@ -1660,7 +1660,7 @@ Limitationof legal actions.
 
 (d) the relief which he claims.
 
-Serviceof notice.
+### Serviceof notice.
 
 110. The notice referred to in section 109 of this Act and any summons, notice or other document required or authorised to be served upon the Commission under the provisions of this Act or any other law may be served by delivering it to the Director-General, Secretary, any principal officer or by sending it by registered post addressed to the Director-General or Secretary at the headquarters of the Commission.
 
@@ -1670,11 +1670,11 @@ Restriction on execution against the property of the Commission.
 
 (2) Anysum of money which by the judgment of any court has been awarded against the Commission shall, subject to any direction given by the court, where notice of appeal against the judgment has been given, be paid from the fund of the Commission.
 
-Indemnity.
+### Indemnity.
 
 112. A memberof the Board, officer or employee of the Commission shall be indemnified out of the assets of the Commission against any liability incurred by him indefending any proceeding, whether civil or criminal, if theproceeding is brought against him in his capacity as a member, officer or employee of the Commission,
 
-Obligationof confidentiality by Pension Fund Administrators and Pension Fund Custodians.
+### Obligationof confidentiality by Pension Fund Administrators and Pension Fund Custodians.
 
 113. (1) Notwithstandingthe provisions of any other law, every member of the board, officer, employee, agent or any other person engaged by a Pension Fund Administrator or Pension Fund Custodian shall not make any unauthorized disclosure or use of any information which they may have received directly or indirectly in the course of their engagement with a Pension Fund Administrator or Pension Fund Custodian.
 
@@ -1690,13 +1690,13 @@ Obligationof confidentiality by Pension Fund Administrators and Pension Fund Cus
 
 (2) Notwithstandingsubsection (1) of this section, a member of the Board, officer, employee or agent of the Commission or any person authorized by the Commission to examine or make an inquiry under this Act shall be entitled to disclose any information obtained in the administration of this Act where such is required by any court of competent jurisdiction.
 
-Powerto make regulations.
+### Powerto make regulations.
 
 115. (1)The Commission may make regulations, rules or guidelines as it deems necessary or expedient for giving full effect to the provisions of this Act.
 
 (2) Thecontravention of any regulation issued pursuant to any of the provisions of this Act shall constitute an offence and shall be punishable as prescribed Indemnity.
 
-Exemptionof pension funds from liquidation process or garnishee proceedings.
+### Exemptionof pension funds from liquidation process or garnishee proceedings.
 
 116. (1) Notwithstanding the provisions of any other law, no pension funds or assets kept with a Pension Fund Custodian under this Bill shall be used to meet the claims of any of the Pension Fund Custodian's creditors in the event of liquidation of the Pension Fund Custodian and neither shall the pension life annuity funds and assets in the custody of any insurance company be seized or be subject of any execution of judgment debt or be used to meet the claims of any of their creditors in theevent of winding tip, liquidation or otherwise cessation of business of the insurance company in all cases.
 
@@ -1732,7 +1732,7 @@ Repealand provision.
 
 (8) TheCommission shall supervise the transfer of all the pension funds and assets under subsection (7) of this section.
 
-Transitional provisions.
+### Transitional provisions.
 
 118. (1) Subject to the provisions of this Act, the Director - General of the Commission established under the repealed Act is deemed to have been transferred to the Commission under the same conditions as Director-General.
 
@@ -1750,7 +1750,7 @@ Enactments inconsistent with this Bill.
 
 119. Where any other enactment or law relating to pensions is inconsistent with this Act, this Act shall prevail.
 
-Interpretation.
+### Interpretation.
 
 120. In this Act -
 
@@ -1810,13 +1810,13 @@ Interpretation.
 
 "State" means a State of the Federal Republic of Nigeria, including the Federal Capital Territory Administration, listed in the First Schedule to the Constitution of the Federal Republic of Nigeria 1999 (as amended).
 
-Citation.
+### Citation.
 
 121. ThisAct may be cited as the Pension Reform Act, 2014. Citation
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 19(7)]
 
@@ -1872,7 +1872,7 @@ Miscellaneous
 
 (b) not vote on any question relating to the arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 5(2)]
 

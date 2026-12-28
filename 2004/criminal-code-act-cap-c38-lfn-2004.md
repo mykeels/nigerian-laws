@@ -6,37 +6,23 @@ CAP. C38 L.F.N. 2004
 
 (Editor’s Note: What is known as the Criminal Code is contained in the Schedule to this law establishing the Criminal Code of criminal law in Nigeria)
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-1
+1. Short title
 
-Short title
+2. The criminal code and extent
 
-2
+3. Construction of Acts, Laws, rules, regulations, and other instruments
 
-The criminal code and extent
+4. Provisions of code, exclusive with certain exceptions
 
-3
+5. Civil remedies
 
-Construction of Acts, Laws, rules, regulations, and other instruments
+6. Contempt of court
 
-4
+7. Printing of amendments
 
-Provisions of code, exclusive with certain exceptions
-
-5
-
-Civil remedies
-
-6
-
-Contempt of court
-
-7
-
-Printing of amendments
-
-Schedules
+### Schedules
 
 CRIMINAL CODE ACT
 
@@ -54,7 +40,7 @@ An Act to establish a code of criminal law
 
 (4) Theprovisions of Chapters 2, 4 and 5 of the Criminal Code shall apply in relation to any offence against any Order, Act, Law, or Statute and to all persons charged with any such offence.
 
-CONSTRUCTION OF ACTS, LAWS, RULES, REGULATIONS AND OTHER INSTRUMENTS
+## CONSTRUCTION OF ACTS, LAWS, RULES, REGULATIONS AND OTHER INSTRUMENTS
 
 3. The following rules shall, unless the context otherwise indicates, apply with respect to the construction of Acts, Laws regulations, and other instruments-
 
@@ -66,19 +52,19 @@ CONSTRUCTION OF ACTS, LAWS, RULES, REGULATIONS AND OTHER INSTRUMENTS
 
 (4) When in any Act, Law or other instrument, public or private, reference is made to any of the provisions hereby repealed, it shall be taken that reference is intended to be the corresponding provisions or substituted provisions of the code.
 
-PROVISIONS OF CODE EXCLUSIVE WITH CERTAIN EXCEPTIONS
+## PROVISIONS OF CODE EXCLUSIVE WITH CERTAIN EXCEPTIONS
 
 4. No person shall be liable to be tried or punished in any court in Nigeria for an offence, except under the express provisions of the code or of some Act or Law which is in force in, or forms part of the law of Nigeria:
 
 Providedthat in the case of an offence committed before the commencement of this Act the offender may be tried and punished either under the law in force when the offence was committed or under the code, provided that the offender shall not be punished to any greater extent than was authorised by the former law.
 
-CIVIL REMEDIES
+## CIVIL REMEDIES
 
 5. When by the code any act is declared to be lawful, no action can be brought in respect thereof.
 
 Exceptas aforesaid, the provisions of this Act shall not affect any right of action which any person would have had against another if this Act had not been passed; nor shall the omission from the code of any penal provision in respect of any act or omission which before the time of the coming into operation of the code constituted an actionable wrong affect any right of action in respect thereof.
 
-CONTEMPT OF COURT
+## CONTEMPT OF COURT
 
 6. Nothingin this Act or in the code shall affect the authority of courts of record to punish a person summarily for the offence commonly known as contempt of court; but so that a person cannot be so punished and also punished under the provisions of the code for the same act or omission.
 
@@ -88,7 +74,7 @@ PRINTING OF AMENDMENT OF CODE
 
 SCHEDULE: Code of Criminal Law
 
-### Part 1
+## Part 1
 
 Chapter 1: Interpretation
 
@@ -440,7 +426,7 @@ Butin the case of a Christian marriage neither of them can institute criminal pr
 
 Inthis section, the term "property" used with respect to a wife means her separate property.
 
-### Part 2: Offences against Public Order
+## Part 2 : Offences against Public Order
 
 Chapter 6: Treasonand certain other Offences
 
@@ -864,7 +850,7 @@ shall be guilty of an offence for which he may he arrested without warrant by an
 
 “sounds" includes speech and mere noise.
 
-### Part 3: Offences against the Administration of Law and Justice and against Public Authority
+## Part 3 : Offences against the Administration of Law and Justice and against Public Authority
 
 Chapter 11: Disclosure of 0fficial Secrets and Abstracting Document
 
@@ -1582,7 +1568,7 @@ In this section, the terms "Act" and "Law" do not include an order, regulation o
 
 Theoffender is liable to imprisonment for one year.
 
-### Part 4: Acts Injurious to the Public in General
+## Part 4 : Acts Injurious to the Public in General
 
 Chapter 19: Offences relating to Religious Worship
 
@@ -2616,7 +2602,7 @@ Providedthat as regards paragraphs (7), (8), (9), (10) and (11), the person maki
 
 381. The sale by any person of any book, pamphlet, or other printed or written matter, or of any number or part of any periodical, is not a publication thereof for the purposes of this chapter, unless such person knows that such book pamphlet printed or written matter, or number of any or part, contains defamatory matter, or in the case of any part or number of any periodical, that such periodical habitually contains defamatory matter
 
-### Part 6: Offences Relating to property and contracts
+## Part 6 : Offences Relating to property and contracts
 
 Division 1: Stealing and Like offences
 
@@ -3576,7 +3562,7 @@ is guilty of a misdemeanour, and is liable to imprisonment for two years or to a
 
 (4) A prosecution for an offence under this section shall not be instituted except by or with the consent of a law officer.
 
-### Part 7: Miscellaneous Offences
+## Part 7 : Miscellaneous Offences
 
 Chapter 50: Cruelty to Animals
 
@@ -3720,7 +3706,7 @@ is guilty of a simple offence and is liable to a fine of ten naira.
 
 (4) Amaster or person in charge of an ocean-going ship may inquire into any offence under this section, and may impose upon the offender a fine not exceeding ten naira to be levied by stoppage from the offender's wages.
 
-### Part 8: Preparationto Commit Offences: Conspiracy: Accessories after the Fact
+## Part 8 : Preparationto Commit Offences: Conspiracy: Accessories after the Fact
 
 Chapter 53: Attempts,Incitements, and Preparations to Commit Offences: Neglect to prevent Commission of Felony
 
@@ -3798,7 +3784,7 @@ Andprovided further that nothing in this section shall affect the law relating t
 
 521. Any person who becomes an accessory after the fact to a simple offence is guilty of a simple offence, and is liable to a punishment equal to one-half of the greatest punishment to which the principal offender is liable on conviction.
 
-Subsidiary Legislation
+## Subsidiary Legislation
 
 Subsidiary Legislation
 

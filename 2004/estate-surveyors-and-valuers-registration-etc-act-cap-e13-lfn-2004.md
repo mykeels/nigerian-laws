@@ -4,7 +4,7 @@ CAP. E13 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 Estate Surveyors and Valuers Registration Board
 
@@ -56,13 +56,13 @@ Miscellaneousand general
 
 20. Short title.
 
-SCHEDULE
+### Schedule
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementaryprovisions relating to the Board
 
-SECONDSCHEDULE
+### Secondschedule
 
 Supplementaryprovisions relating to the Disciplinary Tribunal and Investigating Panel
 
@@ -76,13 +76,13 @@ An Act to establish the Estate Surveyors and Valuers Registration Board of Niger
 
 Estate Surveyors and Valuers Registration Board
 
-1. Establishment of the Estate Surveyors and Valuers Registration Board of Nigeria
+## 1. Establishment of the Estate Surveyors and Valuers Registration Board of Nigeria
 
 (1) There is hereby established a body to be known as the Estate Surveyors and Valuers Registration Board of Nigeria (in this Act referred to as "the Board").
 
 (2) The Board shall be a body corporate with perpetual succession and a common seal.
 
-2. Functions of the Board
+## 2. Functions of the Board
 
 The Board is hereby charged with the general duty of-
 
@@ -96,7 +96,7 @@ The Board is hereby charged with the general duty of-
 
 (e) performing the other functions conferred on the Board by this Act.
 
-3. Membership of the Board
+## 3. Membership of the Board
 
 (1) Subject to the provisions of this Act, the Board shall consist of-
 
@@ -116,13 +116,13 @@ The Board is hereby charged with the general duty of-
 
 (3) The Minister may make regulations to provide for increasing or reducing the membership of the Board, and may make such consequential amendments of paragraph 1 of the First Schedule to this Act as he deems fit.
 
-4. Financial provisions
+## 4. Financial provisions
 
 (1) The Board shall prepare and submit to the Minister not later than the 31st day of December in the year in which this Act comes into force (so however that for that year the Minister may, if he considers it necessary, extend the period) and of each subsequent year, an estimate of its expenditure and income during the next succeeding financial year.
 
 (2) The Board shall keep proper accounts in respect of each financial year, and proper records in relation to those accounts to be audited as soon as may be after the end of the financial year to which the accounts relate by a firm of auditors approved as respects that year by the Minister.
 
-5. Directions by the Minister
+## 5. Directions by the Minister
 
 (1) The Minister may give to the Board directions of a general character or relating to particular matters (but not to any individual person or case) with regard to the exercise by the Board of its functions, and it shall be the duty of the Board to comply with the directions.
 
@@ -130,7 +130,7 @@ The Board is hereby charged with the general duty of-
 
 The Registrar
 
-6. Appointment of Registrar, preparation and maintenance of the register
+## 6. Appointment of Registrar, preparation and maintenance of the register
 
 (1) The Board shall appoint a fit and proper person to be the Registrar for the purposes of this Act. (2) The Registrar shall prepare and maintain, in accordance with the rules made by the Board under this section, a register of estate surveyors and valuers (in this Act referred to as "the register") and the register shall contain the names, addresses, approved qualifications and such other particulars as may be specified by the Board, of all persons who are entitled and who apply in accordance with the provisions of this Act to be registered as estate surveyors and valuers.
 
@@ -166,7 +166,7 @@ The Registrar
 
 Providedthat the Board may for any reason which seems to it to be sufficient, direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
-7. Publication of the register and list of corrections
+## 7. Publication of the register and list of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -180,7 +180,7 @@ Providedthat the Board may for any reason which seems to it to be sufficient, di
 
 Registration
 
-8. Registration as estate surveyors and valuers
+## 8. Registration as estate surveyors and valuers
 
 (1) Subject to section 15 and to rules made under section 6 (4) of this Act, a person shall be entitled to be registered as an estate surveyor and valuer if-
 
@@ -208,7 +208,7 @@ Registration
 
 (6) The Board shall, from time to time, publish in the Federal Gazette particulars of the qualifications for the time being accepted for registration under this Act.
 
-9. Approval of institutions, courses of training and qualifications by Board
+## 9. Approval of institutions, courses of training and qualifications by Board
 
 (1) For the purpose of section 8 of this Act, the Board may approve-
 
@@ -236,7 +236,7 @@ Registration
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-10. Supervision of instructions and of examinations leading to approved qualifications
+## 10. Supervision of instructions and of examinations leading to approved qualifications
 
 (1) It shall be the duty of the Board to keep itself informed of the nature of-
 
@@ -254,17 +254,17 @@ Registration
 
 (3) On receiving a report made in pursuance of this section, the Board shall, as soon as may be, send a copy of the report to the person appearing to the Board to be in charge of the institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report to the Board within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-11. Certificate by the Registrar to be evidence of registration, etc.
+## 11. Certificate by the Registrar to be evidence of registration, etc.
 
 A certificate under the hand of the Registrar to the effect that any person was or was not registered as an estate surveyor and valuer under this Act at any time or during any period specified in the certificate, or as to any entry in the register of estate surveyors and valuers or as to any act or proceeding of the Board, shall, until the contrary is proved, be sufficient evidence of the matters therein specified.
 
-12. Registrar to notify Institution of entries in register
+## 12. Registrar to notify Institution of entries in register
 
 The Registrar shall, as soon as practicable, after the entry in the register of any person's name, or after the removal of such name from the register, give notice in writing to the Institution of the entry or removal, as the case may be, together with all the particulars relevant thereto.
 
 Professional discipline
 
-13. Disciplinary powers of the Board
+## 13. Disciplinary powers of the Board
 
 (1) There shall be a Tribunal to be known as the Estate Surveyors and Valuers Disciplinary Tribunal (in this Act referred to as "the Tribunal") which shall be charged with the duty of considering and determining any case referred to it by the panel established by the following provisions of this section and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
@@ -282,7 +282,7 @@ Professional discipline
 
 [Second Schedule.]
 
-14. Penalties for unprofessional conduct, etc.
+## 14. Penalties for unprofessional conduct, etc.
 
 (1) Where-
 
@@ -316,7 +316,7 @@ Professional discipline
 
 Miscellaneousand general
 
-15.Temporary registration of persons not citizens of Nigeria
+## 15. Temporary registration of persons not citizens of Nigeria
 
 (1) Where a person satisfies the Board-
 
@@ -334,7 +334,7 @@ Providedthat nothing in this subsection shall preclude the Board from giving a f
 
 (5) The Registrar, as directed from time to time by the Board, shall remove from the register the name of any person ceasing to be entitled to the benefit of this section.
 
-16. Offences
+## 16. Offences
 
 (1) Any person, not being a registered estate surveyor and valuer, who-
 
@@ -358,7 +358,7 @@ Providedthat nothing in this subsection shall preclude the Board from giving a f
 
 (5) Where an offence under this section has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary, or any person purporting to act in any such capacity he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-17. Miscellaneous supplementary provisions
+## 17. Miscellaneous supplementary provisions
 
 (1) Subject to the following provisions of this section, a person not otherwise exempted shall not hold an appointment requiring status as an estate surveyor and valuer under this Act in the public service of the Federation or of a State or in the armed forces of the Federation unless he is an estate surveyor and valuer registered under this Act.
 
@@ -368,7 +368,7 @@ Providedthat nothing in this subsection shall preclude the Board from giving a f
 
 (4) In this section "public service" includes service as a registered estate surveyor and valuer in or with any educational institution, corporation or State-owned company in the Federation.
 
-18. Regulations, rules and orders
+## 18. Regulations, rules and orders
 
 The Minister shall have power to make all such regulations, as may, in his opinion, be necessary or expedient for giving full effect to the provisions of this Act and for the administration thereof.
 
@@ -378,7 +378,7 @@ Any power to make regulations, rules and orders under this section shall include
 
 (b) make different provision for different circumstances.
 
-19. Interpretation
+## 19. Interpretation
 
 (1) In this Act, unless the context otherwise requires-
 
@@ -402,13 +402,13 @@ Any power to make regulations, rules and orders under this section shall include
 
 (3) Any approval, consent, direction, notice, observation, report, representation or request authorised or required to be given or made by or under this Act shall be in writing and may, without prejudice to any other method of service, but subject to the provisions of rules made under the Second Schedule of this Act, be served by post.
 
-20. Short title
+## 20. Short title
 
 This Act may be cited as the Estate Surveyors and Valuers (Registration, etc.) Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 Supplementaryprovisions relating to the Board
 
@@ -478,7 +478,7 @@ Miscellaneous
 
 11. A person shall not, by reason only of his membership of the Board, be treated as holding an office in the public service of the Federation or of any State thereof.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel
 

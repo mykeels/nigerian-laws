@@ -4,7 +4,7 @@ CAP. M10 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -56,11 +56,11 @@ An Act relating to fraudulent marks on merchandise.
 
 [6th January, 1916] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Merchandise Marks Act.
 
-2. Interpretation
+## 2. Interpretation
 
 (1) In this Act, unless the context otherwise requires-
 
@@ -112,7 +112,7 @@ and the use of any figure, word, or mark which, according to the custom of the t
 
 (6) Nothingcontained in subsection (4) of this section, or in paragraph (b) or para- graph (c) of subsection (5) of this section in the definition of "trade description", nor the use of the word "misleading" in the definition of "false trade description" shall extend the classes of goods which under section 14 of this Act are prohibited to be imported into Nigeria as having a false trade description applied to them.
 
-3. Offences as to trade marks and trade descriptions
+## 3. Offences as to trade marks and trade descriptions
 
 (1) Every person who-
 
@@ -146,7 +146,7 @@ be guilty of an offence against this Act.
 
 (c) in any case, to forfeit every chattel, article, instrument or thing by means of or in relation to which the offence has been committed.
 
-4. Forging trade mark
+## 4. Forging trade mark
 
 A person shall be deemed to forge a trade mark who either-
 
@@ -158,7 +158,7 @@ and any trade mark or mark so made or falsified is in this Act referred to as a 
 
 Provided that, in any prosecution for forging a trade mark, the burden of proving the assent of the proprietor shall lie on the defendant.
 
-5. Applying mark or description
+## 5. Applying mark or description
 
 (1) A person shall be deemed to apply a trade mark or mark or trade description to goods who-
 
@@ -176,7 +176,7 @@ Provided that, in any prosecution for forging a trade mark, the burden of provin
 
 (4) A person shall be deemed falsely to apply to goods a trade mark or mark who, without the assent of the proprietor of a trade mark, applies such trade mark or a mark so nearly resembling it as to be calculated to deceive, but in any prosecution for falsely applying a trade mark or mark to goods the burden of proving the assent of the proprietor shall lie on the defendant.
 
-6. Exemptionof certain persons employed in ordinary course of business
+## 6. Exemptionof certain persons employed in ordinary course of business
 
 Where a defendant is charged with making any dye, block, machine or other instrument for the purpose of forging, or being used for forging, a trade mark, or with falsely applying to goods any trade mark or any mark so nearly resembling a trade mark as to be calculated to deceive, or with applying to goods any false trade description, or causing any of the things mentioned in this section to be done, and proves-
 
@@ -190,25 +190,25 @@ Where a defendant is charged with making any dye, block, machine or other instru
 
 he shall be discharged from the prosecution, but shall be liable to pay the costs incurred by the prosecutor unless he has gi ven due notice to him that he will rely on the above defence.
 
-7. Application of the Act to watches
+## 7. Application of the Act to watches
 
 (1) Where a watch case has thereon any words or marks which constitute, or are by common repute considered as constituting, a description of the country in which the watch was made, and the watch bears no description of the country where it was made, those words or marks shall prima facie be deemed to be a description of that country within the meaning of this Act, and the provisions of this Act with respect to goods to which a false trade description has been applied, and with respect to selling or exposing for or having in possession for sale, or any purpose of trade or manufacture, goods with a false trade description shall apply accordingly.
 
 (2) For the purposes of this section, the expression "watch" means all that portion of a watch which is not the watch case.
 
-8. Description of trade mark in pleading
+## 8. Description of trade mark in pleading
 
 In any information, pleading, proceeding, or document in which any trade mark or forged trade mark is intended to be mentioned, it shall be sufficient, without further description and without any copy or facsimile, to state that trade mark or forged trade mark to be a trade mark or forged trade mark.
 
-9. Rules as to evidence
+## 9. Rules as to evidence
 
 In a prosecution under this Act, in the case of imported goods, evidence as to the port of shipment shall be prima facie evidence of the place or country in which the goods were made or produced.
 
-10. Punishment of accessory
+## 10. Punishment of accessory
 
 Every person who, being within Nigeria, procures, counsels, aids, abets, or is accessory to the commission without Nigeria of any act, which if committed in Nigeria would under this Act be an offence, shall be guilty of that offence as a principal, and be liable to be proceeded against, tried and convicted in Nigeria as if the offence has been there committed.
 
-11. Issue of and proceedings on search warrant
+## 11. Issue of and proceedings on search warrant
 
 (1) Where,on any information or complaint laid for an offence against this Act, a magistrate has issued either a summons requiring the defendant charged by such information or complaint to appear to answer to the same, or has issued a warrant for the arrest of such defendant, and either the said magistrate or any other magistrate, on or after is- suing the summons or warrant, is satisfied by information upon oath that there is reasonable cause to suspect that any goods or things by means of or in relation to which such offence has been committed are in any house or premises of the defendant, or otherwise in his possession or under his control in any place, such magistrate may issue a warrant, by virtue of which it shall be lawful for any police officer named or referred to in the warrant to enter such houses, premises, or place at any reasonable time by day, and to search there for and seize and take away those goods or things; and any goods or things seized under any such warrant shall be brought before a magistrate who shall decide whether the same are or are not liable to forfeiture under this Act.
 
@@ -220,11 +220,11 @@ Disposal of goods forfeited
 
 (3) Anygoods or things forfeited under this section, or under any other provision of this Act, may be destroyed or otherwise disposed of (all trade marks and trade descriptions being first obliterated) in such manner as the court by which the same are forfeited may direct; and the court may, out of any proceeds which may be realised by the disposition of such goods or things award to any innocent party any loss which he may have innocently sustained in dealing with such goods.
 
-12. Costs of defence or prosecution
+## 12. Costs of defence or prosecution
 
 On any prosecution under this Act, the court may order costs to be paid to the defendant by the prosecutor or to the prosecutor by the defendant, having regard to the information given by and the conduct of the defendant and prosecutor respectively.
 
-13. Limitation of prosecution
+## 13. Limitation of prosecution
 
 No prosecution for an offence against this Act shall be commenced after the expiration of three years after the commission of the offence, or one year after the first discovery thereof by the prosecutor, whichever expiration first happens.
 
@@ -240,13 +240,13 @@ No prosecution for an offence against this Act shall be commenced after the expi
 
 (5) Theregulations may provide for the informant reimbursing the collector of customs and excise all expenses and damages incurred in respect of any detention made on his information, and of any proceedings consequent on such detention.
 
-15. Provisionsof the Act as to false description not to apply in certain cases
+## 15. Provisionsof the Act as to false description not to apply in certain cases
 
 Where a trade description is lawfully and generally applied to goods of a particular class, or manufactured by a particular method, to indicate the particular class or method of manufacture of such goods, the provisions of this Act with respect to false descriptions shall not apply to such trade description when so applied:
 
 Provided that where such trade description includes the name of a place or country, and is calculated to mislead as to the place or country where the goods to which it is applied were actually made or produced, and the goods are not actually made or produced in that place or country, this section shall not apply unless there is added to the trade description, immediately before or after the name of that place or country, in an equally conspicuous manner with that name, the name of the place or country in which the goods were actually made or produced, with a statement that they were made or produced there.
 
-16. Implied warranty on sale of marked goods
+## 16. Implied warranty on sale of marked goods
 
 On the sale or in the contract for the sale of any goods to which a trade mark, or mark, or trade description has been applied, the vendor shall be deemed to warrant that the mark is a genuine trade mark and not forged or' falsely applied, or that the trade description is not a false trade description within the meaning of this Act, unless the contrary is expressed in some writing signed by or on behalf of the vendor and delivered at the time of the sale or contract to and accepted by the vendee.
 
@@ -260,17 +260,17 @@ Nothing in this Act shall-
 
 (c) be construed so as to render liable to any prosecution or punishment any servant of a master resident in Nigeria who bona fide acts in obedience to the instruction of such master, and who, on demand made by or on behalf of the prosecutor, has given full information as to his master.
 
-18. False representation as to warrant
+## 18. False representation as to warrant
 
 Every person who falsely represents that any goods made by a person holding a warrant or other authority, or for the service of the President, or any ministry or department of the Federation, or any Government department, shall be guilty of an offence and on summary conviction, be liable to a fine of forty naira.
 
 MERCHANDISE MARKS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 
-ARRANGEMENT OF SECTIONS
+### Arrangement of Sections
 
 1. Short title.
 
@@ -322,11 +322,11 @@ An Act relating to fraudulent marks on merchandise.
 
 [6th January, 1916] [Commencement.]
 
-1. Short title
+### 1. Short title
 
 This Act may be cited as the Merchandise Marks Act.
 
-2. Interpretation
+### 2. Interpretation
 
 (1) In this Act, unless the context otherwise requires-
 
@@ -378,7 +378,7 @@ and the use of any figure, word, or mark which, according to the custom of the t
 
 (6) Nothingcontained in subsection (4) of this section, or in paragraph (b) or para- graph (c) of subsection (5) of this section in the definition of "trade description", nor the use of the word "misleading" in the definition of "false trade description" shall extend the classes of goods which under section 14 of this Act are prohibited to be imported into Nigeria as having a false trade description applied to them.
 
-3. Offences as to trade marks and trade descriptions
+### 3. Offences as to trade marks and trade descriptions
 
 (1) Every person who-
 
@@ -412,7 +412,7 @@ be guilty of an offence against this Act.
 
 (c) in any case, to forfeit every chattel, article, instrument or thing by means of or in relation to which the offence has been committed.
 
-4. Forging trade mark
+### 4. Forging trade mark
 
 A person shall be deemed to forge a trade mark who either-
 
@@ -424,7 +424,7 @@ and any trade mark or mark so made or falsified is in this Act referred to as a 
 
 Provided that, in any prosecution for forging a trade mark, the burden of proving the assent of the proprietor shall lie on the defendant.
 
-5. Applying mark or description
+### 5. Applying mark or description
 
 (1) A person shall be deemed to apply a trade mark or mark or trade description to goods who-
 
@@ -442,7 +442,7 @@ Provided that, in any prosecution for forging a trade mark, the burden of provin
 
 (4) A person shall be deemed falsely to apply to goods a trade mark or mark who, without the assent of the proprietor of a trade mark, applies such trade mark or a mark so nearly resembling it as to be calculated to deceive, but in any prosecution for falsely applying a trade mark or mark to goods the burden of proving the assent of the proprietor shall lie on the defendant.
 
-6. Exemptionof certain persons employed in ordinary course of business
+### 6. Exemptionof certain persons employed in ordinary course of business
 
 Where a defendant is charged with making any dye, block, machine or other instrument for the purpose of forging, or being used for forging, a trade mark, or with falsely applying to goods any trade mark or any mark so nearly resembling a trade mark as to be calculated to deceive, or with applying to goods any false trade description, or causing any of the things mentioned in this section to be done, and proves-
 
@@ -456,25 +456,25 @@ Where a defendant is charged with making any dye, block, machine or other instru
 
 he shall be discharged from the prosecution, but shall be liable to pay the costs incurred by the prosecutor unless he has gi ven due notice to him that he will rely on the above defence.
 
-7. Application of the Act to watches
+### 7. Application of the Act to watches
 
 (1) Where a watch case has thereon any words or marks which constitute, or are by common repute considered as constituting, a description of the country in which the watch was made, and the watch bears no description of the country where it was made, those words or marks shall prima facie be deemed to be a description of that country within the meaning of this Act, and the provisions of this Act with respect to goods to which a false trade description has been applied, and with respect to selling or exposing for or having in possession for sale, or any purpose of trade or manufacture, goods with a false trade description shall apply accordingly.
 
 (2) For the purposes of this section, the expression "watch" means all that portion of a watch which is not the watch case.
 
-8. Description of trade mark in pleading
+### 8. Description of trade mark in pleading
 
 In any information, pleading, proceeding, or document in which any trade mark or forged trade mark is intended to be mentioned, it shall be sufficient, without further description and without any copy or facsimile, to state that trade mark or forged trade mark to be a trade mark or forged trade mark.
 
-9. Rules as to evidence
+### 9. Rules as to evidence
 
 In a prosecution under this Act, in the case of imported goods, evidence as to the port of shipment shall be prima facie evidence of the place or country in which the goods were made or produced.
 
-10. Punishment of accessory
+### 10. Punishment of accessory
 
 Every person who, being within Nigeria, procures, counsels, aids, abets, or is accessory to the commission without Nigeria of any act, which if committed in Nigeria would under this Act be an offence, shall be guilty of that offence as a principal, and be liable to be proceeded against, tried and convicted in Nigeria as if the offence has been there committed.
 
-11. Issue of and proceedings on search warrant
+### 11. Issue of and proceedings on search warrant
 
 (1) Where,on any information or complaint laid for an offence against this Act, a magistrate has issued either a summons requiring the defendant charged by such information or complaint to appear to answer to the same, or has issued a warrant for the arrest of such defendant, and either the said magistrate or any other magistrate, on or after is- suing the summons or warrant, is satisfied by information upon oath that there is reasonable cause to suspect that any goods or things by means of or in relation to which such offence has been committed are in any house or premises of the defendant, or otherwise in his possession or under his control in any place, such magistrate may issue a warrant, by virtue of which it shall be lawful for any police officer named or referred to in the warrant to enter such houses, premises, or place at any reasonable time by day, and to search there for and seize and take away those goods or things; and any goods or things seized under any such warrant shall be brought before a magistrate who shall decide whether the same are or are not liable to forfeiture under this Act.
 
@@ -486,11 +486,11 @@ Disposal of goods forfeited
 
 (3) Anygoods or things forfeited under this section, or under any other provision of this Act, may be destroyed or otherwise disposed of (all trade marks and trade descriptions being first obliterated) in such manner as the court by which the same are forfeited may direct; and the court may, out of any proceeds which may be realised by the disposition of such goods or things award to any innocent party any loss which he may have innocently sustained in dealing with such goods.
 
-12. Costs of defence or prosecution
+### 12. Costs of defence or prosecution
 
 On any prosecution under this Act, the court may order costs to be paid to the defendant by the prosecutor or to the prosecutor by the defendant, having regard to the information given by and the conduct of the defendant and prosecutor respectively.
 
-13. Limitation of prosecution
+### 13. Limitation of prosecution
 
 No prosecution for an offence against this Act shall be commenced after the expiration of three years after the commission of the offence, or one year after the first discovery thereof by the prosecutor, whichever expiration first happens.
 
@@ -506,13 +506,13 @@ No prosecution for an offence against this Act shall be commenced after the expi
 
 (5) Theregulations may provide for the informant reimbursing the collector of customs and excise all expenses and damages incurred in respect of any detention made on his information, and of any proceedings consequent on such detention.
 
-15. Provisionsof the Act as to false description not to apply in certain cases
+### 15. Provisionsof the Act as to false description not to apply in certain cases
 
 Where a trade description is lawfully and generally applied to goods of a particular class, or manufactured by a particular method, to indicate the particular class or method of manufacture of such goods, the provisions of this Act with respect to false descriptions shall not apply to such trade description when so applied:
 
 Provided that where such trade description includes the name of a place or country, and is calculated to mislead as to the place or country where the goods to which it is applied were actually made or produced, and the goods are not actually made or produced in that place or country, this section shall not apply unless there is added to the trade description, immediately before or after the name of that place or country, in an equally conspicuous manner with that name, the name of the place or country in which the goods were actually made or produced, with a statement that they were made or produced there.
 
-16. Implied warranty on sale of marked goods
+### 16. Implied warranty on sale of marked goods
 
 On the sale or in the contract for the sale of any goods to which a trade mark, or mark, or trade description has been applied, the vendor shall be deemed to warrant that the mark is a genuine trade mark and not forged or' falsely applied, or that the trade description is not a false trade description within the meaning of this Act, unless the contrary is expressed in some writing signed by or on behalf of the vendor and delivered at the time of the sale or contract to and accepted by the vendee.
 
@@ -526,7 +526,7 @@ Nothing in this Act shall-
 
 (c) be construed so as to render liable to any prosecution or punishment any servant of a master resident in Nigeria who bona fide acts in obedience to the instruction of such master, and who, on demand made by or on behalf of the prosecutor, has given full information as to his master.
 
-18. False representation as to warrant
+### 18. False representation as to warrant
 
 Every person who falsely represents that any goods made by a person holding a warrant or other authority, or for the service of the President, or any ministry or department of the Federation, or any Government department, shall be guilty of an offence and on summary conviction, be liable to a fine of forty naira.
 

@@ -4,19 +4,19 @@ Act No. 17 of 2007
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to provide for the promotion of maritime safety and security, protection in the maritime environment, shipping registration and commercial shipping, maritime labour, the establishment of Nigerian Maritime Administration and Safety agency; and for related matters.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
-### PART1 - OBJECTIVE, APPLICATION AND SCOPE OF THE ACT
+### PART 1 - OBJECTIVE, APPLICATION AND SCOPE OF THE ACT
 
 1. Objective of the Act.
 
 2. Application and Scope.
 
-### PARTII- ESTABLISHMENT OF NIGERIAN MARITIME ADMINISTRATION AND SAFETY AGENCY AND STAFFING
+### PART II - ESTABLISHMENT OF NIGERIAN MARITIME ADMINISTRATION AND SAFETY AGENCY AND STAFFING
 
 3. Establishment of the Nigerian Maritime Administration and Safety Agency.
 
@@ -40,7 +40,7 @@ ARRANGEMENTOF SECTIONS
 
 13. Board Secretary.
 
-### PARTIII- FINANCE
+### PART III - FINANCE
 
 14. Employment and condition of service.
 
@@ -58,7 +58,7 @@ ARRANGEMENTOF SECTIONS
 
 21. Annual and Other Reports.
 
-### PARTIV-FUNCTIONS AND POWERS OF THE AGENCY
+### PART IV -FUNCTIONS AND POWERS OF THE AGENCY
 
 22. Functions of the Agency.
 
@@ -66,19 +66,19 @@ ARRANGEMENTOF SECTIONS
 
 24. Consultation.
 
-### PART V- DIRECTIVES BY THE MINISTER
+### PART V - DIRECTIVES BY THE MINISTER
 
 25. Directives by Minister.
 
-### PARTVI-CHARGES AND LEVIES
+### PART VI -CHARGES AND LEVIES
 
 26. Charges and Levies.
 
-### PARTVII- MARITIME LABOUR
+### PART VII - MARITIME LABOUR
 
 27. Registration and regulation of maritime labour.
 
-### PARTXIII- SHIPPING REGISTRATION AND DEVELOPMENT
+### PART XIII - SHIPPING REGISTRATION AND DEVELOPMENT
 
 28. Shipping Registration.
 
@@ -104,7 +104,7 @@ ARRANGEMENTOF SECTIONS
 
 39. Indigenous fleet expansion.
 
-### PARTIX-SHIP SAFETY AND SECURITY
+### PART IX -SHIP SAFETY AND SECURITY
 
 40. Detention of Unsafe Ship.
 
@@ -114,13 +114,13 @@ ARRANGEMENTOF SECTIONS
 
 43. Liability in respect of unsafe ship, unsafe lighters and unsafe operation of ships.
 
-### PARTX-MARINE POLLUTION
+### PART X -MARINE POLLUTION
 
 44. Regulation on Marine Pollution.
 
 45. Prohibitions on carriage, shipment and jettisoning of harmful substances.
 
-### PARTXI-GENERAL PROVISIONS
+### PART XI -GENERAL PROVISIONS
 
 46. Establishment of Marine Offices.
 
@@ -136,13 +136,13 @@ ARRANGEMENTOF SECTIONS
 
 52. Delegation.
 
-### PARTXII-LIABILITY AND LEGAL PROCESSINGS
+### PART XII -LIABILITY AND LEGAL PROCESSINGS
 
 53. Limitation of Suits against the Agency.
 
 54. Judicial Management and Liquidation.
 
-### PART XIII-OFFENCES
+## PART XIII -OFFENCES
 
 55. Damage to Property of the Agency.
 
@@ -160,7 +160,7 @@ ARRANGEMENTOF SECTIONS
 
 62. Fines to be paid to the Agency.
 
-### PARTXIV -M ISCELLANEOUS
+## PART XIV -M ISCELLANEOUS
 
 63. Repeals and Savings.
 
@@ -176,7 +176,7 @@ An Act to provide for the promotion of maritime safety and security, protection 
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
-### PART I-OBJECTIVE, APPLICATION AND SCOPE OF THE ACT
+## PART I -OBJECTIVE, APPLICATION AND SCOPE OF THE ACT
 
 1.-(1) The objective of the Agency shall be to-
 
@@ -202,7 +202,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (4) The Agency established by this Act shall be under the supervision of Federal Ministry responsible for Marine Transportation.
 
-### PART II- ESTABLISHMENT OF NIGERIAN MARITIME ADMINISTRATION AND SAFETY AGENCY AND STAFFING
+## PART II - ESTABLISHMENT OF NIGERIAN MARITIME ADMINISTRATION AND SAFETY AGENCY AND STAFFING
 
 3.-(1) There is established the Nigerian Maritime Administration and Safety Agency.
 
@@ -384,7 +384,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (3) The employment of the Agency's staff, including its secretary, shall be subject to such terms and conditions as may from time to time be stipulated by the Agency's Board and contained in the respective staff's employment contract.
 
-### PART III- FINANCE
+## PART III - FINANCE
 
 15. The Agency shall be funded by monies accruing to the Agency from the following sources:
 
@@ -452,7 +452,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (2) The Board of the Agency shall cause its annual report to be published and made available to the public at the end of each financial year.
 
-### PART IV - FUNCTION AND POWERS OF THE AGENCY
+## PART IV - FUNCTION AND POWERS OF THE AGENCY
 
 22. (1) The functions and duties of the Agency shall be to :
 
@@ -598,13 +598,13 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 24. In the performance of its functions and the exercise of its powers, the Consultation. Agency shall, where appropriate, consult with government, commercial, industrial, consumer and other relevant bodies and organizations and in particular, the Nigerian Navy.
 
-### PART V-DIRECTIVES BY THE MINISTER
+## PART V -DIRECTIVES BY THE MINISTER
 
 25.-(1) The Minister may give the Agency written directives regarding the performance of its functions.
 
 (2) Particulars of any directives given by the Minister in a financial year shall be included in the annual report of the Agency for that year.
 
-### PART VI - CHARGES AND LEVIES
+## PART VI - CHARGES AND LEVIES
 
 26.-(1)Subject to this section, the Agency may make determination imposing charges and specifying the persons by whom, and the times when, such charges are payable.
 
@@ -650,7 +650,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (9) Unpaid charges arid penalties may be recovered as debts due to the Agency.
 
-### PART VII- MARITIME LABOUR
+## PART VII - MARITIME LABOUR
 
 27.- (1) The Agency shall-
 
@@ -668,7 +668,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (4) An employer of dock workers or seafarers including shipping companies, stevedoring companies, jetty or terminal operators who engages a dockworker or seafarer who is not registered with and certified by the Agency, commits any offence and shall, in addition to any penalty provided in any other law, be liable to a fine of not less than N I ,000,000.00 for each person so employed.
 
-### PART VIII-SIIIPPING REGISTRATION AND DEVELOPMENT
+## PART VIII -SIIIPPING REGISTRATION AND DEVELOPMENT
 
 28.-(1)Unless as otherwise provided in this Act, the Agency shall be responsible for the registration of ships.
 
@@ -766,7 +766,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (2) The Agency shall develop and implement policies and measures to promote indigenous ownership of ships and shipping infrastructure.
 
-### PART IX-SHIP SAFETY AND SECURITY
+## PART IX -SHIP SAFETY AND SECURITY
 
 40.-(1)Notwithstanding the provisions of any other law, where the Agency has reason to believe that any ship, being in any port or place in Nigeria, is an unsafe ship and a security risk, and is, by reason of any of the matters mentioned in subsection (2) of this section, unfit to proceed to sea without serious danger to human life having regard to the nature of the service for which it is intended, such ship is liable to be detained.
 
@@ -824,7 +824,7 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 (2) The regulation under this section, shall take into account the penalty an compensation regime of relevant international conventions and code of which Nigeria is a party to.
 
-### PART X-MARINE POLLUTION
+## PART X -MARINE POLLUTION
 
 44.-(1)The Agency may make such regulations with the approval off the Minister and not inconsistent with this Act for such provisions as it considered appropriate in relation to:
 
@@ -870,7 +870,7 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 (d) inspections to be made by the Agency of all ships to which this Act applies to ensure compliance with this Part.
 
-### PART XI-GENERAL PROVISIONS
+## PART XI -GENERAL PROVISIONS
 
 46. The Agency may establish marine offices in any part of Nigeria and in other countries as the Agency may deem necessary, for the purpose of effectively performing its functions under this Act and other applicable legislation.
 
@@ -934,7 +934,7 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 52. The Minister may delegate any of the powers under this Act to the Agency.
 
-### PART XII-LIABILITY AND LEGAL PROCEEDINGS
+## PART XII -LIABILITY AND LEGAL PROCEEDINGS
 
 53.-(1)Notwithstanding anything contained in any other law or enactment, a suit shall lie not against the Agency, a member of its Board, its Director-General or any other employee of the Agency for any act done in pursuance or execution of any public duty under this Act or any law or enactment, or in respect of any alleged neglect or default in the execution of any duty under this Act or such law or enactment unless it is commenced within one year after the act, neglect or default complained of, or in the case of a continuance of damage or injury, within one year after the ceasing thereof.
 
@@ -950,7 +950,7 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 54. Notwithstanding the provisions of any other law, the Agency may not be placed under judicial management or liquidation except it is authorized by an Act of the National Assembly enacted specifically for such purpose.
 
-### PART XIII - OFFENCES
+## PART XIII - OFFENCES
 
 55. If a person wilfully removes, destroys or damages any property belonging to, or in the custody or possession of, the Agency or hinders or prevents such property from being used or operated in the manner in which it is intended to be used or operated, commits an offence and is liable on conviction to a fine not exceeding N1,000,000.00 and shall make good any loss, destruction or damage suffered by the Agency, including the expenses of any inspection or survey carried out by the Agency to ascertain such loss, destruction or damage.
 
@@ -980,7 +980,7 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 62. All fines imposed for any offence under this Act or the regulations and all sums collected under t his Act shall be paid to the Agency.
 
-### PART XIV-MISCELLANEOUS
+## PART XIV -MISCELLANEOUS
 
 63.-(1)The following Acts and instruments are repealed:
 
@@ -1084,9 +1084,9 @@ it is now unsafe that human life is endangered, he shall be guilty of an offence
 
 65. This Act may be cited as the Nigerian Maritime Administration and Safety Agency Act, 2007.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 1. Section 290 of the Merchant Shipping Act, Cap MII, Laws of the Federation of Nigeria 2004 is amended by inserting the following new section "290 (1b)":
 
@@ -1104,7 +1104,7 @@ FIRST SCHEDULE
 
 2. The Merchant Shipping (Delegation of Powers) Notice, Merchant Shipping Act is amended by deleting all references in the Third Column of the Schedule to "Government Inspector of Shipping" and inserting the words "Nigerian Maritime Administration and Safety Agency".
 
-SECOND SCHEDULE
+## Second Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE BOARD OF THE AGENCY
 
@@ -1202,7 +1202,7 @@ Conflict of Interest
 
 (b) "Immediate family" shall mean a person's spouse, a partner living with that person as if they were married to each other and children who are under the age of 18.
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 Transitional and Transitory Provisions
 

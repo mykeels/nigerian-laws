@@ -4,7 +4,7 @@ CAP. C34 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Prohibition of sale, etc., of counterfeit and fake drugs and unwholesome processed foods.
 
@@ -44,7 +44,7 @@ An Act to provide for the prohibition of sale and distribution of counterfeit, a
 
 (c) aids or abets any person to produce, import, manufacture, sell, distribute or display for the purpose of sale, any counterfeit, adulterated, banned or fake, substandard or expired drug or unwholesome processed food, in any form whatsoever, commits an offence under this Act and shall, accordingly, be punished as specified in this Act.
 
-2. Prohibition of sale, etc., of drugs or poisons in certain premises or places
+## 2. Prohibition of sale, etc., of drugs or poisons in certain premises or places
 
 (1) Any person who-
 
@@ -56,7 +56,7 @@ An Act to provide for the prohibition of sale and distribution of counterfeit, a
 
 (2) In this section, reference to the "appropriate authority" means reference to any person or body authorised to grant licenses or register premises for the sale and distribution of drugs or poisons.
 
-3. Penalties
+## 3. Penalties
 
 (1) Any person who commits an offence under-
 
@@ -66,11 +66,11 @@ An Act to provide for the prohibition of sale and distribution of counterfeit, a
 
 (2) Where an offence under section 1 or 2 of this Act has been committed by a body corporate, every person who at the time of the commission of the offence was a proprietor, director, general manager, secretary or other similar officer, servant or agent of the body corporate (or a person purporting to act in any such capacity), he, as well as the body corporate, shall be deemed to be guilty of the offence and may be proceeded against and punished accordingly.
 
-4. Trial of offences
+## 4. Trial of offences
 
 The Federal High Court shall have exclusive jurisdiction to try offences under this Act.
 
-5. Establishment of the Federal Task Force
+## 5. Establishment of the Federal Task Force
 
 For the purposes of this Act, there shall be constituted by the Minister, at the Federal level, a Federal Task Force which shall consist of-
 
@@ -84,7 +84,7 @@ For the purposes of this Act, there shall be constituted by the Minister, at the
 
 (e) such other Regulatory Inspecting Officers co-opted by the Federal Task Force.
 
-6. Functions of the Federal Task Force
+## 6. Functions of the Federal Task Force
 
 (1) The Federal Task Force shall be charged with the overall responsibility for enforcing the provisions of this Act which shall include-
 
@@ -104,7 +104,7 @@ For the purposes of this Act, there shall be constituted by the Minister, at the
 
 (2) The Federal Task Force shall have power to seal up any premises used or being used in connection with any offence under this Act until such time as the drug or poison, as the case may be, in the premises has been removed by the Federal Task Force or until such reasonable time as the Minister may determine in the circumstances.
 
-7. ESATABLISHMENT OF STATE TASK FORCE
+## 7. ESATABLISHMENT OF STATE TASK FORCE
 
 There shall also be constituted by the Minister, at State or group of States level, a State Task Force which shall consist of-
 
@@ -116,7 +116,7 @@ There shall also be constituted by the Minister, at State or group of States lev
 
 (d) an inspecting officer, designated under the provisions of subsection (1) (c) of section 9 of the Food and Drugs Act, to be appointed by the Minister.
 
-8. Functions of the State Task Force
+## 8. Functions of the State Task Force
 
 (1) The State Task Force shall, subject to the general control and supervision of the Federal Task Force, be charged with the overall responsibility of enforcing the provisions of this Act which shall include-
 
@@ -132,7 +132,7 @@ There shall also be constituted by the Minister, at State or group of States lev
 
 (2) The State Task Force shall have power to seal up any premises used or being used in connection with any offence under this Act until such time as the drug, poison or unwholesome processed food product, as the case may be, in the premises has been removed by the State Task Force or until such reasonable time as the Minister may determine in the circumstances.
 
-9. Establishment of the Nigeria Police Force Squad
+## 9. Establishment of the Nigeria Police Force Squad
 
 (1) There is hereby established at the Federal Level, for the purposes of this Act, a Nigeria Police Force Squad (in this Act referred to as "the Force Squad") which shall consist of-
 
@@ -148,11 +148,11 @@ There shall also be constituted by the Minister, at State or group of States lev
 
 (c) conducting investigation into matters arising under the Act.
 
-10. Forfeiture of drugs or unwholesome processed food products, etc.
+## 10. Forfeiture of drugs or unwholesome processed food products, etc.
 
 Any drug, poison or unwholesome processed food products seized by a Task Force established by this Act shall be forfeited to the Federal Government and shall be dealt with in such manner as the Minster may, from time to time, determine.
 
-11. Obstructing members of the Task Force
+## 11. Obstructing members of the Task Force
 
 (1) No person shall-
 
@@ -162,7 +162,7 @@ Any drug, poison or unwholesome processed food products seized by a Task Force e
 
 (2) A person who contravenes a provision of subsection (1) of this section is guilty of an offence and liable on conviction to a fine not exceeding N50,000 or to imprisonment for a term not exceeding five years or to both such fine and imprisonment.
 
-12. Interpretation
+## 12. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -216,7 +216,7 @@ In this Act, unless the context otherwise requires-
 
 (e) contains any harmful or toxic substance which may render it injurious to health or has been mixed with some other substance so as to reduce its quality or strength.
 
-13. Short title and commencement
+## 13. Short title and commencement
 
 This Act may be cited as the Counterfeit and Fake Drugs and Unwholesome Processed Foods (Miscellaneous Provisions) Act and shall come into force-
 
@@ -226,7 +226,7 @@ This Act may be cited as the Counterfeit and Fake Drugs and Unwholesome Processe
 
 COUNTERFEITAND FAKE DRUGS AND UNWHOLESOME PROCESSED FOODS (MISCELLANEOUS PROVISIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

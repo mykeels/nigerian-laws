@@ -4,7 +4,7 @@ CAP. S5 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Sheda Science and Technology Complex.
 
@@ -56,17 +56,17 @@ ARRANGEMENT OF SECTIONS
 
 25. Short title.
 
-SCHEDULE
+### Schedule
 
 An Act to establish the Sheda Science and Technology Complex to carry out research and development activities in the field of technology and the operation of a nuclear research facility.
 
 [23rd August, 1993] [Commencement.]
 
-1. Establishment of the Sheda Science and Technology Complex
+## 1. Establishment of the Sheda Science and Technology Complex
 
 There is hereby established a body to be known as the Sheda Science and Technology Complex (in this Act referred to as "the Complex") which under that name shall be a body corporate with perpetual succession and a common seal, and may sue and be sued in its corporate name.
 
-2. Board of Governors
+## 2. Board of Governors
 
 (1) The governing body of the Complex shall be a Board of Governors (in this Act referred to as "the Board").
 
@@ -108,7 +108,7 @@ There is hereby established a body to be known as the Sheda Science and Technolo
 
 (7) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the matters therein mentioned.
 
-3. Functions of the Board
+## 3. Functions of the Board
 
 The Board of Governors shall-
 
@@ -136,7 +136,7 @@ The Board of Governors shall-
 
 (j) carry out any other functions referred to it by the Adviser within the framework of the objectives of the Complex.
 
-4. Functions of the Complex
+## 4. Functions of the Complex
 
 The Complex shall have responsibility for-
 
@@ -154,7 +154,7 @@ The Complex shall have responsibility for-
 
 (g) providing avenues through which all the institutions of higher learning in N igeria may carry out capital intensive research on a cost effective basis.
 
-5. Composition of the Complex
+## 5. Composition of the Complex
 
 (1) The Complex shall be made up of the following, that is-
 
@@ -210,7 +210,7 @@ The Complex shall have responsibility for-
 
 (f) any other facilities or laboratories that may be added from time to time by the appropriate authority.
 
-6. Establishment and membership of the Technical Advisory Committee
+## 6. Establishment and membership of the Technical Advisory Committee
 
 There is hereby established a Technical Advisory Committee (in this Act referred to as "the Committee"). The Committee shall consist of the following members, that is-
 
@@ -226,7 +226,7 @@ There is hereby established a Technical Advisory Committee (in this Act referred
 
 (f) the Director-General of the Energy Commission of Nigeria or his representative.
 
-7. Functions of the Committee
+## 7. Functions of the Committee
 
 (1) The Committee shall-
 
@@ -246,7 +246,7 @@ There is hereby established a Technical Advisory Committee (in this Act referred
 
 (2) The Committee shall meet at least four times a year and at such other times as may be deemed necessary.
 
-8. Appointment of Director-General
+## 8. Appointment of Director-General
 
 (1) The President shall appoint a person with the appropriate qualification to be the Director-General to the Complex.
 
@@ -256,17 +256,17 @@ There is hereby established a Technical Advisory Committee (in this Act referred
 
 (4) Subject to the provisions of this section, the Director-General shall hold office on such terms as emoluments and otherwise as may be specified in his letter of appointment, and as may from time to time be approved by the President.
 
-9. Appointment of other employees of the Complex
+## 9. Appointment of other employees of the Complex
 
 Without prejudice to section 3 (g) of this Act, the Board may appoint such other
 
 persons to be employees of the Complex as the Board may determine to assist the Director-General in the discharge of his functions under this Act.
 
-10. Remuneration and tenure
+## 10. Remuneration and tenure
 
 The remuneration and tenure of office of employees of the Complex other than the Director-General shall be determined by the Board.
 
-11. Application of Pensions Act
+## 11. Application of Pensions Act
 
 (1) Service in the Complex shall be pensionable under the Pensions Act and accordingly, employees of the Complex shall in respect of their services, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
@@ -276,13 +276,13 @@ The remuneration and tenure of office of employees of the Complex other than the
 
 (4) Subject to subsection (2) of this section, the Pensions Act shall, in its application by virtue of subsection (3) of this section to any office, have effect as if the office were in the civil service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
-12. Removal from office of member of the Board and the Director-General
+## 12. Removal from office of member of the Board and the Director-General
 
 (1) If it appears to the Board that a member of the Board (other than an ex officio member) or the Director-General should be removed from office on the grounds of misconduct or inability to perform the functions of his office, the Board shall make a recommendation to the Adviser and if the Adviser, after making such inquiries as he considers necessary, approves the recommendation, the Adviser shall, in writing, declare the office of such member or Director-General vacant.
 
 (2) The Adviser may remove any member of the Board, if he is satisfied that it is not in the public interest to retain him.
 
-13. Removal and discipline of senior staff
+## 13. Removal and discipline of senior staff
 
 (1) If it appears to the Board that there are reasons for believing that any person employed as a member of the senior staff of the Complex other than the Director-General, should be removed from office on grounds of misconduct or inability to perform the functions of his office, the Board shall-
 
@@ -322,7 +322,7 @@ The remuneration and tenure of office of employees of the Complex other than the
 
 (7) Nothing in the foregoing provisions of this section shall prevent the Board from making such regulations for the discipline of other categories of staff and workers of the Complex as it may think fit.
 
-14. Discipline of junior staff
+## 14. Discipline of junior staff
 
 (1) If any junior staff is accused of misconduct or inefficiency, the Director General may suspend him for not more than three months and forthwith shall direct the matter to the appropriate committee-
 
@@ -336,11 +336,11 @@ The remuneration and tenure of office of employees of the Complex other than the
 
 (4) Any person aggrieved by the Director-General's decision under subsection (3) of this section, may within a period of 21 days from the date of the receipt of the letter communicating the decision to him, address a petition to the Board to reconsider his case and the Board's decision thereon shall be final.
 
-15. Power to borrow
+## 15. Power to borrow
 
 The Complex may, with the consent of the Board, borrow money on such terms and conditions as the Complex may require in the exercise of its functions under this Act or any other written law.
 
-16. Fundof the Complex
+## 16. Fundof the Complex
 
 (1) The Complex shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Complex.
 
@@ -364,7 +364,7 @@ The Complex may, with the consent of the Board, borrow money on such terms and c
 
 (c) securing the accounts to be audited annually by auditors appointed from the list approved by the Auditor-General for the Federation, and requiring copies of the accounts and of the auditor's report to be furnished to the President through the Adviser, immediately after the end of the period to which the ac- counts relate.
 
-17. Expenditureof the Complex
+## 17. Expenditureof the Complex
 
 (1) The Complex may, from time to time, apply the funds at its disposal-
 
@@ -382,7 +382,7 @@ The Complex may, with the consent of the Board, borrow money on such terms and c
 
 (2) Except as provided for in subsection (1) of this section, no other remuneration shall be paid to any member of any committee appointed by the Board pursuant to this Act.
 
-18. Officeand premises
+## 18. Officeand premises
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions, the Complex may-
 
@@ -392,15 +392,15 @@ The Complex may, with the consent of the Board, borrow money on such terms and c
 
 (2) The Complex may, subject to the Land Use Act, sell or lease out any land, office or premises held by it which is no longer required for the performance of its functions under this Act.
 
-19. Annual report
+## 19. Annual report
 
 The Board shall, at the end of each year, submit to the President through the Adviser, a report on the activities of the Complex and research and development institutes under its administration during the preceding year.
 
-20. Power of the Adviser to give directives to the Board
+## 20. Power of the Adviser to give directives to the Board
 
 Subject to this Act, the Adviser may give the Board and the Complex directives of a general character relating to the functions of the Board and the Complex and the Board, as the case may be, shall comply with such directive.
 
-21. Regulations
+## 21. Regulations
 
 (1) The Adviser may make regulations for the effective implementation of this
 
@@ -408,7 +408,7 @@ Act and may, by such regulations provide for the functions and responsibilities 
 
 (2) Regulations made under subsection (1) of this section shall not come into operation until they have been approved by the President and published in the Gazette.
 
-22. Interpretation
+## 22. Interpretation
 
 (1) In this Act, unless the context otherwise requires-
 
@@ -424,11 +424,11 @@ Act and may, by such regulations provide for the functions and responsibilities 
 
 "Minister" means the Minister charged with responsibility for science and technology.
 
-23. Repeal
+## 23. Repeal
 
 The Sheda Science and Technology Complex Act 1991 is hereby repealed.
 
-24. Savings and transfer of liabilities, staff, etc.
+## 24. Savings and transfer of liabilities, staff, etc.
 
 (1) The statutory functions, rights, interest, obligations and liabilities of the Complex existing before the commencement of this Act under any contract or instrument, shall by virtue of this Act be deemed to have been assigned to and vested in the Complex established by this Act.
 
@@ -446,7 +446,7 @@ The Sheda Science and Technology Complex Act 1991 is hereby repealed.
 
 This Act may be cited as the Sheda Science and Technology Complex Act.
 
-SCHEDULE
+## Schedule
 
 [Section 2 (7).]
 
@@ -484,7 +484,7 @@ Miscellaneous
 
 --------------------------------
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

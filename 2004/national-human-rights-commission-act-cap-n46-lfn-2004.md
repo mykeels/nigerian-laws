@@ -6,7 +6,7 @@ CAP. N46 L.F.N. 2004
 
 [CONSOLIDATE WITH THE 2011 AMENDMENT]
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I Establishment of the National Human Rights Commission, etc.
 
@@ -58,7 +58,7 @@ ARRANGEMENT OF SECTIONS
 
 20. Short title.
 
-Schedule
+### Schedule
 
 Supplementary provisions relating to the Council, etc.
 
@@ -78,15 +78,15 @@ And whereas the Federal Government is desirous of creating an enabling environme
 
 And whereas in furtherance of the above objectives and in its determination to provide a forum for public enlightenment and dialogue on and to limit controversy and confrontation over allegations of human rights violation by public officers and agencies and to reaffirm the sacred and inviolable nature of human and other fundamental rights.
 
-### PART I Establishment of the National Human Rights Commission, etc.
+## PART I Establishment of the National Human Rights Commission, etc.
 
-1. Establishment of the National Human Rights Commission
+### 1. Establishment of the National Human Rights Commission
 
 (1) There is hereby established a body to be known as the National Human Rights Commission (in this Act referred to as “the Commission”).
 
 (2) The Commission shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Governing Council of the Commission
+### 2. Governing Council of the Commission
 
 (1) There shall be for the Commission a Governing Council (in this Act referred to as “the Council”) which shall be responsible for the discharge of the functions of the Commission.
 
@@ -120,7 +120,7 @@ And whereas in furtherance of the above objectives and in its determination to p
 
 (4) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters contained therein.
 
-3. Tenure of office, etc.
+### 3. Tenure of office, etc.
 
 (1) A member of the Council, other than the executive secretary, shall hold office for a term of four years and may be re-appointed for one further term of four years and no more.
 
@@ -128,7 +128,7 @@ And whereas in furtherance of the above objectives and in its determination to p
 
 (3) Members of the Council shall be paid such allowances as may be determined by the President.
 
-4. Cessation of membership
+### 4. Cessation of membership
 
 (1) A member of the Council shall cease to hold office if—
 
@@ -144,9 +144,9 @@ And whereas in furtherance of the above objectives and in its determination to p
 
 (3) Where a vacancy occurs in the membership of the Council, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of his predecessor, so however that the successor shall represent the same interest and shall be appointed by the President.
 
-### PART II Functions and powers
+## PART II Functions and powers
 
-5. Functions of the Commission
+### 5. Functions of the Commission
 
 The Commission shall—
 
@@ -170,7 +170,7 @@ The Commission shall—
 
 (j) carry out all such other functions as are necessary or expedient for the performance of its functions under this Act.
 
-6. Powers of the Commission
+### 6. Powers of the Commission
 
 The Commission shall have power to—
 
@@ -178,9 +178,9 @@ The Commission shall have power to—
 
 (b) do such other things as are necessary or expedient for the performance of its functions under this Act.
 
-### PART III Staff
+## PART III Staff
 
-7. Executive secretary of the Commission
+### 7. Executive secretary of the Commission
 
 (1) There shall be for the Commission an Executive Secretary, who shall be the chief executive of the Commission and be appointed by the President, on the recommendation of the Attorney-General of the Federation.
 
@@ -190,7 +190,7 @@ The Commission shall have power to—
 
 (4) The executive secretary shall perform the functions of keeping the record of proceedings and decisions of the Council and such other functions as the Council may, from time to time, direct.
 
-8. Other staff of the Commission, etc.
+### 8. Other staff of the Commission, etc.
 
 (1) The Council shall have power to appoint directly, and either on transfer or on secondment from any public service in the Federation, such number of employees as may, in the opinion of the Council, be required to assist the Commission in the discharge of any of its functions under this Act, and shall have power to pay to persons so employed such remuneration (including allowances) as the Council may determine.
 
@@ -198,7 +198,7 @@ The Commission shall have power to—
 
 (3) The Council may engage such consultants and advisers as it may require for the proper and efficient discharge of the functions of the Commission.
 
-9. Staff regulations
+### 9. Staff regulations
 
 The Commission may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Commission and without prejudice to the generality of the foregoing, such regulations may provide for—
 
@@ -206,19 +206,19 @@ The Commission may, subject to the provisions of this Act, make staff regulation
 
 (b) appeals by such employees against dismissal or other disciplinary measures.
 
-10. Conditions of service
+### 10. Conditions of service
 
 The Commission shall, with the approval of the Attorney-General of the Federation, determine its conditions of service, including pensions and gratuities, as are appropriate for its employees.
 
-11. Pensions
+### 11. Pensions
 
 (1) It is hereby declared that service in the Commission is a scheduled service and shall be deemed to be pensionable under the Pensions Act and, accordingly, employees of the Commission shall in respect of their service in the Commission, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
 (2) Notwithstandingthe provisions of subsection (1) of this section, nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 
-### PART IV Financial provisions
+## PART IV Financial provisions
 
-12. Fund of the Commission
+### 12. Fund of the Commission
 
 (1) The Commission shall establish and maintain a fund which shall be applied towards the discharge of its functions under this Act.
 
@@ -230,13 +230,13 @@ The Commission shall, with the approval of the Attorney-General of the Federatio
 
 (c) all other sums accruing to the Commission by way of gifts, testamentary dispositions, endowments and contributions from philanthropic persons and organisations or otherwise however.
 
-13. Power to accept gifts
+### 13. Power to accept gifts
 
 (1) The Commission may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Commission shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Commission.
 
-14. Borrowing power, etc.
+### 14. Borrowing power, etc.
 
 (1) The Council may, with the consent or in accordance with any specific authority given by the Attorney-General of the Federation, borrow by way of loan or overdraft from any source approved by the Attorney-General of the Federation, such specified amount of money as may be required by the Commission for meeting its obligations and discharging its functions under this Act.
 
@@ -246,7 +246,7 @@ The Commission shall, with the approval of the Attorney-General of the Federatio
 
 (4) Subject to the provisions of the Land Use Act, and any special or general direction which the Attorney-General of the Federation may give in that behalf, the Council may acquire or lease any land required for its purpose under this Act.
 
-15. Annual estimates, accounts and audit
+### 15. Annual estimates, accounts and audit
 
 (1) The Council shall cause to be prepared, not later than 30th September in each year, an estimate of the expenditure and income of the commission during the next succeeding year and when prepared they shall be submitted, through the Attorney-General of the Federation, to the Federal Executive Council for approval.
 
@@ -254,21 +254,21 @@ The Commission shall, with the approval of the Attorney-General of the Federatio
 
 (3) The accounts of the Commission shall be audited by auditors appointed from the list of auditors and in accordance with the guidelines issued by the Auditor-General for the Federation and the fees of the auditors and the expenses for the audit generally shall be paid from the funds of the Commission.
 
-16. Annual reports
+### 16. Annual reports
 
 The Council shall, not later than six months after the end of each year, submit, through the Attorney-General of the Federation, to the President a report on the activities of the Commission and its administration during the immediately preceding year and shall include in the report the audited accounts of the Commission and the auditor’s comments thereon.
 
-### PART V Miscellaneous
+## PART V Miscellaneous
 
-17. Power of the Attorney-General of the Federation to give directives
+### 17. Power of the Attorney-General of the Federation to give directives
 
 Subject to the provisions of this Act, the Attorney-General of the Federation may give to the Council such directives of a general nature with regard to the exercise by the Council of its functions under this Act.
 
-18. Regulations
+### 18. Regulations
 
 The Attorney-General of the Federation may make such regulations as he deems to be necessary or expedient for giving full effect to the provisions of this Act.
 
-19. Interpretation
+### 19. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -278,11 +278,11 @@ In this Act, unless the context otherwise requires—
 
 “President” means the President of the Federal Republic of Nigeria.
 
-20. Short title
+### 20. Short title
 
 This Act may be cited as the National Human Rights Commission Act.
 
-SCHEDULE
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE COUNCIL, ETC.
 
@@ -324,7 +324,7 @@ Miscellaneous
 
 NATIONAL HUMAN RIGHTS COMMISSION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

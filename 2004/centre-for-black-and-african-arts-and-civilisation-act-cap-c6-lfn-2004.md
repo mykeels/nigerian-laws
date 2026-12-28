@@ -4,7 +4,7 @@ CAP. C6 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Centre for Black and African Arts and Civilization.
 
@@ -42,13 +42,13 @@ An Act to establish the Centre for Black and African Arts and Civilisation and a
 
 COMMENCEMENT [24th September, 1979]
 
-1. Establishment of the Centre for Black and African Arts and Civilization
+## 1. Establishment of the Centre for Black and African Arts and Civilization
 
 (1) There is hereby established a body to be known as the Centre for Black and African Arts and Civilization (in this Act referred to as "the Centre") which shall be a body corporate with perpetual succession and a common seal.
 
 (2) The affairs of the Centre shall be managed by a body to be known as the Centre for Black and African Arts and Civilization Management Board.
 
-2. Membership of the Board
+## 2. Membership of the Board
 
 The Board shall consist of a chairman and the following other members, that is to say-
 
@@ -72,7 +72,7 @@ The Board shall consist of a chairman and the following other members, that is t
 
 (j) three persons appointed for their significant contributions to or interest in cultural matters.
 
-3. Tenure and other matters relating to members
+## 3. Tenure and other matters relating to members
 
 (1) A member of the Board who is not a public officer shall be appointed by the President on the recommendation of the Minister and shall hold office on first appointment for a period of three years and shall be eligible for re-appointment for one further term of three years.
 
@@ -84,7 +84,7 @@ The Board shall consist of a chairman and the following other members, that is t
 
 (5) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters therein stated.
 
-4. Functions of the Centre
+## 4. Functions of the Centre
 
 (1) The Centre shall be a multi-disciplinary institution and shall, subject to this Act, have responsibility for the promotion of public interest in Black and African arts and civilization and for the preservation of such creative work of value-
 
@@ -122,7 +122,7 @@ donated to the Centre either directly or through the International Festival Comm
 
 (2) The Director shall be the chief executive officer of the Centre and shall be charged with the general responsibility for matters affecting the day-to-day management and operations of the Centre.
 
-6. Secretary and other staff of the Centre
+## 6. Secretary and other staff of the Centre
 
 (1) The Board may appoint a Secretary to the Centre who shall-
 
@@ -138,15 +138,15 @@ donated to the Centre either directly or through the International Festival Comm
 
 (c) to determine the conditions of service (including pensions and other retirement benefits) of such employees.
 
-7. Appointments and Establishments Committee
+## 7. Appointments and Establishments Committee
 
 The Board shall set up an Appointments and Establishments Committee consisting of not more than six members of the Board whose functions shall be to advise the Board on matters relating to the appointment (including appointments on promotion and transfer and confirmation of appointments), conditions of service, advancement, determination of appointment of, and other disciplinary measures against, employees holding or acting in any offices in the Centre.
 
-8. Power of the Minister to give directions
+## 8. Power of the Minister to give directions
 
 Subject to this Act, the Minister may give to the Board directions of a general nature or relating generally to particular matters, but not to any particular individual or case with regard to the exercise by the Board of its functions under this Act and it shall be the duty of the Board to comply with the directions.
 
-9. Financial provisions
+## 9. Financial provisions
 
 (1) The Board shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Centre.
 
@@ -166,15 +166,15 @@ Subject to this Act, the Minister may give to the Board directions of a general 
 
 (5) The Board shall, as soon as may be after the end of the financial year to which the accounts relate, cause the accounts of the Centre to be audited by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-10. Annual reports
+## 10. Annual reports
 
 The Board shall submit to the President not later than 30 June in each year a report of the activities of the Centre during the preceding financial year and shall include in the report a copy of the audited accounts of the Centre for that year and of the auditors' report thereon.
 
-11. Regulations
+## 11. Regulations
 
 The Minister may, with the approval of the President, make regulations generally for the purpose of giving effect to the provisions of this Act.
 
-12. Power to make rules
+## 12. Power to make rules
 
 The Board may, with the approval of the Minister, make rules in respect of any of its functions under this Act; and without prejudice to the generality of the foregoing, the Board may make rules-
 
@@ -182,7 +182,7 @@ The Board may, with the approval of the Minister, make rules in respect of any o
 
 (b) for preserving order within the Centre and preventing damage to property therein.
 
-13. Interpretation
+## 13. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -196,11 +196,13 @@ In this Act, unless the context otherwise requires-
 
 "The Minister" means the Minister charged with responsibility for cultural matters.
 
-14. Short title
+## 14. Short title
 
 This Act may be cited as the Centre for Black and African Arts and Civilization Act.
 
-SCHEDULE [Section 3 (5).]
+## Schedule
+
+[Section 3 (5).]
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE BOARD
 
@@ -240,7 +242,7 @@ Miscellaneous
 
 10. Any member of the Board or a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or committee shall disclose such interest and shall not vote on any question relating to the contract orarrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

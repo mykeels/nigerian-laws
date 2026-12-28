@@ -4,7 +4,7 @@ CAP. N4 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the National Agricultural Land Development Authority.
 
@@ -40,7 +40,7 @@ Staff of the Authority
 
 Financial provisions
 
-SCHEDULE
+### Schedule
 
 Proceedings of the Board
 
@@ -50,11 +50,11 @@ An Act to establish a National Agricultural Land Development Authority to provid
 
 [7th May, 1992] [Commencement.]
 
-1. Establishment of the National Agricultural Land Development Authority
+## 1. Establishment of the National Agricultural Land Development Authority
 
 There is hereby established in the Presidency an authority to be known as the National Agricultural Land Development Authority (in this Act referred to as "the Authority") which shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Membership of the Governing Board
+## 2. Membership of the Governing Board
 
 (1) The management of the Authority established by section I of this Act shall be vested in a Governing Board (in this Act referred to as "the Board") which shall consist of a chairman and the following other members, that is-
 
@@ -76,7 +76,7 @@ There is hereby established in the Presidency an authority to be known as the Na
 
 (2) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-3. Objects of the Authority
+## 3. Objects of the Authority
 
 Subject to this Act, the objectives of the Authority shall be to-
 
@@ -98,19 +98,19 @@ Subject to this Act, the objectives of the Authority shall be to-
 
 (i) institute strategic land use planning schemes to deal with major allocation problems including the creation and location of forest and grazing reserves and other areas with restricted use, and the re-location of population, should this be necessitated by localised population explosion, pressure or national disasters.
 
-4. Tenure of office of members
+## 4. Tenure of office of members
 
 (1) The chairman of the Board shall hold office for a period of three years and shall be eligible for re-appointment for a further period of three years and no more.
 
 (2) Subject to the provisions of subsection (1) of this section, a member of the Board other than an ex-officio member shall, subject to the pleasure of the President, hold office for a period of three years from the date of his appointment and shall be eligible for re-appointment for a further term of three years and no more.
 
-5. Removal from office of members of the Board
+## 5. Removal from office of members of the Board
 
 (1) The President may, at any time, remove any member of the Board from office if the Minister is of the opinion that it is not in the interest of the Board for the member to continue in office and shall notify the member in writing to that effect.
 
 (2) Where the Board is satisfied that the continued presence on the authority of any member is not in the interest of the nation or the interest of the Board it may recommend to the President that the member concerned be removed from his office; and if the President, after making such inquiries as he considers necessary, approves of the recommendation he may in writing declare the office of the member vacant.
 
-6. Functions of the Board
+## 6. Functions of the Board
 
 Without prejudice to the provisions of section 3 of this Act, the Board, shall subject to the overriding guiding rule that land is owned by the community and is being developed by members of the community on its behalf-
 
@@ -144,7 +144,7 @@ provided such services are on a commercial basis;
 
 (n) engage in any other up-stream or down-stream activity which, in the opinion of the Board are incidental to or necessary for the attainment of the objectives of the Authority,
 
-7. Power of the Board
+## 7. Power of the Board
 
 The Board shall have power to-
 
@@ -158,7 +158,7 @@ The Board shall have power to-
 
 (e) enforce the provisions of section 6 of this Act and grant approval for any land development programme proposal if it is satisfied that such development does not offend the provisions of this section.
 
-8. Duty to liaise with relevant institutions
+## 8. Duty to liaise with relevant institutions
 
 In the discharge of its functions under this Act, the Board shall liaise with the universities, relevant research institutes, Federal and State Ministries and agencies as well as relevant Local Government Departments and agencies for co-operation and assistance in furtherance of the Authority's functions as specified in this Act, in such a manner as to avoid duplication of functions.
 
@@ -168,7 +168,7 @@ Lands for development by the Authority shall be donated by the State Governments
 
 Staff of the Authority
 
-10. Executive secretary and other staff of the Authority
+## 10. Executive secretary and other staff of the Authority
 
 (1) There shall be appointed for the Authority an executive secretary who shall be the chief executive of the Authority.
 
@@ -182,7 +182,7 @@ Staff of the Authority
 
 (6) The Board may appoint such other employees to assist the executive secretary in the exercise of his functions under this Act.
 
-11. Conditions of service in the Authority
+## 11. Conditions of service in the Authority
 
 (1) The appointment of the staff of the Authority shall be governed, mutatis mutandis, by the general terms and conditions of service as the Board may, after consultation with the Federal Civil Service Commission, determine.
 
@@ -196,7 +196,7 @@ Staff of the Authority
 
 (4) Staff regulations made under subsection (2) of this section, shall not have effect until it has been approved by the Board and when so approved, the Board shall cause them to be brought to the notice of all affected persons.
 
-12. Pensions
+## 12. Pensions
 
 (1) Service in the Authority shall be approved service for the purpose of the Pensions Act and, accordingly, officers and other persons employed in the Authority shall be entitled to pensions, gratuities and other benefits as are prescribed thereunder.
 
@@ -204,7 +204,7 @@ Staff of the Authority
 
 (3) For the purpose of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Authority and not by any other person or authority.
 
-13. Establishment, etc., of the State Agricultural Land Development and the Federal Capital Territory Land Development Advisory Committees
+## 13. Establishment, etc., of the State Agricultural Land Development and the Federal Capital Territory Land Development Advisory Committees
 
 (1) There shall be established to assist the Authority in each State of the Federation and the Federal Capital Territory, Abuja, a State Agricultural Land Development Advisory Committee and the Federal Capital Territory Land Development Advisory Committee (in this Act referred to as the "State Advisory Committee").
 
@@ -244,13 +244,13 @@ Staff of the Authority
 
 (d) advising generally on the most effective ways of implementing the Authority's programmes taking into consideration the socio-political peculiarities of each State without detriment to the policy objectives of the Authority.
 
-14. Establishment of State Directorates
+## 14. Establishment of State Directorates
 
 (1) There shall be established in each State of the Federation and the Federal Capital Territory, Abuja, a State and Federal Capital Territory Directorate of the Authority (in this Act referred to as "the State Directorate").
 
 (2) Each State Directorate shall be headed by a director who shall be responsible for implementing the Authority's programmes in its area of jurisdiction.
 
-15. Establishment and membership of the Local Government Project Implementation Advisory Panels
+## 15. Establishment and membership of the Local Government Project Implementation Advisory Panels
 
 (1) There is hereby established for each Local Government Area of a State and the Area Councils of the Federal Capital Territory, Abuja, a Local Government Project Implementation Advisory Panel (in this Act referred to as "the Panel") which shall be subject to the control of the Authority.
 
@@ -338,7 +338,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Agricultural Land Development Authority Act.
 
-SCHEDULE [Section 2 (2).]
+## Schedule
+
+[Section 2 (2).]
 
 Proceedings of the Board
 
@@ -366,7 +368,7 @@ Miscellaneous
 
 11. The validity of any proceeding of the Board shall not be affected by any vacancy in the membership of the Board or by any defect in the appointment of a member of the Board or by reason that any person not entitled to do so took part in the proceedings of the Board.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

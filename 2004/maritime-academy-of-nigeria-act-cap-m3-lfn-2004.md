@@ -4,7 +4,7 @@ CAP. M3 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Establishment of the Maritime Academy of Nigeria
 
@@ -52,7 +52,7 @@ Miscellaneous and supplementary
 
 19. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Council
 
@@ -62,9 +62,9 @@ An Act, amongst other things, to establish the Maritime Academy of Nigeria to pr
 
 [20th April, 1988] [Commencement.)
 
-Establishment of the Maritime Academy of Nigeria
+## Establishment of the Maritime Academy of Nigeria
 
-1. Establishment of the Maritime Academy of Nigeria
+## 1. Establishment of the Maritime Academy of Nigeria
 
 (1) There is hereby established a body to be known as the Maritime Academy of Nigeria (in this Act referred to as "the Academy") which shall have the functions assigned to it by this Act.
 
@@ -90,7 +90,7 @@ Establishment of the Maritime Academy of Nigeria
 
 (i) such other educational units or departments or variations of the above as may,subject to this Act, be established from time to time by the Governing Council.
 
-2. Governing Council of the Academy and membership
+## 2. Governing Council of the Academy and membership
 
 (1) The affairs and running of the Academy shall vest in the Governing Council of the Academy (in this Act referred to as "the Council").
 
@@ -130,7 +130,7 @@ Establishment of the Maritime Academy of Nigeria
 
 (5) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters therein metioned.
 
-3. Functions of the Academy
+## 3. Functions of the Academy
 
 The functions of the Academy shall be-
 
@@ -140,7 +140,7 @@ The functions of the Academy shall be-
 
 (c) to provide such other forms of instructions as the Academy may, from time to time, decide to undertake.
 
-4. Powers of the Council
+## 4. Powers of the Council
 
 (1) For the carrying out of the functions of the Academy as specified in this Act, the Council shall have power to--
 
@@ -158,7 +158,7 @@ The functions of the Academy shall be-
 
 (2) Notwithstanding any other provision of this Act, the Council may only establish additional educational units within the Academy with the prior approval of the Minister.
 
-5. Powers of the Academy
+## 5. Powers of the Academy
 
 (1) For the carrying out of its functions as specified in this Act the Academy shall have power-
 
@@ -184,7 +184,7 @@ The functions of the Academy shall be-
 
 (h) to undertake any other activity appropriate for a maritime academy of the highest standard.
 
-6. Establishment of Academic Board
+## 6. Establishment of Academic Board
 
 (1) There shall be established an Academic Board which shall be responsible for the general direction and management of academic matters and other subjects referred to it from time to time by the Council.
 
@@ -206,7 +206,7 @@ Staff of the Academy
 
 (3) The Rector shall hold office for four years in the first instance and shall be eligible for reappointment for only one further term of four years subject to the approval of the President, Commander-in-Chief of the Armed Forces on the recommendation of the Minister.
 
-8. Appointment of other staff of the Academy
+## 8. Appointment of other staff of the Academy
 
 (1) Thereshall be appointed by the Council the following officers of the Academy, that is-
 
@@ -236,7 +236,7 @@ Staff of the Academy
 
 (8) There may be appointed from time to time by the Council such other staff as may be required for the purposes of the efficient performance of the functions conferred on the Academy under or pursuant to this Act.
 
-9. Pensions
+## 9. Pensions
 
 (1) It is hereby declared that service in the Academy shall be approved service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in the Academy shall in respect of their service in the Academy be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder, so however, that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
@@ -244,7 +244,7 @@ Staff of the Academy
 
 Financial provisions
 
-10. Establishment of fund of the Academy
+## 10. Establishment of fund of the Academy
 
 (1) The Academy shall establish and maintain a fund which shall be applied towards the promotion of the objectives specified in this Act.
 
@@ -256,13 +256,13 @@ Financial provisions
 
 (c) all other sums accruing to the Academy by way of gifts, testamentary disposition and endowments or contributions from philanthropic persons or organisations or otherwise howsoever.
 
-11. Power to accept gifts
+## 11. Power to accept gifts
 
 (1) The Academy may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Academy shall not accept any gift if the conditions attached by the person or organisation making the gift to the acceptance thereof are inconsistent with the aims and objectives of the Academy.
 
-12. Borrowing power
+## 12. Borrowing power
 
 (1) The Council may with the consent or in accordance with any general authority given by the Minister borrow by way of loan or overdraft from any source any moneys required by the Academy for meeting its obligations and discharging its functions under this Act.
 
@@ -270,7 +270,7 @@ Financial provisions
 
 (3) The Council may invest any surplus funds of the Academy in securities prescribed by the Trustee Investment Act or such other securities as may from time to time be approved by the Minister.
 
-13. Annual estimates, accounts and audit
+## 13. Annual estimates, accounts and audit
 
 (1) The Council shall cause to be prepared not later than six months before the end of each financial year or such other time as the Minister may direct, an estimate of the expenditure and income of the Academy during the next succeeding financial year and when prepared they shall be submitted through the Minister for approval by the President.
 
@@ -282,11 +282,11 @@ Financial provisions
 
 Miscellaneous and supplementary
 
-14. Annual reports
+## 14. Annual reports
 
 The Council shall, not later than six months after the end of each financial year, submit through the Minister to the President, a report on the activities of the Academy and its administration during the immediately preceding year and shall include in such report the audited accounts of the Academy and the auditor's comments thereon.
 
-15. Staff regulations
+## 15. Staff regulations
 
 (1) The Academy may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Academy and, without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -300,7 +300,7 @@ and until such regulations are made, any instrument relating to the conditions o
 
 (3) Staff regulations and the Accounting Manual made under subsections (I) and (2) of this section shall not have effect until approved by the Minister, and when so approved they need not be published in the Federal Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may from time to time determine.
 
-16. Discipline of students
+## 16. Discipline of students
 
 (1) Subject to the provisions of this section, where it appears to the Rector that any student of the Academy has been guilty of misconduct, the Rector may, without prejudice to any other disciplinary powers conferred on him by rules made pursuant to this Act, direct-
 
@@ -328,7 +328,7 @@ and until such regulations are made, any instrument relating to the conditions o
 
 Without prejudice to the provisions of the Land Use Act, the Academy shall not dispose of or charge any interest vested in it relating to any land except with the prior written consent, either general or special, of the Minister charged with responsibility for matters relating to Federal lands.
 
-18. Interpretation
+## 18. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -348,11 +348,11 @@ In this Act, unless the context otherwise requires-
 
 "student" means a person in statu pupillari at the Academy and includes a cadet.
 
-19. Short title
+## 19. Short title
 
 This Act may be cited as the Maritime Academy of Nigeria Act.
 
-SCHEDULE
+## Schedule
 
 Supplementary provisions relating to the Council
 
@@ -394,7 +394,7 @@ S. Members of the Council who are not public officers shall be paid out of money
 
 MARITIME ACADEMY OF NIGERIA ACT
 
-SUBSIDIARYLEGISLATION
+## Subsidiarylegislation
 
 NoSubsidiary Legislation
 

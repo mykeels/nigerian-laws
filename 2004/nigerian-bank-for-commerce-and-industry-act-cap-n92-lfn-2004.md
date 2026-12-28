@@ -4,7 +4,7 @@ CAP. N92 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Nigerian Bank for Commerce and Industry.
 
@@ -42,7 +42,7 @@ ARRANGEMENT OF SECTIONS
 
 18. Short title.
 
-SCHEDULE
+### Schedule
 
 Provisions relating to the Board
 
@@ -54,13 +54,13 @@ An Act to establish the Nigerian Bank for Commerce and Industry to provide capit
 
 [2nd April, 1973] [Commencement.]
 
-1. Establishment of the Nigerian Bank for Commerce and Industry
+## 1. Establishment of the Nigerian Bank for Commerce and Industry
 
 (1) There is hereby established a bank to be called the Nigerian Bank for Commerce and Industry (in this Act referred to as "the Bank") which shall be a body corporate with perpetual succession.
 
 (2) The Bank shall have power to sue and be sued in its own name and may for the purposes of its functions, acquire, hold or dispose of property (whether movable or immovable) and shall have a common seal.
 
-2. Functions
+## 2. Functions
 
 (1) The principal functions of the Bank shall be to-
 
@@ -74,7 +74,7 @@ An Act to establish the Nigerian Bank for Commerce and Industry to provide capit
 
 (3) Any liabilities of the Bank which may be incurred in connection with the exercise of its powers under subsection (2) (a) of this section shall be rediscountable with the Central Bank.
 
-3. Board of directors
+## 3. Board of directors
 
 (1) There shall be a Board of directors of the Bank (in this Act referred to as "the Board") which shall, subject to the general directives of the Minister, be responsible for the overall policy and general management of the Bank.
 
@@ -110,7 +110,7 @@ An Act to establish the Nigerian Bank for Commerce and Industry to provide capit
 
 (b) in subsection (2) (e) ofthis section to "the minority shareholders", is a reference to the shareholders of the Bank apart from the Government.
 
-4. Managing director and other officers and servants of the Bank
+## 4. Managing director and other officers and servants of the Bank
 
 (1) There shall be an official of the Bank who shall be called the managing director and who shall be the chief executive of the Bank responsible for the day-to-day management and operations of the Bank.
 
@@ -120,7 +120,7 @@ An Act to establish the Nigerian Bank for Commerce and Industry to provide capit
 
 (4) The Board may, subject to the provisions of this Act appoint such other persons to be officers and servants of the Bank as may appear to it to be expedient and necessary for the efficient management of the business of the Bank.
 
-5. Capital
+## 5. Capital
 
 (1) The capital of the Bank shall consist of equity and loan capital.
 
@@ -134,7 +134,7 @@ An Act to establish the Nigerian Bank for Commerce and Industry to provide capit
 
 (6) The loan capital of the Bank shall be provided by the Government and other shareholders as aforesaid in such amount and upon such terms and conditions as may be determined by the Board with the approval of the Minister.
 
-6. General reserve Fund
+## 6. General reserve Fund
 
 (1) The Bank shall establish a general reserve fund to which shall be allocated from the net profits of the Bank at the end of each financial year and before any dividend is declared-
 
@@ -144,7 +144,7 @@ An Act to establish the Nigerian Bank for Commerce and Industry to provide capit
 
 (2) The net profits of the Bank for each financial year shall be determined by the Bank after meeting all current expenditure for that year and after making all such provisions as it thinks fit for bad and doubtful debts, depreciation of assets, contributions to staff and superannuation fund and all other contingencies.
 
-7. Borrowing power
+## 7. Borrowing power
 
 (1) The Bank may with the approval of the Minister borrow by way of loan from any sources any moneys required by the Bank for meeting its obligations and discharging the functions of the Bank under this Act.
 
@@ -154,7 +154,7 @@ An Act to establish the Nigerian Bank for Commerce and Industry to provide capit
 
 (4) The Government may guarantee in such manner and upon such terms and conditions as it may think fit the redemption and the repayment of any interest on any debenture stocks issued by the Bank on temporary loans raised by the Bank.
 
-8. Funds of the Bank
+## 8. Funds of the Bank
 
 Without prejudice to section 6 of this Act, the Bank shall maintain a fund which shall consist of-
 
@@ -164,7 +164,7 @@ Without prejudice to section 6 of this Act, the Bank shall maintain a fund which
 
 and from such fund there shall be defrayed all general expenses incurred by the Bank; and the Bank shall submit to the Minister not later than three months before the end of each financial year estimates of its expenditure and income (which shall exclude payments to the Bank out of monies provided by the Government) relating to the next following financial year.
 
-9. Auditing of accounts
+## 9. Auditing of accounts
 
 (1) The Bank shall as soon as may be after the end of the financial year to which the accounts relate cause its accounts to be audited by auditors from the list of auditors and in accordance with guidelines supplied by the Auditor-General for the Federation.
 
@@ -174,7 +174,7 @@ and from such fund there shall be defrayed all general expenses incurred by the 
 
 (b) detailed observations and recommendations of the auditors on all aspects of the operations of the business of the Bank for that year.
 
-10. Records and annual reports
+## 10. Records and annual reports
 
 (1) The Bank shall keep proper accounts and proper records of accounts and shall prepare in respect of each financial year a statement of account in such form as the Minister may direct, being such form which shall conform with the best commercial standards.
 
@@ -182,11 +182,11 @@ and from such fund there shall be defrayed all general expenses incurred by the 
 
 (3) The report shall include the report of the audited accounts of the Bank for that year and a copy of the auditors' reports on the accounts, and shall be presented to the President by the Minister so soon after the receipt thereof as it may be convenient.
 
-11. Offices and branches
+## 11. Offices and branches
 
 The Bank shall have its head office in Lagos and may, subject to the approval of the Minister, open branches in other parts of Nigeria and appoint agents and correspondents in accordance with the decisions of the Board.
 
-12. Regulations
+## 12. Regulations
 
 The Board may, with the approval of the Minister, make such regulations as may be necessary for giving effect to the provisions of this Act; and in particular, without prejudice to the generality of the foregoing, it may make regulations-
 
@@ -202,7 +202,7 @@ The Board may, with the approval of the Minister, make such regulations as may b
 
 (f) prescribing such other matters as may be incidental or supplemental to the functions of the Bank under this Act.
 
-13. Rules
+## 13. Rules
 
 (1) Unless a contrary intention appears, anything required to be prescribed under this Act shall be prescribed by the Board with the approval of the Minister.
 
@@ -214,21 +214,21 @@ The Board may, with the approval of the Minister, make such regulations as may b
 
 (c) the provision and maintenance of any superannuation scheme (whether contributory or not) and such other funds as the Bank may at its discretion determine.
 
-14. Bye-laws
+## 14. Bye-laws
 
 Notwithstanding the foregoing provisions of this Act, the Board may, with the approval of the Minister, make bye-laws for the good order and management of the Bank and any such bye-law shall be authenticated by the Bank's seal.
 
-15. Exemptions
+## 15. Exemptions
 
 (1) The Board shall be exempt from the payment of tax and the provisions of any enactment relating to taxation of companies shall not apply to the Board.
 
 (2) The provisions of the Banks and Other Financial Institutions Act shall not apply to the Bank and section 51 (1) thereof shall be construed accordingly.
 
-16. Restriction as to publication of instruments
+## 16. Restriction as to publication of instruments
 
 For the avoidance of doubt, it shall be necessary for any instrument made under this Act to be published in the Federal or any other Gazette, but where the provisions of any instrument may affect the interest of any person or group of persons, the Board shall bring any information contained thereunder to the notice of the persons affected in such manner (including publication thereof in the Federal or any State Gazette) as the Board may direct.
 
-17. Interpretation
+## 17. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -244,11 +244,13 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister of Finance.
 
-18. Short title
+## 18. Short title
 
 This Act may be cited as the Nigerian Bank for Commerce and Industry Act.
 
-SCHEDULE [Section 3 (5).]
+## Schedule
+
+[Section 3 (5).]
 
 Provisions relating to the Board
 
@@ -280,7 +282,7 @@ Provisions relating to the Board
 
 (b) by any defect in the appointment of a member of the Board; or (c) by reason that a person not entitled to do so took part in the proceedings of the Board.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

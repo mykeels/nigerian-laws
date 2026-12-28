@@ -4,7 +4,7 @@ CAP. N18 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -72,7 +72,7 @@ Miscellaneous
 
 22. Power to obtain information
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Board
 
@@ -82,17 +82,17 @@ An Act to establish the National Commission for Mass Literacy, Adult and Non-For
 
 [25th June, 1990] [Commencement. J
 
-### PART I
+## PART I
 
-Establishment, etc., of the National Commission for Mass Literacy, Adult and Non-Formal Education, etc.
+### Establishment, etc., of the National Commission for Mass Literacy, Adult and Non-Formal Education, etc.
 
-1. Establishment of the National Commission for Mass Literacy, Adult and Non-Formal Education
+### 1. Establishment of the National Commission for Mass Literacy, Adult and Non-Formal Education
 
 (1) There is hereby established a body to be known as the National Commission for Mass Literacy, Adult and Non-Formal Education (in this Act referred to as "the Commission").
 
 (2) The Commission shall be a body corporate with perpetual succession and common seal and may sue and be sued in its corporate name.
 
-2. Establishment of the Governing Board of the Commission
+### 2. Establishment of the Governing Board of the Commission
 
 (1) There is hereby established for the Commission a Governing Board which shall provide the general policy guidelines for the day-to-day administration of the Commission and shall comprise-
 
@@ -134,11 +134,11 @@ Establishment, etc., of the National Commission for Mass Literacy, Adult and Non
 
 (3) The provisions contained in the Schedule to this Act shall have effect with respect to the tenure of office of members, proceedings of the Board and the other matters mentioned therein.
 
-### PART II
+## PART II
 
-Functions of the Commission
+### Functions of the Commission
 
-3. Functions of the Commission
+### 3. Functions of the Commission
 
 (1) The Commission shall-
 
@@ -196,7 +196,7 @@ Functions of the Commission
 
 (3) The Commission may delegate any of the functions of the Commission specified in subsection (1) of this section to any of the Centres established pursuant to section 12 of this Act.
 
-4. Powers of the Commission
+### 4. Powers of the Commission
 
 The Commission shall have power-
 
@@ -204,17 +204,17 @@ The Commission shall have power-
 
 (b) to acquire, purchase, hold and dispose of any movable property.
 
-5. Power to accept gifts
+### 5. Power to accept gifts
 
 (1) The Commission may accept any gift, grant or donation from any person upon such terms and conditions, if any, as may be specified by the person making the gift, grant or donation.
 
 (2) The Commission shall not accept any gift, grant or donation under subsection (1) of this section if the conditions attached thereto are inconsistent with the functions of the Commission under this Act.
 
-6. Directives by the Minister to the Commission
+### 6. Directives by the Minister to the Commission
 
 Subject to this Act, the Minister may give to the Commission directives of a general nature or specific directives relating generally to a particular matter with regard to the carrying out of the functions of the Commission under this Act and it shall be the duty of the Commission to comply with such directives.
 
-### PART III
+## PART III
 
 Staff of the Commission
 
@@ -240,7 +240,7 @@ Staff of the Commission
 
 (2) For the purposes of the application of the provisions of the Pensions Act any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Commission and not by any other person or authority.
 
-### PART IV
+## PART IV
 
 Financial Provisions
 
@@ -274,15 +274,15 @@ Financial Provisions
 
 (2) The Commission shall keep proper accounts in respect of each year (and proper records in relation thereto) and shall cause its accounts to be audited within six months after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-### PART V
+## PART V
 
-Establishment of the National Centre for Mass Literacy, Adult and Non-Formal Education, etc.
+### Establishment of the National Centre for Mass Literacy, Adult and Non-Formal Education, etc.
 
-12. Establishment of the National Centre for Mass Literacy, Adult and Non-Formal Education
+### 12. Establishment of the National Centre for Mass Literacy, Adult and Non-Formal Education
 
 There shall, in addition to the centre already in existence in Kano, be established, from time to time, on the basis of proven need, centres each to be known as National Centre for Mass Literacy, Adult and Non-Formal Education (in this Act referred to as "the Centre") which shall be part of the Commission and be subject to its control.
 
-13. Objectives of the Centre
+### 13. Objectives of the Centre
 
 The objectives of each Centre shall, subject to section 3 of this Act, be to-
 
@@ -312,7 +312,7 @@ The objectives of each Centre shall, subject to section 3 of this Act, be to-
 
 (j) perform such other functions as may be delegated to it, from time to time, by the Commission under section 3 (3) of this Act.
 
-14. Governing Board of the Centre
+### 14. Governing Board of the Centre
 
 (1) There shall be for the Centre a governing board (in this Act referred to as "the Board") which shall-
 
@@ -352,7 +352,7 @@ The objectives of each Centre shall, subject to section 3 of this Act, be to-
 
 (4) The Board shall, subject to any direction by the Commission, regulate its own proceedings.
 
-15. Fund of the Centre
+### 15. Fund of the Centre
 
 (1) Each Centre shall be funded by monies received from the Commission and such other sums as may accrue to the Centre from any other source.
 
@@ -360,13 +360,13 @@ The objectives of each Centre shall, subject to section 3 of this Act, be to-
 
 (3) There shall be paid from the fund established pursuant to subsection (2) of this section all the expenses incurred by the Centre.
 
-16. Secretary and other employees of the Centre
+### 16. Secretary and other employees of the Centre
 
 (1) There shall be, for each Centre, a secretary who shall be appointed by the Minister, and such other employees, as may be required, to be appointed by the Centre, for carrying out the functions of the Centre under this Part of this Act.
 
 (2) The secretary and other employees of the Centre shall hold office on such terms and conditions as may be set out in their letters of appointment.
 
-17. Meaning of certain words used in this Part
+### 17. Meaning of certain words used in this Part
 
 In this Part of this Act, unless the context otherwise provides-
 
@@ -376,7 +376,7 @@ In this Part of this Act, unless the context otherwise provides-
 
 "member" means a member of the Board of each Centre and includes the chairman.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
@@ -394,7 +394,7 @@ The Commission shall prepare and submit to the President through the Minister, n
 
 (2) It shall be the duty of any person required to furnish information pursuant to sub- section (1) of this section to comply with the notice within a reasonable period of time.
 
-20. Regulations
+### 20. Regulations
 
 The Board of the Commission may, with the approval of the Minister, make regulations for the purposes of this Act.
 
@@ -416,7 +416,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Commission for Mass Literacy, Adult and Non-Formal Education Act.
 
-SCHEDULE [Section 2 (3).]
+## Schedule
+
+[Section 2 (3).]
 
 Supplementary provisions relating to the Board
 
@@ -460,7 +462,7 @@ Miscellaneous
 
 8. A member of the Board or of a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or the committee shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 NoSubsidiary Legislation
 

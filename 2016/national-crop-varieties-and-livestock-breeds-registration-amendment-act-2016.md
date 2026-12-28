@@ -2,7 +2,7 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act amends the National Crop Varieties and Livestock Breeds (Registration. Etc.) Act. Cap. N27, Laws of the Federation of Nigeria, 2004 by reviewing the penalties imposed under the Act.
 

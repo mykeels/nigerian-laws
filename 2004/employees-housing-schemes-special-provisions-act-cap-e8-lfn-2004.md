@@ -4,7 +4,7 @@ CAP. E8 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Provision of housing schemes for employees made obligatory in certain cases.
 
@@ -44,7 +44,7 @@ An Act to make it obligatory for every employer of labour so designated by order
 
 [20th August, 1979] [Commencement.]
 
-1. Provision of housing scheme for employees made obligatory in certain cases
+## 1. Provision of housing scheme for employees made obligatory in certain cases
 
 (1) Every designated employer (whether corporate or unincorporate ) shall, not later than six months after the requisite order is made as provided in this section, submit for the consideration of the Minister, proposals for the establishment of a housing scheme for his employees in respect of each State in the Federation (or such number of States as may be applicable in his case) in accordance with the following provisions of this Act.
 
@@ -56,7 +56,7 @@ An Act to make it obligatory for every employer of labour so designated by order
 
 (3) For the purposes of this Act, "provision of housing scheme" includes provision, on a rental basis, of separate dwellings or of blocks of flats for employees.
 
-2. Housing scheme to conform to prescribed standards, etc.
+## 2. Housing scheme to conform to prescribed standards, etc.
 
 (1) Without prejudice to the other provisions of this section, every housing scheme under this Act shall conform to such standards as may be prescribed.
 
@@ -66,7 +66,7 @@ An Act to make it obligatory for every employer of labour so designated by order
 
 [Cap. T14.]
 
-3. Processing of proposals, etc.
+## 3. Processing of proposals, etc.
 
 (1) The Minister shall, not later than three months after receipt of proposals made pursuant to section 1 of this Act-
 
@@ -76,7 +76,7 @@ An Act to make it obligatory for every employer of labour so designated by order
 
 (2) Where a proposal is rejected in its entirety, the Minister shall set out the reasons for such rejection and the designated employer concerned shall, not later than three months after such rejection is notified to him, submit fresh proposals which conform in all respects to prescribed standards to the Minister and the provisions of subsection (1) of this section shall apply accordingly.
 
-4. Power to provide furniture
+## 4. Power to provide furniture
 
 (1) A designated employer may fit out, furnish and supply any unit erected or acquired by him with all requisite furniture, fittings and conveniences and may sell or supply under a hire-purchase agreement, furniture to the occupants of units provided by the employer concerned.
 
@@ -84,7 +84,7 @@ An Act to make it obligatory for every employer of labour so designated by order
 
 [Cap. H4.]
 
-5. Power to grant exemptions
+## 5. Power to grant exemptions
 
 Notwithstandingany other provision of this Act, the Minister, with the prior approval of the President, may by order published in the Federal Gazette exempt any person from the provision of this Act where he is satisfied that-
 
@@ -94,7 +94,7 @@ Notwithstandingany other provision of this Act, the Minister, with the prior app
 
 (c) the nature of the trade or business of a person is such that the person has or would normally have an unusually disproportionate number of seasonal or temporary employees in his employment.
 
-6. Establishment of National Housing Facilitation Council
+## 6. Establishment of National Housing Facilitation Council
 
 (1) There shall be established a body to be known as the National Housing Facilitation Council which shall advise the Minister on the implementation of the provisions of this Act and discharge any other functions conferred on it by this Act.
 
@@ -116,7 +116,7 @@ Notwithstandingany other provision of this Act, the Minister, with the prior app
 
 (3) Members of the Council (not being public officers) shall hold office for three years and shall be eligible for re-appointment for one further period of three years.
 
-7. Proceedings of the Council
+## 7. Proceedings of the Council
 
 (1) The quorum for meetings of the Council shall be five, at least two of whom shall be members appointed under paragraphs (e), (f) and (g) of subsection (2) of section 6 of this Act.
 
@@ -128,7 +128,7 @@ Notwithstandingany other provision of this Act, the Minister, with the prior app
 
 (5) The administrative expenses of the Council shall be borne by the Federal Government.
 
-8. State Committee
+## 8. State Committee
 
 (1) There shall be established for each State in the Federation, a State Committee of the National Housing Facilitation Council, which shall carry out in the State for which the Committee is established, such duties as may be conferred on it by or pursuant to this Act or as may, from time to time, be delegated to it by the Council.
 
@@ -150,19 +150,19 @@ Notwithstandingany other provision of this Act, the Minister, with the prior app
 
 (3) The provisions of section 7 of this Act shall apply mutatis mutandis to the proceedings of a State Committee and the other matters therein mentioned.
 
-9. Periodical review of housing conditions
+## 9. Periodical review of housing conditions
 
 (1) It shall be the duty of every State Committee to consider housing conditions in the State concerned and the needs of that State with respect to the provision of further schemes under this Act, and for that purpose to review the information which has been brought to its notice, either as a result of inspections and surveys carried out by the Committee or otherwise, and as often as occasion arises to prepare and submit to the Council proposals for the provision of new schemes.
 
 (2) It shall be the duty of the Council to consider every proposal submitted to it under subsection (1) of this section and as often as occasion arises (or where notice has been given to it by the Minister, within three months) to prepare and submit to the Minister proposals for the provision of housing schemes in the States.
 
-10. Power to obtain information, etc.
+## 10. Power to obtain information, etc.
 
 (1) For the purposes of this Act, the secretary to the Council may by notice in writing addressed to or served on any designated employer, require that employer to furnish in such form as he may direct, information on such matters as may be specified by him.
 
 (2) A designated employer required to furnish information pursuant to subsection (1) of this section, shall within 42 days of the notice comply with the notice.
 
-11. Penalty for false information, etc.
+## 11. Penalty for false information, etc.
 
 (1) If any designated employer required to furnish information under section 10 of this Act fails to do so, such employer shall be guilty of an offence and liable on conviction-
 
@@ -178,11 +178,11 @@ Notwithstandingany other provision of this Act, the Minister, with the prior app
 
 (b) in the case of a body corporate, to a fine of not less than N5,000.
 
-12. Penalty for non-compliance with section 1 or 3
+## 12. Penalty for non-compliance with section 1 or 3
 
 Any designated employer who fails to comply with section 1 or 3 of this Act shall be guilty of an offence and liable on conviction to a fine of Nl00 for every day or part thereof that the offence continues.
 
-13. Offences by bodies corporate and unincorporate
+## 13. Offences by bodies corporate and unincorporate
 
 Where an offence under this Act is committed by a body corporate or firm or other association of individuals-
 
@@ -194,7 +194,7 @@ Where an offence under this Act is committed by a body corporate or firm or othe
 
 (d) every person who was purporting to act in any such capacity as aforesaid, shall severally be guilty of that offence and liable to be prosecuted and punished for the offence in like manner as if he had himself committed the offence in an individual capacity, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-14. Regulations
+## 14. Regulations
 
 Subject to the provisions of any other enactment or law in that behalf, the President may make regulations generally for the purposes of this Act; and without prejudice to the generality of the foregoing, such regulations may make provision with respect to-
 
@@ -214,7 +214,7 @@ Subject to the provisions of any other enactment or law in that behalf, the Pres
 
 (h) such other matters as are required to be prescribed by this Act.
 
-15. Interpretation
+## 15. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -238,13 +238,13 @@ In this Act, unless the context otherwise requires-
 
 "Minister"means the Minister charged with responsibility for the welfare of labour.
 
-16. Short title
+## 16. Short title
 
 This Act may be cited as the Employees Housing Schemes (Special Provisions) Act.
 
 EMPLOYEES HOUSING SCHEMES (SPECIAL PROVISIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

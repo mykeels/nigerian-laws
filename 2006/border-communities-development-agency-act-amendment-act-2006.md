@@ -2,7 +2,7 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act amends the Border Communities Development Agency (Establishment, Etc.,) Act 2003 to provide for among other things:
 
@@ -14,7 +14,7 @@ This Act amends the Border Communities Development Agency (Establishment, Etc.,)
 
 ___________
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Amendment of the Border Communities Development Agency Act, 2003
 
@@ -50,7 +50,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 1. The Border Communities Development Agency, Act 2003 ( in this Act referred to as “ the Principal Act) is amended as set out in this Act.
 
-Amendment of Section 2
+## Amendment of Section 2
 
 2. Section 2 of the Principal Act is amended:
 

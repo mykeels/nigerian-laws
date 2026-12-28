@@ -4,7 +4,7 @@ Act No. 2 of 2003
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -80,17 +80,17 @@ SECTION
 
 24. Citation.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary Provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary Provisions relating to the Disciplinary Committee and Investigating Panel
 
-THIRD SCHEDULE
+### Third Schedule
 
 Transitional Provisions as to Property, etc.
 
@@ -102,7 +102,7 @@ An Act to establish the Nigerian Institute of Science Laboratory Technology; and
 
 [26th June, 2003] [Commencement. ]
 
-### PART I
+## PART I
 
 Establishment, etc., of the Nigerian Institute of Science Laboratory Technology
 
@@ -118,7 +118,7 @@ Establishment of the Nigerian Institute of Science Laboratory Technology
 
 (c) may sue and be sued in its corporate name.
 
-2. Duties of the Institute
+### 2. Duties of the Institute
 
 The Institute shall be charged with the general duty of-
 
@@ -150,7 +150,7 @@ The Institute shall be charged with the general duty of-
 
 (n) performing, through the Council established under section 4 of this Act, the functions conferred on it by this Act.
 
-3. Membership of the Institute
+### 3. Membership of the Institute
 
 Subject to the provisions of this Act, a person admitted into the membership of the Institute shall be registered as and entitled to use the appropriate title after his name, that is-
 
@@ -164,7 +164,7 @@ Subject to the provisions of this Act, a person admitted into the membership of 
 
 (e) student member.
 
-4. Council of the Institute
+### 4. Council of the Institute
 
 (1) There is established, for the Institute, a Council which is charged with the administration and general management of the Institute.
 
@@ -192,7 +192,7 @@ Subject to the provisions of this Act, a person admitted into the membership of 
 
 [First Schedule.]
 
-5. President and Vice-President of the Institute
+### 5. President and Vice-President of the Institute
 
 (1) The President and Vice-President of the Institute shall be elected members of the Council representing the zones by the members of the Institute.
 
@@ -202,11 +202,11 @@ Subject to the provisions of this Act, a person admitted into the membership of 
 
 (4) If the Chairman or Vice-Chairman ceases to be the Chairman or Vice-Chairman of the Institute, he shall cease to hold any of the offices designated under section 4 of this Act.
 
-### PART II
+## PART II
 
 Financial Provisions
 
-6. Funds of the Institute
+### 6. Funds of the Institute
 
 (1) The Council shall establish and maintain for the Institute a fund for the purpose of this Act.
 
@@ -228,15 +228,15 @@ Financial Provisions
 
 (5) The Council may, from time to time, borrow money for the purposes of the Institute, and any interest payable on money so borrowed shall be paid out of the fund
 
-7. Accounts, audits, etc
+### 7. Accounts, audits, etc
 
 The Council shall keep proper accounts on behalf of the Institute in respect of each year and proper records in relation to those accounts and shall cause its accounts to be audited as soon as may be after the end of the year but not more than three months into the new financial year to which the accounts relate by a firm of auditors approved by the Minister and, when audited, the accounts shall be submitted to the members of the Institute for approval by them at the meeting of the institute
 
-### PART III
+## PART III
 
 Appointment of Registrar, etc., and Preparation of the Register
 
-8. Appointment of Registrar
+### 8. Appointment of Registrar
 
 (1) The Council shall appoint, a Registrar from among members of the profession, in consultation with the Minister with a minimum of eighteen years of experience
 
@@ -244,7 +244,7 @@ Appointment of Registrar, etc., and Preparation of the Register
 
 (3) The Council shall appoint for the Institute such other persons as the Council may, from time to time, think necessary to assist the Registrar in the performance of his functions under this Act.
 
-9. Preparation of Register
+### 9. Preparation of Register
 
 (1) The Registrar shall prepare and maintain, in accordance with rules made by the Council, a register of the names, addresses, approved qualifications, and of such other qualifications and particulars as may be specified in the rules of all persons who are entitled in accordance with the provisions of this Act to be registered as members of the Institute and who, in the manner prescribed by such rules, apply to be so registered.
 
@@ -288,7 +288,7 @@ Appointment of Registrar, etc., and Preparation of the Register
 
 (b) upon the expiration of that period, sends in like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the Register, but the Council may direct the Registrar to restore to the appropriate part of the register any particular removed therefrom under this subsection.
 
-10. Publication of Register and list of corrections
+### 10. Publication of Register and list of corrections
 
 (1) The Registrar shall-
 
@@ -304,11 +304,11 @@ Appointment of Registrar, etc., and Preparation of the Register
 
 (3) Where in accordance with subsection (2) of this section, a person is shown, in any proceeding, to have been or not to have been registered at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be, or not to be so registered.
 
-### PART IV
+## PART IV
 
 Registration
 
-11. Registration of members
+### 11. Registration of members
 
 (1) Subject to section 12 of this Act and to rules made under section 9 (3) of this Act, a person shall be entitled to be registered as an associate member of the profession if he satisfies the Council that-
 
@@ -332,7 +332,7 @@ Registration
 
 (6) The Council shall, from time to time, publish in the Gazette particulars of qualifications for the time being accepted for registration under this Act.
 
-12. Approval of qualifications, etc.
+### 12. Approval of qualifications, etc.
 
 (1) The Council may approve any qualification or institution for the purposes of this Act and may approve-
 
@@ -358,7 +358,7 @@ Registration
 
 (b) not later than seven days before its publication, send a copy of the instrument to the Minister.
 
-13. Supervision of instructions and examinations leading to approved qualifications
+### 13. Supervision of instructions and examinations leading to approved qualifications
 
 (1) The Council shall keep itself informed of the nature of
 
@@ -376,11 +376,11 @@ Registration
 
 (3) On receiving a report made in pursuance of this section, the Council may if it thinks fit, and shall, if so required by the Institution, send a copy of the report to the person appearing to the Council to be in charge of the Institution or responsible for the examination to which the report relates, requesting that person to make observation on the report to the Council within such period as may be specified in the request but not less than one month beginning with the date of the request.
 
-### PART V
+## PART V
 
 Professional Discipline
 
-14. Establishment of Disciplinary Committee and Investigating Panel
+### 14. Establishment of Disciplinary Committee and Investigating Panel
 
 (1) There shall be a Committee to be known as the Science Laboratory Technologists Disciplinary Committee (in this Act referred to as "the Disciplinary Committee") which shall be charged with the duty of considering and determining-
 
@@ -400,7 +400,7 @@ Professional Discipline
 
 (5) The provisions of the Second Schedule to this Act shall, so far as they are applicable to the Disciplinary Committee and Investigating Panel, respectively, have effect in respect of those bodies.
 
-15. Penalties for unprofessional conduct (1) Where-
+### 15. Penalties for unprofessional conduct (1) Where-
 
 (a) a person registered under this Act is judged by the Disciplinary Committee to be guilty of infamous conduct in any professional respect; or
 
@@ -430,15 +430,15 @@ Professional Discipline
 
 (7) A person whose name is struck off the Register in pursuance of a direction of the Disciplinary Committee under this section shall not be entitled to be registered again except in pursuance of a direction in that behalf and a direction under this section, for the striking off of a person's name from the Register, may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction, and where he has duly made such an application, from the date of his last application, as may be specified in the direction.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
-16. Applicationof this Act to unregistered persons
+### 16. Applicationof this Act to unregistered persons
 
 A person who is not a member of the Nigerian Institute of Science Technology incorporated under the then Land Perpetual Succession Act (in this Act referred to as "the Incorporated Institute") who but for this Act, would have been qualified to apply for and obtain membership of an approved institute outside Nigeria may, within the period of three months from the commencement of this Act, apply for membership of the Institute in such manner as may be prescribed by rules made by the Council, and if approved, he shall be registered according to his qualification.
 
-17. When a person is deemed to be a member of the profession
+### 17. When a person is deemed to be a member of the profession
 
 (1) Subject to subsection (2) of this section, a person shall be deemed to practise as a member of the profession if, in consideration of the remuneration received or to be received and whether by himself or in partnership with any other person-
 
@@ -452,7 +452,7 @@ A person who is not a member of the Nigerian Institute of Science Technology inc
 
 (2) Nothing in this section shall be construed so as to apply to persons who, while in the employment of any Government, or engaged in commerce and industry, perform the duties or any of the duties of a science laboratory technologist.
 
-18. Rules as to practice, etc.
+### 18. Rules as to practice, etc.
 
 (1) The Council may make rules-
 
@@ -468,7 +468,7 @@ A person who is not a member of the Nigerian Institute of Science Technology inc
 
 (2) Rules when made under this section shall, if the Chairman of the Council so directs, be published in the Gazette.
 
-19. Provisionsof library facilities, etc.
+### 19. Provisionsof library facilities, etc.
 
 The Institute shall-
 
@@ -476,7 +476,7 @@ The Institute shall-
 
 (b) encourage research into science laboratory technology and such allied subjects as may be relevant to science laboratory technology to the extent that the Council may, from time to time, consider necessary.
 
-20. Offences
+### 20. Offences
 
 (1) If a person, for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -502,13 +502,13 @@ The Institute shall-
 
 (6) In this section, "the relevant date" means the third anniversary of the coming into force of this Act or such earlier date as may be prescribed for the purpose of this section by order of the Minister published in the Gazette.
 
-21. Regulationsand Rules
+### 21. Regulationsand Rules
 
 (1) Except as otherwise provided under this Act, regulations made under this Act shall be published in the Gazette as soon as possible after they are made and a copy of any such regulations shall be sent to the Minister not later than seven days before they are so published.
 
 (2) Rules made for the purposes of this Act, shall be subject to confirmation by the Institute at its next general meeting or at any special meeting of the Institute convened for that purpose, and if then annulled, shall cease to have effect on the day after the date of annulment, but without prejudice to anything done pursuant to or intended pursuance of any such rules.
 
-22. Dissolution of the Incorporated Institute and transfer to the Institute of certain assets and liabilities
+### 22. Dissolution of the Incorporated Institute and transfer to the Institute of certain assets and liabilities
 
 (l) The Incorporated Institute and its Governing Board, by whatever name called, are hereby dissolved.
 
@@ -520,7 +520,7 @@ The Institute shall-
 
 (3) The provisions of the Third Schedule of this Act shall have effect with respect to matters arising from the transfer by this section to the Institute, of the property of the Incorporated Institute and with respect to the other matters mentioned therein.
 
-23. Interpretation
+### 23. Interpretation
 
 In this Act-
 
@@ -542,13 +542,13 @@ In this Act-
 
 "Register" means the Register maintained in pursuance of section 9 of this Act.
 
-24. Citation
+### 24. Citation
 
 This Act may be cited as the Nigerian Institute of Science Laboratory Technology Act, 2003.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 4 (4).]
 
@@ -628,7 +628,7 @@ Proceedings of the Council and Institute
 
 9. A person shall not by reason only of his membership of the Institute be treated as holding an office in the Public Service of the Federation.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 14 (5).]
 
@@ -694,7 +694,7 @@ The quorum of the Disciplinary Committee shall be four, at least two of whom sha
 
 10. Any expenses of the Disciplinary Committee or the Investigating Panel shall be defrayed by the Institute.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 22 (3).]
 
@@ -736,7 +736,7 @@ Transfer of Assets and Liabilities
 
 (5) All regulations, rules and similar instruments made for the purposes of the Incorporated Institute and in force immediately before the commencement of this Act shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect, with any necessary modifications, as if duly made for the corresponding purposes of the Institute.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

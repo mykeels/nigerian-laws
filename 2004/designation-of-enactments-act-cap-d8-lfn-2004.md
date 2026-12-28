@@ -4,7 +4,7 @@ CAP. D8 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Short title, etc.
 
@@ -22,13 +22,13 @@ An Act to make other provision for the designation of Acts in Nigeria.
 
 DESIGNATIONOF ENACTMENTS ACT
 
-1. Short title
+## 1. Short title
 
 (1) This Act may be cited as the Designation of Enactments Act.
 
 (2) This Act shall apply throughout the Federation.
 
-2. Certain enactments to be Acts
+## 2. Certain enactments to be Acts
 
 (1) Where in any Act, Ordinance, Law, regulation or order made immediately before the passing of this Act reference is made to an Ordinance having force of law in respect of a matter within the Federal legislative competence, or reference to such an Ordinance is made in any plan, deed, instrument or other document whatsoever, the reference shall, on the commencement of this Act, be read as if the relevant Ordinance had been passed as an Act of the Parliament of the Federation, and the Ordinance shall be deemed to be amended accordingly.
 
@@ -42,7 +42,7 @@ DESIGNATIONOF ENACTMENTS ACT
 
 DESIGNATIONOF ENACTMENTS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. A19 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Sections
 
@@ -90,9 +90,9 @@ Supplementary Provisions relating to the Council
 
 Supplementary Provisions relating to the Disciplinary Tribunal and Investigating Panel
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Architects (Disciplinary Tribunal and Assessors) Rules.
 
@@ -510,7 +510,7 @@ Short title
 
 18. This Act may be cited as the Architects (Registration, etc.) Act.
 
-SCHEDULES
+### Schedules
 
 FIRST SCHEDULE: [Section 2 (3).]
 
@@ -574,7 +574,7 @@ Miscellaneous
 
 11. A person shall not, by reason only of his membership of the Council, be treated as holding an office of emolument under the Federal Republic of Nigeria or any State thereof.
 
-SECOND SCHEDULE
+### Second Schedule
 
 [Section 12 (5).]
 
@@ -766,7 +766,7 @@ Short title
 
 ______________________
 
-SCHEDULE
+### Schedule
 
 [RULE 4 (1).]: Notice of Hearing by the Architects Disciplinary Tribunal
 
@@ -804,7 +804,7 @@ QUALIFICATIONS FOR REGISTRATION OF ARCHITECTS AND ARCHITECTURAL FIRMS REGULATION
 
 COMMENCEMENT: [24th April, 1997]
 
-### PART I: Qualifications for the Registration of Architects
+#### PART I : Qualifications for the Registration of Architects
 
 Recognised qualifications
 
@@ -962,7 +962,7 @@ The register
 
 The register shall consist of two parts as follows-
 
-### PART A
+#### PART A
 
 (a) fully registered persons who shall-
 
@@ -978,7 +978,7 @@ The register shall consist of two parts as follows-
 
 (ii) be non-Nigerians who are entitled to practise as permitted architects, but have reciprocity with the Council;
 
-### PART B
+#### PART B
 
 Provisionally registered persons which shall include Nigerian architects who are yet to sit and pass the Institute's Professional Practice Competence examination and are not fully registered by the Institute.
 
@@ -1028,7 +1028,7 @@ Information required
 
 (4) Provisionally registered Architects shall not take responsibility for any building above two floors in height, until they have passed the Institute's Professional Practice Competence examination and have been fully registered.
 
-### PART II: QUALIFICATION FOR THE REGISTRATION OF ARCHITECTURAL FIRMS
+#### PART II : QUALIFICATION FOR THE REGISTRATION OF ARCHITECTURAL FIRMS
 
 Architectural Firms liable for registration
 

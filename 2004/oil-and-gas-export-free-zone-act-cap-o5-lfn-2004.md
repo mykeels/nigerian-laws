@@ -4,7 +4,7 @@ CAP. O5 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Designation and establishment of the Oil and Gas Export Free Zone, etc.
 
@@ -64,7 +64,7 @@ Staff of the authority
 
 27. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Authority
 
@@ -74,21 +74,21 @@ An Act to establish the Oil and Gas Export Free Zone Authority.
 
 [29th March, 1996] [Commencement.]
 
-Designation and establishment ofthe Oil and Gas Export Free Zone, etc.
+## Designation and establishment ofthe Oil and Gas Export Free Zone, etc.
 
-1. Designation and establishment of the Oil and Gas Export Free Zone
+## 1. Designation and establishment of the Oil and Gas Export Free Zone
 
 (1) The President hereby designates the Onne/lkpokiri area of Rivers State as an export free zone, (in this Act referred to as "the Export Free Zone").
 
 (2) The Export Free Zone established pursuant to subsection (1) of this section, shall be operated and managed by the Oil and Gas Export Free Zone Authority established by section 2 of this Act.
 
-2. Establishment of the Oil and Gas Export Free Zone Authority
+## 2. Establishment of the Oil and Gas Export Free Zone Authority
 
 (1) There is hereby established for the Oil and Gas Export Free Zone, an authority to be known as the Oil and Gas Export Free Zone Authority (in this Act referred to as "the Authority").
 
 (2) The Authority shall be a body corporate, with perpetual succession and a common seal and may sue and be sued in its corporate name and shall be capable of acquiring, holding or disposing of any property movable or immovable for the purpose of carrying out its functions.
 
-3. Establishment and membership of the governing board, etc.
+## 3. Establishment and membership of the governing board, etc.
 
 (1) There shall be for the Authority a governing board (in this Act referred to as "the Board") which shall consist of the following members, that is-
 
@@ -132,13 +132,13 @@ Designation and establishment ofthe Oil and Gas Export Free Zone, etc.
 
 (5) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and other matters relating to the Board.
 
-4. Removal from office
+## 4. Removal from office
 
 (1) If it appears to the Board that a member of the Board should be removed from office on grounds of misconduct or inability to perform the functions of his office, the Board shall, after consultation with the interests, if any, represented by that member, make recommendations to that effect to the Minister and if the Minister approves the recommendations he may declare in writing, the office of that member vacant.
 
 (2) Without prejudice to subsection (1) of this section any member who is absent from two consecutive ordinary meetings of the Board shall file his explanation in writing with the secretary for consideration by the Board and if the explanation is not accepted by the Board, the Board shall recommend to the Minister that the member be removed from office and the Minister may declare, in writing, the office of that member vacant.
 
-5. Functions of the Authority
+## 5. Functions of the Authority
 
 (1) In addition to any other functions conferred on the Authority by this Act, the functions and responsibilities of the Authority shall include-
 
@@ -160,7 +160,7 @@ Designation and establishment ofthe Oil and Gas Export Free Zone, etc.
 
 Staff of the authority
 
-6. Appointment of the Managing Director, secretary and other employees, etc.
+## 6. Appointment of the Managing Director, secretary and other employees, etc.
 
 (1) There shall be for the Authority, a Managing Director who shall-
 
@@ -196,21 +196,21 @@ Staff of the authority
 
 (5) Approved enterprises operating within the Export Free Zone shall make provisions for the pensions and gratuities for their employees.
 
-7. Vesting of property in the Authority
+## 7. Vesting of property in the Authority
 
 The President or the Governor of a State respectively may, by Order, transfer to the Authority, any property belonging to the Federal or State Government which appears to be necessary or expedient to the Authority in carrying out its functions under this Act and such property shall vest in the Authority by virtue of that Order and without further assurance.
 
-8. Exemption from taxes
+## 8. Exemption from taxes
 
 Approved enterprises operating within the Export Free Zone shall be exempt from all Federal, State and local government taxes, levies and rates.
 
-9. Approval of enterprise to undertake approved activity
+## 9. Approval of enterprise to undertake approved activity
 
 (1) Any enterprise which proposes to undertake an approved activity within the Export Free Zone, shall apply to the Authority in writing for permission to do so and shall submit such documents and information in support of the application, as the Authority may require from time to time.
 
 (2) Subject to the provisions of this Act, the Authority may grant, subject to such terms and conditions as it thinks fit, approval for an enterprise to undertake the approved activity specified in its application brought under subsection (1) of this section.
 
-10. Power to grant licence
+## 10. Power to grant licence
 
 (1) The Authority may grant a licence for any approved activity in the Export Free Zone to an individual or business concern whether or not the business is incorporated in the customs territory.
 
@@ -220,13 +220,13 @@ Approved enterprises operating within the Export Free Zone shall be exempt from 
 
 (4) The Authority shall by order, from time to time, prescribe the regulations governing the Export Free Zone.
 
-11. Payments for goods and services
+## 11. Payments for goods and services
 
 (1) Where an approved enterprise operating in the Export Free Zone supplies goods and services to customers within the customs territory, that enterprise shall be entitled to receive payment for such goods and services in foreign currency and for the purposes of such payment, the rules and regulations applicable to importation of goods and services into Nigeria and repatriation of the proceeds of sales or services shall apply.
 
 (2) Where a person within the customs territory supplies goods and services to an approved enterprise established within the Export Free Zone, that person shall be entitled to receive payment for such goods or services in foreign currency and the rules and regulations applicable to export from Nigeria and the repatriation of proceeds from sales or services shall apply.
 
-12. Import of goods into the Export Free Zone
+## 12. Import of goods into the Export Free Zone
 
 (1) The Authority and any approved enterprise shall be entitled to import into the Export Free Zone, free of customs duty, any capital goods, consumer goods, raw materials, components or articles intended to be used for the purposes of and in connection with an approved activity, including any article for the construction, alteration, reconstruction, extension or repair of premises in the Export Free Zone or for equipping such premises.
 
@@ -264,19 +264,19 @@ Approved enterprises operating within the Export Free Zone shall be exempt from 
 
 (9) The President shall appoint for the Export Free Zone, an inspecting agent who shall be charged with responsibility of inspecting goods imported from the Export Free Zone into Nigeria for use by an approved enterprise within the Export Free Zone.
 
-13. Persons not to enter the Export Free Zone without permission
+## 13. Persons not to enter the Export Free Zone without permission
 
 (1) No person shall, without the prior permission of the Authority, enter, remain in or reside in the Export Free Zone.
 
 (2) Any person who contravenes the provisions of subsection (1) of this section shall have his permit revoked by the Authority.
 
-14. Prohibition of retail trade
+## 14. Prohibition of retail trade
 
 (1) No retail trade shall be conducted within the Export Free Zone without the prior approval of the Authority and which may be subject to such terms and conditions as may be imposed, from time to time, by the Authority.
 
 (2) Any person who contravenes the provisions of subsection (1) of this section or of a term or condition imposed pursuant to that subsection shall have his licence revoked by the Authority.
 
-15. Special provisions relating to articles imported with custom duty cessions
+## 15. Special provisions relating to articles imported with custom duty cessions
 
 (1) An approved enterprise which imports into the Export Free Zone an article with a benefit in respect of customs duty under the provisions of this Act shall-
 
@@ -292,7 +292,7 @@ Approved enterprises operating within the Export Free Zone shall be exempt from 
 
 (2) Any person who contravenes the provisions of subsection (1) of this section is guilty of an offence.
 
-16. Prohibition of storage of ammunition and dangerous explosives
+## 16. Prohibition of storage of ammunition and dangerous explosives
 
 (1) Notwithstanding any other provision of this Act, the following goods shall not be imported, taken into or stored in the Export Free Zone-
 
@@ -306,11 +306,11 @@ Approved enterprises operating within the Export Free Zone shall be exempt from 
 
 (2) Any person who contravenes the provisions of subsection (1) of this section is guilty of an offence.
 
-17. Export of goods from the Export Free Zone
+## 17. Export of goods from the Export Free Zone
 
 Export of goods from the Export Free Zone to the customs territory shall, except as otherwise prescribed by or pursuant to this Act, be subject to the same customs and licensing requirements as apply to goods imported from other countries.
 
-18. Incentives and related matters
+## 18. Incentives and related matters
 
 (1) Approved enterprises within the Export Free Zone shall be entitled to the following incentives-
 
@@ -342,15 +342,15 @@ Export of goods from the Export Free Zone to the customs territory shall, except
 
 (5) There shall be no strikes or lockouts for a period of 10 years following the commencement of operations within the Export Free Zone and any trade dispute arising within the Export Free Zone shall be resolved by the Authority.
 
-19. Enterprises to submit returns
+## 19. Enterprises to submit returns
 
 An approved enterprise shall submit to the Authority at such intervals as may be prescribed, such statistical data, and such information and returns as regards the sales and purchases and other operations of the enterprise as the Authority may require or as may be prescribed, from time to time.
 
-20. Work permit
+## 20. Work permit
 
 Where a person who is a non-Nigerian citizen is employed by the Authority or by an approved enterprise established in the Export Free Zone, upon application by the enterprise for a licence to establish itself within the Export Free Zone or at any time thereafter, the enterprise shall apply on behalf of the non-Nigerian citizen, direct to the Authority for the purpose of immigration and employment permits, in such manner as may be prescribed by the Authority.
 
-21. Fund of the Authority
+## 21. Fund of the Authority
 
 (1) The Authority shall establish and maintain a fund which shall consist of-
 
@@ -374,19 +374,19 @@ Where a person who is a non-Nigerian citizen is employed by the Authority or by 
 
 (e) for investment, maintenance of the Export Free Zone, marketing, promotion, training, research and similar activities.
 
-22. Annual estimates, accounts, etc.
+## 22. Annual estimates, accounts, etc.
 
 (1) The Authority shall, not later than 31 st October in each year, submit to the Minister an estimate of its expenditure and income (including payments into the fund of the Authority) during the next succeeding year.
 
 (2) The Authority shall keep proper accounts in respect of each year (and proper records in relation thereto) and shall cause its accounts to be audited within six months after the end of each year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-23. Enactments applicable in customs territory to apply
+## 23. Enactments applicable in customs territory to apply
 
 (1) Except as provided under this Act, an enactment applicable in a customs territory shall apply within the Export Free Zone.
 
 (2) The Minister may, by order published in the Gazette, modify the application of any enactment which is made applicable in the Export Free Zone by subsection (1) of this section, where the enactment concerned restricts or interferes with the smooth running of the Export Free Zone or operation of licences therein.
 
-24. Omission and non-compliance
+## 24. Omission and non-compliance
 
 (1) Every omission or neglect to comply with and every act done or attempted to be done contrary to the provisions of this Act or any regulations made thereunder shall be an offence and in respect of any such offence for which no penalty is expressly provided the offender shall be liable on conviction to a fine of fit 1,000,000 or to imprisonment for a term of three months or to both such fine and imprisonment.
 
@@ -394,11 +394,11 @@ Where a person who is a non-Nigerian citizen is employed by the Authority or by 
 
 (3) Where a body corporate is guilty of an offence under this Act, and that offence is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate, or any person who was purporting to act in any such capacity; he, as well as the body corporate, is guilty of that offence and liable to be proceeded against and punished accordingly.
 
-25. Regulations
+## 25. Regulations
 
 The Authority may, with the approval of the Minister make regulations for the proper implementation of this Act.
 
-26. Interpretation
+## 26. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -412,11 +412,13 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with responsibility for matters relating to trade.
 
-27. Short title
+## 27. Short title
 
 This Act may be cited as the Oil and Gas Export Free Zone Act.
 
-SCHEDULE [Section 3 (5).]
+## Schedule
+
+[Section 3 (5).]
 
 Supplementary provisions relating to the Authority
 
@@ -462,9 +464,9 @@ Miscellaneous
 
 (b) be excluded for the purposes of constituting a quorum of the Board for any such deliberation or decision.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Oil and Gas Export Free Zone (Special Import Provisions) Order.
 
@@ -502,11 +504,11 @@ In this Order, unless the context otherwise requires-
 
 This Order may be cited as the Oil and Gas Export Free Zone (Special Import Provisions) Order 2003.
 
-OIL AND GAS EXPORT FREE ZONE REGULATIONS, 2003
+### OIL AND GAS EXPORT FREE ZONE REGULATIONS, 2003
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
-### PART I
+##### PART I
 
 Administration and Powersof the Free Zone
 
@@ -544,7 +546,7 @@ REGULATION
 
 16. Health, safety and environmental control.
 
-### PART II
+##### PART II
 
 Procedures for Importing, Exporting and Movement of Goods
 
@@ -578,7 +580,7 @@ REGULATION
 
 30. Procedures for transferring goods from a Free Zone to another.
 
-### PART III
+##### PART III
 
 Licensing of Business Entities within the Free Zone
 
@@ -600,7 +602,7 @@ Licensing of Business Entities within the Free Zone
 
 39. Licence fees.
 
-### PART IV
+##### PART IV
 
 Free Zone Enterprises Procedures
 
@@ -618,25 +620,25 @@ Free Zone Enterprises Procedures
 
 46. Correspondence, etc.
 
-### PART V
+##### PART V
 
 Banking Procedures
 
 47. Banking activities in the Free Zone.
 
-### PART VI
+##### PART VI
 
 Health, Safety and Environment
 
 48. Management of health, safety and environmental matters within the Free Zone.
 
-### PART VII
+##### PART VII
 
 Planning and Construction Procedures
 
 49. Acquisition of land.
 
-### PART VIII
+##### PART VIII
 
 Miscellaneous
 
@@ -654,15 +656,15 @@ OIL AND GAS EXPORT FREE ZONE REGULATIONS, 2003
 
 [5th December, 2003] [Commencement.]
 
-### PART I
+#### PART I
 
 Administration and Powers of the Free Zone
 
-1. Functions of the Free Zone Authority
+##### 1. Functions of the Free Zone Authority
 
 The Administration of the Free Zone is vested in the Authority, which in exercise of its functions shall have power to delegate some of its functions as it may, from time to time, determine.
 
-2. Exemption from taxes, rates, etc.
+##### 2. Exemption from taxes, rates, etc.
 
 (1) A licensee shall, in connection with its operations in the Free Zone, be exempted from payment of all Federal, State or Local Government taxes and rates, including stamp duties.
 
@@ -670,7 +672,7 @@ The Administration of the Free Zone is vested in the Authority, which in exercis
 
 (3) The Authority shall, on request from any Ministry or Government agency, excluding the Authority, provide a copy of the current licence of a licensee or entity entitled to an exemption under these Regulations.
 
-3. Incentives to Free Zone investors
+##### 3. Incentives to Free Zone investors
 
 (1) A licensee shall not be subject to foreign exchange regulations in connection with its operations in the Free Zone.
 
@@ -698,21 +700,21 @@ The Administration of the Free Zone is vested in the Authority, which in exercis
 
 (9) Goods brought into the Free Zone by a licensee, for consumption by the licensee in the normal course of its business within the Free Zone shall not attract any taxes or duties whatsoever.
 
-4. Movement of goods in and out of the Free Zone
+##### 4. Movement of goods in and out of the Free Zone
 
 (1) The Authority shall have the power to take over Free Zone goods abandoned in the Free Zone and dispose of them in any manner it may deem fit.
 
 (2) Where any goods or properties have been declared abandoned and the owner or person who ought to be in possession of them discarded them and is indifferent as to what becomes of them, any costs incurred by the Authority in removing the abandoned goods shall, be refunded on demand by the licensee or owner of the abandoned goods, as the case may be.
 
-5. Processing of goods in the Free Zone
+##### 5. Processing of goods in the Free Zone
 
 Goods brought into the Free Zone by a licensee or transferred to the licensee by another licensee in the Free Zone may, subject to the licensee holding an appropriate licence, be broken up, sorted, graded, packed, cleaned, marked, remarked, loaded, unloaded, divided, mixed, separated or otherwise worked or reworked by the licensee.
 
-6. Registration of vehicles
+##### 6. Registration of vehicles
 
 Registration of vehicles in the Free Zone shall be in accordance with the rules and regulations set out by the Authority, the Federal Road Safety Corps and the Free Zone Customs Command.
 
-7. Possession of driver's licence
+##### 7. Possession of driver's licence
 
 A driver of a vehicle in the Free Zone shall possess-
 
@@ -720,11 +722,11 @@ A driver of a vehicle in the Free Zone shall possess-
 
 (b) an international driver's licence issued by an appropriate authority and duly verified by the Authority and the Federal Road Safety Corps.
 
-8. Customs, Police and Immigration
+##### 8. Customs, Police and Immigration
 
 Dedicated Free Zone Customs, Police and Immigration Commands shall be established to deal with all aspects of the movement of goods and personnel in and out of the Free Zone.
 
-9. Customs procedures
+##### 9. Customs procedures
 
 Without prejudice to the provisions of the Act and these Regulations, the following Customs procedures shall apply in the Free Zone-
 
@@ -734,19 +736,19 @@ Without prejudice to the provisions of the Act and these Regulations, the follow
 
 (c) equipment and consumables to be used in the construction of facilities in the Free Zone, may be imported into the Free Zone by a licensee free of any taxes, duties or levies.
 
-10. Security in the Free Zone
+##### 10. Security in the Free Zone
 
 The Authority shall provide security for the properties, premises and facilities of the Authority, while the Nigeria Ports Authority shall provide security for its own properties, premises and facilities in the Free Zone.
 
-11. Free Zone tariffs
+##### 11. Free Zone tariffs
 
 The Authority shall issue a schedule of tariffs which shall apply in the Free Zone and which shall be reviewed, from time to time and copies made available to the licensees or operators.
 
-12. Applicable laws
+##### 12. Applicable laws
 
 In addition to the provisions of the Act or these Regulations or circulars or any Order applicable in the Free Zone, all other relevant laws applicable in the Customs Territory shall apply in the Free Zone.
 
-13. Arbitration and settlement of disputes
+##### 13. Arbitration and settlement of disputes
 
 (1) Any dispute arising between licensees in the Free Zone which cannot be settled amicably shall, be referred by either of the parties to the Authority for settlement and the decision of the Authority on the matter shall be communicated to the parties accordingly.
 
@@ -758,23 +760,23 @@ In addition to the provisions of the Act or these Regulations or circulars or an
 
 (5) In all the cases in sub regulations (1) to (4) of regulation 13 of this regulation, the Authority reserves the right to intervene at any stage in the dispute without prior notice to the parties involved, in order to settle the dispute and maintain industrial peace in the Free Zone.
 
-14. Legal proceedings
+##### 14. Legal proceedings
 
 A licensee shall take out litigation or defend any suit through the Authority and the Authority shall take appropriate measures to protect the rights of the licensee in the suit.
 
-15. Restriction on non-Nigerian employee
+##### 15. Restriction on non-Nigerian employee
 
 A non-Nigerian employee of any licensee shall not accept employment outside the Free Zone or offer the same services outside the Free Zone without the prior consent and approval of the Authority in accordance with applicable laws.
 
-16. Health, safety and environmental control
+##### 16. Health, safety and environmental control
 
 A licensee shall, observe the relevant measures necessary for the protection and preservation of the Free Zone environment and the immediate host community, in accordance with the relevant Federal Laws on health, safety and environmental control.
 
-### PART II
+#### PART II
 
 Procedure for Importing, Exportingand Movement of Goods
 
-17. General procedures for importing goods into the Free Zone
+##### 17. General procedures for importing goods into the Free Zone
 
 (1) Goods shall be imported into the Free Zone in accordance with the following procedures-
 
@@ -808,7 +810,7 @@ Procedure for Importing, Exportingand Movement of Goods
 
 (k) where the goods are delivered by the Terminal Operator to a dedicated Free Zone stacking area, he shall be relieved of any shipping line liability on behalf of the owner of the goods and the liability shall pass on to the Authority.
 
-18. Procedures for importing goods into the Free Zone by sea
+##### 18. Procedures for importing goods into the Free Zone by sea
 
 Goods shall be imported into the Free Zone by sea in accordance with the following procedures-
 
@@ -838,7 +840,7 @@ Goods shall be imported into the Free Zone by sea in accordance with the followi
 
 (i) the licensee shall present the ship agent's Delivery Order to the Terminal Operator and Nigerian Ports Authority office in the Free Zone for, the purposes of transferring the goods from the quayside to the Free Zone.
 
-19. Procedures for importing goods into the Free Zone by air
+##### 19. Procedures for importing goods into the Free Zone by air
 
 (1) Goods shall be imported into the Free Zone by air, in accordance with the following procedures-
 
@@ -864,7 +866,7 @@ Goods shall be imported into the Free Zone by sea in accordance with the followi
 
 (2) The airline shall, provide a separate manifest of all Free Zone cargo, and such a manifest shall be made available by print or electronic transmission to the Authority, prior to or upon arrival of the aircraft.
 
-20. Procedures for importing goods into the Free Zone by road
+##### 20. Procedures for importing goods into the Free Zone by road
 
 Goods shall be imported into the Free Zone by road in accordance with the following procedures-
 
@@ -886,7 +888,7 @@ Goods shall be imported into the Free Zone by road in accordance with the follow
 
 (f) upon arrival of the goods in the Free Zone, the Free Zone Customs Command shall verify, tally and reconcile the goods with the landing certificate.
 
-21. Cargo track inventory system
+##### 21. Cargo track inventory system
 
 (1) All deliveries of goods in the Free Zone shall be entered into the Authority's "cargotrack" inventory system.
 
@@ -896,7 +898,7 @@ Goods shall be imported into the Free Zone by road in accordance with the follow
 
 (4) The Authority and the Free Zone Customs Command shall, at reasonable times have access to the factory, warehouse, assembly plant or any other premises of the licensee, for the purposes of examining any goods or records of the licensee.
 
-22. Exporting goods from the Free Zone into the Customs Territory
+##### 22. Exporting goods from the Free Zone into the Customs Territory
 
 Goods shall be exported into the Customs Territory from the Free Zone in accordance with the following procedures-
 
@@ -924,7 +926,7 @@ Goods shall be exported into the Customs Territory from the Free Zone in accorda
 
 (g) the licensee or its agent shall complete the Single Goods Declaration Form attaching the Clean Report of Inspection, invoice, Bill of Lading, Packing List, Form C 16 and the bank pay-in-slip for endorsement and processing and release to the licensee or its agent.
 
-23. Customs Scheduling System
+##### 23. Customs Scheduling System
 
 (1) The release of goods into the Customs Territory through the Customs Scheduling System shall be in accordance with the following procedures-
 
@@ -938,7 +940,7 @@ Goods shall be exported into the Customs Territory from the Free Zone in accorda
 
 (e) the Free Zone Customs Command shall issue a Duty Scheduling Release Request Form to the licensee, who shall perfect the Free Zone Customs entry within 14 days of the release of the goods.
 
-24. Exporting goods overseas by sea
+##### 24. Exporting goods overseas by sea
 
 The licensee shall export goods overseas from the Free Zone by sea in accordance with the following procedures-
 
@@ -964,7 +966,7 @@ The licensee shall export goods overseas from the Free Zone by sea in accordance
 
 (g) the licensee shall perfect an Export Bill of Entry for the purposes of effecting final release by the Free Zone Customs Command.
 
-25. Export of goods overseas by air
+##### 25. Export of goods overseas by air
 
 A licensee shall export goods overseas by air, in accordance with the following procedures-
 
@@ -992,7 +994,7 @@ A licensee shall export goods overseas by air, in accordance with the following 
 
 (h) the licensee or the beneficiary of the services shall perfect an Export Bill of Entry for final release by the Free Zone Customs Command.
 
-26. Goods from the Customs Territory for repairs or maintenance in the Free Zone
+##### 26. Goods from the Customs Territory for repairs or maintenance in the Free Zone
 
 (1) A licensee or any other person may apply to the Authority for the repairs or maintenance in the Free Zone of goods situate at or from the Customs Territory.
 
@@ -1002,7 +1004,7 @@ A licensee shall export goods overseas by air, in accordance with the following 
 
 (4) The Pre-shipment Inspection Agent shall issue a Clean Report of Inspection on the goods utilised for the repairs or maintenance, for the purposes of payment of duties.
 
-27. Repairs and maintenance of goods in the Free Zone from the Customs Territory for export
+##### 27. Repairs and maintenance of goods in the Free Zone from the Customs Territory for export
 
 (1) A licensee or any other person may apply to the Authority for, the repairs or maintenance in the Free Zone of goods from the Customs Territory, for purposes of export.
 
@@ -1020,7 +1022,7 @@ A licensee shall export goods overseas by air, in accordance with the following 
 
 (8) The licensee or the beneficiary of the services shall perfect an Export Bill of Entry for final release by the Free Zone Customs Command for purposes of export.
 
-28. Goods for repairs or maintenance in the Customs Territory from the Free Zone
+##### 28. Goods for repairs or maintenance in the Customs Territory from the Free Zone
 
 (1) A licensee may apply to the Authority for the repairs or maintenance of the goods situate at or from the Customs Territory in the Free Zone.
 
@@ -1038,7 +1040,7 @@ A licensee shall export goods overseas by air, in accordance with the following 
 
 (8) The Free Zone Customs Command and the Nigerian Ports Authority shall examine, reconcile and verify the repaired or maintained goods imported into the Free Zone.
 
-29. Procedures for transferring goods between licensees
+##### 29. Procedures for transferring goods between licensees
 
 (1) Where a licensee desires to sell goods situate in the Free Zone to another licensee, the licensee purchasing the goods shall complete and submit a Transaction Request Order to the Authority, together with all the relevant documents relating to the goods to be purchased.
 
@@ -1048,7 +1050,7 @@ A licensee shall export goods overseas by air, in accordance with the following 
 
 (4) The Authority shall notify the parties in writing, where the Transaction Request Order is not approved.
 
-30. Procedures for transferring goods from a Free Zone to another
+##### 30. Procedures for transferring goods from a Free Zone to another
 
 (1) The transfer of goods from a Free Zone overseas to a Free Zone in Nigeria shall, in the normal course of business be regarded as export.
 
@@ -1056,15 +1058,15 @@ A licensee shall export goods overseas by air, in accordance with the following 
 
 (3) The Free Zone Customs Escort shall deliver the endorsed landing certificate to the Authority, Free Zone Customs Command and Nigerian Ports Authority as evidence of transfer of the goods and for purposes of deleting the goods from the cargo inventory.
 
-### PART III
+#### PART III
 
 Licensing of Business Entities within the Free Zone
 
-31. Form of application for licence
+##### 31. Form of application for licence
 
 An application for a licence shall be made to the Authority by completing and filing with the Authority, an application form.
 
-32. Types of licences
+##### 32. Types of licences
 
 (1) Subject to the provisions of the Act and these Regulations, the Authority may, grant an approved applicant one or more of the following licences-
 
@@ -1086,7 +1088,7 @@ An application for a licence shall be made to the Authority by completing and fi
 
 Free Zone.
 
-33. Free Zone enterprise licence
+##### 33. Free Zone enterprise licence
 
 (1) The Authority may issue a Free Zone enterprise licence to an approved applicant who has satisfied the requirements prescribed by the Authority.
 
@@ -1098,7 +1100,7 @@ Free Zone.
 
 (5) A Free Zone licence shall specify the activities to be undertaken by the licensee in the Free Zone.
 
-34. Continuing obligations of a licensee
+##### 34. Continuing obligations of a licensee
 
 A Free Zone licensee shall-
 
@@ -1110,7 +1112,7 @@ A Free Zone licensee shall-
 
 (d) submit to the Authority, at such intervals that may be prescribed by the Authority, such statistical data, information and returns as regards the audited accounts, sales, purchases and other operations of the licensee, as the Authority may require or prescribe, from time to time.
 
-35. Renewal of licence
+##### 35. Renewal of licence
 
 (1) A licence shall be valid for one calendar year.
 
@@ -1124,11 +1126,11 @@ A Free Zone licensee shall-
 
 (d) the presentation of an acceptable appraisal report in the case of a Free Zone enterprise.
 
-36. Premises
+##### 36. Premises
 
 A licensee shall enter into a lease agreement in respect of any parcel of land or premises which the licensee proposes to hold.
 
-37. Amendment, withdrawal, revocation and surrender
+##### 37. Amendment, withdrawal, revocation and surrender
 
 (1) Upon application of a licensee, the Authority may amend its licence.
 
@@ -1136,7 +1138,7 @@ A licensee shall enter into a lease agreement in respect of any parcel of land o
 
 (3) A licensee may surrender a current licence at any time, in accordance with any conditions that may be imposed by the Authority.
 
-38. Annulment of an operational licence
+##### 38. Annulment of an operational licence
 
 The operational licence of a licensee may be annulled if any of the following circumstances are confirmed by an investigation carried out by the Authority-
 
@@ -1150,7 +1152,7 @@ The operational licence of a licensee may be annulled if any of the following ci
 
 (3) A Free Zone enterprise, which carries on its activities in the Free Zone despite the expiration of or annulment of its operational licence shall be expelled from the Free Zone by the Nigeria Police or Free Zone Customs command, on the request of the Authority and the property of the affected licensee shall be confiscated.
 
-39. Licence fees
+##### 39. Licence fees
 
 (1) A licensee shall pay its licence fees, in accordance with the tariffs prescribed by the Authority, from time to time.
 
@@ -1160,11 +1162,11 @@ The operational licence of a licensee may be annulled if any of the following ci
 
 (4) The Authority reserves the right to review the tariffs for operations in the Free Zone, from time to time.
 
-### PART IV
+#### PART IV
 
 Free Zone Enterprises Procedures
 
-40. Formation of Free Zone enterprises
+##### 40. Formation of Free Zone enterprises
 
 (1) Any company or any other entity or person who desires to form a Free Zone enterprise shall complete and submit to the Authority, the prescribed application form and a proposed business plan with all the necessary information and documentation.
 
@@ -1174,13 +1176,13 @@ Free Zone Enterprises Procedures
 
 (4) The Authority may modify the requirements for the formation of a Free Zone enterprise.
 
-41. Issuance of certificate
+##### 41. Issuance of certificate
 
 (1) A successful applicant for the formation of a Free Zone enterprise shall, be issued with a certificate which shall contain, among other things, the date of registration, name of the enterprise and the seal of the Authority.
 
 (2) A Free Zone enterprise shall be deemed to be duly formed with effect from the date of registration thereof.
 
-42. Share capital
+##### 42. Share capital
 
 (1) The share capital of a Free Zone enterprise shall be-
 
@@ -1196,7 +1198,7 @@ Free Zone Enterprises Procedures
 
 (4) Any Free Zone enterprise, undertaking an approved activity in the Free Zone shall notify the Registrar of any purchase, assignment or transfer of shares in the enterprise, except where its shares are quoted and are transferable on any international Stock Exchange.
 
-43. Name of a Free Zone enterprise
+##### 43. Name of a Free Zone enterprise
 
 (1) The name of a Free Zone enterprise shall end with the initials "FZE" and shall not be registered in the Free Zone enterprises register with a name which is not approved by the Authority.
 
@@ -1206,25 +1208,25 @@ Free Zone Enterprises Procedures
 
 (4) The certificate of change of name shall specify, among other things, the date of registration of the new name, the new name of the Free Zone enterprise and the seal of the Authority.
 
-44. Registered address of a Free Zone enterprise
+##### 44. Registered address of a Free Zone enterprise
 
 (1) A Free Zone enterprise shall at all times, have a registered address within the Free Zone to which all communication and notices shall be addressed.
 
 (2) The Authority shall be notified of any change of address within 14 days thereof.
 
-45. Sign-name plate
+##### 45. Sign-name plate
 
 A Free Zone enterprise shall affix and keep affixed, its sign-name plate in legible letters and in a conspicuous position, in the registered office or place of business in the Free Zone.
 
-46. Correspondence, etc.
+##### 46. Correspondence, etc.
 
 A Free Zone enterprise shall have its name printed in legible letters in all business letters, notices and other official publications, including promissory notes, cheques, bills of exchange, orders for money, goods or services purported to be signed by or on behalf of the Free Zone enterprise and in all parcels, invoices, receipts, letters of credit and guarantees.
 
-### PART V
+#### PART V
 
 Banking Procedures
 
-47. Banking activities in the Free Zone
+##### 47. Banking activities in the Free Zone
 
 (1) Without prejudice to the Central Bank Act, the Authority may, permit a bank to maintain a branch in the Free Zone to offer banking services.
 
@@ -1234,21 +1236,21 @@ Banking Procedures
 
 (4) A Free Zone account shall be denominated in either Nigerian official currency or any other internationally acceptable currency to the Authority.
 
-### PART VI
+#### PART VI
 
 Health, Safety and Environment
 
-48. Management of health, safety and environmental matters within the Free Zone
+##### 48. Management of health, safety and environmental matters within the Free Zone
 
 (1) The Authority shall ensure that all Free Zone enterprises comply with all health, safety and environmental laws and regulations made thereunder.
 
 (2) Any incident involving loss and material damage or physical injury in the Free Zone shall be reported to the Authority as soon as practicable after the incident.
 
-### PART VII
+#### PART VII
 
 Planning and Construction Procedures
 
-49. Acquisition of land
+##### 49. Acquisition of land
 
 (1) Without prejudice to the provisions of the Land Use Act, any land under the control or management of the Nigerian Ports Authority shall be acquired, leased or transferred to an investor by the Nigerian Ports Authority.
 
@@ -1258,11 +1260,11 @@ Planning and Construction Procedures
 
 (4) A Free Zone entity shall present to the Authority, a written report of any application for lease or acquisition of land in the Free Zone.
 
-### PART VIII
+#### PART VIII
 
 Miscellaneous
 
-50. Immigration procedures
+##### 50. Immigration procedures
 
 (1) Notwithstanding the provisions of the Immigration Act, any approved Free Zone entity, employing or engaging the services of any non-Nigerian shall, comply with the requirements set out by the Free Zone Immigration Command.
 
@@ -1270,11 +1272,11 @@ Miscellaneous
 
 (3) The Authority shall make available, the guidelines and procedures mentioned in subregulation (2) of this regulation to the licensees.
 
-51. Guidelines
+##### 51. Guidelines
 
 The Authority shall publish or cause to be published all guidelines relating to administration, management and operations of the Free Zone.
 
-52. Interpretation
+##### 52. Interpretation
 
 In these Regulations-
 
@@ -1340,7 +1342,7 @@ In these Regulations-
 
 "Transfer Request Order" means a transfer request form.
 
-53. Citation
+##### 53. Citation
 
 These Regulations may be cited as the Oil and Gas Export Free Zone Regulations, 2003.
 

@@ -4,7 +4,7 @@ CAP. N132 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment and functions of research institutes.
 
@@ -26,7 +26,7 @@ ARRANGEMENT OF SECTIONS
 
 10. Short title.
 
-SCHEDULE
+### Schedule
 
 Constitutions, etc., of the Councils
 
@@ -38,7 +38,7 @@ An Act to establish research institutes in respect of cocoa, coffee, cola, oil p
 
 [1st December, 1964] [Commencement.]
 
-1. Establishment and functions of research institutes
+## 1. Establishment and functions of research institutes
 
 (1) There shall be established four bodies corporate by the following names, that is-
 
@@ -72,7 +72,7 @@ Which bodies are hereinafter in this Act referred to collectively as "the Instit
 
 (5) The Minister may, from time to time, give to an institute directions of a general nature in writing with respect to the performance of its functions; and it shall be the duty of the institute to comply with the directions.
 
-2. Management of affairs of institutes
+## 2. Management of affairs of institutes
 
 (1) There shall be established for each institute a governing council (in this Act referred to, in relation to the relevant institute, as "the Council"), and the provisions of the Schedule to this Act shall have effect, so far as applicable, with respect to the constitutions of the Councils and the other matters there mentioned.
 
@@ -98,7 +98,7 @@ Which bodies are hereinafter in this Act referred to collectively as "the Instit
 
 (b) hold office, subject to the provisions of section 5 of this Act, in accordance with the terms of the instrument by which he is appointed (including terms as to the payment of his remuneration by the Council).
 
-3. Financial provisions
+## 3. Financial provisions
 
 (1) Each of the institutes shall establish and maintain a fund from which there shall be defrayed all expenditure incurred by the institute.
 
@@ -126,13 +126,13 @@ Which bodies are hereinafter in this Act referred to collectively as "the Instit
 
 (d) of this subsection and, in the case of accounts or reports relating to the Cocoa Institute, the Oil Palm Institute, or the Rubber Institute, to send a copy to the Governor of each State.
 
-4. Compulsory acquisition of land for institutes
+## 4. Compulsory acquisition of land for institutes
 
 (1) For the purposes of the Land Use Act, the purposes of each of the institutes shall be public purposes of the Federation within the meaning of that Act.
 
 (2) The Registrar of Deeds may, by an instrument under his hand and seal, vest in the relevant institute any property acquired by the President by virtue of subsection (1) of this section; and the institute shall pay to the Minister responsible for finance a sum equal to the aggregate amount of any expenses (including compensation) incurred on behalf of the President by virtue of the said subsection in respect of any property vested in the institute by such an instrument.
 
-5. Application of Pensions Act to employment in the service of institutes, etc.
+## 5. Application of Pensions Act to employment in the service of institutes, etc.
 
 (1) The Federal Civil Service Commission may by order declare that the office of the director of an institute or of any person employed by an institute shall be a pensionable office for the purposes of the Pensions Act; and any order made under an enactment repealed by virtue of this Act declaring that an office under an institute or committee abolished by virtue of this Act is a pensionable office for the purposes of that Act, or of pensions enactments superseded by that Act, shall be deemed to have been duly made in pursuance of this subsection, with effect from the day (if any) specified by the order, in respect of any corresponding office in the service of an institute established by this Act.
 
@@ -156,7 +156,7 @@ Which bodies are hereinafter in this Act referred to collectively as "the Instit
 
 (b) held, on or before 1 October, 1962, any such office as is mentioned in paragraph (a) of this subsection.
 
-6. Annual report
+## 6. Annual report
 
 It shall be the duty of each of the institutes to furnish to the Minister, as soon as may be after the end of each year, a report on the activities of the institute during that year; and the Minister shall-
 
@@ -164,13 +164,13 @@ It shall be the duty of each of the institutes to furnish to the Minister, as so
 
 (b) send a copy of each report to the Governor of each State.
 
-7. Regulations
+## 7. Regulations
 
 (1) The Council of each institute may make regulations generally for its purposes under this Act; and without prejudice to the generality of the foregoing, regulations may provide for the disciplinary control over the staff of the institute concerned.
 
 (2) Regulations made under subsection (1) of this section shall not have effect until they are approved by the Minister and have thereafter been published in the Federal Gazette.
 
-8. Winding up of existing research institutes and their committees
+## 8. Winding up of existing research institutes and their committees
 
 (2) The Minister shall by Order provide for-
 
@@ -186,7 +186,7 @@ It shall be the duty of each of the institutes to furnish to the Minister, as so
 
 (b) may include provision repealing or modifying any other enactment relating to the institute or committee to such extent as the Minister considers expedient in consequence of any other provision made by an order under this section.
 
-9. Interpretation
+## 9. Interpretation
 
 In this Act-
 
@@ -196,11 +196,13 @@ In this Act-
 
 (b) in relation to the Trypanosomiasis Institute, the Minister responsible for veterinary research.
 
-10. Short title
+## 10. Short title
 
 This Act may be cited as the Nigerian Research Institutes Act.
 
-SCHEDULE [Section 2 (1).]
+## Schedule
+
+[Section 2 (1).]
 
 Constitutions etc., of the Councils
 
@@ -328,7 +330,7 @@ Miscellaneous
 
 12. Any member of a Council or of a committee of a Council who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council or a committee thereof shall forthwith disclose his interest to the Council and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

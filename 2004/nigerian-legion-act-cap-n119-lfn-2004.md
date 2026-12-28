@@ -4,9 +4,9 @@ CAP. N119 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I: Establishment and functions of the Nigerian Legion
+### PART I : Establishment and functions of the Nigerian Legion
 
 1. Establishment of the Nigerian Legion.
 
@@ -14,21 +14,21 @@ ARRANGEMENT OF SECTIONS
 
 3. Powers of the Legion.
 
-### PART II: Management and control of other bodies
+### PART II : Management and control of other bodies
 
 4. Management and control of other bodies.
 
 5. Minister's directives.
 
-### PART III: Objectives of the Legion
+### PART III : Objectives of the Legion
 
 6. Objectives of the Legion.
 
-### PART IV: Establishment of National Council, etc.
+### PART IV : Establishment of National Council, etc.
 
 7. Establishment of the National Council of the Legion, etc.
 
-### PART V: Membership of the Legion
+### PART V : Membership of the Legion
 
 8. Membership of the Legion.
 
@@ -36,15 +36,15 @@ ARRANGEMENT OF SECTIONS
 
 10. Classes of membership of the Legion.
 
-### PART VI: Financial provisions
+### PART VI : Financial provisions
 
 11. Financial provisions.
 
 12. Remuneration of the National chairman, State chairmen and Area Council chairmen.
 
-### PART VII: Miscellaneous
+### PART VII : Miscellaneous
 
-SCHEDULE
+### Schedule
 
 Constitution, etc., of Councils
 
@@ -54,11 +54,11 @@ An Act to establish the Nigerian Legion to cater for the welfare of ex-serviceme
 
 [30th September, 1988] [Commencement.]
 
-### PART I
+## PART I
 
 Establishment and functions of the Nigerian Legion
 
-1. Establishment of the Nigerian Legion
+### 1. Establishment of the Nigerian Legion
 
 (1) There shall be established an association to be known as the Nigerian Legion, (hereinafter in this Act referred to as "the Legion").
 
@@ -68,7 +68,7 @@ Establishment and functions of the Nigerian Legion
 
 (4) Every ex-serviceman shall be entitled to be a member of the Legion.
 
-2. Functions of the Legion
+### 2. Functions of the Legion
 
 (1) The Legion shall be charged with the general functions of promoting the welfare of ex-servicemen and of fostering comradeship amongst ex-servicemen.
 
@@ -88,7 +88,7 @@ Establishment and functions of the Nigerian Legion
 
 (3) The provisions of the Schedule to this Act shall have effect with respect to the matters therein mentioned.
 
-3. Powers of the Legion
+### 3. Powers of the Legion
 
 In order to carry out the functions conferred upon it by section 2 of this Act, the Legion shall have such powers, and take such steps as it considers to be appropriate with a view to acquiring the necessary resources, including power to –
 
@@ -114,11 +114,11 @@ In order to carry out the functions conferred upon it by section 2 of this Act, 
 
 (k) grant pensions or gratuities to employees of the Legion.
 
-### PART II
+## PART II
 
-Management and control of other bodies
+### Management and control of other bodies
 
-4. Management and control of other bodies
+### 4. Management and control of other bodies
 
 (1) The National Council of the Legion shall have powers to establish, dissolve, manage, control and regulate the conduct and affairs of the Corps of Commissionaires, and for this purpose, the Legion shall also have the power to appoint, promote and discipline any erring member or members of the Corps of Commissionaires.
 
@@ -126,15 +126,15 @@ Management and control of other bodies
 
 (3) The Legion may establish any other organisation to serve as an auxiliary arm of the Legion and shall manage, control and regulate the affairs of such organisation when established.
 
-5. Minister's directives
+### 5. Minister's directives
 
 The Minister may, from time to time, give to the Legion directives (of general nature) in writing with respect to the performance of its functions and objectives and it shall be the duty of the Legion to comply with such directives;
 
-### PART III
+## PART III
 
-Objectives of the Legion
+### Objectives of the Legion
 
-6. Objectives of the Legion
+### 6. Objectives of the Legion
 
 The objectives of the Legion shall be to-
 
@@ -166,11 +166,11 @@ promote and care for memorials to the valour and sacrifice of the fallen, by pro
 
 (n) provide, in convenient centres in the States and Area Councils of Legion, facilities for social intercourse, recreation and recreational education and for that purpose acquire, where not in existence, permanent halls, club premises or meeting rooms for the use of members.
 
-### PART IV
+## PART IV
 
 Establishment of National Council, etc.
 
-7. Establishment of the National Council of the Legion, etc.
+### 7. Establishment of the National Council of the Legion, etc.
 
 (1) There shall be established, for the purposes of the Legion, a National Council in respect of the Federation, a State Council in respect of each State of the Federation, and an Area Council as respects each local government area in a State and the provisions of the Schedule to this Act shall have effect with respect to the constitution of those Councils and the other matters mentioned therein.
 
@@ -192,9 +192,9 @@ Establishment of National Council, etc.
 
 (8) The Governors of the States of the Federation shall be the Patrons of the Legion in their respective States, and may, from time to time, give directives to the Ministers on matters relating to the Legion in their States.
 
-### PART V Membership of the Legion
+## PART V Membership of the Legion
 
-8. Membership of the Legion
+### 8. Membership of the Legion
 
 (1) A person shall be a member of the Legion if-
 
@@ -208,11 +208,11 @@ Establishment of National Council, etc.
 
 (b) make arrangements for the issue to each member of the Legion a membership card in the prescribed form.
 
-9. Annual fee
+### 9. Annual fee
 
 A member of the Legion shall pay an annual fee as may be prescribed, from time to time, by the National Council of the Legion.
 
-10. Classes of membership of the Legion
+### 10. Classes of membership of the Legion
 
 (1) Membership of the Legion shall consist of five classes, that is-
 
@@ -256,11 +256,11 @@ A member of the Legion shall pay an annual fee as may be prescribed, from time t
 
 (7) No application for membership of the Legion shall be considered if the applicant was dishonourably removed from the Armed Forces.
 
-### PART VI
+## PART VI
 
-Financial provisions
+### Financial provisions
 
-11. Financial provisions
+### 11. Financial provisions
 
 (1) The Legion shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Legion.
 
@@ -284,13 +284,13 @@ Financial provisions
 
 (d) requiring the Minister to submit to the Federal Government copies of all accounts and reports received by him in pursuance of paragraph (c) of this sub-section.
 
-12. Remuneration of the National chairman, State chairmen and Area Council chairmen
+### 12. Remuneration of the National chairman, State chairmen and Area Council chairmen
 
 (1) The National chairman, the State chairmen and the Area Council chairmen shall be entitled to draw salaries in accordance with their ability to generate revenue in their respective area of jurisdiction.
 
 (2) The magnitude of such salaries shall, however, be determined by the National Council, State Council or Area Council, as the case may be, from time to time, in their bye-laws.
 
-### PART VII
+## PART VII
 
 Miscellaneous
 
@@ -334,7 +334,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the Nigerian Legion Act.
 
-SCHEDULE [Sections 2 (3), 7 (I).]
+## Schedule
+
+[Sections 2 (3), 7 (I).]
 
 Constitution, etc., of Councils
 
@@ -424,7 +426,7 @@ Council established by this Act.
 
 NIGERIAN LEGION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. N39 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the National Fertilizer Board.
 
@@ -38,7 +38,7 @@ An Act to establish the National Fertilizer Board as a body corporate to be char
 
 [21st January, 1977] [Commencement.]
 
-1. Establishment of the National Fertilizer Board
+## 1. Establishment of the National Fertilizer Board
 
 (1) There is hereby established a Board to be known as the National Fertilizer Board (in this Act referred to as “the Board”).
 
@@ -46,7 +46,7 @@ An Act to establish the National Fertilizer Board as a body corporate to be char
 
 (3) The Board shall have power to sue and be sued in its own name and for the purpose of its functions, acquire, hold or dispose of property (whether movable or immovable).
 
-2. Functions of the Board and directions by the Minister
+## 2. Functions of the Board and directions by the Minister
 
 (1) The functions of the Board shall be—
 
@@ -62,7 +62,7 @@ An Act to establish the National Fertilizer Board as a body corporate to be char
 
 (3) The Minister may give to the Board directions of a general character or relating generally to particular matters, with regard to the exercise by the Board of its functions under this Act, and it shall be the duty of the Board to comply with such directions.
 
-3. Membership
+## 3. Membership
 
 The Board shall consist of the following members—
 
@@ -84,7 +84,7 @@ The Board shall consist of the following members—
 
 (i) the general manager appointed under section 5 of this Act.
 
-4. Proceedings of the Board
+## 4. Proceedings of the Board
 
 (1) Subject to the provisions of this Act, the Board may regulate its own proceedings and the chairman may at any time, and shall at the request in writing of the Minister or of not less than five members, summon a meeting; and if the chairman fails to do so, the Minister may himself summon a meeting.
 
@@ -98,7 +98,7 @@ The Board shall consist of the following members—
 
 (6) Where upon any special occasion the Board desires to obtain the advice of any person on any particular matter, the Board may co-opt that person to be a member for as many meetings as may be necessary, and that person while so co-opted, shall have the rights and privileges of a member, except that he shall not be entitled to vote.
 
-5. Appointment of general manager
+## 5. Appointment of general manager
 
 (1) There shall be appointed by the Minister with the approval of the President, a general manager of the Board.
 
@@ -106,13 +106,13 @@ The Board shall consist of the following members—
 
 (3) The general manager shall hold office on such terms as to tenure, emoluments and otherwise as may be specified in his letter of appointment.
 
-6. Appointment of secretary and other staff of the Board
+## 6. Appointment of secretary and other staff of the Board
 
 (1) The Board shall appoint a secretary to the Board and such other officers and employees as it thinks fit.
 
 (2) The terms of employment of officers and employees of the Board shall be determined by the Board after consultation with the Federal Civil Service Commission.
 
-7. Borrowing power
+## 7. Borrowing power
 
 (1) Subject to subsection (2) of this section, the Board may, from time to time, borrow such sums as it may require in the exercise of its functions under this Act.
 
@@ -120,7 +120,7 @@ The Board shall consist of the following members—
 
 (3) A person lending to the Board shall not be bound to inquire whether the borrowing is within the power of the Board or not.
 
-8. Funds of the Board, etc.
+## 8. Funds of the Board, etc.
 
 (1) The funds of the Board shall consist of—
 
@@ -132,17 +132,17 @@ The Board shall consist of the following members—
 
 (2) The Board shall not later than 1 August in each year or so soon thereafter as the Minister may in a proper case allow, submit to the Minister for approval its estimates of revenue and expenditure in respect of the year, beginning with 1 April in the following year.
 
-9. Accounts and audit
+## 9. Accounts and audit
 
 The Board shall keep proper accounts, in a form which conforms with accepted commercial standards, of its receipts, payments, assets and liabilities and shall submit the same, from time to time, but not less frequently than annually, for auditing by a qualified auditor approved annually in that behalf by the Ministry of Finance.
 
-10. Annual report
+## 10. Annual report
 
 (1) The Board shall on or before 1 October each year prepare and present to the Minister a report of its proceedings and operations during the period of twelve months ending 31 March in that year, and the report shall be accompanied by a copy of the audited accounts of the Board for that period.
 
 (2) The Minister shall cause, as soon as may be after receipt thereof, a copy of every report, together with the audited accounts, to be submitted to the President.
 
-11. Interpretation
+## 11. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -154,13 +154,13 @@ In this Act, unless the context otherwise requires—
 
 “The Minister” means the Minister charged with responsibility for matters relating to Agriculture.
 
-12. Short title
+## 12. Short title
 
 This Act may be cited as the National Fertilizer Board Act.
 
 NATIONAL FERTILIZER BOARD ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

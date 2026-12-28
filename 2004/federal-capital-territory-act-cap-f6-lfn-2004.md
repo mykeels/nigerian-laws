@@ -4,7 +4,7 @@ CAP. F6 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Creation of Federal Capital Territory for Nigeria.
 
@@ -58,7 +58,7 @@ An Act to establish for Nigeria, a Federal Capital Territory and to provide for 
 
 [COMMENCEMENT 4th day of February 1976]
 
-Creation of Federal Capital Territory for Nigeria
+## Creation of Federal Capital Territory for Nigeria
 
 1. (1) There is hereby established a capital territory in and for the Federal Republic of Nigeria to be designated as the Federal Capital Territory, Abuja (hereinafter referred to as the "Federal Capital Territory".
 
@@ -66,19 +66,19 @@ Creation of Federal Capital Territory for Nigeria
 
 (3) The area contained in the Capital Territory shall, as from the commencement of this Act, cease to be a portion of the States concerned and shall thenceforth be governed and administered by or under the control of the Government of the Federation to the exclusion of any other person or authority whatsoever and the ownership of the lands comprised in the Federal Capital Territory shall likewise vest absolutely in the Government of the Federation.
 
-Boundaries to be better defined.
+## Boundaries to be better defined.
 
 2. (1) The boundaries of the Federal Capital Territory shall be accurately surveyed and demarcated as soon as may be after the commencement of this Act by or on behalf of the Federal Capital Development Authority and such boundaries shall correspond as closely as possible in detail to the boundaries of the area described in the First Schedule to this Act.
 
 (2) The President shall by order published in the Federal Gazette, define the boundaries of the Capital Territory by reference to the limits, distances and bearings demarcated by the Authority which shall have carried out or caused to be carried out the survey referred to in subsection (1) of this section, and forthwith thereafter, references in this Act to the area described in the First Schedule shall be construed as references to the area defined in the order.
 
-Establishment of Federal Capital Development Authority.
+## Establishment of Federal Capital Development Authority.
 
 3. (1) There shall be established an authority to be known as the Federal Capital Development Authority which shall consist of a Chairman and eight other members to be appointed by the President.
 
 (2) The Authority shall be a body corporate with perpetual succession and a common seal.
 
-Functions and powers of the Authority.
+## Functions and powers of the Authority.
 
 4. (1) Subject to and in accordance with this Act, the Authority shall be charged with the responsibility for-
 
@@ -112,7 +112,7 @@ Functions and powers of the Authority.
 
 (3) Exceptwith the general or special approval of the President and as otherwise prescribed by this Act the Authority shall not have power to borrow money or to dispose of any property.
 
-Executive Secretary and other Staff of the Authority.
+## Executive Secretary and other Staff of the Authority.
 
 5. (1) There shall be appointed by the President an Executive Secretary to the Authority who shall be the chief executive officer of the Authority and shall be responsible for the day to day running of the affairs of the Authority.
 
@@ -122,7 +122,7 @@ Executive Secretary and other Staff of the Authority.
 
 (4) The remuneration and tenure of office of the officers (other than the Executive Secretary) and servants of the Authority shall be determined by the Authority after consultation with the Minister for Establishments.
 
-Compensation payable.
+## Compensation payable.
 
 6. (1) Notwithstanding anything to the contrary in the Constitution of the Federal Republic of Nigeria or of any other enactment or of any rule of law, compensation payable in respect of any land comprised in the Federal Capital Territory shall be assessed and computed in accordance with the provisions of this Act.
 
@@ -140,7 +140,7 @@ and the cost mentioned in the fore going provisions of this subsection shall be 
 
 (4) No claim for compensation shall be entertained by the Authority unless a written notice of the claim in accordance with subsection (3) of this section is served on the Authority within the period specified in the said sub- section.
 
-Development without Authority's approval prohibited.
+## Development without Authority's approval prohibited.
 
 7. (1) As from the commencement of this Act, no person or body shall within the Federal Capital Territory, carry out any development within the meaning of this Act unless the written approval of the Authority has been obtained by such person or body:
 
@@ -154,7 +154,7 @@ Provided that the Authority may make a general order with respect to the interim
 
 "Interim development" means such temporary development as may be authorised by the Authority of any land comprised in the Federal Capital Territory between the date of commencement of this Act and the coming into operation of any of the Authority's schemes of development for the particular portion of land.
 
-Power to enter premises and obtain information.
+## Power to enter premises and obtain information.
 
 8. (1) For the purpose of the efficient discharge of the responsibilities of the Authority under this Act, the Executive Secretary or any other officer or servant of the Authority authorised in that behalf-
 
@@ -166,7 +166,7 @@ Power to enter premises and obtain information.
 
 (2) Any person required to furnish information pursuant to subsection (1) of this section, shall within one month from the date of the notice comply with the notice.
 
-Offences and penalty therefore.
+## Offences and penalty therefore.
 
 9. (1) If any person required to furnish information pursuant to section 8 of this Act fails to furnish the information as required under this Act, he shall be guilty of an offence.
 
@@ -176,11 +176,11 @@ Offences and penalty therefore.
 
 (4) Any person found guilty of an offence under this Act shall be liable on conviction to a fine of N500 or to imprisonment for six months or to both such fine and imprisonment.
 
-Offences by bodies corporate.
+## Offences by bodies corporate.
 
 10. Where an offence under this Act which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary or other official of the body corporate, or any person purporting to act in any such capacity, he as well as the body corporate shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-Accounts and audit.
+## Accounts and audit.
 
 11. (1) The Authority shall keep proper accounts and proper records in relation thereto and shall prepare in respect of each financial year a statement of accounts in such form as it may direct.
 
@@ -192,11 +192,11 @@ Accounts and audit.
 
 (b) a detailed report containing the observations and recommendations of the auditors in detail on all aspects of the operations of the Authority for that year.
 
-Annual reports to President.
+## Annual reports to President.
 
 12. The Authority shall prepare and submit to the President not later than 30th June in each financial year a report in such form as the President may direct on the activities of the Authority during the immediately preceding financial year, and shall include in the report a copy of the audited accounts of the Authority for that year and of the reports mentioned in section 11(3) of this Act.
 
-Applicable Laws in the Federal Capital Territory.
+## Applicable Laws in the Federal Capital Territory.
 
 13. (1) In addition to any law having effect, or made applicable throughout the Federation, the laws set out in the Second Schedule to this Act shall as from 9th May, 1984 apply in the Federal Capital Territory.
 
@@ -210,15 +210,15 @@ Applicable Laws in the Federal Capital Territory.
 
 (4) The President may by order published in the Federal Gazette make such changes in the text of the laws set out in the Second Schedule to this Act as would bring those laws into conformity with the provisions of this Act.
 
-Regulations.
+## Regulations.
 
 14. The President may make regulations generally for carrying into effect the provisions of this Act.
 
-Interpretation of Applicable Laws.
+## Interpretation of Applicable Laws.
 
 15. TheInterpretation Act shall apply for the interpretation of the laws set out in the Schedule to this Act.
 
-Appeals from decisions of Upper Area Courts etc.
+## Appeals from decisions of Upper Area Courts etc.
 
 16. Notwithstanding anything to the contrary contained in the Area Court Edict 1967 and the Sharia Court of Appeal Law made applicable to the Federal Capital Territory by section 13 of this Act, any party aggrieved by a decision of an order of an Upper Area Court or any Area Court Grade I or II-
 
@@ -230,11 +230,11 @@ Appeals from decisions of Upper Area Courts etc.
 
 may appeal there from to the High Court.
 
-Application of High Court Laws of Northern Nigeria to the appeals.
+## Application of High Court Laws of Northern Nigeria to the appeals.
 
 17. Section 45 of the High Court Law of Northern Nigeria made applicable to the Federal Capital Territory, Abuja by section 13 of this Act shall apply to appeals from an Upper Area Court or any Area Court.
 
-Delegation of powers to the Minister for the Federal Capital Territory.
+## Delegation of powers to the Minister for the Federal Capital Territory.
 
 18. Asfrom the 28th May, 1984, the President, has delegated to the Minister of the Federal Capital Territory, the following functions, that is to say-
 
@@ -248,7 +248,7 @@ Delegation of powers to the Minister for the Federal Capital Territory.
 
 (e) suchother functions as the President may from time to time confer on the Minister.
 
-Exemption from such delegation.
+## Exemption from such delegation.
 
 19. The powers delegated to the Minister under the provisions of section 1 of this Act shall not include-
 
@@ -256,7 +256,7 @@ Exemption from such delegation.
 
 (b) any power expressly excepted under any other law, instrument or otherwise howsoever.
 
-Interpretation.
+## Interpretation.
 
 20. Inthis Act, unless the context otherwise requires-
 
@@ -270,11 +270,11 @@ Interpretation.
 
 "Minister" means the Minister of the Federal Capital Authority.
 
-Short title
+## Short title
 
 21. ThisAct may be cited as the Federal Capital Territory Act.
 
-FIRST SCHEDULE
+## First Schedule
 
 Section 2
 
@@ -478,7 +478,7 @@ Serial No Chapter or Number Short Title
 
 Federal Capital Territory Act
 
-Subsidiary Legislation
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. L4 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -18,7 +18,7 @@ An Act to provide for the establishment of a teaching hospital for the Universit
 
 [28th December, 1961] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Lagos University Teaching Hospital Act.
 
@@ -36,7 +36,7 @@ The composition, functions and powers of the Board established under subsection 
 
 LAGOS UNIVERSITY TEACHING HOSPITAL ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. L6 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Validation of certain laws, etc.
 
@@ -16,7 +16,7 @@ An Act to regularise the issuance of regulations by State Governments pursuant t
 
 [28th September, 1979] [Commencement.]
 
-1. Validation of certain laws, etc.
+## 1. Validation of certain laws, etc.
 
 (1) Notwithstanding anything to the contrary in the Land Use Act or any other enactment, all laws, and subsidiary legislation made at any time between the commencement of the Land Use Act and 30th September 1979 by a Military Administrator (or former Military Governor), the Executive Council, a Commissioner or any other authority or any public officer of a State shall be deemed to have been validly made and shall have effect as if they had been made under or pursuant to the Land Use Act and accordingly, shall hereafter continue to have effect according to their tenor and intendment as if they were regulations made under or pursuant to section 46 of that Act.
 
@@ -30,13 +30,13 @@ An Act to regularise the issuance of regulations by State Governments pursuant t
 
 [Cap. L5.]
 
-2. Short title
+## 2. Short title
 
 This Act may be cited as the Land Use Act (Validation of Certain Laws, etc.) Act.
 
 LAND USE ACT (VALIDATION OF CERTIN LAWS, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,223 +4,125 @@ CAP. N142 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I: Establishment of the Nigerian Nuclear Regulatory Authority and its Governing Board, etc.
+### PART I : Establishment of the Nigerian Nuclear Regulatory Authority and its Governing Board, etc.
 
-1.
+1. Establishment of the Nigerian Nuclear Regulatory Authority.
 
-Establishment of the Nigerian Nuclear Regulatory Authority.
+2. Establishment and membership of the Governing Board of the Authority.
 
-2.
+3. Tenure of office.
 
-Establishment and membership of the Governing Board of the Authority.
+### PART II : Functions and powers
 
-3.
+4. Functions of the Authority.
 
-Tenure of office.
+5. Functions of the Board.
 
-### PART II: Functions and powers
+6. Powers of the Authority.
 
-4.
+7. Powers of the Board.
 
-Functions of the Authority.
+### PART III : Staff
 
-5.
+8. Director-General and other staff of the Authority.
 
-Functions of the Board.
+### PART IV : Structure of the Authority, etc.
 
-6.
+9. Structure of the Authority.
 
-Powers of the Authority.
+10. Technical Advisory Committee.
 
-7.
+### PART V : Establishment of the National Institute of Radiation Protection and Research
 
-Powers of the Board.
+11. Establishment of the National Institute of Radiation Protection and Research.
 
-### PART III: Staff
+### PART VI : Financial provisions
 
-8.
+12. Establishment of fund.
 
-Director-General and other staff of the Authority.
+13. Annual estimates, accounts and audit.
 
-### PART IV: Structure of the Authority, etc.
+14. Annual reports.
 
-9.
+### PART VII : Control of ionizing radiation
 
-Structure of the Authority.
+15. Restriction on keeping source of ionizing radiation in premises.
 
-10.
+16. Registration of premises.
 
-Technical Advisory Committee.
+17. Exemptions.
 
-### PART V: Establishment of the National Institute of Radiation Protection and Research
+18. Control of consumer products.
 
-11.
+19. Restriction on authorisation of source or practice.
 
-Establishment of the National Institute of Radiation Protection and Research.
+20. Abandonment of source of ionizing radiation installation subject to licence
 
-### PART VI: Financial provisions
+21. Application and issue of licence.
 
-12.
+22. Limitation of certain licence.
 
-Establishment of fund.
+23. General conditions relating to licences.
 
-13.
+24. Authority to be consulted where practice not covered by this Act.
 
-Annual estimates, accounts and audit.
+25. Control of exposure to radiation.
 
-14.
+26. Emergency and accidental exposure to radiation doses, etc., to be recorded.
 
-Annual reports.
+27. Intervention plan.
 
-### PART VII: Control of ionizing radiation
+28. Working conditions.
 
-15.
-
-Restriction on keeping source of ionizing radiation in premises.
-
-16.
-
-Registration of premises.
-
-17.
-
-Exemptions.
-
-18.
-
-Control of consumer products.
-
-19.
-
-Restriction on authorisation of source or practice.
-
-20.
-
-Abandonment of source of ionizing radiation installation subject to licence
-
-21.
-
-Application and issue of licence.
-
-22.
-
-Limitation of certain licence.
-
-23.
-
-General conditions relating to licences.
-
-24.
-
-Authority to be consulted where practice not covered by this Act.
-
-25.
-
-Control of exposure to radiation.
-
-26.
-
-Emergency and accidental exposure to radiation doses, etc., to be recorded.
-
-27.
-
-Intervention plan.
-
-28.
-
-Working conditions.
-
-29.
-
-Categories of radioactive substances.
+29. Categories of radioactive substances.
 
 `
 
-### PART VIII: Control of exploration, etc., of ores containing radioactive substances
+### PART VIII : Control of exploration, etc., of ores containing radioactive substances
 
-30.
+30. Licence for exploration, etc., to be subject to Code of Practice.
 
-Licence for exploration, etc., to be subject to Code of Practice.
+31. Licensing procedure to be subject to Code of Practice.
 
-31.
+32. Invalidation of licence.
 
-Licensing procedure to be subject to Code of Practice.
+33. Construction of installation.
 
-32.
+34. Appeal.
 
-Invalidation of licence.
+35. Power of authority to suspend activity.
 
-33.
+36. Theft or loss of radioactive material to be reported, etc.
 
-Construction of installation.
+### PART IX : Miscellaneous
 
-34.
+37. Inspection and compliance.
 
-Appeal.
+38. Making false statement to inspector.
 
-35.
+39. Report of inspection.
 
-Power of authority to suspend activity.
+40. Transportation of radioactive material and waste.
 
-36.
+41. Consignor, ere, of radioactive materials.
 
-Theft or loss of radioactive material to be reported, etc.
+42. Packaging of radioactive materials.
 
-### PART IX: Miscellaneous
+43. Liability for damages.
 
-37.
+44. Information obtained not to be disclosed.
 
-Inspection and compliance.
+45. Penalty for contravention of provisions of this Act.
 
-38.
+46. Power to give directions.
 
-Making false statement to inspector.
+47. Regulations.
 
-39.
+48. Interpretation.
 
-Report of inspection.
-
-40.
-
-Transportation of radioactive material and waste.
-
-41.
-
-Consignor, ere, of radioactive materials.
-
-42.
-
-Packaging of radioactive materials.
-
-43.
-
-Liability for damages.
-
-44.
-
-Information obtained not to be disclosed.
-
-45.
-
-Penalty for contravention of provisions of this Act.
-
-46.
-
-Power to give directions.
-
-47.
-
-Regulations.
-
-48.
-
-Interpretation.
-
-49.
-
-Short title.
+49. Short title.
 
 SCHEDULE: Supplementary provisions relating to the Board and the Authority
 
@@ -232,15 +134,15 @@ An Act to establish the Nigerian Nuclear Regulatory Authority whose functions sh
 
 [3rd August, 1995] [Commencement.]
 
-### PART I
+## PART I
 
 Establishment of the Nigerian Nuclear Regulatory Authority and its Governing Board, etc.
 
-1. Establishment of the Nigerian Nuclear Regulatory Authority
+### 1. Establishment of the Nigerian Nuclear Regulatory Authority
 
 There is hereby established a body to be known as the Nigerian Nuclear Regulatory Authority (in this Act referred to as "the Authority") which shall be a body corporate with perpetual succession and a common seal, and may sue and be sued in its corporate name.
 
-2. Establishment and membership of the Governing Board of the Authority
+### 2. Establishment and membership of the Governing Board of the Authority
 
 (1) There is hereby established for the Authority a Governing Board (in this Act referred to as "the Board").
 
@@ -276,7 +178,7 @@ There is hereby established a body to be known as the Nigerian Nuclear Regulator
 
 (3) The provisions of the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
 
-3. Tenure of office
+### 3. Tenure of office
 
 (1) A member of the Board appointed, otherwise than by office, shall hold office for a period of four years, and subject to the provisions of subsection (2) of this section, may be re-appointed for one further period of four years.
 
@@ -286,9 +188,9 @@ There is hereby established a body to be known as the Nigerian Nuclear Regulator
 
 (b) the President is satisfied that it is not in the interest of the Agency for the person appointed to continue in office and notifies the member in writing to that effect.
 
-### PART II: Functions and powers
+## PART II : Functions and powers
 
-4. Functions of the Authority
+### 4. Functions of the Authority
 
 (1) Subject to this Act, the Authority shall be charged with the responsibility for nuclear safety and radiological protection regulation in Nigeria and, without prejudice to the generality of the foregoing, shall-
 
@@ -310,7 +212,7 @@ There is hereby established a body to be known as the Nigerian Nuclear Regulator
 
 (b) as appropriate, the exploration, mining and milling of radioactive ores and other ores associated with the presence of radioactive substances.
 
-5. Functions of the Board
+### 5. Functions of the Board
 
 The Board shall be responsible for-
 
@@ -332,7 +234,7 @@ The Board shall be responsible for-
 
 (i) carrying out such other activities connected with or incidental to the other functions of the Board.
 
-6. Powers of the Authority
+### 6. Powers of the Authority
 
 The Authority shall have the power to-
 
@@ -356,7 +258,7 @@ The Authority shall have the power to-
 
 (j) do everything necessary to ensure that all concerned persons and bodies comply with laid down regulations under this Act.
 
-7. Powers of the Board
+### 7. Powers of the Board
 
 The Board shall have power-
 
@@ -368,9 +270,9 @@ The Board shall have power-
 
 (d) to do such other things as are necessary for the successful performance of its functions under this Act.
 
-### PART III: Staff
+## PART III : Staff
 
-8. Director-General and other staff of the Authority
+### 8. Director-General and other staff of the Authority
 
 (1) There shall be appointed by the President for the Authority, a Director-General who shall be the chief executive of the Authority and be responsible for the day-to-day administration of the affairs of the Authority.
 
@@ -384,7 +286,7 @@ The Board shall have power-
 
 (6) Notwithstanding the provisions of subsection (4) of this section, employees of the Authority may be appointed by way of transfer or secondment from any of the public services in the Federation.
 
-### PART IV: Structure of the Authority, etc.
+## PART IV : Structure of the Authority, etc.
 
 10. Structure of the Authority
 
@@ -400,7 +302,7 @@ The Board shall have power-
 
 (2) A department established pursuant to subsection (1) of this section shall be headed by a Director, to be appointed by the Authority.
 
-10. Technical Advisory Committee
+### 10. Technical Advisory Committee
 
 (1) The Board may appoint one or more Technical Advisory Committees to advise the Board on specific matters, and to carry out on behalf of the Board such of its functions as the Board may determine.
 
@@ -408,9 +310,9 @@ The Board shall have power-
 
 (3) A person other than an employee of the Board co-opted by the Board shall hold office on the Committee in accordance with the terms of the letter by which he is appointed.
 
-### PART V: Establishment of the National Institute of Radiation Protection and Research
+## PART V : Establishment of the National Institute of Radiation Protection and Research
 
-11. Establishment of the National Institute of Radiation Protection and Research
+### 11. Establishment of the National Institute of Radiation Protection and Research
 
 (1) The Authority shall for the purpose of carrying out its general functions under section 4 of this Act, establish an institute to be known as the National Institute of Radiation Protection and Research (in this Act referred to as the "Institute") either independently or in collaboration with a university in Nigeria.
 
@@ -424,9 +326,9 @@ efficient performance of its functions pursuant to this Act.
 
 (5) The structure and other matters relating to the Institute shall be determined by the Authority.
 
-### PART VI: Financial provisions
+## PART VI : Financial provisions
 
-12. Establishment of fund
+### 12. Establishment of fund
 
 (1) The Board shall establish and maintain a fund from which shall be defrayed, all the expenditure incurred by the Authority as specified in this Act.
 
@@ -450,21 +352,21 @@ efficient performance of its functions pursuant to this Act.
 
 (e) for and in connection with all the purposes of this Act.
 
-13. Annual estimates, accounts and audit
+### 13. Annual estimates, accounts and audit
 
 (1) The Board shall cause to be prepared and submitted to the President not later than three months to the end of the year or soon thereafter, an estimate of the expenditure and income of the Authority during the next succeeding year.
 
 (2) The Board shall cause to be kept proper accounts and proper records in relation thereto and when certified by the Board such accounts shall be audited by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-14. Annual reports
+### 14. Annual reports
 
 The Board shall not later than 30 June in each year, submit to the President a report on the activities of the Authority and its administration during the immediately preceding year and shall include in such report, the audited accounts of the Authority and the Auditor's report thereon.
 
-### PART VII: Control of ionizing radiation
+## PART VII : Control of ionizing radiation
 
 Registration
 
-15. Restriction on keeping sources of ionizing radiation in premises
+### 15. Restriction on keeping sources of ionizing radiation in premises
 
 As from the prescribed date, no person shall, on any premises which is used for the purpose of an undertaking carried on by him, keep or use a source of ionizing radiation of any description, unless either-
 
@@ -472,7 +374,7 @@ As from the prescribed date, no person shall, on any premises which is used for 
 
 (b) the source of ionizing radiation in question consists of apparatus in respect of which a person is registered under this Act or is exempted from registration under section 17 of this Act.
 
-16. Registration of premises
+### 16. Registration of premises
 
 (1) An application for registration under this Act shall be made to the Authority specifying-
 
@@ -506,7 +408,7 @@ As from the prescribed date, no person shall, on any premises which is used for 
 
 (5) On registering a person under this section in respect of any premises, the Authority shall furnish him with a certificate containing all material particulars of the registration and shall send a copy of the certificate to the Ministry of Health of the State in whose area the premises are situated.
 
-17. Exemptions
+### 17. Exemptions
 
 (1) Without limiting the powers of the Authority under this Act, the Authority may- (a) exempt from the provisions of sections 15 and 16 of this Act cases where the health hazards of ionizing radiation or radioactive substance or from any activity involving exposure to radiation is deemed minimal;
 
@@ -520,7 +422,7 @@ As from the prescribed date, no person shall, on any premises which is used for 
 
 Licensing
 
-18. Control of consumer products
+### 18. Control of consumer products
 
 (1) As from the commencement of this Act, no person shall produce or market any consumer product containing radioactive substances without licence issued by the Authority.
 
@@ -528,15 +430,15 @@ Licensing
 
 (3) An application for a licence shall furnish detailed information on the product, its intended use and the function served by the radionuclide and such other information as may be specified by the Authority.
 
-19. Restriction on authorisation of source or practice
+### 19. Restriction on authorisation of source or practice
 
 Subject to the provisions of this Act, no source or practice involving exposure of man to ionizing radiation shall be authorised, except through a system of application, notification, registration or licensing established by the Authority.
 
-20. Abandonment of source of ionizing radiation installation subject to licence
+### 20. Abandonment of source of ionizing radiation installation subject to licence
 
 No person shall carry out any activity referred to in section 15 or 18 of this Act and at the end of the activity abandon, de-commission or rehabilitate installations thereof without a licence issued by the Authority.
 
-21. Application and issue of licence
+### 21. Application and issue of licence
 
 (1) A person applying for a licence shall submit to the Authority his organizational arrangement, including the internal allocation of functions, responsibilities and authority as they relate to the application's compliance with this Act.
 
@@ -548,13 +450,13 @@ No person shall carry out any activity referred to in section 15 or 18 of this A
 
 (5) Compliance with the terms and conditions of a licence shall be binding on the party to which the licence has been issued.
 
-22. Limitation of certain licences
+### 22. Limitation of certain licences
 
 (1) Any licence required for sources, nuclear equipment and practices mentioned in sections 4 and 6 of this Act, may be limited to a specific radiation source or radioactive substance, in relation to the nature and purpose of the activity or practice specified for a given installation.
 
 (2) No one shall use a radiation source or radioactive substance for purpose other than those specified in the licence relating to the said source or substance.
 
-23. General conditions relating to licences
+### 23. General conditions relating to licences
 
 (1) A licence granted based on an application may be used by the applicant for a stipulated period of time.
 
@@ -566,11 +468,11 @@ No person shall carry out any activity referred to in section 15 or 18 of this A
 
 Miscellaneous
 
-24. Authority to be consulted where practice not covered by this Act
+### 24. Authority to be consulted where practice not covered by this Act
 
 Where a practice involving an exposure to radiation is not covered by this Act, the person concerned with the practice shall consult with the Authority with a view to ensuring adequate safety and radiation protection in accordance with this Act.
 
-25. Control of exposure to radiation
+### 25. Control of exposure to radiation
 
 The Authority shall, in the performance of its functions and for the protection of radiation workers and the general public, ensure that- .
 
@@ -578,17 +480,17 @@ The Authority shall, in the performance of its functions and for the protection 
 
 (b) the dose equivalent to individual, shall in no way exceed the established limits prescribed by the Authority.
 
-26. Emergency and accidental exposure to radiation doses, etc., to be recorded
+### 26. Emergency and accidental exposure to radiation doses, etc., to be recorded
 
 (1) Every emergency or accidental exposure to radiation doses and accidental intake of radioactive materials shall be recorded together and clearly distinguished from normal exposure.
 
 (2) An emergency or accidental exposure to radiation doses shall be reported immediately to the Authority with a report of the investigation of causes and consequences of the exposure.
 
-27. Intervention plan
+### 27. Intervention plan
 
 The Authority shall, for any activity that could lead to accidental exposure of workers or members of the public to nuclear material or radiation source, establish an intervention plan which shall deal with any foreseeable situation and for demonstrating the efficiency of the planned counter-measures.
 
-28. Working conditions
+### 28. Working conditions
 
 (1) For the purposes of this Act, the following classes of working conditions are hereby established for workers who are exposed to ionizing radiation in connection with their work, that is-
 
@@ -606,7 +508,7 @@ The Authority shall, for any activity that could lead to accidental exposure of 
 
 (4) No person under the age of 18 years shall be employed in any work performed under Working Condition A as is defined in subsection (2) of this section.
 
-29. Categories of radioactive substances
+### 29. Categories of radioactive substances
 
 The categories of radioactive substances, sources and practices for the purpose of this Act shall be classified as follows-
 
@@ -618,19 +520,19 @@ The categories of radioactive substances, sources and practices for the purpose 
 
 (d) Category IV, that is, non-uranium mines and mills having associated radioactive substances in concentration which can lead to significant radiation exposures to workers and the public.
 
-### PART VIII: Control of exploration, etc., of ores containing radioactive substances
+## PART VIII : Control of exploration, etc., of ores containing radioactive substances
 
-30. Licence for exploration, etc., to be subject to Code of Practice
+### 30. Licence for exploration, etc., to be subject to Code of Practice
 
 The licence for exploration, excavation, mining and milling of ores containing radioactive material shall be subject to the appropriate Code of Practice as laid down by the Authority.
 
-31. Licensing procedure to be subject to Code of Practice
+### 31. Licensing procedure to be subject to Code of Practice
 
 (1) The licensing procedures and requirements for different classes and categories specified in section 4 (2) and 29 of this Act shall be as laid down in the Code of Practice.
 
 (2) The applicant for a licence, for the construction of an installation connected with the exploration, excavation, mining or milling of or containing radioactive materials or for its operation, shall submit information on the waste management system, as laid down in the Code of Practice for the different categories as specified in section 29 of this Act.
 
-32. Invalidation of licence
+### 32. Invalidation of licence
 
 (1) The Authority may invalidate a licence or suspend it for what it deems to be an appropriate period if the holder of the licence-
 
@@ -644,29 +546,29 @@ The licence for exploration, excavation, mining and milling of ores containing r
 
 (e) for whatever reason, is no longer entitled to the licence.
 
-33. Construction of installation
+### 33. Construction of installation
 
 (1) Prior to the construction of an installation connected with the exploration, excavation, mining or milling of ores containing radioactive materials, all principal plans and drawings relating thereto shall be submitted to the Authority for approval.
 
 (2) The Authority may at any time during the construction of an installation, request such information as it deems necessary to evaluate the health and safety, security or environmental aspects of the construction and future operation of the installation.
 
-34. Appeal
+### 34. Appeal
 
 Any person may appeal to the Authority against a decision relating to a licence or to an application for a licence or for renewal of a licence.
 
-35. Power of Authority to suspend activity
+### 35. Power of Authority to suspend activity
 
 The Authority may suspend any authorised activity if, having regard to an inspection report submitted under section 39 of this Act, the activity does not comply with the provisions of this Act, until the operator has taken appropriate corrective measures to ensure the safety of the workers and the public.
 
-36. Theft or loss of radioactive material to be reported, etc.
+### 36. Theft or loss of radioactive material to be reported, etc.
 
 (1) A person who manages a facility connected with radioactive or nuclear material shall promptly report to the Authority any theft or loss of radioactive or nuclear material under his possession and control.
 
 (2) The person shall not grant or transfer, either totally or partially, any right or obligation specified in a licence issued to him.
 
-### PART IX: Miscellaneous
+## PART IX : Miscellaneous
 
-37. Inspection and compliance
+### 37. Inspection and compliance
 
 (1) The Authority shall appoint inspectors to inspect practices and installations licensed or proposed to be licensed by the Authority.
 
@@ -686,7 +588,7 @@ The Authority may suspend any authorised activity if, having regard to an inspec
 
 (d) ask the operator of any vehicle, ship or aircraft or any person who has duties on or in connection with any premises, vehicle, ship or aircraft, to provide him with such information relating to the vehicle, ship or aircraft as he may require.
 
-38. Making false statement to inspector
+### 38. Making false statement to inspector
 
 No person shall-
 
@@ -694,11 +596,11 @@ No person shall-
 
 (b) deliberately obstruct or hinder or attempt to obstruct or hinder an inspector carrying out his functions under this Act.
 
-39. Report of inspection
+### 39. Report of inspection
 
 The inspector shall submit a report of his inspection or investigation to the Authority for necessary or appropriate action.
 
-40. Transportation of radioactive material and waste
+### 40. Transportation of radioactive material and waste
 
 (1) This Act shall apply to the transportation of radioactive materials or waste by land, water or air.
 
@@ -706,15 +608,15 @@ The inspector shall submit a report of his inspection or investigation to the Au
 
 (3) Radioactive materials or waste stored in transit shall be stored and handled in accordance with the regulations laid down in the Code of Practice.
 
-41. Consignor, etc., of radioactive materials
+### 41. Consignor, etc., of radioactive materials
 
 A consignor, carrier and consignee of radioactive materials shall have a valid licence from the Authority and notify the Authority well in advance and prior to the delivery, transport and receipt of any such materials.
 
-42. Packaging of radioactive materials
+### 42. Packaging of radioactive materials
 
 A person who intends to dispatch radioactive materials or waste shall carry out the packaging of the radioactive materials and waste in compliance with the packaging and testing requirements as laid down in the code of practice.
 
-43. Liability for damages
+### 43. Liability for damages
 
 (1) The carrier of radioactive materials or waste shall be liable financially or otherwise for all incidents and accidents during transportation or storage in transit of the said radioactive materials and waste.
 
@@ -722,11 +624,11 @@ A person who intends to dispatch radioactive materials or waste shall carry out 
 
 (3) The operator or the carrier shall be responsible for all damage to workers and the general public arising from inaccurate, wrong or incomplete notification and information.
 
-44. Information obtained not to be disclosed
+### 44. Information obtained not to be disclosed
 
 Except for the purposes of this Act or any order or proceeding thereunder, no person shall disclose any information obtained under this Act.
 
-45. Penalty for contravention of provisions of this Act
+### 45. Penalty for contravention of provisions of this Act
 
 (1) A person who-
 
@@ -738,11 +640,11 @@ Except for the purposes of this Act or any order or proceeding thereunder, no pe
 
 (3) Where an offence under this Act, which has been committed by a body, whether corporate or not, is proved to have been committed with the consent or connivance of or is attributable to any act or default on the part of any person or persons in apparent control of the body, the person or persons in apparent control as well as the body shall be deemed to have committed the offence and shall be liable to be proceeded against and punished accordingly.
 
-46. Power to give directions
+### 46. Power to give directions
 
 Subject to this Act, the President may give to the Authority directions of a general character or relating generally to particular matters, with regard to the performance or exercise by the Authority of its functions or powers under this Act and it shall be the duty of the Authority to comply with the directions.
 
-47. Regulations
+### 47. Regulations
 
 (1) The Authority may, with the approval of the President, make regulations, prescribing anything required to be prescribed under this Act, and without prejudice to the generality of the foregoing, may by regulation-
 
@@ -756,7 +658,7 @@ Subject to this Act, the President may give to the Authority directions of a gen
 
 (3) Any limitations or conditions imposed by the Authority under subsection (2) of this section shall for the purposes of this Act be deemed to be attached to cases to which those limitations or conditions are expressed to be applicable, subject to such exceptions or modification (if any) as may be specified in any registration or authorisation.
 
-48. Interpretation
+### 48. Interpretation
 
 In this Act, unless the content otherwise requires-
 
@@ -792,11 +694,13 @@ In this Act, unless the content otherwise requires-
 
 (b) any substance or article which in the course of carrying on any process provided for in this Act, is discharged, discarded or otherwise dealt with as if it were waste, shall for the purposes of this Act, be presumed to be waste unless the contrary is proved.
 
-49. Short title
+### 49. Short title
 
 This Act may be cited as the Nuclear Safety and Radiation Protection Act.
 
-SCHEDULE [Section 2 (3 ).]
+## Schedule
+
+[Section 2 (3 ).]
 
 Supplementary provisions relating to the Board and the Authority
 
@@ -836,7 +740,7 @@ Miscellaneous
 
 11. A member of the Board or committee who has a personal interest in a contract or an arrangement entered into or proposed to be considered by the Board or committee shall forthwith disclose his interest to the Board or committee and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

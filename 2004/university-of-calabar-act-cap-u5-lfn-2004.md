@@ -4,7 +4,7 @@ CAP. U5 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Constitution and Functions of the University and its constituent bodies, etc.
 
@@ -18,17 +18,17 @@ Supervision and discipline
 
 Miscellaneous and general
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Principal Officers of the University
 
-SECOND SCHEDULE
+### Second Schedule
 
 Transitional provisions as to property, functions, etc.
 
-THIRD SCHEDULE
+### Third Schedule
 
 University of Calabar Statute No.1
 
@@ -246,7 +246,7 @@ Statutes of the University
 
 [Third Schedule.]
 
-11. Mode of exercising power to make statutes
+## 11. Mode of exercising power to make statutes
 
 (1) The power of the University to make statutes shall be exercised in accordance with the provisions of this section and not otherwise.
 
@@ -488,9 +488,11 @@ This Act may be cited as the University of Calabar Act.
 
 ______________________________-
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 2 (2).]
+## First Schedule
+
+[Section 2 (2).]
 
 Principal officers of the University
 
@@ -620,7 +622,9 @@ Resignation and re-appointment
 
 (2) Subject to paragraphs 4 and 5 of this schedule, a person who has ceased to hold an office so mentioned otherwise than by removal for misconduct shall be eligible for reappointment to that office.
 
-SECOND SCHEDULE [Section 9 (2).]
+## Second Schedule
+
+[Section 9 (2).]
 
 Transitional provisions as to property, functions, etc.
 
@@ -658,11 +662,13 @@ Transfe r of functions, etc.
 
 (7) Any person who was a member of the staff of the University as established or was otherwise employed by the Provisional Council shall become the holder of an appointment at the University with the status, designation and functions which correspond as nearly as may be to those which appertained to him as a member of that staff or as such an employee.
 
-THIRD SCHEDULE [Section 10 (3).]
+## Third Schedule
+
+[Section 10 (3).]
 
 University of Calabar Statute No. 1
 
-ARRANGEMENT OF ARTICLES
+## Arrangement of Articles
 
 ARTICLE
 
@@ -864,7 +870,7 @@ Short title
 
 14. This Statute may be cited as University of Calabar Statute No. l.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

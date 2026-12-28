@@ -4,91 +4,59 @@ CAP. P10 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-1.
+1. Vesting of petroleum in the State, etc.
 
-Vesting of petroleum in the State, etc.
+2. Oil exploration licences, oil prospecting licences and oil mining leases
 
-2.
+3. Refineries.
 
-Oil exploration licences, oil prospecting licences and oil mining leases
+4. Control of petroleum products.
 
-3.
+5. Offences in connection with the distribution of petroleum products
 
-Refineries.
+6. Price control.
 
-4.
+7. Rights of pre-emption.
 
-Control of petroleum products.
+8. Power and duties of public officers.
 
-5.
+9. Regulations.
 
-Offences in connection with the distribution of petroleum products
+10. Discharge of obligation to make payments.
 
-6.
+11. Settlement of disputes by arbitration.
 
-Price control.
+12. Delegation of powers.
 
-7.
+13. Offences.
 
-Rights of pre-emption.
+14. Repeals, amendments, transitional and savings provisions.
 
-8.
+15. Interpretation.
 
-Power and duties of public officers.
+16. Short title and commencement.
 
-9.
+### Schedules
 
-Regulations.
-
-10.
-
-Discharge of obligation to make payments.
-
-11.
-
-Settlement of disputes by arbitration.
-
-12.
-
-Delegation of powers.
-
-13.
-
-Offences.
-
-14.
-
-Repeals, amendments, transitional and savings provisions.
-
-15.
-
-Interpretation.
-
-16.
-
-Short title and commencement.
-
-Schedules
-
-First Schedule
+### First Schedule
 
 Oil exploration licences, oil prospecting licences and oil mining leases
 
-Second Schedule
+### Second Schedule
 
 Rights of pre-emption
 
-Third Schedule
+### Third Schedule
 
 Repeals
 
-Fourth Schedule
+### Fourth Schedule
 
 Transitional and savings provisions
 
-Subsidiary Legislations
+### Subsidiary Legislations
 
 1. Minerals Oils (Safety) Regulations.
 
@@ -346,7 +314,7 @@ shall be guilty of an offence and shall be liable on conviction to a fine not ex
 
 (2) This Act, except section 6 and the Second Schedule thereof, shall come into force on 27 November 1969.
 
-First Schedule
+## First Schedule
 
 Oil exploration licences, oil prospecting licences and oil mining leases
 
@@ -554,7 +522,7 @@ General and supplementary
 
 42. If any question or dispute arises in connection with any licence or lease to which this Schedule applies between the Minister and the licensee or lessee (including a question or dispute as to the payment of any fee, rent or royalty), the question or dispute shall be settled by arbitration unless it relates to a matter expressly excluded from arbitration or expressed to be at the discretion of the Minister.
 
-Second Schedule
+## Second Schedule
 
 Rights of pre-emption
 
@@ -590,7 +558,7 @@ Rights of pre-emption
 
 10. Any compensation payable under paragraph 9 of this Schedule shall be settled by agreement between the Minister and the licensee or lessee or, in default of agreement, by arbitration.
 
-Third Schedule
+## Third Schedule
 
 Repeals
 
@@ -630,7 +598,7 @@ Petroleum Control Act 1967
 
 Section 7.
 
-Fourth Schedule
+## Fourth Schedule
 
 Transitional and savings provisions
 
@@ -662,9 +630,9 @@ Transitional and savings provisions
 
 Petroleum Act
 
-Subsidiary Legislation
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Minerals Oils (Safety) Regulations.
 
@@ -680,215 +648,127 @@ List of Subsidiary Legislation
 
 Mineral Oils (Safety) Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
-### Part I
+#### Part I
 
 Preliminary
 
-1.
+1. Short title.
 
-Short title.
+2. Interpretation.
 
-2.
-
-Interpretation.
-
-### Part II
+#### Part II
 
 Duties of licensees and lessees
 
-3.
+3. Duties of licensees and lessees.
 
-Duties of licensees and lessees.
+4. Offences.
 
-4.
-
-Offences.
-
-### Part III
+#### Part III
 
 Duties of managers
 
-5.
+5. Compliance with regulations.
 
-Compliance with regulations.
+6. Appointment of competent persons.
 
-6.
+7. Drilling and production operations.
 
-Appointment of competent persons.
+8. Approaches
 
-7.
-
-Drilling and production operations.
-
-8.
-
-Approaches
-
-9.
-
-Moving machinery
+9. Moving machinery
 
 10
 
 Hooks.
 
-11.
+11. Lifelines.
 
-Lifelines.
-
-12.
-
-Boilers and oil treaters.
+12. Boilers and oil treaters.
 
 13
 
 Internal combustion engines.
 
-14.
-
-Electricity.
+14. Electricity.
 
 15
 
 Pressure vessels.
 
-16.
+16. Tanks.
 
-Tanks.
+17. Fuel storage tanks.
 
-17.
+18. Persons entering tanks, etc.
 
-Fuel storage tanks.
+19. Safe access.
 
-18.
+20. Restricted areas.
 
-Persons entering tanks, etc.
+21. Fire precautions
 
-19.
+22. Hydrogen sulphide.
 
-Safe access.
+23. Explosives.
 
-20.
+24. Reporting of accidents.
 
-Restricted areas.
+25. Inquiries into accidents.
 
-21.
+26. Publication of Regulations.
 
-Fire precautions
+27. Offences.
 
-22.
-
-Hydrogen sulphide.
-
-23.
-
-Explosives.
-
-24.
-
-Reporting of accidents.
-
-25.
-
-Inquiries into accidents.
-
-26.
-
-Publication of Regulations.
-
-27.
-
-Offences.
-
-### Part IV
+#### Part IV
 
 Duties of employees
 
-28.
+28. Competent persons.
 
-Competent persons.
+29. Safety precautions.
 
-29.
+30. Accumulation of rubbish.
 
-Safety precautions.
+31. Safety belts, hats and boots
 
-30.
+32. Storage of loose tools in derricks.
 
-Accumulation of rubbish.
+33. Counterbalance.
 
-31.
+34. Machinery guards.
 
-Safety belts, hats and boots
+35. Electrical apparatus.
 
-32.
+36. Signalling equipment.
 
-Storage of loose tools in derricks.
+37. Sleeping, drinking, etc., on duty.
 
-33.
+38. Endangering safety by fire.
 
-Counterbalance.
+39. Examination of plant.
 
-34.
+40. Other safety measures.
 
-Machinery guards.
+41. Offences.
 
-35.
-
-Electrical apparatus.
-
-36.
-
-Signalling equipment.
-
-37.
-
-Sleeping, drinking, etc., on duty.
-
-38.
-
-Endangering safety by fire.
-
-39.
-
-Examination of plant.
-
-40.
-
-Other safety measures.
-
-41.
-
-Offences.
-
-### Part V
+#### Part V
 
 Miscellaneous
 
-42.
+42. Explosives.
 
-Explosives.
+43. Buildings.
 
-43.
+44. Reporting unusual circumstances.
 
-Buildings.
+45. Reporting of neighbouring workings
 
-44.
+46. Delegation of powers of Director of Petroleum Resources.
 
-Reporting unusual circumstances.
-
-45.
-
-Reporting of neighbouring workings
-
-46.
-
-Delegation of powers of Director of Petroleum Resources.
-
-47.
-
-Offences.
+47. Offences.
 
 Mineral Oils (Safety) Regulations
 
@@ -944,7 +824,7 @@ Preliminary
 
 ### Part II
 
-Duties of Licensees and Lessees
+#### Duties of Licensees and Lessees
 
 3. Every licensee or lessee under a licence or lease issued under the repealed Mineral Oils Act shall—
 
@@ -1200,7 +1080,7 @@ Miscellaneous
 
 (2) Where under the provisions of these Regulations, a duty is placed upon any person, the onus of proving that all reasonable steps have been taken to fulfil that duty shall lie upon the person charged with the breach thereof.
 
-Schedule
+### Schedule
 
 Minerals Oils (Safety) Regulations
 
@@ -1232,153 +1112,89 @@ Inspector
 
 Petroleum Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
-1.
+1. Short title and extent.
 
-Short title and extent.
+2. Interpretation.
 
-2.
+3. Copy of licence for Director of Petroleum Resources.
 
-Interpretation.
+4. Prescribed returns.
 
-3.
+5. Application.
 
-Copy of licence for Director of Petroleum Resources.
-
-4.
-
-Prescribed returns.
-
-5.
-
-Application.
-
-### Part I
+#### Part I
 
 Importation, shipping, unshipping and landing of petroleum
 
 A. General
 
-6.
+6. Entry into prescribed port.
 
-Entry into prescribed port.
+7. Display of flag and light.
 
-7.
+8. Declaration of quantity and quality of petroleum carried by ships entering harbour.
 
-Display of flag and light.
+9. Declaration by ship leaving harbour.
 
-8.
+10. Delivery of declarations.
 
-Declaration of quantity and quality of petroleum carried by ships entering harbour.
+11. Anchorage of ship according to direction.
 
-9.
+12. Testing of samples of petroleum.
 
-Declaration by ship leaving harbour.
-
-10.
-
-Delivery of declarations.
-
-11.
-
-Anchorage of ship according to direction.
-
-12.
-
-Testing of samples of petroleum.
-
-13.
-
-Prohibition of discharge into waters.
+13. Prohibition of discharge into waters.
 
 B. Petroleum in Bulk — Loading or discharging of petroleum, etc.
 
-14.
+14. Requirements to be complied with while tanker is within harbour.
 
-Requirements to be complied with while tanker is within harbour.
-
-15.
-
-Fires, lights and electrical apparatus not to be used on or near quay.
+15. Fires, lights and electrical apparatus not to be used on or near quay.
 
 16
 
 Distance between ships.
 
-17.
+17. Tanker to be watched.
 
-Tanker to be watched.
+18. Fire-fighting alert.
 
-18.
+19. Police or fire officer to be on guard.
 
-Fire-fighting alert.
-
-19.
-
-Police or fire officer to be on guard.
-
-20.
-
-Tanker discharging at below the rate of eighty tons per hour.
+20. Tanker discharging at below the rate of eighty tons per hour.
 
 .
 
 C. Petroleum not in bulk — Class “A” petroleum
 
-21.
+21. Mode of carriage of class “A” petroleum.
 
-Mode of carriage of class “A” petroleum.
+22. Precautions before unshipping class “A” petroleum.
 
-22.
+23. Approval of vessel to convey class “A” petroleum.
 
-Precautions before unshipping class “A” petroleum.
+24. Prohibition of naked light on deck.
 
-23.
+25. Small craft carrying class “A” petroleum.
 
-Approval of vessel to convey class “A” petroleum.
+26. Precautions to be taken by craft carrying class “A” petroleum.
 
-24.
+27. Prohibition of naked light and smoking on small craft.
 
-Prohibition of naked light on deck.
+28. Conditions for loading or discharging class “A” petroleum.
 
-25.
+29. Loading or off-loading of class “A” petroleum.
 
-Small craft carrying class “A” petroleum.
+30. Petroleum carried with other cargo.
 
-26.
+31. Power-driven vessels carrying class “A” petroleum.
 
-Precautions to be taken by craft carrying class “A” petroleum.
+32. Carriage of class “B” petroleum.
 
-27.
+33. Power-driven vessels carrying class “B” petroleum.
 
-Prohibition of naked light and smoking on small craft.
-
-28.
-
-Conditions for loading or discharging class “A” petroleum.
-
-29.
-
-Loading or off-loading of class “A” petroleum.
-
-30.
-
-Petroleum carried with other cargo.
-
-31.
-
-Power-driven vessels carrying class “A” petroleum.
-
-32.
-
-Carriage of class “B” petroleum.
-
-33.
-
-Power-driven vessels carrying class “B” petroleum.
-
-### Part II
+#### Part II
 
 Storage of petroleum
 
@@ -1388,323 +1204,179 @@ A. General
 
 Premises to be licensed
 
-35.
+35. Issue of licences.
 
-Issue of licences.
+36. Storage sheds.
 
-36.
+37. Underground storage for kerbside and garage pumps, etc.
 
-Storage sheds.
+38. Storage in bins or pits of class “A” petroleum.
 
-37.
+39. Storage of petroleum in bulk.
 
-Underground storage for kerbside and garage pumps, etc.
+40. Adequate fire-fighting measures.
 
-38.
+41. Filling sheds.
 
-Storage in bins or pits of class “A” petroleum.
+42. Soldering filled tins
 
-39.
+43. Entry for the purpose of inspection.
 
-Storage of petroleum in bulk.
+44. Application for licence.
 
-40.
+45. Duration of licence.
 
-Adequate fire-fighting measures.
+46. Renewal of licences.
 
-41.
+47. Duration of renewal licence.
 
-Filling sheds.
-
-42.
-
-Soldering filled tins
-
-43.
-
-Entry for the purpose of inspection.
-
-44.
-
-Application for licence.
-
-45.
-
-Duration of licence.
-
-46.
-
-Renewal of licences.
-
-47.
-
-Duration of renewal licence.
-
-48.
-
-Fees for licence.
+48. Fees for licence.
 
 B. Storage in government petroleum stores
 
-49.
+49. Government petroleum store.
 
-Government petroleum store.
+50. Rents in government petroleum store.
 
-50.
+51. Accounts of receipts of petroleum into government petroleum store.
 
-Rents in government petroleum store.
+52. Separate storage of each consignment.
 
-51.
+53. Delivery of petroleum.
 
-Accounts of receipts of petroleum into government petroleum store.
+54. Loss in respect of petroleum received into government petroleum stores.
 
-52.
-
-Separate storage of each consignment.
-
-53.
-
-Delivery of petroleum.
-
-54.
-
-Loss in respect of petroleum received into government petroleum stores.
-
-### Part III
+#### Part III
 
 Transport of Petroleum
 
-55.
+55. Prohibition of transport without licence.
 
-Prohibition of transport without licence.
+56. Licence for transport.
 
-56.
+57. Issue of licence.
 
-Licence for transport.
+58. Permit to operate kerosine peddling truck
 
-57.
+59. Security measures against breakage.
 
-Issue of licence.
+60. Precaution against damages.
 
-58.
+61. Condition for transporting lidless cases by rail.
 
-Permit to operate kerosine peddling truck
+62. Transport of tins of petroleum by road on motor lorries.
 
-59.
-
-Security measures against breakage.
-
-60.
-
-Precaution against damages.
-
-61.
-
-Condition for transporting lidless cases by rail.
-
-62.
-
-Transport of tins of petroleum by road on motor lorries.
-
-### Part IV
+#### Part IV
 
 Open-air storage of Petroleum
 
-63.
+63. Meaning of approved.
 
-Meaning of approved.
+64. Storage in open-air premises.
 
-64.
+65. Drums for storage of petroleum.
 
-Storage in open-air premises.
+66. Fire-fighting equipment.
 
-65.
+67. Escape into sewer.
 
-Drums for storage of petroleum.
+68. Drums stored in open air.
 
-66.
+69. Draining of enclosed areas.
 
-Fire-fighting equipment.
+70. Other conditions.
 
-67.
+71. Application of certain regulations.
 
-Escape into sewer.
-
-68.
-
-Drums stored in open air.
-
-69.
-
-Draining of enclosed areas.
-
-70.
-
-Other conditions.
-
-71.
-
-Application of certain regulations.
-
-### Part V
+#### Part V
 
 Transport of petroleum in bulk on Federal trunk roads and other roads in the Federal Capital Territory, Abuja
 
-72.
+72. Petroleum to be carried in tank vehicles.
 
-Petroleum to be carried in tank vehicles.
+73. Maintenance and construction of tank vehicle.
 
-73.
+74. Separate compartments in tanks.
 
-Maintenance and construction of tank vehicle.
-
-74.
-
-Separate compartments in tanks.
-
-75.
-
-Engine requirements.
+75. Engine requirements.
 
 76
 
 Filling pipes.
 
-77.
+77. Control of tank vehicles.
 
-Control of tank vehicles.
+78. Precautions against fire.
 
-78.
+79. Pipes to be kept closed.
 
-Precautions against fire.
+80. Parking of tank vehicles on highway forbidden.
 
-79.
+81. Special permits.
 
-Pipes to be kept closed.
+82. Garaging of tank vehicles.
 
-80.
+83. Protection against theft.
 
-Parking of tank vehicles on highway forbidden.
+84. Inspection of tank vehicles and garages.
 
-81.
+85. Places where tank vehicles may be parked.
 
-Special permits.
+86. Safety precautions when loading and unloading.
 
-82.
+87. Unloading must be into approved storage tanks.
 
-Garaging of tank vehicles.
-
-83.
-
-Protection against theft.
-
-84.
-
-Inspection of tank vehicles and garages.
-
-85.
-
-Places where tank vehicles may be parked.
-
-86.
-
-Safety precautions when loading and unloading.
-
-87.
-
-Unloading must be into approved storage tanks.
-
-### Part VI
+#### Part VI
 
 Liquefied Petroleum Gases
 
-88.
+88. Additional precautions.
 
-Additional precautions.
+89. Licences for importation of liquefied petroleum gases.
 
-89.
+90. Storage of liquefied petroleum gases.
 
-Licences for importation of liquefied petroleum gases.
+91. Pipes and fitting.
 
-90.
+92. Container filling sheds.
 
-Storage of liquefied petroleum gases.
+93. Containers.
 
-91.
+94. Charging containers.
 
-Pipes and fitting.
+95. Handling maintenance and test.
 
-92.
+96. Pipes and hoses.
 
-Container filling sheds.
+97. Static electricity.
 
-93.
+98. Fire precautions.
 
-Containers.
-
-94.
-
-Charging containers.
-
-95.
-
-Handling maintenance and test.
-
-96.
-
-Pipes and hoses.
-
-97.
-
-Static electricity.
-
-98.
-
-Fire precautions.
-
-### Part VII
+#### Part VII
 
 Fuelling of Aircraft
 
-99.
+99. Precaution while fuelling aircraft.
 
-Precaution while fuelling aircraft.
+100. Earthing and bonding
 
-100.
+101. Operation of fuelling vehicles.
 
-Earthing and bonding
+102. Power to make further rules in respect of aircraft refuelling.
 
-101.
-
-Operation of fuelling vehicles.
-
-102.
-
-Power to make further rules in respect of aircraft refuelling.
-
-### Part VIII
+#### Part VIII
 
 General
 
-103.
+103. Form of licence.
 
-Form of licence.
+104. Revocation of licences.
 
-104.
+105. Right to enter and inspect premises in case of offences.
 
-Revocation of licences.
+106. Offences
 
-105.
-
-Right to enter and inspect premises in case of offences.
-
-106.
-
-Offences
-
-107.
-
-Savings.
+107. Savings.
 
 Petroleum Regulations
 
@@ -2378,23 +2050,17 @@ Provided that the wall may have in it a doorway giving direct communication betw
 
 N
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 5,000
 
-(b)
-
-Grant Fee
+(b) Grant Fee
 
 2,000 per annum
 
 1,000 per annum
 
-(c)
-
-Renewal Fee
+(c) Renewal Fee
 
 2,500 per annum
 
@@ -2404,15 +2070,11 @@ Renewal Fee
 
 N
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 3,000
 
-(b)
-
-Grant Fee
+(b) Grant Fee
 
 (i) Not exceeding 20,000 litres
 
@@ -2422,9 +2084,7 @@ Grant Fee
 
 500 per annum
 
-(c)
-
-Renewal, variation, validation fee
+(c) Renewal, variation, validation fee
 
 (i) Not exceeding 20,000 litres
 
@@ -2438,15 +2098,11 @@ Renewal, variation, validation fee
 
 N
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 2,000
 
-(b)
-
-Grant Fee
+(b) Grant Fee
 
 (i) Not exceeding 20,000 litres
 
@@ -2456,9 +2112,7 @@ Grant Fee
 
 300 per annum
 
-(c)
-
-Renewal Fee
+(c) Renewal Fee
 
 (i) Not exceeding 20,000 litres
 
@@ -2472,15 +2126,11 @@ Renewal Fee
 
 N
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 1,000
 
-(b)
-
-Grant Fee
+(b) Grant Fee
 
 (i) Not exceeding 500 kilogrammes
 
@@ -2494,9 +2144,7 @@ Grant Fee
 
 2,000 per annum
 
-(c)
-
-Renewal fee
+(c) Renewal fee
 
 (i) Not exceeding 500 kilogrammes
 
@@ -2514,21 +2162,15 @@ Renewal fee
 
 N
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 100,000
 
-(b)
-
-Grant Fee
+(b) Grant Fee
 
 50,000 per annum
 
-(c)
-
-Renewal fee
+(c) Renewal fee
 
 50,000 per annum
 
@@ -2536,27 +2178,19 @@ Renewal fee
 
 $ (US Dollars)
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 10,000 per annum
 
-(b)
-
-Accreditation Fee
+(b) Accreditation Fee
 
 50,000 per annum
 
-(c)
-
-Annual Vessel/Motorised Barge Licence Fee
+(c) Annual Vessel/Motorised Barge Licence Fee
 
 10,00 per annum
 
-(d)
-
-Renewal
+(d) Renewal
 
 50,000 per annum
 
@@ -2564,45 +2198,33 @@ Renewal
 
 (8) Permit to Construct Liquefied Petroleum Gas (LPG) filling plant
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 10,000 per annum
 
 (9) Licenceto operate Liquefied Petroleum Gas (LPG) filling plants
 
-(a)
-
-Grant Fee
+(a) Grant Fee
 
 10,000 per annum
 
-(b)
-
-Renewal Fee
+(b) Renewal Fee
 
 10,000 per annum
 
 (10) Permit to Construct Lube Oil Blending Plants—
 
-(a)
-
-Application Fee
+(a) Application Fee
 
 10,000 per annum
 
 (11) License to operate Lube Oil Blending Plants
 
-(a)
-
-Grant Fee
+(a) Grant Fee
 
 2,000 per 10,000 Litres pr part thereof per annum
 
-(b)
-
-Renewal Fee
+(b) Renewal Fee
 
 2,000 per 20,000 litres or part thereof per annum
 
@@ -3156,7 +2778,7 @@ shall be guilty of an offence and be liable on summary conviction to a fine not 
 
 107. Nothing in these Regulations shall be construed as enabling any person to be held guilty of an offence thereunder of any act or omission that did not, at the time when it took place, constitute such an offence.
 
-Schedule
+### Schedule
 
 Forms of LicencesForm A
 
@@ -3554,77 +3176,49 @@ _______________________________
 
 Petroleum (Drilling and Production) Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
-### Part I
+#### Part I
 
 Preliminary and General
 
-1.
+1. Form of applications, etc.
 
-Form of applications, etc.
+2. Areas.
 
-2.
+3. Withdrawal of applications
 
-Areas.
+4. Applications for assignment
 
-3.
+5. Publication.
 
-Withdrawal of applications
+6. Samples and specimens
 
-4.
+7. Samples and specimens: control of export.
 
-Applications for assignment
+8. Registration.
 
-5.
+9. Appointment of manager.
 
-Publication.
-
-6.
-
-Samples and specimens
-
-7.
-
-Samples and specimens: control of export.
-
-8.
-
-Registration.
-
-9.
-
-Appointment of manager.
-
-### Part II
+#### Part II
 
 Oil Exploration Licences
 
-10.
+10. Form.
 
-Form.
+11. Powers.
 
-11.
+12. Commencement of exploration
 
-Powers.
+13. Reports.
 
-12.
-
-Commencement of exploration
-
-13.
-
-Reports.
-
-### Part III
+#### Part III
 
 Oil Prospecting licences and Oil Mining leases
 
 Form, Rights and powers
 
-14.
-
-Form.
+14. Form.
 
 15
 
@@ -3636,221 +3230,131 @@ Reservations and exclusions.
 
 Restrictions
 
-17.
+17. Entry on land.
 
-Entry on land.
-
-18.
-
-Compliance with planning laws.
+18. Compliance with planning laws.
 
 19
 
 Roads.
 
-20.
-
-Cultivation.
+20. Cultivation.
 
 21
 
 Protected and productive trees.
 
-22.
+22. Venerated objects.
 
-Venerated objects.
+23. Fishing rights.
 
-23.
+24. Safety of navigation.
 
-Fishing rights.
+25. Prevention of pollution.
 
-24.
-
-Safety of navigation.
-
-25.
-
-Prevention of pollution.
-
-### Part IV
+#### Part IV
 
 Obligations of Lessees and Licensees
 
 Recruitment and training of Nigerians
 
-26.
+26. Training programmes: approval, etc
 
-Training programmes: approval, etc
+27. Scholarship schemes: approval
 
-27.
+28. Variations.
 
-Scholarship schemes: approval
-
-28.
-
-Variations.
-
-29.
-
-Reports.
+29. Reports.
 
 Exploration and drilling
 
-30.
-
-Commencement of exploration.
+30. Commencement of exploration.
 
 31
 
 Permit to conduct seismic data survey.
 
-32.
+32. Commencement of drilling.
 
-Commencement of drilling.
+33. Boreholes and wells.
 
-33.
+34. Wells and fields.
 
-Boreholes and wells.
-
-34.
-
-Wells and fields.
-
-35.
-
-Drilling rigs
+35. Drilling rigs
 
 Field development
 
-36.
+36. Abandonment, etc.
 
-Abandonment, etc.
+37. Maintenance of apparatus and conduct of operations.
 
-37.
+38. Field development programme
 
-Maintenance of apparatus and conduct of operations.
+39. Production of crude oil and natural gas.
 
-38.
+40. Confinement of petroleum.
 
-Field development programme
+41. Drainage of waste oil, etc.
 
-39.
+42. Pressure decline: study and report.
 
-Production of crude oil and natural gas.
+43. Utilisation of natural gas: feasibility study.
 
-40.
+44. Power to give certain directions.
 
-Confinement of petroleum.
+45. Compliance with safety regulations and instructions.
 
-41.
+46. Termination.
 
-Drainage of waste oil, etc.
+47. Boundary marks.
 
-42.
+48. Joint development schemes.
 
-Pressure decline: study and report.
-
-43.
-
-Utilisation of natural gas: feasibility study.
-
-44.
-
-Power to give certain directions.
-
-45.
-
-Compliance with safety regulations and instructions.
-
-46.
-
-Termination.
-
-47.
-
-Boundary marks.
-
-48.
-
-Joint development schemes.
-
-### Part V
+#### Part V
 
 Reports, accounts and records
 
-49.
+49. Records of boreholes and wells.
 
-Records of boreholes and wells.
+50. Discovery reports.
 
-50.
+51. Samples.
 
-Discovery reports.
+52. Measurement and weighing of crude oil and natural gas.
 
-51.
+53. Accounts and particulars.
 
-Samples.
+54. Progress reports.
 
-52.
+55. Records, etc.; miscellaneous provisions.
 
-Measurement and weighing of crude oil and natural gas.
+56. Power to enter relevant area for examination and checking.
 
-53.
+57. Records, etc., to be supplied at expense of licensee or lessee.
 
-Accounts and particulars.
+58. Information to be confidential.
 
-54.
-
-Progress reports.
-
-55.
-
-Records, etc.; miscellaneous provisions.
-
-56.
-
-Power to enter relevant area for examination and checking.
-
-57.
-
-Records, etc., to be supplied at expense of licensee or lessee.
-
-58.
-
-Information to be confidential.
-
-### Part VI
+#### Part VI
 
 Fees, rents and royalties
 
-59.
+59. Fees.
 
-Fees.
+60. Rents.
 
-60.
+61. Royalties.
 
-Rents.
+62. Royalties for onshore and shallow offshore production sharing contracts.
 
-61.
-
-Royalties.
-
-62.
-
-Royalties for onshore and shallow offshore production sharing contracts.
-
-### Part VII
+#### Part VII
 
 Supplemental
 
-63.
+63. Interpretation
 
-Interpretation
+64. Short title
 
-64.
-
-Short title
-
-Schedule
+#### Schedule
 
 Form A
 
@@ -4408,69 +3912,47 @@ Provided that—
 
 (a) to examine or check anything which the licensee or lessee is authorised by the Act and these Regulations to perform, install, construct or take possession of; or
 
-(a)
-
-on an application for oil prospecting licence
+(a) on an application for oil prospecting licence
 
 US$10,000
 
-(b)
-
-for a processing fee .
+(b) for a processing fee .
 
 US$10,000
 
-(c)
-
-on an application for an oil mining lease
+(c) on an application for an oil mining lease
 
 US$500,000
 
-(d)
-
-on an application for a renewal of an oil mining lease
+(d) on an application for a renewal of an oil mining lease
 
 US$1,000,00
 
-(e)
-
-on an application to withdraw any of the applications specified in pragraphs (a), (b), (c) and (d) of this regulation
+(e) on an application to withdraw any of the applications specified in pragraphs (a), (b), (c) and (d) of this regulation
 
 N20,000
 
-(f)
-
-on an application to assign or sublet on contract an oil prospecting licence or an oil mining lease
+(f) on an application to assign or sublet on contract an oil prospecting licence or an oil mining lease
 
 N500,000
 
-(g)
-
-on an application to terminate or effect a partial surrender of an oil prospecting licence or an oil mining lease
+(g) on an application to terminate or effect a partial surrender of an oil prospecting licence or an oil mining lease
 
 N50,000
 
-(h)
-
-on an application for a licence to operate a drilling rig
+(h) on an application for a licence to operate a drilling rig
 
 N20,000
 
-(i)
-
-for a licence to operate a drilling rig
+(i) for a licence to operate a drilling rig
 
 N100,000
 
-(j)
-
-for a permit to export samples for analysis
+(j) for a permit to export samples for analysis
 
 N10,000
 
-(k)
-
-for renewal of a permit to export samples for analysis
+(k) for renewal of a permit to export samples for analysis
 
 N5,000
 
@@ -4562,85 +4044,57 @@ due regard being had in either case to freight differentials and all other relev
 
 62. The following royalties for onshore and shallow offshore Production Sharing Contracts shall be applicable—
 
-(a)
-
-Onshore -
+(a) Onshore -
 
 for production below 2 thousand barrels of oil per day
 
 5.0%
 
-(ii)
-
-for production between 2 and 5 thousand barrels of oil per day
+(ii) for production between 2 and 5 thousand barrels of oil per day
 
 7.5%
 
-(iii)
-
-for production between 5 and 10 thousand barrels of oil per day
+(iii) for production between 5 and 10 thousand barrels of oil per day
 
 15%
 
-(iv)
-
-for production above 10 thousand barrels of oil per day
+(iv) for production above 10 thousand barrels of oil per day
 
 20%
 
-(b)
+(b) Offshore up to water depth of 100 metres—
 
-Offshore up to water depth of 100 metres—
-
-(i)
-
-for production below 5 thousand barrels of oil per day
+(i) for production below 5 thousand barrels of oil per day
 
 2.5%
 
-(ii)
-
-for production between 5 and 10 thousand barrels of oil per day
+(ii) for production between 5 and 10 thousand barrels of oil per day
 
 7.5%
 
-(iii)
-
-for production between 10 and 15 thousand barrels of oil per day
+(iii) for production between 10 and 15 thousand barrels of oil per day
 
 12.5%
 
-(iv)
-
-for production above 15 thousand barrels of oil per day
+(iv) for production above 15 thousand barrels of oil per day
 
 18.5%
 
-(c)
+(c) Offshore between water depth of 100 and 200 meters—
 
-Offshore between water depth of 100 and 200 meters—
-
-(i)
-
-for production below 5 thousand barrels of oil per day
+(i) for production below 5 thousand barrels of oil per day
 
 1.5%
 
-(ii)
-
-for production between 5 and 10 thousand barrels of oil per day
+(ii) for production between 5 and 10 thousand barrels of oil per day
 
 3%
 
-(iii)
-
-for production between 10 and 15 thousand barrels of oil per day
+(iii) for production between 10 and 15 thousand barrels of oil per day
 
 5.0%
 
-(iv)
-
-for production between 15 and 25 thousand barrels of oil per day
+(iv) for production between 15 and 25 thousand barrels of oil per day
 
 10%
 
@@ -4684,7 +4138,7 @@ Supplemental
 
 64. These Regulations may be cited as the Petroleum (Drilling and Production) Regulations.
 
-Schedule
+### Schedule
 
 Form of Application
 
@@ -4966,203 +4420,105 @@ Dated this……………..dayof.........………...........20……………..
 
 Petroleum Refining Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
-1.
+1. Form of application for licence to construct or operate a refinery, etc
 
-Form of application for licence to construct or operate a refinery, etc
+2. Licence to construct or operate a refinery
 
-2.
+3. Enlargement or modification of existing refinery
 
-Licence to construct or operate a refinery
+4. Appointment of a manager.
 
-3.
+5. Manager to ensure compliance with provisions ofregulations.
 
-Enlargement or modification of existing refinery
+6. Appointment of competent persons
 
-4.
+7. Observance of good refining practices.
 
-Appointment of a manager.
+8. Refinery areas to constitute restricted areas.
 
-5.
+9. Erection of fences.
 
-Manager to ensure compliance with provisions ofregulations.
+10. Observance of fire and safety regulations.
 
-6.
+11. Warning notices.
 
-Appointment of competent persons
+12. Safety clothing and appliances
 
-7.
+13. Medical facilities and first aid services.
 
-Observance of good refining practices.
+14. Protection against dangerous parts of machinery
 
-8.
+15. Training inexperienced workers.
 
-Refinery areas to constitute restricted areas.
+16. Instructions on emergency procedures.
 
-9.
+17. Reporting of accidents.
 
-Erection of fences.
+18. Inquiries into accidents
 
-10.
+19. Monthly statements on production, etc.
 
-Observance of fire and safety regulations.
+20. Annual report.
 
-11.
+21. Books, records, etc., to be made available to the Director.
 
-Warning notices.
+22. Special reports.
 
-12.
+23. Construction of plants, etc.
 
-Safety clothing and appliances
+24. Storage tanks.
 
-13.
+25. Entry into storage tanks, etc.
 
-Medical facilities and first aid services.
+26. Operational safeguards in relation to storage tanks.
 
-14.
+27. Disposal of residues, sludges, rusts, etc
 
-Protection against dangerous parts of machinery
+28. Storage tanks to be calibrated
 
-15.
+29. Storage of liquified petroleum gases.
 
-Training inexperienced workers.
+30. Construction and spacing of tanks.
 
-16.
+31. Disruption to continuous operation
 
-Instructions on emergency procedures.
+32. Abandonment or replacements of any plant.
 
-17.
+33. Pressure vessels.
 
-Reporting of accidents.
+34. Non-pressure vessels.
 
-18.
+35. Handling and blending of dangerous additives and chemicals.
 
-Inquiries into accidents
+36. Storage capacities.
 
-19.
+37. Spare parts
 
-Monthly statements on production, etc.
+38. Spillage in the refinery.
 
-20.
+39. Analysis of imported stock for use in the refinery.
 
-Annual report.
+40. Samples and specimens
 
-21.
+41. Samples and specimens: control of export.
 
-Books, records, etc., to be made available to the Director.
+42. Fires and explosions.
 
-22.
+43. Refinery effluent and drainage disposal.
 
-Special reports.
+44. Office and working accommodation.
 
-23.
+45. Offences.
 
-Construction of plants, etc.
+46. Fees.
 
-24.
+47. General power to issue directions, etc.
 
-Storage tanks.
+48. Interpretation.
 
-25.
-
-Entry into storage tanks, etc.
-
-26.
-
-Operational safeguards in relation to storage tanks.
-
-27.
-
-Disposal of residues, sludges, rusts, etc
-
-28.
-
-Storage tanks to be calibrated
-
-29.
-
-Storage of liquified petroleum gases.
-
-30.
-
-Construction and spacing of tanks.
-
-31.
-
-Disruption to continuous operation
-
-32.
-
-Abandonment or replacements of any plant.
-
-33.
-
-Pressure vessels.
-
-34.
-
-Non-pressure vessels.
-
-35.
-
-Handling and blending of dangerous additives and chemicals.
-
-36.
-
-Storage capacities.
-
-37.
-
-Spare parts
-
-38.
-
-Spillage in the refinery.
-
-39.
-
-Analysis of imported stock for use in the refinery.
-
-40.
-
-Samples and specimens
-
-41.
-
-Samples and specimens: control of export.
-
-42.
-
-Fires and explosions.
-
-43.
-
-Refinery effluent and drainage disposal.
-
-44.
-
-Office and working accommodation.
-
-45.
-
-Offences.
-
-46.
-
-Fees.
-
-47.
-
-General power to issue directions, etc.
-
-48.
-
-Interpretation.
-
-49.
-
-Short title.
+49. Short title.
 
 Petroleum Refining Regulations
 
@@ -5170,7 +4526,7 @@ Under section 9
 
 22nd July, 1974
 
-### Part I
+#### Part I
 
 Procedure Relating to Establishment, etc., of Refinery
 
@@ -5572,7 +4928,7 @@ has the same meaning as the “refinery area”.
 
 49. These Regulations may be cited as the Petroleum Refining Regulations.
 
-Schedule
+### Schedule
 
 Form A
 
@@ -5702,7 +5058,7 @@ Application to enlarge or modify existing refinery
 
 3. Plant/component requiringmodification
 
-4. Particulars of modification desired: enlargement* alteration* addition* change of normal use of component plants.
+4. Particulars of modification desired: enlargement\* alteration\* addition\* change of normal use of component plants.
 
 5. Extent of alteration (if any) on refinery through-put capacity...........
 
@@ -5914,51 +5270,29 @@ _____________________
 
 Crude Oil (Transportation and Shipment) Regulations
 
-Arrangement of Regulations
+### Arrangement of Regulations
 
-1.
+1. Ships, etc., not to carry part cargo or dead freight.
 
-Ships, etc., not to carry part cargo or dead freight.
+2. No topping to be made.
 
-2.
+3. Verification and certification of crude oil, etc.
 
-No topping to be made.
+4. Prohibition of loading crude oil into ballast tank, etc.
 
-3.
+5. False declaration.
 
-Verification and certification of crude oil, etc.
+6. Ship not to depart without full documentation.
 
-4.
+7. No loading, etc., of crude oil in unauthorised location
 
-Prohibition of loading crude oil into ballast tank, etc.
+8. Measures to be taken pending trial.
 
-5.
+9. Penalty for non-compliance.
 
-False declaration.
+10. Interpretation
 
-6.
-
-Ship not to depart without full documentation.
-
-7.
-
-No loading, etc., of crude oil in unauthorised location
-
-8.
-
-Measures to be taken pending trial.
-
-9.
-
-Penalty for non-compliance.
-
-10.
-
-Interpretation
-
-11.
-
-Short title.
+11. Short title.
 
 Crude Oil (Transportation and Shipment) Regulations
 
@@ -6020,7 +5354,7 @@ _____________________________
 
 PETROLEUM ACT
 
-NATIONAL DATA REPOSITORY REGULATIONS 2007
+### NATIONAL DATA REPOSITORY REGULATIONS 2007
 
 [18th February, 2007]
 

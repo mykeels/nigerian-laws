@@ -4,7 +4,7 @@ CAP. N89 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
 ### Part I
 
@@ -38,7 +38,7 @@ Nigerian Agricultural Insurance Corporation Decree
 
 The Federal Military Government hereby decrees as follows:
 
-### Part I
+## Part I
 
 Establishment of the Nigerian Agricultural Insurance Corporation
 
@@ -72,7 +72,7 @@ Establishment of the Nigerian Agricultural Insurance Corporation
 
 (4) Thesupplementary provisions set out in the Schedule to this Decree shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-### Part II
+## Part II
 
 Functions and Powers
 
@@ -128,7 +128,7 @@ Powers of the Board
 
 (d) to do such other things as are necessary for the successful performance of its functions under this Decree.
 
-### Part III
+## Part III
 
 The Agricultural Insurance Scheme
 
@@ -236,7 +236,7 @@ Establishment of the Agricultural Insurance Scheme
 
 (3) In an action brought under subsection (2) (b) of this section, the production by the Corporation of a certificate signed by the Managing Director setting out the name of the defendant and the amount of the premium due shall be sufficient evidence of the amount so due and sufficient authority for the court to give judgment for the said amount.
 
-### Part IV
+## Part IV
 
 Staff of the Corporation
 
@@ -270,7 +270,7 @@ Staff of the Corporation
 
 (3) For the purpose of the application of the provisions of the Pensions Act, a power exercisable there-under by a Minister or other authority of the Federal Government (not being power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Corporation and not by any other person or authority.
 
-### Part V
+## Part V
 
 Reserve Funds
 
@@ -306,7 +306,7 @@ General Reserve Fund.
 
 19. Without prejudice to the provisions of any enactment requiring the establishment of technical reserves by a registered insurer, the Corporation shall establish and maintain a general reserve fund out of the profits of the Corporation for meeting contingencies, depreciation of assets, for the liquidation of any debt or liability of the Corporation and for such purposes as the Board may consider necessary for the proper functioning of the Corporation under this Decree.
 
-### Part VI
+## Part VI
 
 Financial Provisions
 
@@ -362,7 +362,7 @@ Financial Provisions
 
 25. TheCorporation shall prepare and submit to the National Council of Ministers through the Minister, not later than 30th June in each year a report in such form as he may direct on the activities of the Corporation during the immediately preceding year, and shall include in such report a copy of the audited accounts of the Corporation for that year and the Auditor General's report thereon.
 
-### Part VII
+## Part VII
 
 Miscellaneous
 
@@ -440,7 +440,7 @@ Miscellaneous
 
 "Secretary" means the Secretary of the Board
 
-Schedule
+## Schedule
 
 1. Subjectto this Decree and section 27 of the Interpretation Act, the Board may make standing orders regulating the proceedings of the Board or any of its committees.
 

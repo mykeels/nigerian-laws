@@ -4,7 +4,7 @@ CAP. F2 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -72,7 +72,7 @@ Miscellaneous
 
 25. Shorttitle.
 
-SCHEDULE
+### Schedule
 
 ______________________________
 
@@ -82,11 +82,11 @@ An Act to provide for the recovery of debts owed to failed banks and for the Tri
 
 [9thNovember, 1994] [Commencement. ]
 
-### PART I
+## PART I
 
 Powers of the Federal High Court under this Act
 
-1. Powers of the Court
+### 1. Powers of the Court
 
 (1) The Federal High Court (in this Act referred to as "the Court") shall have power to‐
 
@@ -114,7 +114,7 @@ Powers of the Federal High Court under this Act
 
 (4) The Court shall have power to admit and act on any evidence which it considers relevant in any civil or criminal proceedings notwithstanding that the evidence is inadmissible under any other law or enactment.
 
-2. Power of search, etc.
+### 2. Power of search, etc.
 
 Notwithstanding the provisions of any other enactment conferring power to search, if the Court is satisfied that there is a reasonable ground to suspect that there may be found in any building or other place whatsoever, any money or other property or any book, record, account, statement or information in any other form whatsoever which, in its opinion, is or may be material to the subject‐matter of any trial under this Act, it may issue a warrant authorising any police officer or any member of the armed forces or of any of the security agencies to‐
 
@@ -122,7 +122,7 @@ Notwithstanding the provisions of any other enactment conferring power to search
 
 (b) search for, seize and remove any money, other property, book, record accounts, statement or information found therein.
 
-3. Power to control property of debtor or accused
+### 3. Power to control property of debtor or accused
 
 (1) Where at any stage of a hearing or trial, the Court is satisfied that a prima facie case has been made out against a person, the Court may by order and for such time as it may direct or require‐
 
@@ -146,7 +146,7 @@ Notwithstanding the provisions of any other enactment conferring power to search
 
 (c) in the case of a body corporate by a fine of an amount equal to two times the estimated value of the property affected by the non‐compliance or N100,000 whichever is higher.
 
-4. Jurisdiction unaffected by separation from service
+### 4. Jurisdiction unaffected by separation from service
 
 The jurisdiction or authority of the Court shall not be affected by the fact that a person charged or
 
@@ -160,13 +160,13 @@ brought before the Court for trial or hearing‐
 
 (d) withdrew his participation from a merger, take‐over or the closing of a bank, if the loan, advance, guarantee or any other credit facility, which is the subject matter of the proceeding before the Court is outstanding on the commencement of the merger, take‐over or closing of the bank. PART II
 
-Recovery of debts owed to failed banks
+### Recovery of debts owed to failed banks
 
-5. Recovery of debt owed to failed banks
+### 5. Recovery of debt owed to failed banks
 
 Notwithstanding anything to the contrary in any law, deed, agreement or memorandum of understanding, the Court shall have exclusive jurisdiction to hear and determine all matters brought before it concerning the recovery from any person of any debt owed to a failed bank, which remains outstanding as at the date of closure of the business of the failed bank.
 
-6. Proof of debt
+### 6. Proof of debt
 
 In addition to any other primary source of evidence‐
 
@@ -176,7 +176,7 @@ In addition to any other primary source of evidence‐
 
 (c) the report of a person appointed by the Central Bank of Nigeria or the Nigerian Deposit Insurance Corporation, on the financial condition of a failed bank shall be sufficient proof that a loan or advance is owed to a failed bank and is due for recovery under this Act.
 
-7. Application for recovery of debt
+### 7. Application for recovery of debt
 
 (1) An application for the recovery of a debt owed to a failed bank shall be brought before the Court by the Receiver or Liquidator of the failed bank and where there is no Receiver or Liquidator, by a person appointed by the Central Bank of Nigeria or the Nigeria Deposit Insurance Corporation. [Form A.]
 
@@ -198,7 +198,7 @@ In addition to any other primary source of evidence‐
 
 (3) An application may be brought against a debtor under this section and the Court shall proceed to hear the application in accordance with the provisions of this Act, notwithstanding that a criminal proceeding is pending against the debtor in respect of the same matter.
 
-8. Debtor to appear before Court to show cause
+### 8. Debtor to appear before Court to show cause
 
 (1) The Court shall on the return date and on receipt of a reply to the notice of an application made under section 11 (1) of this Act, if the debtor admits the debt, enter judgment and ask the debtor or appear before it to show cause why the Court should not invoke its powers under this Act to recover the outstanding debt.
 
@@ -210,7 +210,7 @@ In addition to any other primary source of evidence‐
 
 (b) order that all the documents and properties pledged as security for the loan be released to the debtor.
 
-9. Hearing and judgment
+### 9. Hearing and judgment
 
 (1) Ifthe debtor‐
 
@@ -222,11 +222,11 @@ the Court shall proceed to hear the case and enter judgment and make such order 
 
 (2) Where the Court makes an order for the payment of the loan and interest and the debtor fails to comply within the time specified in the order, the Court shall make an order to levy execution on all the properties of the debtor pledged as security for the loan.
 
-10. Withdrawalof application
+### 10. Withdrawalof application
 
 A Receiver or Liquidator may, with leave of the Court at any time before judgment is entered, withdraw an application made under section 11 (1) of this Act.
 
-11. Saleof property
+### 11. Saleof property
 
 (1) A property against which an order is made under section 8 (2) of this Act shall, with the concurrence of the Receiver or Liquidator, be sold by auction or by private contract and the money obtained from the sale shall be applied in accordance with the provisions of this section.
 
@@ -246,7 +246,7 @@ A Receiver or Liquidator may, with leave of the Court at any time before judgmen
 
 (7) If the money obtained from the sale of properties under subsection (6) of this section is still not sufficient to offset the outstanding loan and interest thereon, the Court may, subject to section 290 of the Companies and Allied Matters Act, levy execution on the personal properties of the directors of the body corporate, partners of the partnership or individuals of the association, as the case may be, which shall be sold and applied in satisfaction of the outstanding debts, in accordance with the provisions of his section.
 
-12. Inadequatesecurities, etc.
+### 12. Inadequatesecurities, etc.
 
 (1) Where‐
 
@@ -262,19 +262,19 @@ the Court shall hold liable, for the outstanding loan and interest thereon, the 
 
 (2) The Court shall proceed to recover from the person referred to in subsection (1) of this section, jointly and severally the outstanding loan and interest thereon in accordance with the provisions of this Act, unless the Court is satisfied that the debt was incurred with the consent of the director, partner, shareholder, manager, officer or employee and that he exercised all such diligence as he ought to have exercised having regard to the nature of his functions and all the circumstances of the case.
 
-13. Exclusionof statutes of limitation
+### 13. Exclusionof statutes of limitation
 
 The provisions of the Limitation Law of a State or Limitation Act of the Federal Capital Territory, Abuja shall not apply to matters brought before the Court under this Part of this Act.
 
-14. Rulesof procedure, etc.
+### 14. Rulesof procedure, etc.
 
 The rules of procedure to be adopted in civil matters before the Court under this Act shall be as set out in the Schedule to this Act.
 
-### PART III
+## PART III
 
 Offences and penalties
 
-15. Offences
+### 15. Offences
 
 (1) Anydirector, manager, officer or employee of a bank who‐
 
@@ -310,7 +310,7 @@ knowing it to be false, fake, non‐existent or fictitious, with intention of co
 
 (4) A person who fails to comply with an order of the Court under section 9 (2) of this Act for the payment of the loan and interest within the time specified in an order under that section is guilty of an offence.
 
-16. Penalties
+### 16. Penalties
 
 (1) A person who commits an offence under section 15 of this Act is liable on conviction, subject to subsection (4) of this section, in the case of an offence‐
 
@@ -336,7 +336,7 @@ knowing it to be false, fake, non‐existent or fictitious, with intention of co
 
 (5) Where, by reason of the confiscation or voluntary surrender of property, under this section, there is full or substantial recovery of the amount involved in the offence, the Court may, if it deems it equitable, reduce or decline to impose the penalty specified in subsection (1) of this section or in any other enactment.
 
-17. Attemptto commit offence, etc.
+### 17. Attemptto commit offence, etc.
 
 (1) A person who attempts to commit any of the offences specified in section 15 of this Act is guilty of an offence and liable on conviction to the same punishment as is prescribed for the full offence under section 16 of this Act.
 
@@ -350,13 +350,13 @@ knowing it to be false, fake, non‐existent or fictitious, with intention of co
 
 (b) knowingly took part to any extent whatsoever in the commission of an act constituting an offence specified in this Act, the Court shall have power to treat the person in like manner as a person charged with an offence under this Act and shall proceed against him accordingly notwithstanding anything to the contrary in any other enactment.
 
-18. Offenceby bodies corporate
+### 18. Offenceby bodies corporate
 
 (1) Where an offence under this Act which has been committed by a body corporate is proved to have been committed with the connivance of or to be attributable to any neglect on the part of a director, manager, registrar or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, where practicable, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
 (2) Where a body corporate, other than a bank, is convicted of an offence under this Act, the Court may order that the body corporate be wound up and the body corporate shall thereupon and without any further assurance but for that order, be wound up and all its assets, after satisfying all the claims of the Receiver or Liquidator, shall be forfeited to the Federal Government.
 
-19. Evidenceof accomplice, etc.
+### 19. Evidenceof accomplice, etc.
 
 (1) Notwithstanding anything to the contrary in any law (including any rule of law), no witness shall, in any trial under this Act, be presumed to be unworthy of credit by reason only that he took part in the commission of the offence.
 
@@ -382,7 +382,7 @@ A person who commits an offence under this Act may be arrested without warrant b
 
 (2) Notwithstanding the provisions of subsection (1) of this section, the police shall, before any person is charged before the Court for an offence under this Act, have power to grant bail to any person who is arrested or detained upon such terms and conditions as are reasonably necessary to ensure compliance with the provisions of subsection (1) (a )‐( c) of this section.
 
-### PART IV
+## PART IV
 
 Miscellaneous
 
@@ -426,7 +426,7 @@ This Act may be cited as the Failed Banks (Recovery of Debts) and Financial Malp
 
 ____________________________
 
-SCHEDULE
+## Schedule
 
 [Section 14.]
 
@@ -984,7 +984,7 @@ FAILED BANKS (RECOVERY OF DEBTS) AND FINANCIAL
 
 MALPRACTICES IN BANKS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 _______________________________
 

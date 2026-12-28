@@ -4,19 +4,19 @@ Act No. 31 of 2007
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act was enacted to provide for prudent management of Nigeria’s Resources, ensure long-term macro-economic stability of the National Economy, secure greater accountability and transparency in fiscal operations within the Medium Term Fiscal Policy Framework, and the establishment if the Fiscal Responsibility Commission to ensure the promotion and enforcement of the nation’s economic objectives; and for related matters.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
-### PART 1– ESTABLISHMENT, FUNCTIONS AND POWERS OF THE FISCAL RESPONSIBILITY COMMISSION
+### PART 1 – ESTABLISHMENT, FUNCTIONS AND POWERS OF THE FISCAL RESPONSIBILITY COMMISSION
 
 ### PART II – THE MEDIUM TERM EXPENDITURE FRAMEWORK
 
 ### PART III – THE ANNUAL BUDGET
 
-### PARTIV – BUDGETARY PLANNING OF CORPORATIONS AND OTHER RELATED AGENCIES
+### PART IV – BUDGETARY PLANNING OF CORPORATIONS AND OTHER RELATED AGENCIES
 
 ### PART V – BUDGETARY EXECUTION AND ACHIEVEMENT OF TARGETS
 
@@ -38,7 +38,7 @@ ARRANGEMENTOF SECTIONS
 
 ### PART XIV – INTERPRETATION AND CITATION
 
-SCHEDULE
+### Schedule
 
 LISTOF CORPORATIONS, AGENCIES AND GOVERNMENT-OWNED
 
@@ -50,7 +50,7 @@ COMMENCEMENT 30th Day of July 2007
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
-### PART 1 – ESTABLISHMENT, FUNCTIONS AND POWERS OF THE FISCAL RESPONSIBILITY COMMISSION
+## PART 1 – ESTABLISHMENT, FUNCTIONS AND POWERS OF THE FISCAL RESPONSIBILITY COMMISSION
 
 1. Establishment of the Commission
 
@@ -168,7 +168,7 @@ The Commission shall have power to:
 
 TheCommission shall prepare and submit to the National Assembly not later than 30th June in each financial year; a report of its activities including all cases of contravention investigated during the preceding financial year, and shall include in the report a copy of its audited accounts for the preceding financial year.
 
-### PART II – THE MEDIUM TERM EXPENDITURE FRAMEWORK
+## PART II – THE MEDIUM TERM EXPENDITURE FRAMEWORK
 
 11. Medium Term Expenditure
 
@@ -274,7 +274,7 @@ Providedthat such consultations shall be open to the public, the press and any c
 
 17. Assistance to States and Local Governments –States and Local Governments which so desire shall be assisted by the Federal Government to manage their fiscal affairs within the medium term framework.
 
-### PART III – THE ANNUAL BUDGET
+## PART III – THE ANNUAL BUDGET
 
 18. Annual Budget to be derived from Medium Term Expenditure Framework – Notwithstanding anything to the contrary contained in this Act any law, the Medium term Expenditure Framework shall:
 
@@ -304,7 +304,7 @@ Providedthat such consultations shall be open to the public, the press and any c
 
 20. Application of Part III to States and Local Governments in preparing their annual budge, States and Local Governments may adopt the provisions of this Part with such modification as may be appropriate and necessary.
 
-### PART IV – BUDGETARY PLANNING OF CORPORATIONS AND OTHER RELATED AGENCIES
+## PART IV – BUDGETARY PLANNING OF CORPORATIONS AND OTHER RELATED AGENCIES
 
 21. Preparation of estimates of revenue and expenditures by corporations, etc
 
@@ -336,7 +336,7 @@ Providedthat such consultations shall be open to the public, the press and any c
 
 Theprovisions of sections 20, 21 and 22 shall cease to apply to any of the corporations from the date of privatization.
 
-### PART V – BUDGETARY EXECUTION AND ACHIEVEMENT OF TARGETS
+## PART V – BUDGETARY EXECUTION AND ACHIEVEMENT OF TARGETS
 
 25. Annual Cash Plan
 
@@ -382,7 +382,7 @@ TheMinister, shall within 30 days of the enactment of the Appropriation Act, pre
 
 Inthe implementing their annual budgets, States and Local Governments may adopt the provisions of this part with such modifications as may be appropriate and necessary.
 
-### PART VI – PUBLIC REVENUE
+## PART VI – PUBLIC REVENUE
 
 32. Forecast and Collection of Public Revenue
 
@@ -396,7 +396,7 @@ TheExecutive Arm of the Federal Government shall, at least 30 days before the de
 
 Estimatedrevenue shall be broken down by the Executive Arm of Government into Monthly collection targets, including, where applicable, a separate description of measures to combat tax fraud and evasion.
 
-### PART VII – SAVINGS AND ASSET MANAGEMENT
+## PART VII – SAVINGS AND ASSET MANAGEMENT
 
 35. Penalty for non compliance with Part VI
 
@@ -414,7 +414,7 @@ Estimatedrevenue shall be broken down by the Executive Arm of Government into Mo
 
 (7) Notwithstanding the provisions of subsections (5) and (6) of this section and subject to agreement by Federal and State Governments in the Federation, a proportion of the savings may be appropriated in the following year for the capital projects and programmes.
 
-### PART VIII - PUBLIC EXPENDITURES
+## PART VIII - PUBLIC EXPENDITURES
 
 36. Conditions for Increasing Government Expenditure
 
@@ -446,7 +446,7 @@ Anyviolation of the requirements in sections 36, 37 and 38 shall be an offence.
 
 Inincurring public expenditures, States and Local Governments may adopt the provisions of this Part with such modifications as may be appropriate and necessary.
 
-### PART IX – DEBT AND INDEBTEDNESS
+## PART IX – DEBT AND INDEBTEDNESS
 
 41. Framework for debt management
 
@@ -488,7 +488,7 @@ Inincurring public expenditures, States and Local Governments may adopt the prov
 
 (2) The cost of servicing Federal Government guaranteed loans shall be deducted at source from the share of the debtor Government from the Federation Account.
 
-### PART X – BORROWING
+## PART X – BORROWING
 
 44. Conditions of Borrowing and Verification of compliance limits
 
@@ -540,7 +540,7 @@ Inincurring public expenditures, States and Local Governments may adopt the prov
 
 (4) Any guarantee provided in excess of the debts limits set pursuant to section 44(1) of this Act shall be an offence.
 
-### PART XI – TRANSPARENCY AND ACCOUNTABILITY
+## PART XI – TRANSPARENCY AND ACCOUNTABILITY
 
 48. Fiscal Transparency
 
@@ -560,13 +560,13 @@ Inincurring public expenditures, States and Local Governments may adopt the prov
 
 TheFederal Government through its budget within 30 days after the end of each quarter, publish a summarized report on budget execution in such form as may be prescribed by the Fiscal Responsibility Commission and not later than 6 months after the end of the financial year, a consolidated budget execution report showing implementation against physical and financial performance targets shall be published by the Minister of Finance for submission to the National Assembly and disseminate to the public.
 
-### PART XII – ENFORCEMENT
+## PART XII – ENFORCEMENT
 
 51. Enforcement
 
 A person shall have legal capacity to enforce the provision of this Act by obtaining prerogative orders or other remedies at the Federal High Court, without having to show any special particular interest.
 
-### PART XIII – MISCELLANEOUS PROVISIONS
+## PART XIII – MISCELLANEOUS PROVISIONS
 
 52. Government securities, provided that, they are duly listed on the Stock Exchange, may be offered as collateral to guarantee loans or other financial transactions under the law for their economic values as defined by the Ministry.
 
@@ -576,7 +576,7 @@ A person shall have legal capacity to enforce the provision of this Act by obtai
 
 55. The President shall, in addition to any other power conferred on him under this Act, make regulations generally for the purposes of carrying into effect the provisions of the Act.
 
-### PART XIV – INTERPRETATION
+## PART XIV – INTERPRETATION
 
 56. IN THIS Act –
 
@@ -750,7 +750,7 @@ LIST OF CORPORATIONS, AGENCIES AND GOVERNMENT-OWNED COMPANIES
 
 (32) Any other corporation, agency or government owned company that may be included by Minister through a local notice.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act, among other things, establishes the Fiscal responsibility Commission charged with the responsibility of monitoring and enforcing the provisions of this Act to ensure greater accountability, transparency and prudence in the management of the Nation’s resources by the Federal Government, Government Owned corporations or companies and agencies as provided for under sections 13, 16 (1) and (2) and item 60 of the Exclusive Legislative List as set out in Part 1 of the Second Schedule to the 1999 Constitution of the Federal republic of Nigeria and provides incentives to encourage States and Local Governments pass similar fiscal responsibility legislation.
 

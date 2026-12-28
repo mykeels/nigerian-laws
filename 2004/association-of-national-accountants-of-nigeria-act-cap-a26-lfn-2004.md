@@ -6,7 +6,7 @@ CAP. A26 L.F.N. 2004
 
 ARRANGEMENT OF PARTS AND SECTIONS
 
-### Part/Section
+## Part/Section
 
 ### Part/Section
 
@@ -14,7 +14,7 @@ I/1-3
 
 Establishment, etc., of the Association of National Accountants of Nigeria
 
-### Part II/4-5
+## Part II /4-5
 
 Financial Provisions
 
@@ -52,7 +52,7 @@ An Act to establish the Association of National Accountants of Nigeria charged a
 
 COMMENCEMENT [25th august, 1993]
 
-### PART 1
+## PART 1
 
 Establishment, etc., of the Association of National Accountants of Nigeria
 
@@ -104,7 +104,7 @@ Council of the Association
 
 (7) The provisions of the First Schedule to this Act shall have effect with respect to the qualifications and tenure of office of members of the Council and other matters therein mentioned.
 
-### PART II
+## PART II
 
 Financial Provisions
 
@@ -134,7 +134,7 @@ Accounts. etc.
 
 5. The Council shall keep proper accounts on behalf of the Association in respect of each year and proper records in relation to those accounts and shall cause its accounts to be audited as soon as may be after the end of the year to which the ccounts relate by a firm of auditors approved by the Association and, when audited, the accounts shall be submitted to the members of the Association for approval by them at the meeting of the Association.
 
-### PART II1
+## PART II 1
 
 Appointment of Registrar etc., and preparation of tile Register
 
@@ -194,7 +194,7 @@ Publication of register and list of corrections
 
 (3) Where in accordance with subsection (2) of this section, a person is, in any proceeding shown to have been or not to have been registered at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be, or not to be so registered.
 
-### PART IV
+## PART IV
 
 Registration
 
@@ -254,7 +254,7 @@ Supervision of instructions and examinations leading to approved qualifications
 
 (3) On receiving a report made in pursuance of this section, the Council may, if it thinks fit, and shall, if so required by the institution, send a copy of the report to the per-son appearing to the Council to be in charge of the institution or responsible for the examination to which the report relates, requesting that person to make an observation on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-### PART V
+## PART V
 
 Professional Discipline
 
@@ -298,7 +298,7 @@ the Tribunal may, if it thinks fit, give a direction reprimanding that person or
 
 (7) A person whose name is struck off the register in pursuance of a direction of the Tribunal under this section, shall not be entitled to be registered again except in pursuance of a direction in that behalf and a direction under this section for the striking off of a person’s name from the register, may prohibit an application wider this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) as may be specified in the direction.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
@@ -414,9 +414,9 @@ Short Title
 
 This Act may be cited as the Association of National Accountants of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 3 (7).]
 
@@ -492,7 +492,7 @@ purpose by the Council.
 
 9. A person shall not by reason only of his membership of the Association be treated as holding an office in the public service of the Federation.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 11 (5).]
 
@@ -554,7 +554,7 @@ Miscellaneous
 
 10. Any expenses of the Disciplinary Tribunal or the Investigating Panel shall be defrayed by the Association.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 19 (2).]
 
@@ -594,7 +594,7 @@ Transfer of Functions, etc.
 
 (6) All regulations, rules and similar instruments made for the purposes of time Incorporated Association and in force immediately before the appointed day shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect, with any necessary modifications, as if duly made for the corresponding purposes of the Association.
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 [Section 8.)
 

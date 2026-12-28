@@ -4,293 +4,161 @@ CAP. N53 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-### Part I: Establishment, Etc. of the National Insurance Commission and its Governing Board
+### Part I : Establishment, Etc. of the National Insurance Commission and its Governing Board
 
-1.
+1. Establishment, etc of the National Insurance Commission.
 
-Establishment, etc of the National Insurance Commission.
+2. Governing Board of the Commission.
 
-2.
+3. Tenure of office.
 
-Governing Board of the Commission.
+4. Removal from office.
 
-3.
+5. Allowance of members of the Board.
 
-Tenure of office.
+### Part II : Objects, Functions
 
-4.
+6. Objects of the Commission.
 
-Removal from office.
+7. Functions of the Commission.
 
-5.
+8. Powers of the Commission.
 
-Allowance of members of the Board.
+9. Powers of the Board.
 
-### Part II: Objects, Functions
+### Part III : Staff of the Commission
 
-6.
+10. Appointment of Commissioner of Insurance.
 
-Objects of the Commission.
+11. Appointment, etc. of Deputy Commissioners.
 
-7.
-
-Functions of the Commission.
-
-8.
-
-Powers of the Commission.
-
-9.
-
-Powers of the Board.
-
-### Part III: Staff of the Commission
-
-10.
-
-Appointment of Commissioner of Insurance.
-
-11.
-
-Appointment, etc. of Deputy Commissioners.
-
-12.
-
-Disqualification for appointment as Commissioner
+12. Disqualification for appointment as Commissioner
 
 or Deputy Commissioner.
 
-13.
-
-Commissioner and Deputy Commissioners to be fully
+13. Commissioner and Deputy Commissioners to be fully
 
 devoted to the service of the Commission.
 
-14.
+14. Directors and other employees of the Commission.
 
-Directors and other employees of the Commission.
+15. Condition of service of staff.
 
-15.
+### Part IV : Financial Provisions
 
-Condition of service of staff.
+16. Resources of the Commission.
 
-### Part IV: Financial Provisions
+17. Funds of the Commission.
 
-16.
+18. Operating Fund.
 
-Resources of the Commission.
+19. Education Fund.
 
-17.
+20. Security and Development Fund.
 
-Funds of the Commission.
+21. General Reserve Fund.
 
-18.
+22. Power to accept gifts.
 
-Operating Fund.
+23. Annual estimates, accounts and audits.
 
-19.
+24. Annual reports.
 
-Education Fund.
+### Part V : Collection of Levy from Insurers, etc.
 
-20.
+25. Returns for collection of levy.
 
-Security and Development Fund.
+26. Further Returns. etc.
 
-21.
+27. Assessment by the Commission.
 
-General Reserve Fund.
+28. Appeal to the Minister.
 
-22.
+29. Failure to pay sum due to or any installment thereof and recovery.
 
-Power to accept gifts.
+30. Offences under this Part.
 
-23.
+### Part VI : Supervision
 
-Annual estimates, accounts and audits.
+31. Establishment, etc. and staff of the Inspectorate Department.
 
-24.
+32. Powers of inspectors.
 
-Annual reports.
+33. Duty of Insurance Institution to produce books, etc. to Inspector.
 
-### Part V: Collection of Levy from Insurers, etc.
+34. Report of Inspection.
 
-25.
+35. Special Inspection.
 
-Returns for collection of levy.
+36. Actuarial Investigation.
 
-26.
+37. Other Forms of Supervision: General.
 
-Further Returns. etc.
+38. Requirement about investment.
 
-27.
+39. Power to obtain information and production of documents.
 
-Assessment by the Commission.
+40. Residual Powers to impose requirements to protect policy holders.
 
-28.
+### Part VII : Failing and Failed Insurers, etc.
 
-Appeal to the Minister.
+41. Failing insurance institutions.
 
-29.
+42. Control of failing insurance institutions.
 
-Failure to pay sum due to or any installment thereof and recovery.
+43. Management of failing insurance institutions.
 
-30.
+44. Application for order for revocation of certificate of insurance institution.
 
-Offences under this Part.
+45. Duty to notify insurance institution or person to be affected.
 
-### Part VI: Supervision
+46. Application to the Federal High Court for Winding Up.
 
-31.
+47. Merger of failing insurance institutions.
 
-Establishment, etc. and staff of the Inspectorate Department.
+48. Prosecution of Insurer by Failed Banks Tribunal.
 
-32.
+### Part VIII : Miscellaneous
 
-Powers of inspectors.
+49. Power to require for certain information.
 
-33.
+50. Power of entry and search.
 
-Duty of Insurance Institution to produce books, etc. to Inspector.
+51. Legal proceedings.
 
-34.
+52. Offences by Directors, etc. of Insurance Institutions, etc.
 
-Report of Inspection.
+53. Directors, etc. contributing to failure, etc. of Insurance Institutions.
 
-35.
+54. Inducement to acquire, etc. Insurance Business.
 
-Special Inspection.
+55. Compounding of offences.
 
-36.
+56. Recovering of sums involved in commission of offence.
 
-Actuarial Investigation.
+57. Offences by body corporate.
 
-37.
+58. Jurisdiction and prosecution.
 
-Other Forms of Supervision: General.
+59. Obstruction of public officers.
 
-38.
+60. Misrepresentation by public officers.
 
-Requirement about investment.
+61. Application of the Insurance Decree 1997.
 
-39.
+62. Power of the Minister to give directives.
 
-Power to obtain information and production of documents.
+63. Repeal, savings, etc. of 1989 No. 20.
 
-40.
+64. Regulations.
 
-Residual Powers to impose requirements to protect policy holders.
+65. Interpretation.
 
-### Part VII: Failing and Failed Insurers, etc.
+66. Citation.
 
-41.
-
-Failing insurance institutions.
-
-42.
-
-Control of failing insurance institutions.
-
-43.
-
-Management of failing insurance institutions.
-
-44.
-
-Application for order for revocation of certificate of insurance institution.
-
-45.
-
-Duty to notify insurance institution or person to be affected.
-
-46.
-
-Application to the Federal High Court for Winding Up.
-
-47.
-
-Merger of failing insurance institutions.
-
-48.
-
-Prosecution of Insurer by Failed Banks Tribunal.
-
-### Part VIII: Miscellaneous
-
-49.
-
-Power to require for certain information.
-
-50.
-
-Power of entry and search.
-
-51.
-
-Legal proceedings.
-
-52.
-
-Offences by Directors, etc. of Insurance Institutions, etc.
-
-53.
-
-Directors, etc. contributing to failure, etc. of Insurance Institutions.
-
-54.
-
-Inducement to acquire, etc. Insurance Business.
-
-55.
-
-Compounding of offences.
-
-56.
-
-Recovering of sums involved in commission of offence.
-
-57.
-
-Offences by body corporate.
-
-58.
-
-Jurisdiction and prosecution.
-
-59.
-
-Obstruction of public officers.
-
-60.
-
-Misrepresentation by public officers.
-
-61.
-
-Application of the Insurance Decree 1997.
-
-62.
-
-Power of the Minister to give directives.
-
-63.
-
-Repeal, savings, etc. of 1989 No. 20.
-
-64.
-
-Regulations.
-
-65.
-
-Interpretation.
-
-66.
-
-Citation.
-
-Schedule
+### Schedule
 
 ________________________________________
 
@@ -300,7 +168,7 @@ National Insurance Commission Act
 
 The Federal Military Government hereby decrees as follows:-
 
-### Part I
+## Part I
 
 Establishment, etc. of the National Insurance Commission and its Governing Board
 
@@ -352,7 +220,7 @@ Establishment, etc. of the National Insurance Commission and its Governing Board
 
 5. The Chairman and other members of the Board shall be paid such allowances and incidental expenses as may be approved by the Federal Government from time to time.
 
-### Part II
+## Part II
 
 Object, Functions and Powers
 
@@ -408,7 +276,7 @@ Object, Functions and Powers
 
 (d) to do such other things and enter into such transactions which in its opinion are necessary to ensure the efficient performance of its functions under this Decree or any other enactment.
 
-### Part III
+## Part III
 
 Staff of the commission
 
@@ -506,7 +374,7 @@ a) be responsible to the Commissioner for the day-to-day control of the financia
 
 (2) Rulesmade under subsection (1) of this section need not be published in the Gazette but the Commission shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-### Part IV
+## Part IV
 
 Financial Provisions
 
@@ -588,7 +456,7 @@ Financial Provisions
 
 24. The Board shall not later than 30th September in each year submit to the Minister a report on the activities of the Commission and its administration during the immediately preceding year and shall include in such report the audited accounts of the Commission and the auditors report thereon.
 
-### Part V: Collection of Levy from Insurers
+## Part V : Collection of Levy from Insurers
 
 25. Any insurance institution which is liable to pay a levy under this Decree shall furnish to the Commission not later than 31st March of each year return in such form as may be approved by the Commission and containing such particulars as are specified therein.
 
@@ -634,7 +502,7 @@ is guilty of an offence under this Decree and liable on conviction to a fine not
 
 (2) Thecourt before which an insurance institution is convicted of an offence under this Decree may, without prejudice to any civil remedy, order the insurance institution to pay to the Commission any sum together with any interest or penalty thereon certified to be due from the insurance institution to the Commission at the date of conviction and such amount may be recovered in the same manner as a fine and paid to the Commission.
 
-### Part VI: Supervision
+## Part VI : Supervision
 
 Inspection
 
@@ -732,7 +600,7 @@ Inspection
 
 (b) aninspector carrying out an inspection or investigation has the same powers as are conferred on an inspector under section 32 of this Decree.
 
-Actuarial Investigation
+### Actuarial Investigation
 
 36. The Commission shall appoint actuaries or secure the services of actuarial consultants to advise and assist the Commission on all actuarial matters relating to the relevant insurance institutions under this Decree.
 
@@ -782,7 +650,7 @@ Intervention
 
 40. The Commission may require an insurance institution to take such action as appears to it to be appropriate for the purpose of protecting policy-holders or potential policy -holders of an insurance institution against the risk that the insurance institution may be unable to meet its liabilities or fulfill the reasonable expectation of policy holders or potential policy- holders.
 
-### Part VII
+## Part VII
 
 Failing and Failed Insurers, etc.
 
@@ -872,7 +740,7 @@ Failing and Failed Insurers, etc.
 
 48. Without prejudice to such actions as the Commission may undertake in order to deal with a failing or failed insurer as set out under the provisions of Part VII of this Decree, the Commission may in such circumstance as it deems appropriate, with the prior approval of the Minister, refer such failing or failed insurer and any persons connected therewith to be prosecuted under the Failed Banks (Recovery of Debts) and Financial Malpractices in Banks Decree 1994, as amended.
 
-### Part VII
+## Part VII
 
 Miscellaneous
 
@@ -1048,7 +916,7 @@ is guilty of the offence and liable to be prosecuted and punished for the offenc
 
 66. This Decree may be cited as the National Insurance Commission Decree 1997.
 
-Schedule
+## Schedule
 
 Section 2(4)
 

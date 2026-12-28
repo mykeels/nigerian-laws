@@ -4,7 +4,7 @@ CAP. N71 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -84,11 +84,11 @@ An Act to establish the National Programme on Immunisation.
 
 [12th August, 1997] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment, etc., of the National Programme on Immunisation
+### Establishment, etc., of the National Programme on Immunisation
 
-1. Establishment of the National Programme on Immunisation
+### 1. Establishment of the National Programme on Immunisation
 
 (1) There is hereby established a programme to be known as the National Programme on Immunisation (in this Act referred to as “the Programme”).
 
@@ -132,7 +132,7 @@ Establishment, etc., of the National Programme on Immunisation
 
 [Schedule.]
 
-3. Tenure of office
+### 3. Tenure of office
 
 Subject to the provisions of section 4 of this Act, a member of the Board shall hold office—
 
@@ -140,7 +140,7 @@ Subject to the provisions of section 4 of this Act, a member of the Board shall 
 
 (b) on such terms and conditions as may be specified in their letters of appointment.
 
-4. Removal from office of members
+### 4. Removal from office of members
 
 A member of the Board may at any time—
 
@@ -152,15 +152,15 @@ A member of the Board may at any time—
 
 (b) resign his appointment by notice in writing addressed to the President.
 
-5. Allowances, etc., of members
+### 5. Allowances, etc., of members
 
 There shall be paid to every member of the Board such allowances and expenses as the President may, from time to time, direct.
 
-### PART II
+## PART II
 
 Objective and functions of the Programme
 
-6. Objective of the Programme
+### 6. Objective of the Programme
 
 The objective of the Programme is to effectively control, through immunisation and the provision of vaccines, the occurrence of the following deadly diseases, that is—
 
@@ -182,7 +182,7 @@ The objective of the Programme is to effectively control, through immunisation a
 
 (i) such other diseases as the Minister may by order, from time to time, determine.
 
-7. Functions and powers of the Programme
+### 7. Functions and powers of the Programme
 
 For the purpose of carrying out its objective under section 6 of this Act, the Programme shall—
 
@@ -200,7 +200,7 @@ For the purpose of carrying out its objective under section 6 of this Act, the P
 
 (g) perform such other functions and exercise such other powers not inconsistent with its objective and functions under this Act as the Minister may, from time to time, assign to it.
 
-8. Functions and powers of the Board
+### 8. Functions and powers of the Board
 
 (1) The Board shall—
 
@@ -216,11 +216,11 @@ For the purpose of carrying out its objective under section 6 of this Act, the P
 
 (3) Nothing in this section shall prevent the Board from performing or exercising any of the functions and powers so delegated.
 
-### PART III
+## PART III
 
 Staff of the Programme
 
-9. National co-ordinator of the Programme
+### 9. National co-ordinator of the Programme
 
 (1) There shall be for the Programme a National co-ordinator who shall—
 
@@ -234,7 +234,7 @@ Staff of the Programme
 
 (2) The National co-ordinator shall be the chief executive of the Programme and shall, subject to the general supervision and control of the chairman and the Board, be responsible for the day-to-day administration of the Programme.
 
-10. Other staff of the Programme
+### 10. Other staff of the Programme
 
 (1) The Board may, from time to time, appoint such other persons as it may deem necessary to assist the Board in the performance of its functions under this Act.
 
@@ -248,7 +248,7 @@ Staff of the Programme
 
 (b) governed by the rules governing the civil service of the Federation.
 
-11. Pensions
+### 11. Pensions
 
 (1) It is hereby declared that service in the Programme shall be approved service for the purposes of the Pensions Act, and accordingly, officers and other persons employed in the Programme shall, in respect of their service in the Programme, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
@@ -258,11 +258,11 @@ Staff of the Programme
 
 (3) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation (not being the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Programme and not by any other person or authority.
 
-### PART IV
+## PART IV
 
 Financial provisions
 
-12. Fund of the Programme
+### 12. Fund of the Programme
 
 There shall be established and maintained for the Programme a fund into which shall be paid and credited—
 
@@ -274,7 +274,7 @@ There shall be established and maintained for the Programme a fund into which sh
 
 (d) all other sums which may, from time to time, accrue to the Programme.
 
-13. Expenditure of the Programme
+### 13. Expenditure of the Programme
 
 The Programme shall, from time to time, apply the funds at its disposal to—
 
@@ -296,33 +296,33 @@ The Programme shall, from time to time, apply the funds at its disposal to—
 
 (i) undertake such other activities as are connected with all or any of the functions of the Programme under this Act.
 
-14. Power to accept gifts
+### 14. Power to accept gifts
 
 (1) The Programme may accept gifts of land, money or other property on such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Programme shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Programme under this Act.
 
-15. Annual estimates, accounts and audit
+### 15. Annual estimates, accounts and audit
 
 (1) The Board shall cause to be prepared and submitted to the Minister, not later than 30 September in each year, an estimate of the expenditure and income of the Programme during the next succeeding year.
 
 (2) The Board shall cause to be kept proper accounts of the Programme and proper records in relation to those accounts and when certified by the Board, the accounts shall be audited by auditors appointed by the Board from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-16. Annual report
+### 16. Annual report
 
 The Board shall, not later than 30 June in each year, submit to the Minister a report on the activities and administration of the Programme during the immediately preceding year and shall include in the report the audited accounts of the Programme and the auditor’s report on those accounts.
 
-17. Exemption from tax
+### 17. Exemption from tax
 
 (1) The Programme shall be exempted from the payment of income tax on any income derived by the Programme under this Act or accruing to it from any of its investments.
 
 (2) Accordingly, the provisions of any enactment relating to the taxation of companies or trust funds shall not apply to the Programme.
 
-### PART V
+## PART V
 
 Miscellaneous provisions
 
-18. Premises and offices
+### 18. Premises and offices
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions, the Programme may, subject to the Land Use Act—
 
@@ -334,7 +334,7 @@ Miscellaneous provisions
 
 (2) The Programme may, subject to the Land Use Act, sell or lease out any office or premises held by it, which is no longer required for the performance of its functions under this Act.
 
-19. Power to borrow
+### 19. Power to borrow
 
 (1) The Programme may, from time to time, borrow by overdraft or otherwise such sums as it may require for the performance of its functions under this Act.
 
@@ -342,15 +342,15 @@ Miscellaneous provisions
 
 (3) Notwithstanding subsection (1) of this section, where the sum to be borrowed is in foreign currency, the Programme shall not borrow the sum without the prior approval of the Minister.
 
-20. Power of Minister to give directions
+### 20. Power of Minister to give directions
 
 The Minister may give to the Programme directives of a general character with regard to the performance or exercise by the Programme or Board of its functions or powers, as the case may be, and it shall be the duty of the Programme or Board to comply with the directives.
 
-21. Regulations
+### 21. Regulations
 
 The Board may, with the approval of the Minister, make regulations generally for the purpose of carrying out or giving full effect to the provisions of this Act.
 
-22. Interpretation
+### 22. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -368,11 +368,11 @@ In this Act, unless the context otherwise requires—
 
 [Cap. C23.]
 
-23. Short title
+### 23. Short title
 
 This Act may be cited as the National Programme on Immunisation Act.
 
-Schedule
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE BOARD, ETC.
 
@@ -416,7 +416,7 @@ Miscellaneous
 
 NATIONAL PROGRAMME ON IMMUNISATION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

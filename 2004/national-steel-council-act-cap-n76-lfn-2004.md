@@ -4,7 +4,7 @@ CAP. N76 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of National Steel Council.
 
@@ -32,13 +32,13 @@ ARRANGEMENT OF SECTIONS
 
 13. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Transitional and savings provisions relating to the employees and assets and liabilities of the dissolved authority
 
@@ -50,13 +50,13 @@ An Actto establish the National Steel Council to be responsible for the central 
 
 [18th September, 1979] [Commencement.]
 
-1. Establishment of National Steel Council
+## 1. Establishment of National Steel Council
 
 (1) There is hereby established a body to be known as the National Steel Council (in this Act referred to as "the Council"), which shall have the functions assigned to it by this Act.
 
 (2) The Council shall be a body corporate with perpetual succession and a common seal and may sue or be sued in its corporate name.
 
-2. Membership and tenure thereof
+## 2. Membership and tenure thereof
 
 (1) The Council shall consist of a chairman, to be appointed by the President, on the advice of the Minister and the following other members, that is-
 
@@ -98,7 +98,7 @@ An Actto establish the National Steel Council to be responsible for the central 
 
 (5) The supplementary provisions contained in the First Schedule of this Act shall have effect with respect to the proceedings of the Council and the other matters therein mentioned.
 
-3. Functions of the Council
+## 3. Functions of the Council
 
 The Council shall have responsibility for the following, that is-
 
@@ -120,11 +120,11 @@ The Council shall have responsibility for the following, that is-
 
 (i) carrying on such other activities as may be conducive to the discharge of the functions vested on the Council under or pursuant to this Act.
 
-4. Power of the Minister to give directions to the Council
+## 4. Power of the Minister to give directions to the Council
 
 Subject to this Act, the Minister may give to the Council directions of a general character or relating generally to particular matters (but not to any individual person or case), with regard to the exercise by the Council of its functions under this Act, and it shall be the duty of the Council to comply with the directions.
 
-5. Executive Secretary and other members of staff of the Council
+## 5. Executive Secretary and other members of staff of the Council
 
 (1) There shall be appointed by the President, on the recommendation of the Minister, an Executive Secretary of the Council, who shall be the chief executive officer of the Council and shall be responsible for the execution of the policies of the Council and the day-to day running of the affairs of the Council.
 
@@ -132,7 +132,7 @@ Subject to this Act, the Minister may give to the Council directions of a genera
 
 (3) The Council may, subject to such conditions as it may think fit, delegate any of its powers relating to the appointment of, or the exercise of disciplinary control (including dismissal) over, its employees to the Executive Secretary or any other employee of the Council.
 
-6. Application of Pensions Act
+## 6. Application of Pensions Act
 
 (1) The Federal Civil Service Commission may, by order published in the Federal Gazette, declare the office of the Executive Secretary or of any other employee of the Council to be a pensionable office for the purposes of the Pensions Act.
 
@@ -146,7 +146,7 @@ Subject to this Act, the Minister may give to the Council directions of a genera
 
 (4) Nothing in the foregoing provisions shall prevent the appointment of a person to any office on terms which preclude the granting of a pension or gratuity in respect of service in that office,
 
-7. Financial provisions
+## 7. Financial provisions
 
 (1) The Council shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Council.
 
@@ -158,27 +158,27 @@ Subject to this Act, the Minister may give to the Council directions of a genera
 
 (c) all other sums accruing to the Council from any other source.
 
-8. Annual estimates, accounts and audit
+## 8. Annual estimates, accounts and audit
 
 (1) The Council shall cause to be prepared, not later than 31 October in each year, an estimate of the expenditure and income of the Council during the next succeeding financial year and when so prepared, it shall be submitted to the Minister for approval.
 
 (2) The Council shall keep proper accounts and proper records in relation thereto and the accounts shall be audited, as soon as may be, after the end of each financial year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation and the fees of the auditors and the expenses of the audit generally, shall be paid from the funds of the Council.
 
-9. Dissolutionof Nigeria Steel Development Authority, transfer of its assets and liabilities, etc.
+## 9. Dissolutionof Nigeria Steel Development Authority, transfer of its assets and liabilities, etc.
 
 (1) The Nigeria Steel Development Authority, established under the Nigeria Steel Development Authority Act, 1971 is hereby dissolved and the said Act is hereby repealed and the Nigeria Steel Development Authority (Amendment) Act 1974, is hereby consequentially repealed.
 
 (2) The transitional and savings provisions in the Second Schedule to this Act, shall have effect in relation to the employees, assets and liabilities of the Authority dissolved under this section and the other matters mentioned therein, notwithstanding anything to the contrary in this Act or any other enactment.
 
-10. Annual reports
+## 10. Annual reports
 
 The Council shall prepare and submit to the Minister not later than 30 June in each financial year, a report in such form as the Minister may direct on the activities of the Council during the immediately preceding financial year and the Council shall include in such a report a copy of its audited accounts for that year and auditors' report thereon.
 
-11. Regulations
+## 11. Regulations
 
 The President may make regulations generally for carrying into effect the provisions of this Act and the due administration thereof.
 
-12. Interpretation
+## 12. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -192,13 +192,15 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister charged with responsibility for steel.
 
-13. Short title
+## 13. Short title
 
 This Act may be cited as the National Steel Council Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 2 (5).]
+## First Schedule
+
+[Section 2 (5).]
 
 Supplementary provisions relating to the Council
 
@@ -244,7 +246,9 @@ Miscellaneous
 
 11. Any member of the Council, and any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement entered into or proposed to be entered into by the Councilor a committee, shall forthwith disclose his interest to the Council and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE [Section 9 (2).]
+## Second Schedule
+
+[Section 9 (2).]
 
 Transitional and savings provisions relating to the employees and assets and liabilities of the dissolved authority
 
@@ -276,7 +280,7 @@ Transitional and savings provisions relating to the employees and assets and lia
 
 "dissolved Authority" has the meaning assigned thereto by paragraph 1 of this Schedule.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. D10 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Directorate of Food, Roads and Rural Infrastructures.
 
@@ -42,21 +42,21 @@ An Act to establish the Directorate of Food, Roads and Rural Infrastructures for
 
 [6th February, 1986 [Commencement. ]
 
-1. Establishment of the Directorate of Food, Roads and Rural Infrastructures
+## 1. Establishment of the Directorate of Food, Roads and Rural Infrastructures
 
 There is hereby established a body to be known as the Directorate of Food, Roads and Rural Infrastructures (in this Act referred to as "the Directorate") which shall have the functions specified in this Act.
 
-2. Board of the Directorate
+## 2. Board of the Directorate
 
 (1) The programme of the Directorate shall be formulated, guided and broadly supervised by a Board which shall comprise a chairman and not less than four but not more than seven other members who shall be appointed by the President.
 
 (2) The chairman appointed pursuant to subsection (1) of this section, shall be the chief executive of the Directorate and shall be responsible for the day-to-day running of its affairs.
 
-3. Liaison with other bodies
+## 3. Liaison with other bodies
 
 The Directorate shall liaise with Federal Government Ministries and agencies, Integrated Rural Development Authorities, State Governments, local governments and local communities; and also co-operate with all other private and public organisations, institutions, enterprises and individuals concerned with the development of the rural areas.
 
-4. State formations of the Directorate
+## 4. State formations of the Directorate
 
 (1) There shall be established in the office of each Governor, a State equivalent of the Directorate to perform similar functions in the State.
 
@@ -106,7 +106,7 @@ Subject to this Act, the Directorate shall be charged with the following functio
 
 (r) to do all such other things as will enable the Directorate more effectively to perform its functions under this Act.
 
-6. Participation by States and local government councils
+## 6. Participation by States and local government councils
 
 (1) The Government of a State and each local government council in every State shall participate in the functions of the Directorate in such manner as the President may determine.
 
@@ -114,7 +114,7 @@ Subject to this Act, the Directorate shall be charged with the following functio
 
 (3) The chairman of each local government council shall be the chairman of the Committee constituted under subsection (2) of this section.
 
-7. Special functions of the Directorate
+## 7. Special functions of the Directorate
 
 (1) The Directorate shall gear all its efforts towards the development of the entire rural areas of Nigeria in order to improve the quality of life of the rural dwellers.
 
@@ -132,7 +132,7 @@ Subject to this Act, the Directorate shall be charged with the following functio
 
 (3) The Directorate shall also encourage communities to form their own village, community or town improvement or development unions or associations under their own democratically elected leaders to serve as the apex organisation for mobilising their communities for the successful participatory implementation of all rural development programmes as initiated by the Directorate, each tier of Government or by the communities themselves.
 
-8. Officers of the Directorate
+## 8. Officers of the Directorate
 
 (1) In the execution of its functions under this Act, the Board of the Directorate may appoint such persons to be officers and staff of the Directorate for the day-to-day supervision and monitoring of programme execution, bearing in mind the need for a small core of professionals in rural road and water supply engineering, agriculture, storage and processing, rural agro-industrialization, finance and such other sectors as home economics, handicraft and small scale industries.
 
@@ -142,21 +142,21 @@ Subject to this Act, the Directorate shall be charged with the following functio
 
 (4) When a member of any of the public services of the Federation or of a State is seconded or posted under subsection (2) of this section, he shall be notified of the terms and conditions of the secondment or posting; and the secondment or posting shall be without prejudice to any pension rights, which, but for the secondment or posting, may accrue to him.
 
-9. Directives by the President
+## 9. Directives by the President
 
 The President may, from time to time, give to the Board directives of a general nature as to the manner in which the Directorate is to exercise its functions under this Act and it shall be the duty of the Board to give effect to such directives.
 
-10. Funds of the Directorate
+## 10. Funds of the Directorate
 
 (1) The funds of the Directorate shall consist of such sums as the Federal Government may, from time to time, provide.
 
 (2) The Directorate shall keep proper accounts in respect of each financial year and proper records in relation to those accounts and shall submit same annually for auditing by the Auditor-General for the Federation.
 
-11. Quarterly reports
+## 11. Quarterly reports
 
 TheBoard shall prepare and submit to the President once in every quarter, a report on the activities of the Directorate during the immediate preceding quarter.
 
-12. Procedures of the Directorate
+## 12. Procedures of the Directorate
 
 (1) The Board shall have power to regulate its own procedures and may make standing orders not inconsistent with this Act for that purpose and, subject to such standing orders, may function notwithstanding any vacancy in its membership or the absence of a member.
 
@@ -164,7 +164,7 @@ TheBoard shall prepare and submit to the President once in every quarter, a repo
 
 (3) Where upon any special occasion the Board desires to obtain the advice of any person on any particular matter, the Board may co-opt that person to be a member for as many meetings as may be necessary and that person while so co-opted shall have all the privileges of a member except that he shall not be entitled to vote.
 
-13. Interpretation
+## 13. Interpretation
 
 In this Act, unless the context Roads and Rural Infrastructures established by section 1 of this Act; otherwise requires-
 
@@ -174,7 +174,7 @@ In this Act, unless the context Roads and Rural Infrastructures established by s
 
 "State formation" means State equivalent of the Directorate, the Local Government Rural Development Committees and the communities’ improvement of development unions or associations.
 
-14. Short title
+## 14. Short title
 
 This Act may be cited as the Directorate of Food, Roads and Rural Infrastructures Act.
 
@@ -182,7 +182,7 @@ DIRECTORATEOF FOOD, ROADS AND
 
 RURAL INFRASTRUCTURES ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

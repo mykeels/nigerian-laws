@@ -4,185 +4,105 @@ CAP. T13 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of sections
+## Arrangement of Sections
 
 The Registrar and the register
 
-1.
+1. The Registrar of Trade Marks
 
-The Registrar of Trade Marks
-
-2.
-
-The register
+2. The register
 
 Effects of registration and non-registration
 
-3.
+3. Effect of non registration
 
-Effect of non registration
+4. Registration to be in respect of particular goods
 
-4.
+5. Right given by registration in Part A
 
-Registration to be in respect of particular goods
+6. Right given by registration in Part B
 
-5.
+7. Saving for vested rights
 
-Right given by registration in Part A
-
-6.
-
-Right given by registration in Part B
-
-7.
-
-Saving for vested rights
-
-8.
-
-Saving for use of name, address or description of goods
+8. Saving for use of name, address or description of goods
 
 Registrability and validity of registration
 
-9.
+9. Distinctiveness needed for registration in Part A
 
-Distinctiveness needed for registration in Part A
+10. Capability of distinguishing needed for registration in Par B
 
-10.
+11. Deceptive or scandalous matter not registrable
 
-Capability of distinguishing needed for registration in Par B
+12. Names of chemical substances not to be registered
 
-11.
-
-Deceptive or scandalous matter not registrable
-
-12.
-
-Names of chemical substances not to be registered
-
-13.
-
-Identical and resembling trade marks not be registered
+13. Identical and resembling trade marks not be registered
 
 14.
 
 ### Part A registration conclusively valid after seven years
 
-15.
+15. Disclaimer for purposes of registration
 
-Disclaimer for purposes of registration
-
-16.
-
-Registration with or without limitation as to colour
+16. Registration with or without limitation as to colour
 
 Procedure for and duration of registration
 
-17.
+17. Preliminary advice on distinctiveness
 
-Preliminary advice on distinctiveness
+18. Application for registration
 
-18.
+19. Publication of notice of application
 
-Application for registration
+20. Opposition to registration
 
-19.
+21. Appeal from Registrar's decision on opposed application
 
-Publication of notice of application
+22. Duration and renewal of registration
 
-20.
+24. Separate registration of part of trade mark
 
-Opposition to registration
-
-21.
-
-Appeal from Registrar's decision on opposed application
-
-22.
-
-Duration and renewal of registration
-
-24.
-
-Separate registration of part of trade mark
-
-25.
-
-Registration of resembling trade marks as a series
+25. Registration of resembling trade marks as a series
 
 Assignment and transmission
 
-26.
+26. Assignability of trade marks
 
-Assignability of trade marks
+27. Power of Registrar to require, or dissolve, association of trade marks.
 
-27.
+28. Effect of association of trade marks
 
-Power of Registrar to require, or dissolve, association of trade marks.
+29. Registered proprietor's power to assign
 
-28.
-
-Effect of association of trade marks
-
-29.
-
-Registered proprietor's power to assign
-
-30.
-
-Registration of assignments, etc
+30. Registration of assignments, etc
 
 Use and Non use
 
-31.
+31. Removal from register on ground of non use
 
-Removal from register on ground of non use
+32. Defensive registration of well known invented words
 
-32.
+33. Registered users.
 
-Defensive registration of well known invented words
+34. Provisions supplementary to section 33
 
-33.
+35. Registration with a view to assignment to company about to be formed etc.
 
-Registered users.
+36. Use of one trade mark equivalent to use of another in certain cases
 
-34.
-
-Provisions supplementary to section 33
-
-35.
-
-Registration with a view to assignment to company about to be formed etc.
-
-36.
-
-Use of one trade mark equivalent to use of another in certain cases
-
-37.
-
-Use of trade mark in relation to goods for export.
+37. Use of trade mark in relation to goods for export.
 
 Rectification and correction of register
 
-38.
+38. General power to rectify register
 
-General power to rectify register
+39. Power to strike out or vary registration for breach of condition
 
-39.
+40. Correction of register
 
-Power to strike out or vary registration for breach of condition
+41. Alteration of registered trade mark
 
-40.
-
-Correction of register
-
-41.
-
-Alteration of registered trade mark
-
-42.
-
-Adaptation of register to revised classification of goods
+42. Adaptation of register to revised classification of goods
 
 Certification Trade marks
 
@@ -198,113 +118,67 @@ Regulations
 
 Powers and duties of Registrar
 
-46.
+46. Duty of Registrar, if required, to hear certain persons
 
-Duty of Registrar, if required, to hear certain persons
+47. Power of Registrar to award cost
 
-47.
-
-Power of Registrar to award cost
-
-48.
-
-Annual reports of Registrar
+48. Annual reports of Registrar
 
 Legal proceedings and appeals
 
-49.
+49. Registration to be prima facie evidence of validity
 
-Registration to be prima facie evidence of validity
+50. Certificate of validity
 
-50.
+51. Costs of Registrar etc.
 
-Certificate of validity
+52. Trade usage etc. to be considered
 
-51.
+53. Registrar's appearance in proceedings involving rectification
 
-Costs of Registrar etc.
+54. Court's power to review Registrar's decisions
 
-52.
+55. Powers of court on appeal
 
-Trade usage etc. to be considered
-
-53.
-
-Registrar's appearance in proceedings involving rectification
-
-54.
-
-Court's power to review Registrar's decisions
-
-55.
-
-Powers of court on appeal
-
-56.
-
-Procedure in cases of option to apply to court or Registrar.
+56. Procedure in cases of option to apply to court or Registrar.
 
 Evidence
 
-57.
-
-Method of giving evidence, etc.
+57. Method of giving evidence, etc.
 
 58
 
 Evidence of entries in register
 
-59.
-
-Evidence of things done by Registrar.
+59. Evidence of things done by Registrar.
 
 Offences, and restraint of use of Arms of Nigeria, etc.
 
-60.
+60. Falsification of register
 
-Falsification of register
+61. Falsely representing trade mark as registered
 
-61.
+62. Restraint of use of Arms of Nigeria or of a State, etc.
 
-Falsely representing trade mark as registered
+63. The Trade Marks Journal
 
-62.
+64. Joint proprietorship of trade mark
 
-Restraint of use of Arms of Nigeria or of a State, etc.
+65. Truss and equities
 
-63.
+66. Recognition of agents
 
-The Trade Marks Journal
+67. Interpretation
 
-64.
+68. Transitional provisions, repeal and savings
 
-Joint proprietorship of trade mark
+69. Short title
 
-65.
-
-Truss and equities
-
-66.
-
-Recognition of agents
-
-67.
-
-Interpretation
-
-68.
-
-Transitional provisions, repeal and savings
-
-69.
-
-Short title
-
-First Schedule
+### First Schedule
 
 Certification Trade Marks
 
-Second Schedule
+### Second Schedule
 
 Transitional Provisions
 
@@ -314,7 +188,7 @@ Previous use of trade mark in relation to goods for export.
 
 Trade marks registered under section 62 of the former trade marks act (Cap. 199) deemed to be registered under section 43 of this act.
 
-Subsidiary Legislation
+### Subsidiary Legislation
 
 Trade Mark Regulations
 
@@ -780,7 +654,7 @@ Provided that this subsection shall not have effect in relation to goods as to w
 
 (5) Regulations under this section shall not have effect until published in the Federal Gazette.
 
-Certification Trade Marks
+## Certification Trade Marks
 
 43. (1) A mark adapted in relation to any goods to distinguish in the course of trade goods certified by any person in respect of origin, material, method of manufacture, quality, accuracy or other characteristic, from goods not so certified shall be registrable as a certification trade mark in Part A or the register in respect of those goods in the name, as proprietor thereof, of that person:
 
@@ -812,7 +686,7 @@ Provided that a mark shall not be so registrable in the name of a person who car
 
 (10) The provisions of he First Schedule of this Act shall have effect with respect to the registration of a mark under this section and to marks so registered.
 
-International arrangements
+## International arrangements
 
 44. (1) Any person who has applied for protection for any trade mark in a convention country or his legal representative or assignee shall be entitled to registration of his trade mark under this Act in priority to other applicants; and the registration shall have the same date as the date of the application in the Convention country:
 

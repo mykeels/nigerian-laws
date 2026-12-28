@@ -4,7 +4,7 @@ CAP. N90 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Establishment of the Nigerian Airspace management agency
 
@@ -56,7 +56,7 @@ __________________________________
 
 NIGERIAN AIR SPACE MANAGEMENT AUTHORITY
 
-### Part I - Establishment of the Nigerian Airspace Management Agency
+## Part I - Establishment of the Nigerian Airspace Management Agency
 
 1. Establishment of the Nigerian Airspace Management Agency
 
@@ -70,9 +70,9 @@ NIGERIAN AIR SPACE MANAGEMENT AUTHORITY
 
 (c) Own, hold or dispose of property (whether movable or immovable).
 
-### PART II - Establishment and membership of the Governing Board, etc.
+## PART II - Establishment and membership of the Governing Board, etc.
 
-2. Establishment and membership of the Governing Board
+### 2. Establishment and membership of the Governing Board
 
 (1) There is hereby established for the Agency a Governing Board (in this Act referred to as “the Board) which shall, subject to this Act, have general control of the Agency.
 
@@ -102,13 +102,13 @@ NIGERIAN AIR SPACE MANAGEMENT AUTHORITY
 
 (4) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters contained therein.
 
-3. Tenure of office
+### 3. Tenure of office
 
 Subject to the provisions of section 5 of this Act, a member of the Board, other than ex-officio members, shall hold office—
 
-### PART III - Functions of the Agency
+## PART III - Functions of the Agency
 
-7. Functions of the Agency
+### 7. Functions of the Agency
 
 (1) The Agency shall-
 
@@ -152,9 +152,9 @@ Subject to the provisions of section 5 of this Act, a member of the Board, other
 
 (t) discharge the operational, technical and financial air traffic service commitments arising from Nigeria’s membership of international organization and other air navigation agencies.
 
-### PART IV - Staff of the Agency
+## PART IV - Staff of the Agency
 
-8. ManagingDirector of the Agency
+### 8. ManagingDirector of the Agency
 
 (1) There shall be for the Agency a Managing Director who shall be appointed by the President on the recommendation of the minister and on such terms and conditions as may be specified in his letter of appointment or as may be determined, from time to time, by the Government of the Federation.
 
@@ -168,7 +168,7 @@ Subject to the provisions of section 5 of this Act, a member of the Board, other
 
 (d) a person who possesses relevant and adequate professional qualifications in a senior management cadre and shall have been so qualified for a period of not less than fifteen years.
 
-9. Appointmentof secretary and other staff of the Board
+### 9. Appointmentof secretary and other staff of the Board
 
 (1) The Board shall appoint for the Agency a secretary who shall-
 
@@ -186,7 +186,7 @@ Subject to the provisions of section 5 of this Act, a member of the Board, other
 
 (5) the terms and conditions of service (including remuneration, allowances, benefits and pensions) of the employees of the Agency shall be as determined by the Board.
 
-10. Servicein the Agency to be pensionable
+### 10. Servicein the Agency to be pensionable
 
 (1) Service in the Agency shall be approved service for the purposes of the pensions Act.
 
@@ -196,9 +196,9 @@ Subject to the provisions of section 5 of this Act, a member of the Board, other
 
 (4) For the purposes of the application of the provision of the pensions Act, any power exercisable thereunder by the minister or other authority of the government of the federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Board and not by any other person or authority.
 
-### PART V - Financial provisions
+## PART V - Financial provisions
 
-11. Fund of the Agency
+### 11. Fund of the Agency
 
 There shall be established and maintained for the Agency a fund into which shall be paid and credited-
 
@@ -234,7 +234,7 @@ There shall be established and maintained for the Agency a fund into which shall
 
 (g) all other sums which may, from time to time, accrue to the agency.
 
-12. Expenditure of the agency
+### 12. Expenditure of the agency
 
 The agency shall from time to time, apply the funds at its disposal to-
 
@@ -286,7 +286,7 @@ The Board shall prepare and submit to the President, through the Minister, not l
 
 (2) The provisions of any enactment relating to the taxation of companies or trust funds shall not apply to the Board or the Agency.
 
-### PART VI
+## PART VI
 
 18. Powerto obtain information
 
@@ -418,7 +418,7 @@ shall be a sufficient description of the land for the purpose of an application 
 
 2. in the case of disrupt as to the amount of compensation payable, the same shall be determined by a magistrate or district judge exercising jurisdiction in the place where the land is situated or the High Court within whose area of jurisdiction the land is situated, as the case may require, and such decision shall be final and binding.
 
-### PART VI - Miscellaneous provisions
+## PART VI - Miscellaneous provisions
 
 25. Limitationof suites against the Agency, etc.
 
@@ -546,7 +546,7 @@ The Board may with approval of the Minister make regulations and bye-laws genera
 
 This act may be cited as the Nigerian airspace management agency (Established, etc.) act.
 
-SCHEDULE
+## Schedule
 
 [SECTION 2(4).1
 
@@ -586,7 +586,7 @@ Committees
 
 (c) Reason that a person not entailed to do so took part in the proceeding of the board or committee.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 (No subsidiary legislations)
 

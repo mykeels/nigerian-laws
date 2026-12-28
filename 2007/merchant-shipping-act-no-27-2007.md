@@ -278,7 +278,7 @@ MERCHANT SHIPPING (RESTRICTED COMMENCEMENT) NOTICE
 
 [L.N. 98 of 1964.]
 
-### Parts II, III, IV (excluding section 145 thereof), V, VI, VII, VIII, X, XI (excluding subsection (6) (a) of section 383 of the Merchant Shipping Act) XII and XIII shall by virtue of this Notice come into force on 1 April 1962.
+## Parts II, III, IV (excluding section 145 thereof), V, VI, VII, VIII, X, XI (excluding subsection (6) (a) of section 383 of the Merchant Shipping Act) XII and XIII shall by virtue of this Notice come into force on 1 April 1962.
 
 These Regulations may be cited as the Merchant Shipping (Crew Accommodation) Regulations, and shall apply to all Nigerian sea-going ships except fishing boats and pleasure yachts.
 

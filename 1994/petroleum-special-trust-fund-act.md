@@ -46,7 +46,7 @@ Financial provisions
 24. Interpretation.
 25. Short title.
 
-## SCHEDULE
+### Schedule
 
 An Act to establish a Special Petroleum Trust Fund into which shall be paid all monies accruing from the sale price of petroleum products; to provide for the identification, funding and execution of projects in various sectors, and for matters connected therein.
 
@@ -325,7 +325,7 @@ In this Act, unless the context otherwise requires"Board" means the Petroleum (S
 
 This Act may be cited as the Petroleum (Special) Trust Fund Act.
 
-SCHEDULE
+## Schedule
 
 [Section 5 (3).]
 
@@ -375,7 +375,7 @@ Miscellaneous
 
 The validity of any proceeding of the Board or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Board or committee, or by any defect in the appointment of a member of the Board or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Board or committee.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 ---
 

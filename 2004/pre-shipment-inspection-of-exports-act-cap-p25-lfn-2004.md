@@ -4,7 +4,7 @@ CAP. P25 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -22,7 +22,7 @@ Pre-shipment inspection of exports, etc.
 
 6. Inspection of pharmaceutical products.
 
-### PARTII
+### PART II
 
 Issuance of Certificate of Inspection
 
@@ -54,11 +54,11 @@ An Act to make provision for the inspection of goods in Nigeria prior to their s
 
 [19th April, 1966] [Commencement.]
 
-### PART I
+## PART I
 
 Pre-shipment inspection of exports, etc.
 
-1. Pre-shipment inspection of goods
+### 1. Pre-shipment inspection of goods
 
 (1) As from the commencement of this Act, no goods to which this Act applies shall be exported from Nigeria unless an inspecting agent appointed pursuant to section 12 of this Act has issued in respect of the goods a Clean Certificate of Inspection to the overseas buyers of the goods.
 
@@ -90,11 +90,11 @@ Pre-shipment inspection of exports, etc.
 
 "pre-shipment inspection" means inspection of goods in Nigeria prior to the shipment of those goods outside Nigeria.
 
-2. Goods liable to pre-shipment inspection
+### 2. Goods liable to pre-shipment inspection
 
 Subject to the exceptions and qualifications specified in section 3 of this Act, all oil and non-oil goods are liable to pre-shipment inspection by an inspecting agent with respect to their quality, quantity and price comparison.
 
-3. Exemptions, etc., from pre-shipment inspection
+### 3. Exemptions, etc., from pre-shipment inspection
 
 The goods listed in the Export Prohibition List set out in the Sixth Schedule to the Customs, Excise, Tariff, etc., (Consolidation) Act, objects of art, explosives, pyrotechnic products, arms, ammunition, weapons, implements of war, animals, household and other non-commercial products, including-
 
@@ -112,11 +112,11 @@ The goods listed in the Export Prohibition List set out in the Sixth Schedule to
 
 (g) such other goods as may be prescribed, are hereby exempted from pre-shiprnent inspection.
 
-4. Inspection of second-hand goods
+### 4. Inspection of second-hand goods
 
 Where the inspecting agent inspects second-hand goods, the conclusion drawn regarding quality, condition and valuation shall only be approximative.
 
-5. Inspection of chemical-based goods
+### 5. Inspection of chemical-based goods
 
 (1) The inspecting agent shall, with respect to dyestuffs, paints, insecticides, special chemicals, cosmetics, wines (other than in bulk), spirit and similar goods, restrict its pre-shipment inspection to quantity inspection and comparative pricing analysis and not to the quality inspection of the goods.
 
@@ -130,7 +130,7 @@ Where the inspecting agent inspects second-hand goods, the conclusion drawn rega
 
 (c) has a formula that is covered by a brand name or is confidential.
 
-6. Inspection of pharmaceutical products
+### 6. Inspection of pharmaceutical products
 
 The inspecting agent shall, with respect to the inspection of pharmaceutical products, restrict its pre-shiprnent inspection to-
 
@@ -140,11 +140,11 @@ The inspecting agent shall, with respect to the inspection of pharmaceutical pro
 
 (c) ensuring that the products conform with the active ingredients and chemical requirements specified by the overseas buyer.
 
-### PART II
+## PART II
 
 Issuance of Certificate of Inspection
 
-7. Issuance of Provisional Certificate of Inspection
+### 7. Issuance of Provisional Certificate of Inspection
 
 (1) The inspecting agent shall, on receipt of the documents and particulars referred to in subsections (2) and (3) of section 1 of this Act-
 
@@ -154,7 +154,7 @@ Issuance of Certificate of Inspection
 
 (2) The inspecting agent shall, if satisfied with the documents and particulars and the examination specified in subsection (1) of this section, issue to the exporter a document to be known as a Provisional Certificate of Inspection.
 
-8. Issuance of Clean Certificate of Inspection
+### 8. Issuance of Clean Certificate of Inspection
 
 (1) Upon inspecting and loading of the goods into containers and carriers prior to shipment, the inspecting agent shall, if-
 
@@ -166,7 +166,7 @@ Issuance of Certificate of Inspection
 
 (3) Where goods are sold on international contracts requiring settlements to be based upon the discharged quantity and quality, the inspecting agent, where necessary, shall attend at the overseas port of discharge to certify the quantity and quality of the goods and repatriable proceeds.
 
-9. Distribution of copies of Certificate of Inspection
+### 9. Distribution of copies of Certificate of Inspection
 
 (1) The inspecting agent shall, on issuing a Clean Certificate of Inspection in respect of goods inspected pursuant to this Act, send an original copy each of the Clean Certificate of Inspection to-
 
@@ -194,19 +194,19 @@ Issuance of Certificate of Inspection
 
 (4) For the avoidance of doubt, no payment shall be made to the credit of any person in respect of goods liable to pre-shipment inspection which are exported outside Nigeria, unless a Certificate of Inspection in respect of those goods is presented together with the shipping documents.
 
-### PART III
+## PART III
 
 Payment for exports, etc.
 
-10. Modes of payments for exports in Nigeria
+### 10. Modes of payments for exports in Nigeria
 
 As from the commencement of this Act, it shall be unlawful for payments to be made for the exports covered by this Act except by means of letters of credit or other approved international modes of payments.
 
-11. Exportersto open foreign currency domiciliary accounts
+### 11. Exportersto open foreign currency domiciliary accounts
 
 An exporter of goods, including petroleum products, shall open, maintain and operate a foreign currency domiciliary account in Nigeria into which shall be paid all exports proceeds corresponding to the entire proceeds of the exports concerned.
 
-### PART IV
+## PART IV
 
 Administration
 
@@ -288,7 +288,7 @@ shall continue to carry out the specific pre-shipment inspection functions which
 
 (2) Where any other law or enactment, including the laws referred to in subsection (1) of this section, are inconsistent with the provisions of this Act, the provisions of this Act shall prevail and that other law shall, to the extent of such inconsistency, be void.
 
-### PART V
+## PART V
 
 Miscellaneous
 
@@ -378,7 +378,7 @@ Nothing in this Act shall be construed as relieving any exporter of his contract
 
 This Act may be cited as the Pre-Shiprnent Inspection of Exports Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

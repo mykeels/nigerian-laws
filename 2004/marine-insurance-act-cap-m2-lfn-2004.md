@@ -4,277 +4,155 @@ CAP. M2 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of sections
+## Arrangement of Sections
 
-1.
-
-Short title, etc.
+1. Short title, etc.
 
 Preliminary
 
-2.
+2. Interpretation.
 
-Interpretation.
+3. Marine insurance defined.
 
-3.
+4. Mixed sea and land risks.
 
-Marine insurance defined.
-
-4.
-
-Mixed sea and land risks.
-
-5.
-
-Marine adventure and maritime perils defined.
+5. Marine adventure and maritime perils defined.
 
 Insurable Interest
 
-6.
+6. Avoidance of wagering or gaming contracts.
 
-Avoidance of wagering or gaming contracts.
+7. Insurable interest defined
 
-7.
+8. When interest attaches.
 
-Insurable interest defined
-
-8.
-
-When interest attaches.
-
-9.
-
-Defeasible or contingent interest.
+9. Defeasible or contingent interest.
 
 10.
 
 ### Partial interest.
 
-11.
+11. Re-insurance
 
-Re-insurance
+12. Bottomry.
 
-12.
+13. Master's and seamen's wages.
 
-Bottomry.
+14. Advance freight.
 
-13.
+15. Charges of insurance.
 
-Master's and seamen's wages.
+16. Quantum of interest.
 
-14.
-
-Advance freight.
-
-15.
-
-Charges of insurance.
-
-16.
-
-Quantum of interest.
-
-17.
-
-Assignment of interest.
+17. Assignment of interest.
 
 Insurable Value
 
-18.
-
-Measure of insurable value.
+18. Measure of insurable value.
 
 Disclosure and representations
 
-19.
+19. Insurance is uberrimae fidei.
 
-Insurance is uberrimae fidei.
+20. Disclosure by assured.
 
-20.
+21. Disclosure by agent effecting insurance.
 
-Disclosure by assured.
+22. Representations pending negotiation of contract.
 
-21.
-
-Disclosure by agent effecting insurance.
-
-22.
-
-Representations pending negotiation of contract.
-
-23.
-
-When contract deemed to be concluded.
+23. When contract deemed to be concluded.
 
 The Policy
 
-24.
+24. Contract to be embodied in policy.
 
-Contract to be embodied in policy.
+25. What policy must specify.
 
-25.
+26. Signature of insurer.
 
-What policy must specify.
+27. Voyage and time policies.
 
-26.
+28. Designation of subject-matter.
 
-Signature of insurer.
+29. Valued policy.
 
-27.
+30. Unvalued policy.
 
-Voyage and time policies.
+31. Floating policy by ship or ships.
 
-28.
-
-Designation of subject-matter.
-
-29.
-
-Valued policy.
-
-30.
-
-Unvalued policy.
-
-31.
-
-Floating policy by ship or ships.
-
-32.
-
-Premium to be arranged.
+32. Premium to be arranged.
 
 Double Insurance
 
-33.
-
-Double insurance.
+33. Double insurance.
 
 Warranties, etc
 
-34.
+34. Nature of warranty.
 
-Nature of warranty.
+35. When breach of warranty excused.
 
-35.
+36. Express warranties.
 
-When breach of warranty excused.
+37. Warranty of neutrality.
 
-36.
+38. No implied warranty of nationality.
 
-Express warranties.
+39. Warranty of good safety.
 
-37.
+40. Warranty of seaworthiness of ship.
 
-Warranty of neutrality.
+41. No implied warranty that goods are seaworthy.
 
-38.
-
-No implied warranty of nationality.
-
-39.
-
-Warranty of good safety.
-
-40.
-
-Warranty of seaworthiness of ship.
-
-41.
-
-No implied warranty that goods are seaworthy.
-
-42.
-
-Warranty of legality.
+42. Warranty of legality.
 
 The Voyage
 
-44.
+44. Alteration of port of departure.
 
-Alteration of port of departure.
+45. Sailing for different destination.
 
-45.
+46. Change of voyage.
 
-Sailing for different destination.
+47. Deviation.
 
-46.
+48. Several ports of discharge.
 
-Change of voyage.
-
-47.
-
-Deviation.
-
-48.
-
-Several ports of discharge.
-
-50.
-
-Excuses for deviation or delay.
+50. Excuses for deviation or delay.
 
 Assignment of policy
 
-51.
+51. When and how policy is assignable.
 
-When and how policy is assignable.
-
-52.
-
-Assured who has no interest cannot assign.
+52. Assured who has no interest cannot assign.
 
 The Premium
 
-53.
+53. When premium payable.
 
-When premium payable.
+54. Policy effected through broker.
 
-54.
-
-Policy effected through broker.
-
-55.
-
-Effect of receipt on policy.
+55. Effect of receipt on policy.
 
 Loss and Abandonment
 
-56.
+56. Included and excluded losses.
 
-Included and excluded losses.
+57. Total and partial loss.
 
-57.
+58. Actual total loss.
 
-Total and partial loss.
+59. Missing ship.
 
-58.
+60. Effect of transhipment, etc.
 
-Actual total loss.
+61. Constructive total loss defined.
 
-59.
+62. Effect of constructive total loss.
 
-Missing ship.
+63. Notice of abandonment.
 
-60.
-
-Effect of transhipment, etc.
-
-61.
-
-Constructive total loss defined.
-
-62.
-
-Effect of constructive total loss.
-
-63.
-
-Notice of abandonment.
-
-64.
-
-Effect of abandonment.
+64. Effect of abandonment.
 
 ### Partial losses including salvage and general average and particular charges
 
@@ -282,23 +160,15 @@ Effect of abandonment.
 
 ### Particular average loss.
 
-66.
+66. Salvage charges.
 
-Salvage charges.
-
-67.
-
-General average loss.
+67. General average loss.
 
 Measure of indemnity
 
-68.
+68. Extent of liability of insurer for loss.
 
-Extent of liability of insurer for loss.
-
-69.
-
-Total loss.
+69. Total loss.
 
 70.
 
@@ -312,91 +182,55 @@ Total loss.
 
 ### Partial loss of goods, merchandise, etc.
 
-73.
+73. Apportionment of valuation.
 
-Apportionment of valuation.
+74. General average contributions and salvage charges.
 
-74.
+75. Liabilities to third parties.
 
-General average contributions and salvage charges.
-
-75.
-
-Liabilities to third parties.
-
-76.
-
-General provisions as to measure of indemnity.
+76. General provisions as to measure of indemnity.
 
 77.
 
 ### Particular average warranties.
 
-78.
+78. Successive losses.
 
-Successive losses.
-
-79.
-
-Suing and labouring clause.
+79. Suing and labouring clause.
 
 Rights of Insurer on Payment
 
-80.
+80. Right of subrogation.
 
-Right of subrogation.
+81. Right of contribution.
 
-81.
-
-Right of contribution.
-
-82.
-
-Effect of under insurance.
+82. Effect of under insurance.
 
 Return of Premium
 
-83.
+83. Enforcement of return.
 
-Enforcement of return.
+84. Return by agreement.
 
-84.
-
-Return by agreement.
-
-85.
-
-Return for failure of consideration.
+85. Return for failure of consideration.
 
 Mutual Insurance
 
-86.
-
-Modification in case of mutual insurance.
+86. Modification in case of mutual insurance.
 
 Supplemental
 
-87.
+87. Ratification by assured.
 
-Ratification by assured.
+88. Implied obligations varied by agreement or usage.
 
-88.
+89. Slip as evidence.
 
-Implied obligations varied by agreement or usage.
+90. Gambling on loss by maritime perils prohibited.
 
-89.
+91. Repeals and savings.
 
-Slip as evidence.
-
-90.
-
-Gambling on loss by maritime perils prohibited.
-
-91.
-
-Repeals and savings.
-
-First Schedule
+### First Schedule
 
 Form of Policy
 
@@ -596,7 +430,7 @@ The Policy
 
 (2) Wherean insurance is effected on the terms that an additional premium is to be arranged in a given event, and that event happens but no arrangement is made, then a reasonable additional premium shall be payable.
 
-Double Insurance
+## Double Insurance
 
 33. (1) Where two or more policies are effected by or on behalf of the assured on the same adventure and interest or any part thereof, and the sums insured exceed the indemnity allowed by this Act, the assured is said to be over-insured by double insurance.
 
@@ -980,7 +814,7 @@ Supplemental
 
 (5) For the purposes of subsections (3) and (4) of this section, "State" includes the Federal Capital Territory Abuja.
 
-Schedules
+## Schedules
 
 Form of Policy
 

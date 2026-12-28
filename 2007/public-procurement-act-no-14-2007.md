@@ -4,11 +4,11 @@ Act No. 14 of 2007
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act was enacted to establish the National Council on Public Procurement and the Bureau of Public Procurement as the regulatory authorities responsible for the monitoring and oversight of public procurement, harmonizing the existing government policies and practices by regulating, setting standards and developing the legal framework and professional capacity for public procurement in Nigeria; and for related matters.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 ### PART I - ESTABLISHMENT OF NATIONAL COUNCIL ON PUBLIC PROCUREMENT
 
@@ -98,7 +98,7 @@ ARRANGEMENTOF SECTIONS
 
 38. Record of procurement proceedings.
 
-### PART VII-SPECIAL AND RESTRICTED METHODS OF PROCUREMENT
+### PART VII -SPECIAL AND RESTRICTED METHODS OF PROCUREMENT
 
 39. Two stage tendering.
 
@@ -110,7 +110,7 @@ ARRANGEMENTOF SECTIONS
 
 43. Emergency procurements.
 
-### PART VIII-PROCUREMENT OF CONSULTANT (SERVICES)
+### PART VIII -PROCUREMENT OF CONSULTANT (SERVICES)
 
 44. Expressions of interest to provide services for ascertained needs.
 
@@ -130,13 +130,13 @@ ARRANGEMENTOF SECTIONS
 
 52. Selection procedure where price is not a factor.
 
-### PART IX-PROCUREMENT SURVEILLANCE AND REVIEW
+### PART IX -PROCUREMENT SURVEILLANCE AND REVIEW
 
 53. Bureau to recommend investigation.
 
 54. Administrative Review.
 
-### PART X-DISPOSAL OF PUBLIC PROPERTY
+### PART X -DISPOSAL OF PUBLIC PROPERTY
 
 55. Disposal of public property.
 
@@ -146,11 +146,11 @@ ARRANGEMENTOF SECTIONS
 
 57. Code of conduct for public procurement.
 
-### PART XII- OFFENCES
+### PART XII - OFFENCES
 
 58. Offences relating to public procurement.
 
-### PART XIII-MISCELLANEOUS
+### PART XIII -MISCELLANEOUS
 
 59. Miscellaneous.
 
@@ -166,9 +166,9 @@ An Act to establish the National Council on Public Procurement and the Bureau of
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
-### PART I - ESTABLISHMENT OF NATIONAL COUNCIL ON PUBLIC PROCUREMENT
+## PART I - ESTABLISHMENT OF NATIONAL COUNCIL ON PUBLIC PROCUREMENT
 
-Establishmentof the National Council on Public Procurement and its membership.
+### Establishmentof the National Council on Public Procurement and its membership.
 
 1.(1) There is established the National Council on Public Procurement (in this Act referred to as "the Council").
 
@@ -210,7 +210,7 @@ Establishmentof the National Council on Public Procurement and its membership.
 
 (b) the Director-General of the Bureau, shall hold office on such terms and conditions as may be specified in his letter of appointment.
 
-Functions of the Council.
+### Functions of the Council.
 
 2. The Council shall:
 
@@ -226,7 +226,7 @@ Functions of the Council.
 
 (f) give such other directives and perform such other functions as may be necessary to achieve the objectives of this Act.
 
-### PART II - ESTABLISHMENT OF THE BUREAU OF PUBLIC PROCUREMENT
+## PART II - ESTABLISHMENT OF THE BUREAU OF PUBLIC PROCUREMENT
 
 The establishment of the Bureau of Public Procurement.
 
@@ -240,7 +240,7 @@ The establishment of the Bureau of Public Procurement.
 
 (c) may acquire, hold or dispose of any property, movable or immovable for the purpose of carrying out any of its functions under this Act.
 
-Objectives of the Bureau.
+### Objectives of the Bureau.
 
 4. The objectives of the Bureau are:
 
@@ -252,7 +252,7 @@ Objectives of the Bureau.
 
 (d) the attainment of transparency, competitiveness, cost effectiveness and professionalism in the public sector procurement system.
 
-Functions of the Bureau.
+### Functions of the Bureau.
 
 5. TheBureau shall :
 
@@ -294,7 +294,7 @@ Functions of the Bureau.
 
 (s) co-ordinaterelevant training programs to build institutional capacity.
 
-Powers of the Bureau.
+### Powers of the Bureau.
 
 6.-(1) The Bureau shall have the power to :
 
@@ -348,7 +348,7 @@ Powers of the Bureau.
 
 (c) liaise with relevant bodies or institutions national and international for effective performance of its functions under this Act.
 
-Director-General and staff of the Bureau.
+### Director-General and staff of the Bureau.
 
 7.-(1) There shall be for the Bureau, a Director-General who shall be appointed by the President, on the recommendation of the Council after competitive selections.
 
@@ -368,7 +368,7 @@ Director-General and staff of the Bureau.
 
 (4) Without prejudice to the provisions of this Act, the Director- General of the Bureau may be removed from office at the instance of the President on the basis of gross misconduct of financial impropriety, fraud, and manifested incompetence proven by the Council.
 
-Principal officers of the Bureau.
+### Principal officers of the Bureau.
 
 8.-(1)The Council shall appoint the principal officers for the Bureau after competitive selection process.
 
@@ -376,7 +376,7 @@ Principal officers of the Bureau.
 
 (3) The Council shall have power to modify the operational structure of the Bureau as may be necessary to enhance the Bureau's duties and functions under this Act.
 
-Other staff of the Bureau.
+### Other staff of the Bureau.
 
 9.-(1) The Council may appoint such officers and other employees as may, from time to time, deemed necessary for the purposes of the Bureau.
 
@@ -384,7 +384,7 @@ Other staff of the Bureau.
 
 (3) Without prejudice to the generality of subsection this Section, the Council shall have power to appoint either on transfer or on secondment from any public service in the Federation, such number of employees as may, be required to assist the Bureau in the discharge of any of its functions under the Act and persons so employed shall be remunerated (including allowances) as the Council may consider appropriate.
 
-Staff regulations.
+### Staff regulations.
 
 10.-(1)The Council may, subject to the provisions of this Act and within six months of the inauguration, make staff regulations relating generally to the conditions of service of the employees of the Bureau and without prejudice to the foregoing, such regulations may provide for :
 
@@ -394,11 +394,11 @@ Staff regulations.
 
 (2) Until such regulations are made, any instrument relating to the conditions of service of officers in the civil service of the Federation shall be applicable.
 
-Pension provisions.
+### Pension provisions.
 
 11. Employees of the Bureau shall be entitled to pensions, and other provisions as prescribed under the Pension Act.
 
-Funds of the Bureau.
+### Funds of the Bureau.
 
 12.-(1)The Bureau shall establish and maintain a Fund to be approved by the Council into which shall be paid and credited:
 
@@ -430,7 +430,7 @@ Funds of the Bureau.
 
 (f) any expenditure connected with all or any of the functions of the Bureau under this Act.
 
-Financial year, budgeting and annual report.
+### Financial year, budgeting and annual report.
 
 13.-(1)The financial year of the Bureau shall be the same as that of the Federal Financial Government.
 
@@ -442,7 +442,7 @@ Financial year, budgeting and annual report.
 
 (5) The Bureau shall at the end of each financial year, prepare and submit to the Council a report in such form as shall accurately capture all the activities of the Bureau during the preceding year and shall include in the report a copy of the audited accounts of the Bureau for that year.
 
-Legalproceedings.
+### Legalproceedings.
 
 14.-(1) Subject to the provisions of this Act, no suit shall be Legal commenced against the Bureau before the expiration of 30 days after written notice of an intention to commence the suit shall have been served upon the Bureau by, the intending plaintiff or his agent; and the notice shall clearly and explicitly state .
 
@@ -460,9 +460,9 @@ Legalproceedings.
 
 (4) A notice, summons or other documents required or authorized to be served upon the Bureau under the provisions of this Act or any other law enactment may be served by delivering it to the Director-General or by sending it by registered post and addressed to the Director-General at the principal office of the Bureau.
 
-### PARTIII - SCOPE OFAPPLICATION
+## PART III - SCOPE OFAPPLICATION
 
-Scope of application.
+### Scope of application.
 
 15.-(1)The provisions of this Act shall apply to all procurement of goods, works, and services carried out by:
 
@@ -472,9 +472,9 @@ Scope of application.
 
 (2) The provisions of this Act shall not apply to the procurement of special goods; works and services involving national defense or national security unless the President's express approval has been first sought and obtained.
 
-### PARTIV - FUNDAMENTAL PRINCIPLES FOR PROCUREMENTS
+## PART IV - FUNDAMENTAL PRINCIPLES FOR PROCUREMENTS
 
-Fundamental Principles for Procurement.
+### Fundamental Principles for Procurement.
 
 16.-(1)Subject to any exemption allowed by this Act, all public procurement shall be conducted :
 
@@ -588,9 +588,9 @@ Fundamental Principles for Procurement.
 
 (28) All procurement contracts shall contain warranties for durability of goods, exercise of requisite skills in service provision and use of genuine materials and inputs in execution.
 
-### PARTV-ORGANISATION OF PROCUREMENTS
+## PART V -ORGANISATION OF PROCUREMENTS
 
-Approving authority.
+### Approving authority.
 
 17. Subject to the monetary and prior review thresholds for procurement in this Act as may from time to time be determined by the Council, the following shall be the approving authority for the conduct of public procurement:
 
@@ -600,7 +600,7 @@ Approving authority.
 
 (ii) a ministry or extra-ministerial entity, the Ministerial Tender Board.
 
-Procurement planning.
+### Procurement planning.
 
 18. Subject to regulations as may from time to time be made by the Bureau of Procurement under the direction of the Council, a procuring entity shall plan its procurement –
 
@@ -618,7 +618,7 @@ Procurement planning.
 
 (g) ensuringthat the procurement entity functions stipulated in this Section shall be carried out by the Procurement Planning Committee.
 
-Procurementimplementation.
+### Procurementimplementation.
 
 19. Subject to regulations as may from time to time be made by the Procurement Bureau, under direction of Council, a procuring entity shall, in implementing its implementation procurement plans:
 
@@ -646,7 +646,7 @@ Procurementimplementation.
 
 (j) Announceand publicize the award in the format stipulated by this Act and guidelines as may be issued by the Bureau from time to time.
 
-Accounting officer.
+### Accounting officer.
 
 20.-(1) The accounting officer of a procuring entity shall be the person charged with line supervision of the conduct of all procurement processes; in the case of ministries the Permanent Secretary and in the case of extra-ministerial departments and corporations the Director-General or officer of co-ordinate responsibility.
 
@@ -666,7 +666,7 @@ Accounting officer.
 
 (g) liaising with the Bureau to ensure the implementation of its regulations.
 
-Procurement planning committee.
+### Procurement planning committee.
 
 21.-(1) For each financial year each procuring entity shall establish a Procurement Planning Committee.
 
@@ -688,7 +688,7 @@ Procurement planning committee.
 
 (vi) the legal unit of the procuring entity.
 
-Tenders board.
+### Tenders board.
 
 22.-(1)There is hereby established by this Act in each procuring entity tenders board (in this Act referred to as "the Tenders Board").
 
@@ -700,7 +700,7 @@ Tenders board.
 
 (5) The decision of the Tenders Board shall be communicated to the Minister for implementation. Prequalification
 
-Pre-qualification of bidders.
+### Pre-qualification of bidders.
 
 23.-(1)Where a procuring entity has made a decision with respect to the of bidders. minimum qualifications of suppliers, contractors or service providers by requesting! interested persons to submit applications, to pre-qualify, it shall set out precise criteria upon which it seeks to give consideration to the Prequalification applications and in reaching decision as to which supplier, contractor or service of bidders provider qualifies, shall apply only the criteria set out in the prequalification documents and no more. Tenders board.
 
@@ -736,9 +736,9 @@ Pre-qualification of bidders.
 
 (12) The procuring entity shall disqualify any supplier, contractor or service provider who fails to demonstrate its qualification again if requested to do so.
 
-### PARTVI-PROCUREMENT METHODS (GOODSAND SERVICES)
+## PART VI -PROCUREMENT METHODS (GOODSAND SERVICES)
 
-Open competitive bidding.
+### Open competitive bidding.
 
 24.-(1)Except as provided by this Act, all procurements of goods and works Open by all procuring entities shall be conducted by open competitive bidding.
 
@@ -746,9 +746,9 @@ Open competitive bidding.
 
 (3) The winning bid shall be that which is the lowest evaluated responsive bid which has been responsive to the bid with regards to work specification and standard.
 
-### PART VI - PROCUREMENT METHODS (GOODS AND SERVICES)
+## PART VI - PROCUREMENT METHODS (GOODS AND SERVICES)
 
-Invitations to bid.
+### Invitations to bid.
 
 25.-(1) Invitations to bid may be either by way of National Competitive Bidding or International Competitive Bidding and the Bureau shall from time to time set the Invitations monetary thresholds for which procurements shall fall under either system.
 
@@ -758,7 +758,7 @@ Invitations to bid.
 
 (ii) in the case of goods and works valued under National Competitive Bidding, the invitation for bids shall be advertised on the notice board of the procuring entity, any official web sites of the procuring entity, at least two national newspapers, and in the procurement journal not less than six weeks before the deadline for submission of the bids for the goods and works.
 
-Bid security.
+### Bid security.
 
 26.-(1)Subject to the monetary and prior review thresholds as may from time to time be set by the Bureau all procurements valued in excess of the sums prescribed by the Bureau shall require a bid security in an amount not more than 2% of the bid price by way of a bank guarantee issued by a reputable bank acceptable to the procuring entity.
 
@@ -766,7 +766,7 @@ Bid security.
 
 (3) When the procuring entity, requires suppliers or contractors submitting tenders to provide a bid security the requirement shall apply to each supplier or Contractor Submission of
 
-Submission of bids.
+### Submission of bids.
 
 27.-(1)All bids in response to an invitation to open competitive bidding shall be submitted in writing and in addition to any other format stipulated in the tender documents, signed by an official authorized to bind the bidder to a contract and placed in a sealed envelop.
 
@@ -780,7 +780,7 @@ Submission of bids.
 
 (6) No communication shall take place between procuring entities and any supplier or contractor after the publication of a bid solicitation other than as provided in this Act.
 
-Rejection of bids.
+### Rejection of bids.
 
 28. A procuring entity may:
 
@@ -788,7 +788,7 @@ Rejection of bids.
 
 (b) cancel the procurement proceedings in the public interest, without incurring any liability to the bidders.
 
-Validity period of bids, modification and withdrawal of tenders.
+### Validity period of bids, modification and withdrawal of tenders.
 
 29.-(1) The period of validity for a bid shall be the period specified in the tender documents.
 
@@ -800,7 +800,7 @@ Validity period of bids, modification and withdrawal of tenders.
 
 (5) The modification or notice of withdrawal is effective if it is received by the procurement entity before the deadline for the submission of tenders.
 
-Bid opening.
+### Bid opening.
 
 30. All bids shall be submitted before the deadline or date specified in the
 
@@ -816,7 +816,7 @@ tenderdocuments or any extension of the deadline for submission and the procurin
 
 (e) call-over to the hearing of all present, the name and address of each bidder, the total amount of each bid, the bid currency and shall ensure that these details are recorded by the Secretary of the Tenders board or his delegate in the minutes of the bid opening.
 
-Examination of bids.
+### Examination of bids.
 
 31.- (1) All bids shall be first examined to determine if they :
 
@@ -922,7 +922,7 @@ Examination of bids.
 
 (15) For the rejection of a bid, a written notice shall be given promptly to the supplier.
 
-Evaluation of bids.
+### Evaluation of bids.
 
 32.-(1)For the evaluation and comparison of bids that have been adjudged as valid for the purposes of evaluation, no other method or criteria shall be used except those stipulated in the solicitation documents.
 
@@ -970,7 +970,7 @@ Evaluation of bids.
 
 (8) After opening of bids, information relating to the examination, clarification and evaluation of bids and recommendations concerning award shall not be disclosed to bidders or to persons not officially concerned with the evaluation process until the successful bidder is notified of the award.
 
-Acceptance of bids.
+### Acceptance of bids.
 
 33.-(1)The successful bid shall be that submitted by the lowest cost bidder from the bidders responsive as to the bid solicitation.
 
@@ -978,7 +978,7 @@ Acceptance of bids.
 
 (3) Notice of the acceptance of the bid shall immediately be given to the successful bidder;
 
-Domestic preferences.
+### Domestic preferences.
 
 34.-(1)A procuring entity may grant a margin of preference in the evaluation of tenders when comparing tenders from domestic bidders with those from foreign bidders or when comparing tenders from domestic suppliers offering goods manufactured locally with those offering goods manufactured abroad.
 
@@ -988,7 +988,7 @@ Domestic preferences.
 
 (4) The Bureau shall by regulation from time to time set the limits and the formulae for the computation of margins of preference and determine the contents of goods manufactured locally.
 
-Mobilization fees.
+### Mobilization fees.
 
 35.-(1)In addition to any other regulations as may be prescribed by the Bureau, a mobilization fee of not more than 15% may be paid to a supplier or contract or supported by the following:
 
@@ -998,11 +998,11 @@ Mobilization fees.
 
 (2) Once a mobilization fee has been paid to any supplier or contractor, no further payment shall be made to the supplier or contractor without an interim performance certificate issued in accordance with the contract agreement.
 
-Contract performance guarantee.
+### Contract performance guarantee.
 
 36. The provision of a Performance Guarantee shall be a precondition for the award of any procurement contract upon which any mobilization fee is to be paid, provided however it shall not be less than 10% of the contract value in any case or an amount equivalent to the mobilization fee requested by the supplier or contractor whichever is higher.
 
-Interest on delayed payments.
+### Interest on delayed payments.
 
 37.-(1) Payment for the procurement of goods, works, and services shall be settled promptly and diligently.
 
@@ -1012,7 +1012,7 @@ Interest on delayed payments.
 
 (4) All contracts shall include terms, specifying the interest for late paymentof more than sixty days.
 
-Record of procurement proceedings.
+### Record of procurement proceedings.
 
 38.-(1) Every procuring entity shall maintain a record of the comprehensive
 
@@ -1034,11 +1034,11 @@ Record of procurement proceedings.
 
 (5) The records and documents maintained by procuring entities on procurement shall be made available for inspection by the Bureau, an investigator appointed by the Bureau and the Auditor-General upon request and where donor funds have been used for the procurement, donor officials shall also have access upon request to procurement files for the purpose of audit and review.
 
-### PARTVII-SPECIALAND RESTRICTED METHODS OFPROCUREMENT
+## PART VII -SPECIALAND RESTRICTED METHODS OFPROCUREMENT
 
-### PART VII-SPECIAL AND RESTRICTED METHODS OF PROCUREMENT
+## PART VII -SPECIAL AND RESTRICTED METHODS OF PROCUREMENT
 
-Two stage tendering.
+### Two stage tendering.
 
 39.-(1)Notwithstanding the provisions of this Act, the Bureau may issue Certificate of No Objection' upon conditions hereinafter prescribed.
 
@@ -1076,7 +1076,7 @@ suppliersor contractors.
 
 (7) The final tenders shall be evaluated and compared in order to ascertain the successful tender as defined in an open competitive bid.
 
-Restricted tendering.
+### Restricted tendering.
 
 40.(1)Subject to the approval by the Bureau, a procuring entity may for reasons of economy and efficiency engage in procurement by means of restricted tendering if:
 
@@ -1096,7 +1096,7 @@ Restricted tendering.
 
 (4) The provisions of this Act regarding the open competitive bidding shall apply to the selective tendering proceedings, except to the extent that those provisions are varied by this Section.
 
-41. Request for quotations.
+### 41. Request for quotations.
 
 41.-(1)A procuring entity may carry out procurements by requesting for quotations from suppliers or contractors where the value of the goods or works to be procured does not exceed a sum that shall be set in the procurement regulation.
 
@@ -1114,7 +1114,7 @@ Restricted tendering.
 
 (6) Where the total value of the procurement is not more than a sum that shall be set in the regulation, the procurement entity may not obtain the Bureau's approval.
 
-Direct procurement.
+### Direct procurement.
 
 42.-{1)A procuring entity may carry out any emergency procurement where:
 
@@ -1144,7 +1144,7 @@ Direct procurement.
 
 (b) shall include in the record of procurement proceedings a statement of the grounds for its decision and the circumstances in justification of single source procurement.
 
-Emergency procurements.
+### Emergency procurements.
 
 43.-(1) A procuring entity may for the purpose of this Act, carry out an emergency procurement where:
 
@@ -1160,9 +1160,9 @@ Emergency procurements.
 
 (4) Immediatelyafter the cessation of the situation warranting any emergency procurement, the procuring entity shall file a detailed report thereof with the Bureau which shall verify same and if appropriate issue a Certificate of 'No Objection'.
 
-### PARTVIII-PROCUREMENT OFCONSULTANT (SERVICES)
+## PART VIII -PROCUREMENT OFCONSULTANT (SERVICES)
 
-Expressions of interest to provide services for ascertained needs.
+### Expressions of interest to provide services for ascertained needs.
 
 44. Where a procuring entity wishes to procure services for its needs to which are precise and ascertainable:
 
@@ -1180,7 +1180,7 @@ Expressions of interest to provide services for ascertained needs.
 
 (v) the cost or fee for the service.
 
-Request for proposals to provide services for unascertained needs.
+### Request for proposals to provide services for unascertained needs.
 
 45.-(1)A procuring entity wishing to procure services for its needs may do so by requesting for proposals when it intends to enter into a contract for the purpose of research, experiment, study or development, except where the contract includes the production of goods in quantities sufficient to establish their commercial viability or to recover research Request for and development cost.
 
@@ -1194,7 +1194,7 @@ Request for proposals to provide services for unascertained needs.
 
 (c) it is in the interest of national defense and security or similar reason of confidentiality.
 
-Content of the requests for proposals.
+### Content of the requests for proposals.
 
 46.-(1)Request for proposals shall include:
 
@@ -1224,7 +1224,7 @@ Content of the requests for proposals.
 
 (2) The procuring entity shall provide the same information to every consultant requested to submit proposals.
 
-Clarification and modification of requests for proposals.
+### Clarification and modification of requests for proposals.
 
 47.-(1)A consultant shall be allowed to request for clarification on the Clarification request from the procuring entity and such request may be made within a and reasonable time to be specified.
 
@@ -1236,7 +1236,7 @@ Clarification and modification of requests for proposals.
 
 (5) The minutes shall be provided promptly before the deadlines for the Submission of submission of proposals to the consultants participating in the selection Proposals proceedings to enable them take the minutes into account in prepare their proposals.
 
-Submission of proposals.
+### Submission of proposals.
 
 48.(1) the procuring entity shall allow sufficient time for the preparation and submission of the requested proposals but shall in no case give less than 30 days between the issue of the notice or request and the deadline for submission.
 
@@ -1248,7 +1248,7 @@ Submission of proposals.
 
 (5) The technical evaluation committee shall not have access to or insights to the financial proposals until the evaluations including any Tender Boards review are concluded.
 
-Criteria for evaluation of proposals.
+### Criteria for evaluation of proposals.
 
 49.-(1)The procuring entity shall establish criteria to evaluate the proposals and prescribe the relative weight to be accorded to each criterion and the manner in which they are to be applied in the evaluation of:
 
@@ -1264,7 +1264,7 @@ Criteria for evaluation of proposals.
 
 (2) A procuring entity may accord a margin of preference for domestic consultants or service providers, which shall be calculated in accordance with the regulations and guidelines as issued from time to time by the Bureau and shall be reflected in the record of the procurement proceedings.
 
-General selection procedure (services).
+### General selection procedure (services).
 
 50.(1) The procuring entity shall select the successful proposal by either choosing the proposal with:
 
@@ -1276,7 +1276,7 @@ General selection procedure (services).
 
 (3) Nothing in this Section shall prevent the procuring entity from resorting to the use of any impartial panel of experts to make the selection.
 
-Procedure for selection of proposal where price is a factor.
+### Procedure for selection of proposal where price is a factor.
 
 51.(1)Where the procuring entity elects to choose the successful proposal Procedure based on technical and price factors, it shall establish a weight with respect to selection quality and technical price factors of the proposals in accordance with the of criteria other than price as might have been set out in the request for proposals and rate each proposal in accordance with such criteria and the relative weight price is and manner of application of the criteria as stipulated in the request for a factor proposals; and then;
 
@@ -1300,7 +1300,7 @@ Procedure for selection of proposal where price is a factor.
 
 (8) The proposed unit rates for staff-months and reimbursable shall not be negotiated unless there are exceptional reasons.
 
-Selection procedure where price is not a factor.
+### Selection procedure where price is not a factor.
 
 52.-(1)Where the procuring entity elects to make a quality-based selection, based on consultant's qualifications or single-source selection, it shall engage in negotiations with consultants in accordance with this Section.
 
@@ -1318,9 +1318,9 @@ Selection procedure where price is not a factor.
 
 (4) The procuring entity shall treat proposals and any negotiations on selection, procedure as confidential and avoid the disclosure of their contents to competing consultants.
 
-### PARTIX-PROCUREMENT SURVEILLANCEAND REVIEW
+## PART IX -PROCUREMENT SURVEILLANCEAND REVIEW
 
-Bureau to recommend investigation.
+### Bureau to recommend investigation.
 
 53.-(1)The Bureau may review and recommend for investigation by any relevant authority any matter related to the conduct of procurement by a procuring entity, or the conclusion or operation of a procurement contract if it considers that a criminal investigation is necessary or desirable to prevent or detect a contravention of this Act.
 
@@ -1358,7 +1358,7 @@ Bureau to recommend investigation.
 
 (5) On completion of the investigation, the relevant authority shall if an offence is disclosed, take all necessary steps to commence prosecution and inform, the Bureau and the procurement entity accordingly, but where no offence is disclosed, the file shall be closed and the Bureau and procuring entity shall be duly informed.
 
-Administrative Review.
+### Administrative Review.
 
 54.-(1)A bidder may seek administrative review for any omission or breach by a procuring or disposing entity under the provisions of this Act, or review any regulations or guidelines made under this Act or the provisions of bidding documents.
 
@@ -1392,11 +1392,11 @@ Administrative Review.
 
 (7) Where the Bureau fails to render its decision within the stipulated time, or the bidder is not satisfied with decision of the Bureau, the bidder may appeal to the Federal-High Court within 30 days after the receipt of the decision of the Bureau, or expiration of the time stipulated for the Bureau to deliver a decision.
 
-### PARTX-DISPOSALOFPUBLIC PROPERTY
+## PART X -DISPOSALOFPUBLIC PROPERTY
 
-### PART X-DISPOSAL OF PUBLIC PROPERTY
+## PART X -DISPOSAL OF PUBLIC PROPERTY
 
-Disposal of public property.
+### Disposal of public property.
 
 55.-(1) This Section shall apply subject to the Public Enterprises (Commercialization and Commercialization) Act 1999.
 
@@ -1438,7 +1438,7 @@ Disposal of public property.
 
 (f) offer to the public at an authorized variation.
 
-Planning of disposals.
+### Planning of disposals.
 
 56.-(1) Before slating any public property for disposal, the accounting officer (whether acting in his own authority or at the direction of any superior or other authority) in charge of any public property set for disposal shall authorize the preparation of a valuation report for such property by an independent Evaluator, or such professional with the appropriate competence to carry out the valuation.
 
@@ -1448,9 +1448,9 @@ Planning of disposals.
 
 (4) AII procuring entities shall distribute responsibilities for the disposal of public property between the procurement unit and the Tenders Board.
 
-### PART XI - CODE OF CONDUCT
+## PART XI - CODE OF CONDUCT
 
-Code of conduct for public procurement.
+### Code of conduct for public procurement.
 
 57.(1)The Bureau shall, with the approval of the Council, stipulate a Code of Conduct for all public officers, suppliers, contractors and service providers with regards to their standards of conduct acceptable in matters involving the procurement and disposal of public assets.
 
@@ -1516,9 +1516,9 @@ Code of conduct for public procurement.
 
 (13) A person involved in the disposal of assets, shall not either by a third party or by himself be interested in any manner in buying directly or indirectly these assets and shall not have or obtain any type of advantage or revenue from the disposal for a period of three years after the disposal.
 
-### PARTXII-OFFENCES
+## PART XII -OFFENCES
 
-Offences relating to public procurement.
+### Offences relating to public procurement.
 
 58.-(1)Any natural person not being a public officer who contravenes any provision of this Act commits an offence and is liable on conviction to a term of imprisonment not less than 5 calendar years but not exceeding 10 calendaryears without an option;
 
@@ -1580,9 +1580,9 @@ Offences relating to public procurement.
 
 (12) For the purposes of Section 59(5) of this Section, it shall be sufficient to prove that a reasonable business person should have known that his action would result in his company or firm having an undue advantage over other bidders to the detriment of the national treasury.
 
-### PART XIII-MISCELLANEOUS
+## PART XIII -MISCELLANEOUS
 
-Miscellaneous.
+### Miscellaneous.
 
 59.-(1)The fixing of the seal of the Bureau shall be authenticated by the signature of the Chairman, the Director-General or of any other person authorized generally or specially to act for that purpose by the Council.
 
@@ -1592,7 +1592,7 @@ Miscellaneous.
 
 (4) The validity of any proceeding of Council or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Councilor committee. or by any defect in the appointment of a member of the Council or of a Committee. or by reason that a person not entitled to do so took part in the proceedings of the Council or Committee.
 
-Interpretation.
+### Interpretation.
 
 60. In this Act:
 

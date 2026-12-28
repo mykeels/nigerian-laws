@@ -4,7 +4,7 @@ CAP. E2 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTION
+## Arrangement of Section
 
 ### PART I - Minimum standards, etc., in institutions
 
@@ -88,19 +88,19 @@ An Act to deal amongst other things with the specification of various authoritie
 
 [6th August, 1985] [Commencement.]
 
-### PART I
+## PART I
 
 Minimum standards, etc., in institutions
 
 Primary education
 
-1. Minimum standards for pre-primary and primary institutions
+### 1. Minimum standards for pre-primary and primary institutions
 
 (1) The responsibility for the establishment and maintenance of minimum standards in pre-primary and primary schools and similar institutions in the Federation is hereby vested in the Minister.
 
 (2) In prescribing the minimum standards mentioned in subsection (1) of this section, the Minister shall have regard to the matters mentioned in sections 2 and 3 of this Act.
 
-2. Purpose of pre-primary education
+### 2. Purpose of pre-primary education
 
 The purpose of pre-primary education shall be-
 
@@ -120,7 +120,7 @@ The purpose of pre-primary education shall be-
 
 (h) to teach children good habits, especially good health habits.
 
-3. Purpose of primary education
+### 3. Purpose of primary education
 
 (1) The purpose of primary education shall be-
 
@@ -142,7 +142,7 @@ The purpose of pre-primary education shall be-
 
 Secondary and teacher education
 
-4. Minimum standards in secondary schools and certain categories of teacher education
+### 4. Minimum standards in secondary schools and certain categories of teacher education
 
 (1) The responsibility for the establishment and maintenance of minimum standards in secondary schools and similar institutions in the Federation shall be vested in the Minister.
 
@@ -150,7 +150,7 @@ Secondary and teacher education
 
 (3) In prescribing the minimum standards mentioned in subsections (1) and (2) of this section, the Minister shall have regard to the matters mentioned in sections 5 to 7 of this Act.
 
-5. Purpose of secondary education
+### 5. Purpose of secondary education
 
 The purpose of secondary education shall be-
 
@@ -166,7 +166,7 @@ The purpose of secondary education shall be-
 
 (f) to inspire students with a desire for achievement and self-improvement both at school and later on in life.
 
-6. Structure of secondary education
+### 6. Structure of secondary education
 
 (1) Secondary education shall be of six years' duration and be given at two stages of three years' duration each, that is-
 
@@ -182,7 +182,7 @@ The purpose of secondary education shall be-
 
 (5) The core and optional subjects specified in any directives given under subsection (4) of this section, shall be subject to revision from time to time by the Minister.
 
-7. Purpose of teacher education
+### 7. Purpose of teacher education
 
 (a) to produce highly motivated, conscientious and efficient classroom teachers for all levels of the educational system mentioned in this Act;
 
@@ -194,7 +194,7 @@ The purpose of secondary education shall be-
 
 Technical education
 
-8. Minimum standards in respect of technical education
+### 8. Minimum standards in respect of technical education
 
 (1) The responsibility for the establishment of minimum standards in polytechnics, technical colleges and other technical institutions in the Federation shall be vested in the Minister after consultation with the National Board for Technical Education and thereafter that Board shall have responsibility for the maintenance of such standards.
 
@@ -202,7 +202,7 @@ Technical education
 
 (3) In exercising the powers conferred under or pursuant to the foregoing provisions of this section, the Minister or, as the case may be, the Board, shall have regard to the matters mentioned in section 9 of this Act.
 
-9. Purpose of technical education
+### 9. Purpose of technical education
 
 (1) The purpose of technical education shall be-
 
@@ -222,7 +222,7 @@ Technical education
 
 Higher education
 
-10. Minimum standards in universities
+### 10. Minimum standards in universities
 
 (1) The power to lay down minimum standards for all universities and other institutions of higher learning in the Federation and the accreditation of their degrees and other academic awards is hereby vested in the National Universities Commission in formal consultation with the universities for that purpose, after obtaining prior approval therefor through the Minister, from the President.
 
@@ -232,7 +232,7 @@ Higher education
 
 (3) Nothing in this section shall be construed as preventing or restricting the National Board for Technical Education from carrying out its functions under section 8 of this Act.
 
-11. Purpose of higher education
+### 11. Purpose of higher education
 
 The purpose of higher education shall be-
 
@@ -252,7 +252,7 @@ The purpose of higher education shall be-
 
 Special and adult education
 
-12. Minimum standards in respect of special and adult education
+### 12. Minimum standards in respect of special and adult education
 
 (1) The Minister shall have responsibility for the establishment of minimum standards in respect of the following, that is to say-
 
@@ -264,7 +264,7 @@ Special and adult education
 
 (3) Before prescribing any of the aforementioned standards, the Minister shall have consultations with interested parties and may set up such committees as he considers appropriate to advise him in the discharge of his responsibilities under this section.
 
-13. Purpose of special education
+### 13. Purpose of special education
 
 The purpose of special education shall be-
 
@@ -272,7 +272,7 @@ The purpose of special education shall be-
 
 (b) to provide opportunities for exceptionally gifted children to develop at their own pace in the interest of the nation's economic and technological development.
 
-14. Purpose of adult and non-formal education
+### 14. Purpose of adult and non-formal education
 
 The purpose of adult and non-formal education shall be-
 
@@ -286,13 +286,13 @@ The purpose of adult and non-formal education shall be-
 
 (e) to give adult citizens the necessary aesthetic, cultural and civic education for public enlightenment.
 
-### PART II
+## PART II
 
 Administration
 
-Powers of inspection
+### Powers of inspection
 
-15. Powers of inspection
+### 15. Powers of inspection
 
 (1) It shall be the duty of the appropriate authority to keep himself or itself informed of the nature of-
 
@@ -322,13 +322,13 @@ but no inspector shall interfere with the giving of any instruction or the holdi
 
 (d) to do all such other things as may be necessary or expedient for the purpose of any inspection authorised to be carried out by him under this section.
 
-16. Procedure after adverse report
+### 16. Procedure after adverse report
 
 (1) Where, after an inspection under section 15 of this Act, a report is received by the appropriate authority that any provision of this Act or of any subsidiary legislation issued thereunder has been infringed, the appropriate authority shall as soon as may be send a copy of the report to the person appearing to the appropriate authority to be in charge of the institution or responsible for examinations to which the report relates requesting that person to make observations on the report to the appropriate authority within such period as may be specified in the request, not being more than sixty days beginning with the date of the request.
 
 (2) After receipt of the observations from the institution concerned, the appropriate authority may issue to such institution directions as to necessary adjustments to be made by the institution concerned to reach prescribed minimum standards and where such institution fails within such time as may be contained in the directions for implementation thereof, the appropriate authority may withdraw recognition for any academic or other award thereafter issued or made by such institution.
 
-17. Offences
+### 17. Offences
 
 (1) If any person required to furnish returns pursuant to section 15 of this Act fails to furnish those returns as required under this Act, he shall be guilty of an offence and liable on conviction to a fine not exceeding N500 or imprisonment for a period not exceeding six months or to both such fine and imprisonment.
 
@@ -336,7 +336,7 @@ but no inspector shall interfere with the giving of any instruction or the holdi
 
 (3) Any person who wilfully obstructs, interferes with, assaults or resists any inspector appointed pursuant to section 15 of this Act in the execution of his duty under this Act or who aids, invites, induces or abets any other person to obstruct, interfere with, assault or resist any such inspector, shall be guilty of an offence and liable on conviction to a fine not exceeding N500 or imprisonment for a period not exceeding six months or to both such fine and imprisonment.
 
-18. Offences by bodies corporate, etc.
+### 18. Offences by bodies corporate, etc.
 
 Where an offence under this Act is committed by a body corporate or firm or other association of individuals-
 
@@ -352,7 +352,7 @@ shall severally be guilty of that offence and liable to be proceeded against and
 
 Conditions for establishment of institutions
 
-19. Conditions for ownership or proprietorship of certain institutions
+### 19. Conditions for ownership or proprietorship of certain institutions
 
 (1) Any institution in the Federation to which this section applies, irrespective of the ownership, shall be established under or pursuant to an Act:
 
@@ -366,7 +366,7 @@ Provided that where any such institution is established or is to be established 
 
 (3) Any institution aforesaid established before the coming into force of this Act otherwise than in compliance with the provision of this section shall, as soon as may be after the commencement of this Act, take steps to ensure compliance therewith.
 
-20. Persons who may establish institutions of higher learning
+### 20. Persons who may establish institutions of higher learning
 
 An institution of higher learning may be sponsored or owned by the Government of the Federation or of a State or by a local government or by any of the following, that is-
 
@@ -378,7 +378,7 @@ An institution of higher learning may be sponsored or owned by the Government of
 
 [Schedule.]
 
-21. Application for establishment of institutions of higher education
+### 21. Application for establishment of institutions of higher education
 
 (1) Application for the establishment of an institution of higher learning shall be made to the Minister-
 
@@ -396,7 +396,7 @@ An institution of higher learning may be sponsored or owned by the Government of
 
 [Schedule.]
 
-22. Power to close down erring institutions
+### 22. Power to close down erring institutions
 
 (1) Any institution established otherwise than in compliance with section 19, 20 or 21 of this Act may be liable to closure by the appropriate authority but before closing down any such institution, the appropriate authority shall afford the proprietor of the institution an opportunity to make representations for consideration by the appropriate authority not later than sixty days after receipt of notice by the proprietor from the authority of the intention to close down the institution:
 
@@ -408,15 +408,15 @@ Provided that the powers conferred under this subsection shall not be exercised 
 
 (3) Any person aggrieved by any decision taken under or pursuant to this section shall have a right to apply to the court for a review of the matter.
 
-### PART III
+## PART III
 
 Supplementary provisions
 
-23. Jurisdiction
+### 23. Jurisdiction
 
 Every offence under this Act or any other proceeding arising therefrom or in connection with any subsidiary legislation made thereunder shall be triable in the Federal High Court and references in this Act to "court" or "the court" shall be construed accordingly.
 
-24. Issue of guidelines
+### 24. Issue of guidelines
 
 (1) The appropriate authority shall have power to issue guidelines to relevant institutions in respect of the following that is to say-
 
@@ -444,7 +444,7 @@ Every offence under this Act or any other proceeding arising therefrom or in con
 
 (2) Every guideline or amendment thereof issued pursuant to subsection (1) of this section shall be published by notice in the Federal Gazette and given additional publicity apart from such publication in such manner as the appropriate authority may determine.
 
-25. Interpretation
+### 25. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -492,13 +492,13 @@ In this Act, unless the context otherwise requires-
 
 "Technical education" means education given in institutions other than the universities, that is, polytechnics, technical colleges and other technical and technological institutions providing both the scientific knowledge and practical skills required for a specific trade, employment or profession as craftsman, technician, technologist, engineer, scientist or similar levels in business, in the fields of engineering, applied science, agriculture or business.
 
-26. Short title, etc.
+### 26. Short title, etc.
 
 (1) This Act may be cited as the Education (National Minimum Standards and Establishment of Institutions) Act.
 
 (2) The provisions of this Act are in addition to and not in derogation of the provisions of any other enactment or law relating to education.
 
-SCHEDULE
+## Schedule
 
 [Sections 20,21.]
 
@@ -570,7 +570,7 @@ as the case may be, staff ratio based on the courses contemplated.
 
 EDUCATION (NATIONAL MINIMUM STANDARDS AND ESTABLISHMENT OF INSTITUTIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,11 +4,11 @@ CAP. T16 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 ThisAct [which has been amended by the Transfer of Convicted Offenders (Enactment and Enforcement) (Amendment) Act, 2013] was enacted to give municipal effect to the Commonwealth Scheme on convicted offenders between Commonwealth Countries.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Enforcement of Act
 
@@ -66,9 +66,9 @@ An Act to give municipal effect to the Commonwealth Scheme on convicted offender
 
 [16th February, 1988] [Commencement.]
 
-### PART I - Enforcement of Act
+## PART I - Enforcement of Act
 
-1. Enforcement and power to apply Act by order: reciprocity
+### 1. Enforcement and power to apply Act by order: reciprocity
 
 (1) As from the commencement of this Act the provisions of the Scheme for the Transfer of Convicted Offenders within the Commonwealth as are set out in this Act (in this Act referred to as the "Transfer Agreement") shall, subject to this Act, have the full force of law in Nigeria and shall be given full recognition and effect and be applied by all authorities and persons exercising legislative, executive or judicial powers in Nigeria.
 
@@ -92,7 +92,7 @@ An Act to give municipal effect to the Commonwealth Scheme on convicted offender
 
 (b) each country within the Commonwealth which, although not sovereign and independent is not designated for the purposes of paragraph (a) of this subsection.
 
-2. Modification of existing legislation
+### 2. Modification of existing legislation
 
 In any matter to which this Act relates, the relevant provisions of any other law in force in Nigeria, including-
 
@@ -104,13 +104,13 @@ In any matter to which this Act relates, the relevant provisions of any other la
 
 shall be read with such modifications as to bring them into conformity with the provisions of this Act.
 
-### PART II - Transfer of convicted offenders
+## PART II - Transfer of convicted offenders
 
-3. General principles
+### 3. General principles
 
 Any person convicted and sentenced to a term of imprisonment in [another] country (hereinafter referred to as "the sentencing country") for an offence may be transferred in accordance with the provisions of this Act to another country (hereinafter in this Act referred to as "the administering country") in order that he may serve the remainder of that sentence in the administering country.
 
-4. Transfer of a convicted offender
+### 4. Transfer of a convicted offender
 
 (1) A convicted offender to whom this Act applies shall be informed by the sentencing country of the substances of the provisions of this Act.
 
@@ -118,7 +118,7 @@ Any person convicted and sentenced to a term of imprisonment in [another] countr
 
 (3) Where a convicted offender applies for his transfer, the country which receives that application shall, as soon as practicable, so inform the other country.
 
-5. Conditions for transfer
+### 5. Conditions for transfer
 
 (1) A convicted offender may be transferred to the administering country under this Act only on the fulfilment of the following conditions, that is to say-
 
@@ -140,7 +140,7 @@ Any person convicted and sentenced to a term of imprisonment in [another] countr
 
 (3) For the purposes of sub-paragraph (i) of paragraph (a) of subsection (1) of this section and subject to section 28 of the Constitution of the Federal Republic of Nigeria, 1999, a person is a citizen of Nigeria if he falls within any of the conditions stipulated under sections 25 to 27 of the said Constitution.
 
-6. Obligation to furnish information
+### 6. Obligation to furnish information
 
 (1) In order to assist the administering country to take a decision on a request for a transfer under this Act, the sentencing country shall send to the administering country information and documents specified in subsection (2) of this section, unless either party has reached a decision not to consent to the transfer.
 
@@ -164,33 +164,33 @@ Any person convicted and sentenced to a term of imprisonment in [another] countr
 
 (4) All documents sent in support of an application for transfer under this Scheme shall be certified.
 
-7. Requests and replies
+### 7. Requests and replies
 
 (1) Requests and applications for transfer and any replies thereto shall be made in writing.
 
 (2) All communications between the sentencing and the administering countries shall be conducted through the channels notified in pursuance of section 19 (2) of this Act.
 
-8. Consent and verification
+### 8. Consent and verification
 
 (1) The sentencing country shall ensure that the convicted offender or a person authorised to act on his behalf under section 5 (1) (d) of this Act acts voluntarily and in writing with full knowledge of the legal consequences thereof; and the procedure for giving such consent shall be in accordance with the law of the sentencing country.
 
 (2) The sentencing country shall afford to the administering country, every opportunity to verify that the consent is given in accordance with the provisions of subsection (1) of this section.
 
-9. Notification of decisions
+### 9. Notification of decisions
 
 A convicted offender, who has applied for a transfer, shall be informed in writing of any action taken by the sentencing country or the administering country, as well as of any decision taken by either country on such request for his transfer.
 
-10. Effect of transfer for sentencing country
+### 10. Effect of transfer for sentencing country
 
 The enforcement of the sentence by the administering country shall, to the extent that it has been enforced, discharge that sentence in the sentencing country.
 
-11. Effect of transfer for administering country
+### 11. Effect of transfer for administering country
 
 (1) The competent authorities of the administering country shall continue the enforcement of the sentence immediately or through a court of administrative order under the conditions set out in section 12 of this Act.
 
 (2) Subject to the provisions of section 13 of this Act, the enforcement of the sentence shall, upon transfer, be governed by the law of the administering country which alone shall be competent to take all appropriate decisions.
 
-12. Continued enforcement
+### 12. Continued enforcement
 
 (1) The administering country shall be bound by the legal nature and duration of the sentence as imposed by the sentence.
 
@@ -200,13 +200,13 @@ The enforcement of the sentence by the administering country shall, to the exten
 
 (b) the nature or duration of punishment so adopted does not aggravate the nature or duration of the sanctions imposed by the sentencing country.
 
-13. Pardon, amnesty, commutation or review
+### 13. Pardon, amnesty, commutation or review
 
 (1) Unless the sentencing and the administering countries otherwise agree, only the sentencing country may in accordance with its Constitution or other laws grant pardon, amnesty or commutation of the sentence of a transferred convicted offender.
 
 (2) Only the sentencing country may consider and decide on any application for the review of the judgment concerned.
 
-14. Termination of enforcement
+### 14. Termination of enforcement
 
 The administering country shall terminate enforcement of the sentence—
 
@@ -214,7 +214,7 @@ The administering country shall terminate enforcement of the sentence—
 
 (b as soon as it is informed by the sentencing country of any decision or measure as a result of which the sentence ceases to be enforceable.
 
-15. Information on enforcement
+### 15. Information on enforcement
 
 (1) The administering country shall notify the sentencing country-
 
@@ -224,21 +224,21 @@ The administering country shall terminate enforcement of the sentence—
 
 (2) The sentencing country may at any time request a special report from the administering country concerning the enforcement of the sentence.
 
-16. Transit
+### 16. Transit
 
 (1) Each Commonwealth country shall afford reasonable co-operation to another Commonwealth country by facilitating the transit through its territory of convicted offenders who are being transferred between other countries pursuant to the Commonwealth Scheme for the Transfer of Convicted Offenders.
 
 (2) Where in the course of the transfer of a convicted offender it is necessary to go through the territory of any Commonwealth country, the country intending to make the transfer shall give advance notice of such transfer to all countries through which it is proposed to take the convicted offender.
 
-17. Costs
+### 17. Costs
 
 The costs of the transfer of the convicted offender under this Act shall be borne by both the sentencing country and the administering country in such proportions as they may agree either generally or in regard to any particular transfer.
 
-18. Application
+### 18. Application
 
 The provisions of this Act shall apply to the enforcement of sentences imposed before as well as after the date when this Act comes into force.
 
-19. Acceptance of Scheme and notification
+### 19. Acceptance of Scheme and notification
 
 (1) Immediately after the commencement of this Act, the appropriate authority shall, through the diplomatic channel, notify the Commonwealth Secretary-General that the provisions of the Commonwealth Scheme for the Transfer of Convicted Offenders has come into force in Nigeria.
 
@@ -248,7 +248,7 @@ The provisions of this Act shall apply to the enforcement of sentences imposed b
 
 (4) For the purposes of subsection (1) of this section, the "appropriate authority" shall be the Minister of Foreign Affairs.
 
-20. Interpretation
+### 20. Interpretation
 
 In this Act, unless the context otherwise requires--
 
@@ -262,7 +262,7 @@ In this Act, unless the context otherwise requires--
 
 "sentencing country" means the country in which the sentence was imposed on the convicted offender who may be, or has been, transferred.
 
-21. Short title
+### 21. Short title
 
 This Act may be cited as the Transfer of Convicted Offenders (Enactment and Enforcement) Act.
 
@@ -276,9 +276,9 @@ Date and number of Statutory Instrument containing the order
 
 TRANSFER OF CONVICTED OFFENDERS (ENACTMENT AND ENFORCEMENT) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Designation of Proper Channel for Communication Order.
 

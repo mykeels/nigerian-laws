@@ -4,511 +4,275 @@ CAP. N126 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-### Part I: Establishment, etc. of the Nigerian Ports Authority and its Governing Board
+### Part I : Establishment, etc. of the Nigerian Ports Authority and its Governing Board
 
-1.
+1. Establishment of the Nigerian Ports Authority.
 
-Establishment of the Nigerian Ports Authority.
+2. Establishment and membership of the governing Board.
 
-2.
+3. Tenure of office etc
 
-Establishment and membership of the governing Board.
+4. Removal from office etc
 
-3.
+5. Emo1ument etc
 
-Tenure of office etc
+6. Disclosure of interest
 
-4.
+### Part II : Functions and Powers
 
-Removal from office etc
+7. Functions of the Authority.
 
-5.
+8. Powers of the Authority.
 
-Emo1ument etc
+9. Power to act through officer or agent, etc.
 
-6.
+### Part III : Staff
 
-Disclosure of interest
+10. Managing Director and Executive Directors of the Authority.
 
-### Part II: Functions and Powers
+11. Other staff of the Authority, etc.
 
-7.
+12. Service in the Authority to be pensionable.
 
-Functions of the Authority.
+### Part IV : Financial Provisions
 
-8.
+13. Fund of the Authority.
 
-Powers of the Authority.
+14. Reserve funds.
 
-9.
+15. Application of surplus revenue
 
-Power to act through officer or agent, etc.
+16. Power to borrow money and raise capital from non-Government sources.
 
-### Part III: Staff
+17. Power to borrow money from Government sources, etc.
 
-10.
+18. Power to borrow money temporarily.
 
-Managing Director and Executive Directors of the Authority.
+19. Investment of moneys.
 
-11.
+20. Annual estimates, accounts and audit.
 
-Other staff of the Authority, etc.
+21. Annual report and periodical returns.
 
-12.
+22. Exemption from tax.
 
-Service in the Authority to be pensionable.
+23. Power to accept gifts.
 
-### Part IV: Financial Provisions
+### Part V : Provisions Relating to Land
 
-13.
+24. Compulsory acquisition of land
 
-Fund of the Authority.
+25. Restrictions on alienation of land
 
-14.
+26. Power to enter land to erect beacons and make surveys.
 
-Reserve funds.
+27. Power to remove obstruction to visibility of lighthouses and beacons.
 
-15.
+28. When notice of entry on land to be given.
 
-Application of surplus revenue
+29. Compensation for damages.
 
-16.
+### Part VI : Declaration of Ports
 
-Power to borrow money and raise capital from non-Government sources.
+30. Power to declare places, etc. as ports, their limits and approaches.
 
-17.
+### Part VII : Regulation of Ports
 
-Power to borrow money from Government sources, etc.
+31. Power to appoint harbour master.
 
-18.
+32. Power of Authority to make port regulations.
 
-Power to borrow money temporarily.
+### Part VIII : Regulation of Piers in Ports
 
-19.
+33. Restriction on the erection, etc. of piers.
 
-Investment of moneys.
+34. Licences for erection, etc. of piers.
 
-20.
+35. Cancellation of licence for breach of condition or contravention of regulation or public interest.
 
-Annual estimates, accounts and audit.
+36. Removal of piers.
 
-21.
+37. Regulations relating to piers.
 
-Annual report and periodical returns.
+38. Application to the State.
 
-22.
+### Part IX : Regulation of the Wharves, etc of the Authority
 
-Exemption from tax.
+39. Authority to set apart customs area.
 
-23.
+40. Power of the Authority to make bye-laws for control, etc. of wharves.
 
-Power to accept gifts.
+### Part X : Pilotage
 
-### Part V: Provisions Relating to Land
+41. Minister may establish pilotage districts.
 
-24.
+42. Obligations where pilotage is compulsory.
 
-Compulsory acquisition of land
+43. Power of Authority in relation to pilots.
 
-25.
+44. Establishment and membership of pilotage boards.
 
-Restrictions on alienation of land
+45. Duties. of pilotage board
 
-26.
+46. Meetings of pilotage board.
 
-Power to enter land to erect beacons and make surveys.
+47. Inquiries into conduct of pilots.
 
-27.
+48. Power to take evidence on oath and summon witnesses.
 
-Power to remove obstruction to visibility of lighthouses and beacons.
+49. Misconduct of witnesses.
 
-28.
+50. Punishment of pilots by pilotage board.
 
-When notice of entry on land to be given.
+51. Appeal to Minister against decision of pilotage board.
 
-29.
+52. Revocation of pilot's licence by the Authority.
 
-Compensation for damages.
+53. Power of the Authority to make regulations for pilotage districts.
 
-### Part VI: Declaration of Ports
+54. Liability of the master or owner in the case of a ship under pilotage.
 
-30.
+55. Limitation of pilot's liability when bond is given.
 
-Power to declare places, etc. as ports, their limits and approaches.
+### Part XI : Dues and Rate
 
-### Part VII: Regulation of Ports
+56. Harbour dues and rates.
 
-31.
+57. Master to supply information on arrival.
 
-Power to appoint harbour master.
+58. Master to supply information on proceeding outwards.
 
-32.
+59. Time of payment of harbour dues.
 
-Power of Authority to make port regulations.
+60. Liability for payment of harbour dues and rates.
 
-### Part VIII: Regulation of Piers in Ports
+61. Consignee or agent may retain harbour dues out of owner's moneys.
 
-33.
+62. Pilotage dues and fees.
 
-Restriction on the erection, etc. of piers.
+63. Liability for payment of dues.
 
-34.
+64. Consignee or agent may retain ships' dues out of owner's moneys.
 
-Licences for erection, etc. of piers.
+65. Levy of rates.
 
-35.
+66. Authority to have lien on goods.
 
-Cancellation of licence for breach of condition or contravention of regulation or public interest.
+67. Lien for freight preserved after landing if notice given.
 
-36.
+68. Discharge of lien by payment or release
 
-Removal of piers.
+69. Power of authority to sell if rates not paid or lien not discharged.
 
-37.
+70. Application of proceeds of sale.
 
-Regulations relating to piers.
+71. Power of Authority to make regulations for levy of dues.
 
-38.
+72. Power of entry to ascertain dues, etc.
 
-Application to the State.
+73. Weight and measuring of goods in case of dispute.
 
-### Part IX: Regulation of the Wharves, etc of the Authority
+74. Payment of expenses of weighting and measuring.
 
-39.
+75. Power to detain or arrest ship, etc. for non-payment of dues and rates.
 
-Authority to set apart customs area.
+76. Clearance to e withheld until dues or rates are paid.
 
-40.
+77. Authority may recover dues, rates, etc., by suit.
 
-Power of the Authority to make bye-laws for control, etc. of wharves.
+78. Book specifying dues and rates to be kept at port.
 
-### Part X: Pilotage
+79. Exemptions from provisions of this Part.
 
-41.
+80. Application of this Part to Government goods.
 
-Minister may establish pilotage districts.
+### Part XII : Liability of the Authority
 
-42.
+81. Liability of Authority for loss of life or injury passengers.
 
-Obligations where pilotage is compulsory.
+82. No liability for delay to passengers.
 
-43.
+83. Liability for loss or damage to goods.
 
-Power of Authority in relation to pilots.
+84. Liability for delay of goods.
 
-44.
+85. Limitation of liability for loss of animals.
 
-Establishment and membership of pilotage boards.
+86. Liability for loss of goods.
 
-45.
+87. Limitation of liability of the Authority in connection with pilotage.
 
-Duties. of pilotage board
+88. Limitation of liability where several claims on occasion.
 
-46.
+89. Power of court to consolidate claims.
 
-Meetings of pilotage board.
+90. Liability in connection with pilotage when Authority ship owner.
 
-47.
+91. Licensing of pilots does not involve liability.
 
-Inquiries into conduct of pilots.
+### Part XIII : Legal Proceedings
 
-48.
+92. Legal proceedings.
 
-Power to take evidence on oath and summon witnesses.
+93. Service of documents.
 
-49.
+94. Restriction on execution against the property of the Authority.
 
-Misconduct of witnesses.
+95. Stay of arrest. in certain cases.
 
-50.
+96. Representation of Authority at hearing of Suit.
 
-Punishment of pilots by pilotage board.
+### Part XIV : Offences
 
-51.
+97. Damage to lighthouses, buoys and beacons.
 
-Appeal to Minister against decision of pilotage board.
+98. Power to prohibit false, lights etc.
 
-52.
+99. Penalty for obstructing authorised entry, etc.
 
-Revocation of pilot's licence by the Authority.
+100. Penalty in respect of ship entering compulsory pilotage district without pilotage.
 
-53.
+101. Penalty on pilot endangering a ship.
 
-Power of the Authority to make regulations for pilotage districts.
+102. Penalty for illegal piloting.
 
-54.
+103. Evasion of dues and rates.
 
-Liability of the master or owner in the case of a ship under pilotage.
+104. Failure to comply with sections 57 and 58.
 
-55.
+105. False returns.
 
-Limitation of pilot's liability when bond is given.
+106. Penalty for unlawfully loosing moorings.
 
-### Part XI: Dues and Rate
+107. Wilfully sinking vessels.
 
-56.
+108. Demanding improper amounts.
 
-Harbour dues and rates.
+109. Application of sections 98, 99 and 100 of Code.
 
-57.
+110. Behaviour of employees of the Authority.
 
-Master to supply information on arrival.
+### Part XV : Miscellaneous Provisions
 
-58.
+111. Exemption of Authority land.
 
-Master to supply information on proceeding outwards.
+112. Rating.
 
-59.
+113. Saving of powers under customs laws.
 
-Time of payment of harbour dues.
+114. Supply of information before the departure of ship for Nigeria.
 
-60.
+115. Notice of permission to enter Nigerian ports, etc.
 
-Liability for payment of harbour dues and rates.
-
-61.
-
-Consignee or agent may retain harbour dues out of owner's moneys.
-
-62.
-
-Pilotage dues and fees.
-
-63.
-
-Liability for payment of dues.
-
-64.
-
-Consignee or agent may retain ships' dues out of owner's moneys.
-
-65.
-
-Levy of rates.
-
-66.
-
-Authority to have lien on goods.
-
-67.
-
-Lien for freight preserved after landing if notice given.
-
-68.
-
-Discharge of lien by payment or release
-
-69.
-
-Power of authority to sell if rates not paid or lien not discharged.
-
-70.
-
-Application of proceeds of sale.
-
-71.
-
-Power of Authority to make regulations for levy of dues.
-
-72.
-
-Power of entry to ascertain dues, etc.
-
-73.
-
-Weight and measuring of goods in case of dispute.
-
-74.
-
-Payment of expenses of weighting and measuring.
-
-75.
-
-Power to detain or arrest ship, etc. for non-payment of dues and rates.
-
-76.
-
-Clearance to e withheld until dues or rates are paid.
-
-77.
-
-Authority may recover dues, rates, etc., by suit.
-
-78.
-
-Book specifying dues and rates to be kept at port.
-
-79.
-
-Exemptions from provisions of this Part.
-
-80.
-
-Application of this Part to Government goods.
-
-### Part XII: Liability of the Authority
-
-81.
-
-Liability of Authority for loss of life or injury passengers.
-
-82.
-
-No liability for delay to passengers.
-
-83.
-
-Liability for loss or damage to goods.
-
-84.
-
-Liability for delay of goods.
-
-85.
-
-Limitation of liability for loss of animals.
-
-86.
-
-Liability for loss of goods.
-
-87.
-
-Limitation of liability of the Authority in connection with pilotage.
-
-88.
-
-Limitation of liability where several claims on occasion.
-
-89.
-
-Power of court to consolidate claims.
-
-90.
-
-Liability in connection with pilotage when Authority ship owner.
-
-91.
-
-Licensing of pilots does not involve liability.
-
-### Part XIII: Legal Proceedings
-
-92.
-
-Legal proceedings.
-
-93.
-
-Service of documents.
-
-94.
-
-Restriction on execution against the property of the Authority.
-
-95.
-
-Stay of arrest. in certain cases.
-
-96.
-
-Representation of Authority at hearing of Suit.
-
-### Part XIV: Offences
-
-97.
-
-Damage to lighthouses, buoys and beacons.
-
-98.
-
-Power to prohibit false, lights etc.
-
-99.
-
-Penalty for obstructing authorised entry, etc.
-
-100.
-
-Penalty in respect of ship entering compulsory pilotage district without pilotage.
-
-101.
-
-Penalty on pilot endangering a ship.
-
-102.
-
-Penalty for illegal piloting.
-
-103.
-
-Evasion of dues and rates.
-
-104.
-
-Failure to comply with sections 57 and 58.
-
-105.
-
-False returns.
-
-106.
-
-Penalty for unlawfully loosing moorings.
-
-107.
-
-Wilfully sinking vessels.
-
-108.
-
-Demanding improper amounts.
-
-109.
-
-Application of sections 98, 99 and 100 of Code.
-
-110.
-
-Behaviour of employees of the Authority.
-
-### Part XV: Miscellaneous Provisions
-
-111.
-
-Exemption of Authority land.
-
-112.
-
-Rating.
-
-113.
-
-Saving of powers under customs laws.
-
-114.
-
-Supply of information before the departure of ship for Nigeria.
-
-115.
-
-Notice of permission to enter Nigerian ports, etc.
-
-116.
-
-Prohibition of entry into
+116. Prohibition of entry into
 
 Nigeria of ships in certain cases.
 
-117.
+117. Alteration of allocation of ports, etc.
 
-Alteration of allocation of ports, etc.
-
-118.
-
-Publication of information on movement of ship, etc.
+118. Publication of information on movement of ship, etc.
 
 119
 
@@ -518,39 +282,23 @@ Offences by master, etc. of ship.
 
 Trial of offences.
 
-121.
+121. Bye-laws made by the Authority to be approved by Minister.
 
-Bye-laws made by the Authority to be approved by Minister.
+122. Publication of bye-laws, etc.
 
-122.
+123. Existing ports deemed to be Federal ports.
 
-Publication of bye-laws, etc.
+124. Directives by the Minister.
 
-123.
+125. Repeal of 1993 No.74 and savings, etc.
 
-Existing ports deemed to be Federal ports.
+126. Regulations.
 
-124.
+127. Interpretation.
 
-Directives by the Minister.
+128. Citation.
 
-125.
-
-Repeal of 1993 No.74 and savings, etc.
-
-126.
-
-Regulations.
-
-127.
-
-Interpretation.
-
-128.
-
-Citation.
-
-Schedules
+### Schedules
 
 Schedule 1
 
@@ -572,7 +320,7 @@ COMMENCEMENT
 
 The Federal Military Government hereby decrees as follows:-
 
-### Part I: Establishment, etc. of the Nigerian Ports Authority and its Governing Board
+## Part I : Establishment, etc. of the Nigerian Ports Authority and its Governing Board
 
 l. (1) There is hereby established an authority to be known as the Nigerian Ports Authority (in this Decree referred to as "the Authority").
 
@@ -626,7 +374,7 @@ l. (1) There is hereby established an authority to be known as the Nigerian Port
 
 with regard to the subject matter in respect of which his interest is so disclosed
 
-### Part II: Functions and Powers
+## Part II : Functions and Powers
 
 7. The functions of the Authority shall be to –
 
@@ -716,7 +464,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 9. The Authority may perform or exercise any of its functions or powers under this Decree, other than the power to regulations, through an officer or agent of the Authority or any other person authorised by the Authority in that behalf.
 
-### Part III: Staff
+## Part III : Staff
 
 10. (l) There shall be, for the Authority, a Managing Director to be appointed by the Head of State, Commander-in- Chief of the Armed 'Forces.
 
@@ -764,7 +512,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (4) Subject to subsection (2) of this section, the Pensions Act shall in its application by virtue of this section to any have effect as if the office were in the civil service of Federation within the meaning of the Constitution of the Federal Republic of Nigeria.
 
-### Part IV: Financial Provisions
+## Part IV : Financial Provisions
 
 13. The Authority shall maintain a fund which shall consist of –
 
@@ -826,7 +574,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (2) TheAuthority shall not accept any gift if the conditions attached by the person or organisation making the gift are inconsistent with the functions of the Authority under this Decree.
 
-### Part V: Provisions Relating to Land
+## Part V : Provisions Relating to Land
 
 24. (1) When there is any hindrance to the acquisition by the Authority of any land or building required for carrying into effect any of the provisions of this Decree, the Head of state, Commander-in-Chief of the Armed Forces may –
 
@@ -868,7 +616,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (2) Any dispute as to the amount of compensation payable subsection (1) of this section shall be determined by the High Court exercising jurisdiction in the place where the land is situate.
 
-### Part VI: Declarations of Ports
+## Part VI : Declarations of Ports
 
 30. (1) The Minister may, by order –
 
@@ -884,7 +632,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (b) the water ways, creeks and swamp-land below the highest astronomical tide level and all beacons, piers, jetties, slipways, quays and other works extending beyond the natural line of the line of the high water level.
 
-### Part VII: Regulation of Ports
+## Part VII : Regulation of Ports
 
 31. The Authority may appoint a harbour master in respect of a port.
 
@@ -930,7 +678,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (2) For the breach of any regulation made under subsection (1) of this section, the Authority may prescribe, as a penalty fine not exceeding N 5900 and, in the case of a continuous breach a further fine not exceeding N 500 a day for every day, after the first day, during which the breach continues, or a term of imprisonment not exceeding 12 months or both such fine and imprisonment.
 
-### Part VIII: Regulation of Piers in Ports
+## Part VIII : Regulation of Piers in Ports
 
 33. (1) No person shall erect, re-erect, alter, extend, own or occupy a pier in a port or in the approach to a port except under and in accordance with a licence granted by the Authority.
 
@@ -992,7 +740,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 38. The provisions of this Part of this Decree, excluding the provision of sections 34(1) and 37(2) of this Decree, shall bind the State.
 
-### Part IX: Regulation of the Wharves, etc. of the Autority
+## Part IX : Regulation of the Wharves, etc. of the Autority
 
 39. (1)Where any part of the wharves or premises vested in or in the possession of the Authority is appointed a customs area for the purposes of the Customs and Excise Management Act, the Authority shall –
 
@@ -1024,7 +772,7 @@ with regard to the subject matter in respect of which his interest is so disclos
 
 (3 The Authority shall keep at its office in each port a copy of the bye-laws made under this section which are for the time being in force and shall allow any person to inspect it, without the payment of a fee, at all reasonable times.
 
-### Part X: Pilotage
+## Part X : Pilotage
 
 41. (1) The Minister may, by order in the Gazette, establish a pilotage district -
 
@@ -1234,7 +982,7 @@ the pilotage board may, in a case under paragraph (a) or paragraph (b) of this s
 
 (iv) paymentof any cost, as the court thinks fit.
 
-### Part XI: Dues and Rates
+## Part XI : Dues and Rates
 
 (a) Harbour Dues
 
@@ -1466,7 +1214,7 @@ remain unpaid, the Authority may cause the ship or tackle, approach and furnitur
 
 80. The provisions of this Part of this Decree shall apply goods which are the property of the Government.
 
-### Part XII: Liability of the Authority
+## Part XII : Liability of the Authority
 
 (a) As a Carrier of Passengers
 
@@ -1640,7 +1388,7 @@ as the Court thinks fit.
 
 (2) TheAuthority shall not be liable for any loss caused by e or any act or default of an Authority pilot.
 
-### Part XIII: Legal Proceedings
+## Part XIII : Legal Proceedings
 
 92. (1) No suit shall be commenced against the Authority before the expiration of a period of one month after written notice of intention to commence the suit shall have been served on the Authority by the intending plaintiff or his agent and the notice shall clearly and explicitly state -
 
@@ -1676,7 +1424,7 @@ has been given an opportunity of providing a substitute.
 
 96. In any suit pending before a court, the Authority may be represented in court at any stage of the proceeding by any employee of the Authority who shall, satisfy the court that he is duly authorised in writing by the Authority in that behalf.
 
-### Part XIV: Offences
+## Part XIV : Offences
 
 (a) Offences in connection with lighthouses, etc.
 
@@ -1770,7 +1518,7 @@ is guilty of an offence and liable on conviction to a fine of N 10,000.
 
 (b) in any other case, to a fine not exceeding N10,000.
 
-### Part XV: Miscellaneous Provisions
+## Part XV : Miscellaneous Provisions
 
 111. The provisions of -
 
@@ -1930,7 +1678,7 @@ have the same rights, powers and remedies against the Authority as they had agai
 
 128. This Decree may be cited as the Nigerian Ports Authority Decree 1999.
 
-Schedules
+## Schedules
 
 Schedules 1
 
@@ -2034,77 +1782,59 @@ Section 125(3)(b)
 
 Assets Vested in the Authority
 
-### Part I: Lands and dwelling houses
+### Part I : Lands and dwelling houses
 
 1. The interests of the Company in all those parcels of land, together with all improvements and hereditaents corporeal and incorporeal attached or pertaining thereto, the landward boundaries of which are shown verged red on the following plans deposited in the Land Registry at Lagos -
 
-(a)
-
-Apapa Wharf Area
+(a) Apapa Wharf Area
 
 .........
 
 Plan No. NLDC4ll
 
-(b)
-
-Port Engineer's Yard and Government Oil Wharf
+(b) Port Engineer's Yard and Government Oil Wharf
 
 .........
 
 Plan No.NLDC4I2
 
-(c)
-
-Customs Wharf Area
+(c) Customs Wharf Area
 
 .........
 
 Plan No. NLDC 413
 
-(d)
-
-Marine Headquarters Area
+(d) Marine Headquarters Area
 
 .........
 
 PlanNo.NLDC4l4
 
-(e)
-
-West Mole Area
+(e) West Mole Area
 
 .........
 
 Plan No. NLDC 415
 
-(f)
-
-East Mole Area
+(f) East Mole Area
 
 .........
 
 PlanNo.NLDC4l6
 
-(g)
-
-Staff Quarters, Adelabiagba
+(g) Staff Quarters, Adelabiagba
 
 .........
 
 Plan No. NLDC4l7
 
-(h)
-
-Apapa Wharf Extension
+(h) Apapa Wharf Extension
 
 .........
 
 PlanN6;NLDC4l8
 
-(i)
-
-Staff Quarters, Ikoyi
+(i) Staff Quarters, Ikoyi
 
 .........
 
@@ -2258,27 +1988,19 @@ Description of Property
 
 Area
 
-(1)
-
-Barges Terminal Phase I Kirikiri - Lagos
+(1) Barges Terminal Phase I Kirikiri - Lagos
 
 41.6079 hectares
 
-(2)
-
-Barges Terminal Phase II Kirikiri - Lagos
+(2) Barges Terminal Phase II Kirikiri - Lagos
 
 38.258 hectares
 
-(3)
-
-Tin Can Island Port, Mosquito Island
+(3) Tin Can Island Port, Mosquito Island
 
 77.95
 
-(4)
-
-Land at Lilypond, Badiyya/Ijora for Container
+(4) Land at Lilypond, Badiyya/Ijora for Container
 
 Terminal Phases I & II
 
@@ -2288,27 +2010,19 @@ Terminal Phases I & II
 
 (4.022)
 
-(5)
-
-Land along lkorodu Road Owode-Onirin for Development of Trunk Termi
+(5) Land along lkorodu Road Owode-Onirin for Development of Trunk Termi
 
 120 hectares
 
-(6)
-
-Old Cement Works site 27, Greek Road, Apapa
+(6) Old Cement Works site 27, Greek Road, Apapa
 
 2.46 hectares
 
-(7)
-
-9/11 Oke-Olowoghowo Street, Lagos (part of 216 Broad Street, Lagos)
+(7) 9/11 Oke-Olowoghowo Street, Lagos (part of 216 Broad Street, Lagos)
 
 0.0324 hectares
 
-(8)
-
-Tarkwa Bay/Lighthouse/Ogogoro Area for future port development. Parcels A, B, C, D & E
+(8) Tarkwa Bay/Lighthouse/Ogogoro Area for future port development. Parcels A, B, C, D & E
 
 A -220.72 hectares
 
@@ -2396,37 +2110,25 @@ Address of Property
 
 Area
 
-(1)
-
-Land at Downstream, Port Harcourt
+(1) Land at Downstream, Port Harcourt
 
 35.972 Hectares
 
-(2)
+(2) Nigerian Ports Authority New acquisition between Marine and Cable Roads. Bonny
 
-Nigerian Ports Authority New acquisition between Marine and Cable Roads. Bonny
-
-(3)
-
-Nigerian Ports Authority Land Fenced at GRA Phase 4, Port Harcourt
+(3) Nigerian Ports Authority Land Fenced at GRA Phase 4, Port Harcourt
 
 Fenced
 
-(4)
-
-Land at Reclamation Road, Port Harcourt. (Formerly occupied by -Nemco & Ugochukwu)
+(4) Land at Reclamation Road, Port Harcourt. (Formerly occupied by -Nemco & Ugochukwu)
 
 3.880 Hectares
 
-(5)
-
-New Port Site, Onne
+(5) New Port Site, Onne
 
 2048.626 Hectares
 
-(6)
-
-Additional Land for Lighter Terminal, Onne
+(6) Additional Land for Lighter Terminal, Onne
 
 489.549 Hectares
 
@@ -2434,39 +2136,27 @@ Address of Property
 
 Purchase Instrument
 
-(7)
-
-No.17 I.B. Johnson Street, Port Harcourt.
+(7) No.17 I.B. Johnson Street, Port Harcourt.
 
 Purchased through the abandoned property implementation committee. 1978
 
-(8)
-
-No. 6 Captain Amangala Streeet,
+(8) No. 6 Captain Amangala Streeet,
 
 Purchased through the abandoned property implementation committee. 1978.
 
-(9)
-
-No.19 Captain Amangala Street, Port Harcourt
+(9) No.19 Captain Amangala Street, Port Harcourt
 
 Purchased through the abandoned property implementation committee. 1978
 
-(10)
-
-No.14 Afam Street, Mile 1 Diobu, Port Harcourt
+(10) No.14 Afam Street, Mile 1 Diobu, Port Harcourt
 
 Purchased through the abandoned property implementation committee. 1978
 
-(11)
-
-No.14 Etche Street, Borikiri, Port Harcourt
+(11) No.14 Etche Street, Borikiri, Port Harcourt
 
 Purchased through private treaty from Mr. E.T. Bull Cofo No. 25 of 6th July, 1982.
 
-(12)
-
-No.4 Orominike Street, D/Line, Port Harcourt
+(12) No.4 Orominike Street, D/Line, Port Harcourt
 
 Purchased through private treaty from Chief Gilbert Eke in 1995.
 
@@ -2488,33 +2178,23 @@ Location of Property
 
 Area of Land and survey Particulars
 
-(1)
-
-New Port Complex, Esuk Utan
+(1) New Port Complex, Esuk Utan
 
 83.64 hectares on Plan No. LSH 974
 
-(2)
-
-Port Manager's Quarters Ikot Ansa.
+(2) Port Manager's Quarters Ikot Ansa.
 
 1.398 hectares on Plan CR/C/250
 
-(3)
-
-Habour Village, Ekorinim
+(3) Habour Village, Ekorinim
 
 11.048 hectares on CR6 859
 
-(4)
-
-Junior Staff Quarters, Ikot Uduak, Calabar
+(4) Junior Staff Quarters, Ikot Uduak, Calabar
 
 10.917 Acres (4.42 hectares) on Plan No. SE/C/122 (Tracing No. SEC 211)
 
-(5)
-
-Land Down Stream (New Port Extension) Esuk Utan.
+(5) Land Down Stream (New Port Extension) Esuk Utan.
 
 42.564 hectares on CRS Survey Plan No. CR/C 356 (Tracing No.1139)
 
@@ -2528,33 +2208,25 @@ Area
 
 Location
 
-(1)
-
-Old and New Port, Warri
+(1) Old and New Port, Warri
 
 352.674 hectares
 
 Warri
 
-(2)
-
-Port Manager's residence No.10 Esisi Road, Warn
+(2) Port Manager's residence No.10 Esisi Road, Warn
 
 8694.49 hectares
 
 Warri
 
-(3)
-
-Nigerian Ports Authority Housing Estate (Camp 36) Airport Road, Warri.
+(3) Nigerian Ports Authority Housing Estate (Camp 36) Airport Road, Warri.
 
 35.35 hectares
 
 Warri
 
-(4)
-
-Land fronting Warn River & Adjoining Okere Creek
+(4) Land fronting Warn River & Adjoining Okere Creek
 
 Parcel A (Formerly occupied by UAC)
 
@@ -2570,17 +2242,13 @@ Parcel C (Part of A and -ETC prernises)
 
 Warri
 
-(5)
-
-Ogunu Port Complex
+(5) Ogunu Port Complex
 
 14.O8 hectares
 
 Ogunu, Warri
 
-(6)
-
-23, Warn Sapele Road, GRA, Warri
+(6) 23, Warn Sapele Road, GRA, Warri
 
 Residential Property
 

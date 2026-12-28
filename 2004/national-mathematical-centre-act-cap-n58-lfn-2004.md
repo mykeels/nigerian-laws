@@ -4,7 +4,7 @@ CAP. N58 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -72,17 +72,17 @@ An Act to establish the National Mathematical Centre to, amongst other, train an
 
 [1st January, 1988] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the National Mathematical Centre, etc.
+### Establishment of the National Mathematical Centre, etc.
 
-1. Establishment of the National Mathematical Centre
+### 1. Establishment of the National Mathematical Centre
 
 (1) There is hereby established in the Federal Capital Territory, Abuja, a body to be known as the National Mathematical Centre (in this Act referred to as “the Centre”), which shall have the functions assigned to it by this Act.
 
 (2) The Centre shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Establishment and membership of the Governing Council of the Centre
+### 2. Establishment and membership of the Governing Council of the Centre
 
 (1) There is hereby established for the Centre, a Governing Council (in this Act referred to as “the Council”), which shall be responsible for directing the affairs of the Centre.
 
@@ -116,7 +116,7 @@ Establishment of the National Mathematical Centre, etc.
 
 [Schedule.]
 
-3. Tenure of office, etc.
+### 3. Tenure of office, etc.
 
 (1) Subject to the provisions of this Act, a member of the Council not being a public officer, shall hold office for a period of four years from the date of his appointment and shall be eligible for reappointment for one further period of four years; thereafter, he shall no longer be eligible for reappointment.
 
@@ -126,15 +126,15 @@ Establishment of the National Mathematical Centre, etc.
 
 (4) Members of the Council not being public officers, shall be paid such remuneration and allowances as the Minister may, with the approval of the President, determine.
 
-4. Power of the Minister to give directives
+### 4. Power of the Minister to give directives
 
 Subject to the provisions of this Act, the Minister may give to the Council directives of a general character or relating generally to particular matters, with regard to the exercise by the Council of its functions under this Act and it shall be the duty of the Council to comply with such directives.
 
-### PART II
+## PART II
 
 Functions and powers of the Centre
 
-5. Functions of the Centre
+### 5. Functions of the Centre
 
 The Centre shall—
 
@@ -168,7 +168,7 @@ The Centre shall—
 
 (o) perform such other functions that are related to those set out in this section and do such other things as are, in the opinion of the Council, necessary or expedient for carrying out the functions of the Centre under this Act.
 
-6. Powers of the Centre
+### 6. Powers of the Centre
 
 The Centre shall have power to—
 
@@ -180,11 +180,11 @@ The Centre shall have power to—
 
 Provided that the conditions attached by the person or organisation making the gift are not inconsistent with the functions of the Centre or its position as a non-partisan institution, free from undue external influence.
 
-### PART III
+## PART III
 
 Staff of the Centre
 
-7. Director and other staff of the Centre
+### 7. Director and other staff of the Centre
 
 (1) There shall be for the Centre a Director who shall possess appropriate qualifications and be appointed by the President, on the recommendation of the Minister.
 
@@ -202,7 +202,7 @@ Staff of the Centre
 
 (6) There may be appointed, from time to time, by the Council, such other employees as may be required for the purposes of the efficient performance of the functions conferred on the Centre by this Act.
 
-8. Staff regulations
+### 8. Staff regulations
 
 (1) The Council may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Centre and, without prejudice to the generality of the foregoing, such regulations may provide for—
 
@@ -212,7 +212,7 @@ Staff of the Centre
 
 (2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the President; and when so approved, they need not be published in the Federal Gazette, but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-9. Pensions
+### 9. Pensions
 
 (1) Service in the Centre shall be approved service for the purposes of the Pensions Act.
 
@@ -222,11 +222,11 @@ Staff of the Centre
 
 (3) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Council and not by any other person or authority.
 
-### PART IV
+## PART IV
 
 Academic Board
 
-10. Establishment of an Academic Board for the Centre
+### 10. Establishment of an Academic Board for the Centre
 
 (1) There is hereby established as an integral part of the Centre, an Academic Board which shall consist of—
 
@@ -252,11 +252,11 @@ Academic Board
 
 (5) Subject to subsection (4) of this section, the Academic Board shall have power to regulate its own procedure.
 
-### PART V
+## PART V
 
 Financial provisions
 
-11. Fund of the Centre
+### 11. Fund of the Centre
 
 (1) The Centre shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Centre in the performance of its functions under this Act.
 
@@ -268,7 +268,7 @@ Financial provisions
 
 (c) subject to section 6 (c) of this Act, all sums accruing to the Centre by way of gifts, grants-in-aid, testamentary disposition and endowments or contribution from philanthropic persons or organisations or otherwise howsoever.
 
-12. Annual estimate, accounts and audit
+### 12. Annual estimate, accounts and audit
 
 (1) The Council shall cause to be prepared, not later than 30 September in each year, an estimate of the expenditure and income of the Centre during the next succeeding year, and when prepared, they shall be submitted to the President.
 
@@ -276,19 +276,19 @@ Financial provisions
 
 (3) The accounts of the Centre shall be audited within six months after the end of each year by auditors appointed by the Council from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation; and the fees of the auditors and the expenses of the auditors generally shall be paid from the funds of the Centre.
 
-13. Annual report
+### 13. Annual report
 
 The Council shall, not later than 31 December in each year, submit to the President a report in such form as the Minister may, from time to time, direct, on the activities of the Centre during the preceding year and shall include in such report the audited accounts of the Centre.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
-14. Regulations
+### 14. Regulations
 
 The Minister may make regulations for the purpose of giving effect to the provisions of this Act.
 
-15. Interpretation
+### 15. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -304,11 +304,11 @@ In this Act, unless the context otherwise requires—
 
 “Minister” means the Minister charged with responsibility for matters relating to higher education.
 
-16. Short title
+### 16. Short title
 
 This Act may be cited as the National Mathematical Centre Act.
 
-Schedule
+## Schedule
 
 PROCEEDINGS OF THE COUNCIL
 
@@ -350,7 +350,7 @@ Miscellaneous
 
 NATIONAL MATHEMATICAL CENTRE ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -6,7 +6,7 @@ CAP. I6 L.F.N. 2004
 
 ARRANGEMENTS OF SECTIONS
 
-### PART I
+## PART I
 
 Offences
 
@@ -24,7 +24,7 @@ Offences
 
 7. Use of premises for sale, smoking, etc., of Indian hemp.
 
-### PART II
+## PART II
 
 Supplementary
 
@@ -44,7 +44,7 @@ Supplementary
 
 15. Short title, interpretation, etc.
 
-SCHEDULE
+## Schedule
 
 Amendments of Dangerous Drugs Act
 
@@ -224,7 +224,7 @@ shall apply in relation to offences under this Act as they apply in relation to 
 
 INDIAN HEMP ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

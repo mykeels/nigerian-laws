@@ -4,7 +4,7 @@ CAP. N100 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -50,7 +50,7 @@ Miscellaneous
 
 12. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relatingto the Board
 
@@ -62,11 +62,11 @@ An Act to establish the Nigerian Customs Service Board and for matters connected
 
 [1st June,1992] [Commencement.]
 
-### PART I
+## PART I
 
 Establishment and composition of the Nigerian Customs Service Board
 
-1. Establishment of the Nigerian Customs Service Board
+### 1. Establishment of the Nigerian Customs Service Board
 
 (1) There is hereby established under the control of the Federal Ministry of Finance, a board to be known as the Nigerian Customs Service Board (in this Act referred to as "the Board") which shall be responsible for the administration of the Customs and Excise Management Act.
 
@@ -80,7 +80,7 @@ Establishment and composition of the Nigerian Customs Service Board
 
 (ii) to Minister, shall be construed as a reference to the Minister charged with responsibility for matters relating to finance.
 
-2. Membership of the Board
+### 2. Membership of the Board
 
 (1) The Board shall comprise-
 
@@ -118,11 +118,11 @@ Establishment and composition of the Nigerian Customs Service Board
 
 (3) The provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters therein mentioned.
 
-### PART II
+## PART II
 
 Functions and powers of the Board
 
-3. Functions of the Board
+### 3. Functions of the Board
 
 The Board shall be responsible for-
 
@@ -134,7 +134,7 @@ The Board shall be responsible for-
 
 (ii) collect the revenues of customs and excise and account for them in such manner as the Minister shall, from time to time, direct.
 
-4. Powers of the Board
+### 4. Powers of the Board
 
 (1) The powers, being exercised by the Customs, Immigration and Prisons Service Board to appoint, promote and exercise disciplinary control over staff of the Service are hereby vested in the Board.
 
@@ -152,11 +152,11 @@ The Board shall be responsible for-
 
 (6) A member of staff of the Service may elect to be transferred or seconded to any other civil service in the Federation and such right of transfer or secondment shall not operate to the disadvantage of the member of staff concerned.
 
-### PART III
+## PART III
 
 Staff of the Board
 
-5. Administrative secretary and other staff of the Board
+### 5. Administrative secretary and other staff of the Board
 
 The Board shall appoint-
 
@@ -168,11 +168,11 @@ The Board shall appoint-
 
 (b) such other members of staff as may appear necessary to the Board for the efficient performance of its functions under this Act.
 
-### PART IV
+## PART IV
 
-Limitation of actions
+### Limitation of actions
 
-6. Limitation of actions
+### 6. Limitation of actions
 
 (1) Notwithstanding anything to the contrary contained in other law, no action shall be instituted against the Board in respect of any act, neglect, or default done or omitted to be done by any officer, servant or agent of the Board in his capacity as an officer, servant or agent of the Board with regard to the regulations made pursuant to section 9 (1) (b) of this Act unless it is commenced within three months next after the act or negligence complained of, or in the case of a continuing damage or injury, within three months next after the ceasing thereof.
 
@@ -186,11 +186,11 @@ Limitation of actions
 
 (d) the relief which he claims.
 
-### PART V
+## PART V
 
 Miscellaneous
 
-7. Delegation of power
+### 7. Delegation of power
 
 (1) The Board may, subject to such conditions as it may think fit, delegate any of it powers under this Act-
 
@@ -202,7 +202,7 @@ Miscellaneous
 
 (2) Notwithstanding subsection (I) of this section or any other provision of this Act, the Board shall not delegate any of its powers aforesaid in respect of any office on Grade Level 08 and above.
 
-8. Application of the Pensions Act
+### 8. Application of the Pensions Act
 
 (1) It is hereby declared that service in the employment of the Board or of the Service shall be pensionable under the Pensions Act, and accordingly, employees of the Board and of the Service shall, in respect of their Service, be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
@@ -212,7 +212,7 @@ Miscellaneous
 
 (4) Subject to subsection (2) of this section, the Pensions Act shall in its application by virtue of subsection (3) of this section to any office, have effect as if the office were in the civil service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
-9. Staff Regulations
+### 9. Staff Regulations
 
 (1) Subject to the provisions of this Act, the Board may, with the approval of the Minister, make regulations relating generally to the conditions of service, including the power to fix salaries and allowances of the staff of the Board and of the Service, and, without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -224,11 +224,11 @@ Miscellaneous
 
 (2) Any regulations made under subsection (I) of this section need not be published in the Gazette, but the Board shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time determine.
 
-10. Transitional provisions
+### 10. Transitional provisions
 
 Any person who, immediately before the coming into force of this Act, is the holder of any office in the Service shall, on the commencement of this Act, continue in office and be deemed to have been appointed to that office by the Board under this Act.
 
-11. Interpretation
+### 11. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -238,11 +238,13 @@ In this Act, unless the context otherwise requires-
 
 "Service" means the Nigerian Customs Service.
 
-12. Short title
+### 12. Short title
 
 This Act may be cited as the Nigerian Customs Service Board Act.
 
-SCHEDULE [Section 2 (3).]
+## Schedule
+
+[Section 2 (3).]
 
 Supplementary provisions relating to the Board
 

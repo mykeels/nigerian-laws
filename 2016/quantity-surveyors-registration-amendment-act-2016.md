@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act amends the Quantity Surveyors (Registration, etc.) Act, Cap. Q1, Laws of the Federation of Nigeria 2004 to ensure that crime is committed based on knowledge not belief and to ensure compliance through enhance penalty.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Section:
 
@@ -24,11 +24,11 @@ An Act to amend the Quantity Surveyors (Registration, etc.) Act, Cap. Q1, Laws o
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria—
 
-Amendment of Cap. Q1 LFN, 2004.
+## Amendment of Cap. Q1 LFN, 2004.
 
 1. The Quantity Surveyors (Registration, Etc.) Act Cap. Q1 Laws of the Federation of Nigeria, 2004 (in this Act referred to as “the Principal Act”) is amended as set out in this Act.
 
-Amendment of section 15.
+## Amendment of section 15.
 
 2. (a) Section 15 of the Principal Act is amended –
 
@@ -36,7 +36,7 @@ Amendment of section 15.
 
 (b) [in subsection (5)] by substituting the expression "N1000" in line 3 with the expression "N500,000".
 
-Citation
+## Citation
 
 3. This Act may be cited as the Quantity Surveyors (Registration, etc.) (Amendment) Act 2016.
 

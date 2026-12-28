@@ -68,9 +68,9 @@ Miscellaneous and supplementary
 
 31. Short title.
 
-Schedule
+## Schedule
 
-CHAPTER V5
+### CHAPTER V 5
 
 VOICE OF NIGERIA CORPORATION ACT
 
@@ -380,7 +380,7 @@ In this Act, unless the context otherwise requires—
 
 This Act may be cited as the Voice of Nigeria Corporation Act.
 
-Schedule
+## Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO THE CORPORATION
 
@@ -424,7 +424,7 @@ Miscellaneous
 
 VOICE OF NIGERIA CORPORATION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -2,13 +2,13 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act amends the Chartered Institute of Stockbrokers Act. Cap. C9 Laws of the Federation of Nigeria, 2004 to increase the penalties prescribed thereto.
 
 CHARTERED INSTITUTE OF STOCKBROKERS (AMENDMENT) ACT, 2016
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Section:
 
@@ -26,11 +26,11 @@ An Act amends the Chartered Institute of Stockbrokers Act Cap. C9, Laws of the F
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria—
 
-Amendment of Cap. C9 LFN, 2004.
+## Amendment of Cap. C9 LFN, 2004.
 
 1. The Chartered Institute of Stockbrokers Act Cap. C9 Laws of the Federation of Nigeria, 2004 (in this Act referred to as “the Principal Act”) is amended as set out in this Act.
 
-Amendment of section 16
+## Amendment of section 16
 
 2. Section 16 of the Principal Act is amended—
 
@@ -38,7 +38,7 @@ Amendment of section 16
 
 (b) in subsection (6), by substituting for the word, “person”, in line 4, the word, “official”.
 
-Citation.
+## Citation.
 
 3. This Act may be cited as the Chartered Institute of Stockbrokers (Amendment) Act, 2016.
 

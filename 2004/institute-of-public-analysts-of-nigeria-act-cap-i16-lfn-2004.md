@@ -4,7 +4,7 @@ CAP. I16 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Establishment of the Institute of Public Analysts of Nigeria
 
@@ -50,13 +50,13 @@ Establishment of the Institute of Public Analysts of Nigeria
 
 21. Short title.
 
-SCHEDULES
+### Schedules
 
-First Schedule
+### First Schedule
 
 Supplementary provisions relating to the Council, qualifications and tenure of office of members
 
-Second Schedule
+### Second Schedule
 
 Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel of the Tribunal
 
@@ -78,7 +78,7 @@ An Act to establish the Institute of Public Analysts of Nigeria to regulate the 
 
 (3) The Institute may sue and be sued in its corporate name and may, subject to the Land Use Act, hold, acquire and dispose of any property, movable or immovable
 
-2. Governing Council of the Institute and membership, etc.
+## 2. Governing Council of the Institute and membership, etc.
 
 (1) There is hereby established for the Institute a Governing Council of the Institute (in this Act referred to as “the Council”) which shall be charged with responsibility for the administration and general management of the Institute.
 
@@ -108,7 +108,7 @@ An Act to establish the Institute of Public Analysts of Nigeria to regulate the 
 
 [First Schedule]
 
-3. Election of President and Vice-Presidents of the Institute
+## 3. Election of President and Vice-Presidents of the Institute
 
 (1) There shall be for the Institute a President and two Vice-Presidents who shall be fellows of the Institute, to be elected by the Council and hold office each for a term of two years from the date of election.
 
@@ -118,7 +118,7 @@ An Act to establish the Institute of Public Analysts of Nigeria to regulate the 
 
 (4) If the President or Vice-President ceases to be a member of the Institute he shall ipso facto cease to hold any of the offices designated under this section.
 
-4. Admission into the Institute
+## 4. Admission into the Institute
 
 (1) Subject to the provisions of this Act, members admitted to the Institute shall possess an adequate knowledge of the practice of public analysis and be registered as members of the Institute in the category of—
 
@@ -182,7 +182,7 @@ An Act to establish the Institute of Public Analysts of Nigeria to regulate the 
 
 (6) The Council may with the approval of the Minister make regulations to provide for an increase or reduction in the membership of the Council and may make such amendments of subsection (2) of this section and the First Schedule to this Act as the Minister considers expedient for the purposes of or in consequence of the increase or reduction.
 
-5. Fund of the Council
+## 5. Fund of the Council
 
 (1) The Council shall establish and maintain a fund for the Institute.
 
@@ -212,7 +212,7 @@ An Act to establish the Institute of Public Analysts of Nigeria to regulate the 
 
 (8) The Council shall prepare and submit to the Minister not later than twelve months after its establishment and once in each year thereafter a report on the activities of the Council in the last preceding year and shall include in the report a copy of the audited accounts of the Council for that year and of the auditor’s report thereon.
 
-6. Appointment of Registrar, etc., and preparation of the register
+## 6. Appointment of Registrar, etc., and preparation of the register
 
 (1) It shall be the duty of the Council to appoint—
 
@@ -254,7 +254,7 @@ An Act to establish the Institute of Public Analysts of Nigeria to regulate the 
 
 Provided that the Council may for any reason which seems to it sufficient, direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
-7. Publication of register and list of corrections
+## 7. Publication of register and list of corrections
 
 (1) It shall be the duty of the Registrar—
 
@@ -268,7 +268,7 @@ Provided that the Council may for any reason which seems to it sufficient, direc
 
 (3) Where in accordance with subsection (2) of this section, a person is in any proceedings, shown to have been or not to have been registered at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be or not to be so registered.
 
-8. Registration of members of the profession
+## 8. Registration of members of the profession
 
 (1) Subject to section 15 of this Act and to rules made under section 6 of this Act, a person shall be entitled to be registered as a member of the profession if—
 
@@ -292,7 +292,7 @@ Provided that the Council may for any reason which seems to it sufficient, direc
 
 (5) The Council shall, from time to time, publish in the Gazette particulars of qualifications for the time being acceptable for registration by the Institute.
 
-9. Approval of qualifications, etc.
+## 9. Approval of qualifications, etc.
 
 (1) The Council may approve any qualification for the purposes of this Act and may for those purposes approve—
 
@@ -316,7 +316,7 @@ Provided that the Council may for any reason which seems to it sufficient, direc
 
 (b) not later than seven days before its publication, send a copy of the instrument to the Minister.
 
-10. Supervision of instruction, etc.
+## 10. Supervision of instruction, etc.
 
 (1) The Council shall, subject to the provisions of section 11 of this Act, keep itself informed of the nature of—
 
@@ -334,7 +334,7 @@ Provided that the Council may for any reason which seems to it sufficient, direc
 
 (3) On receipt of a report made in pursuance of this section, the Council may, if it thinks fit and shall, if so required by the Institute, send a copy of the report of the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates; requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-11. Establishment of Disciplinary Tribunal and Investigating Panel
+## 11. Establishment of Disciplinary Tribunal and Investigating Panel
 
 (1) There shall be established a body to be known as the Institute of Public Analysts of Nigeria Disciplinary Tribunal (in this Act referred to as “the Tribunal”), which shall be charged with the duty of considering and determining any case referred to it by the Panel established under subsection (3) of this section, and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
@@ -354,7 +354,7 @@ Provided that the Council may for any reason which seems to it sufficient, direc
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-12. Penalties for unprofessional conduct, etc.
+## 12. Penalties for unprofessional conduct, etc.
 
 (1) Where—
 
@@ -388,13 +388,13 @@ Provided that the Council may for any reason which seems to it sufficient, direc
 
 (10) A direction under this section for the removal of a person’s name from the register, may prohibit an application under subsection (9) of this section by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) or as may be specified in the direction.
 
-13. Application of Act to unenrolled persons
+## 13. Application of Act to unenrolled persons
 
 (1) Any person not being a member of the Association of Public Analysts who, but for this Act, would have been qualified to apply for and obtain membership of the Incorporated Institute may, within a period of three months from the commencement of this Act, apply for the membership of the Institute in such a manner as may be prescribed by the Council.
 
 (2) Where an application under subsection (1) of this section is approved by the Council, the applicant shall be registered, as the case may be, according to his qualification.
 
-14. When persons are deemed to practise as members of the profession
+## 14. When persons are deemed to practise as members of the profession
 
 (1) Subject to subsection (2) of this section, a person shall be deemed to practise as a public analyst if, in consideration of remuneration to be received, and whether by himself or in partnership with any person, he—
 
@@ -408,7 +408,7 @@ Provided that the Council may for any reason which seems to it sufficient, direc
 
 (3) Nothing in this section shall be construed so as to apply to persons who, while in the employment of any government or person, are required under the terms or in the course of such employment, to perform the duties of a public analyst.
 
-15. Rules as to articles, etc.
+## 15. Rules as to articles, etc.
 
 (1) The Council may make rules for—
 
@@ -430,7 +430,7 @@ Provided that the Council may for any reason which seems to it sufficient, direc
 
 (3) Rules when made shall, if the chairman of the Council so directs, be published in the Gazette.
 
-16. Provision of the Library
+## 16. Provision of the Library
 
 The Institute shall—
 
@@ -438,17 +438,17 @@ The Institute shall—
 
 (b) encourage research into public analysis methods and allied subjects to the extent that the Council may, from time to time, determine.
 
-17. Powers of the Minister to give directives to the Council
+## 17. Powers of the Minister to give directives to the Council
 
 The Minister may give to the Council directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Council of its functions and it shall be the duty of the Council to comply with the directives.
 
-18. Regulations
+## 18. Regulations
 
 (1) Any regulations made under this Act shall be published in the Gazette as soon as may be after they are made and a copy of such regulations shall be sent to the Minister not later than seven days before they are so published.
 
 (2) Rules made for the purposes of this Act shall be subject to confirmation by the Institute at its next annual meeting or at any special meeting of the Institute convened for the purpose, and if then annulled shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rules.
 
-19. Offences and penalties
+## 19. Offences and penalties
 
 (1) If any person for the purpose of procuring the registration of any name, qualification or other matter—
 
@@ -474,7 +474,7 @@ The Minister may give to the Council directions of a general character or relati
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-20. Interpretation
+## 20. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -496,13 +496,13 @@ In this Act, unless the context otherwise requires—
 
 “Tribunal” has the meaning assigned thereto by section 11 of this Act.
 
-21. Short title
+## 21. Short title
 
 This Act may be cited as the Institute of Public Analysts of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-First Schedule
+## First Schedule
 
 [Sections 2 (3) and 4 (6).]
 
@@ -576,7 +576,7 @@ Miscellaneous
 
 10. Any member of the Institute or of the Council, and any person holding office on a committee of the Council, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council on behalf of the Institute, or on behalf of the Council or a committee thereof, shall forthwith disclose his interest to the President of the Institute or to the Council, as the case may be, and shall not vote on any question relating to the contract or arrangement.
 
-Second Schedule
+## Second Schedule
 
 [Section 11 (5).]
 
@@ -644,7 +644,7 @@ Miscellaneous
 
 INSTITUTE OF PUBLIC ANALYSTS OF NIGERIA ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. P34 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Establishment of the Board of Management, etc.
 
@@ -40,17 +40,17 @@ Finance and discipline, etc.
 
 Miscellaneous and supplementary
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Constitution, etc., of the Board
 
-SECOND SCHEDULE
+### Second Schedule
 
 Hospitals under the control and management of the Board
 
-THIRD SCHEDULE
+### Third Schedule
 
 Affiliations
 
@@ -60,13 +60,13 @@ An Act to establish a Management Board for the running of psychiatric hospitals 
 
 Establishment of the Board of Management, etc.
 
-1. Establishment of Psychiatric Hospitals Management Board
+## 1. Establishment of Psychiatric Hospitals Management Board
 
 (1) There is hereby established a board, by the name of the Psychiatric Hospitals Management Board (in this Act referred to as "the Board") to be responsible for the management of psychiatric hospitals specified in the Second Schedule to this Act for the purpose of providing specialist services in psychiatry and facilities for the training of psychiatric personnel at all levels.
 
 (2) The Board shall be a body corporate with perpetual succession and a common seal.
 
-2. Composition of the Board
+## 2. Composition of the Board
 
 (1) The Board shall consist of a chairman and the following other members, that is-
 
@@ -92,7 +92,7 @@ Establishment of the Board of Management, etc.
 
 (5) The provisions of the First Schedule to this Act shall have effect with respect to the constitution of the Board and other matters therein mentioned.
 
-3. Tenure of office of members
+## 3. Tenure of office of members
 
 (1) The chairman or any member of the Board other than an ex-officio member shall-
 
@@ -122,7 +122,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (3) Soon after the office of a member of the Board has become vacant, the authority by whom he was appointed shall appoint another person in his place in accordance with the provisions of this Act.
 
-4. Functions of the Board
+## 4. Functions of the Board
 
 (1) It shall be the duty of the Board--
 
@@ -138,7 +138,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (4) Subject to this Act, the Board shall have power to do anything which, in its opinion, is calculated to facilitate the carrying out of its functions under this Act.
 
-5. Secretary to the Board and other staff
+## 5. Secretary to the Board and other staff
 
 (1) There shall be appointed a secretary to the Board, who shall have such experience and qualifications as are appropriate for a person required to perform the functions conferred on the secretary by or under this Act.
 
@@ -150,7 +150,7 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (b) to pay its employees such remuneration and allowances as the Board may with the approval of the Minister determine.
 
-6. Composition of Management Committees of the various hospitals
+## 6. Composition of Management Committees of the various hospitals
 
 (1) There shall be established under the Management Board, Hospital Management Committees which shall exercise powers delegated by the Management Board thereto for the effective day-to-day administration of the various hospitals.
 
@@ -172,23 +172,23 @@ Provided that nothing in this paragraph shall be construed as entitling any pers
 
 (g) two persons from the local government area where the hospital is situated, to be appointed by the Minister for their interest in medical care or social welfare.
 
-7. Use of State government medical institutions by the Board
+## 7. Use of State government medical institutions by the Board
 
 Subject to the provisions of this section, the Minister may at the request of the Board arrange with the person in charge of any State government medical institution for the person aforesaid to make available to the Board such facilities at that institution as the Board may request.
 
-8. Powers of the Board in relation to expansion, staff, etc., of the hospitals
+## 8. Powers of the Board in relation to expansion, staff, etc., of the hospitals
 
 (1) The Board shall be responsible for laying down general policies and guidelines relating to major expansion of the hospitals and the provision of facilities for the training of medical students of the affiliate hospitals and it shall be the duty of the Board to execute such policies and to keep within such guidelines.
 
 (2) The Board shall have power of promotion, advancement, discipline and the determination of appointment of members of the staff of the hospitals.
 
-9. Power of Minister to give directions
+## 9. Power of Minister to give directions
 
 The Minister may give to the Board directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to exercise by the Board of its functions under this Act, and it shall be the duty of the Board to comply with the directions; but no direction shall be given which is inconsistent with the duties of the Board under this Act.
 
 Finance and discipline, etc.
 
-10. Financial provisions
+## 10. Financial provisions
 
 (1) The Board shall prepare and submit to the Minister, not later than the 31st day of December in each financial year, an estimate of its income and expenditure during the next succeeding financial year, and such estimates shall be submitted by the Minister for approval by the President.
 
@@ -200,13 +200,13 @@ Finance and discipline, etc.
 
 (b) to charge fees for any facilities provided by or by arrangement with the Board (including in particular the provision of tuition, treatment and accommodation).
 
-11. Affiliation of hospitals under the Board with teaching hospitals
+## 11. Affiliation of hospitals under the Board with teaching hospitals
 
 (1) For the purposes of interflow of knowledge, the hospitals under the management of the Board shall be affiliated with the teaching hospitals specified in the Third Schedule to this Act.
 
 (2) The affiliation provided for in subsection (1) of this section, shall not affect the independent status of the Boards of the teaching hospitals, and the Board established under this Act, but shall be confined to exchange of staff, experience in the areas of training and research, services and hospital facilities.
 
-12. Discipline of students
+## 12. Discipline of students
 
 (1) Subject to the provisions of this section, where it appears to the Board that any student of any of the hospitals has been guilty of misconduct, the Board may, without prejudice to any other disciplinary powers conferred on it by regulations, direct-
 
@@ -228,7 +228,7 @@ Finance and discipline, etc.
 
 (6) Nothing in this section shall affect the provisions of any enactment relating to the discipline of medical practitioners, pharmacists, midwives, nurses or members of any other profession or calling.
 
-13. Removal and discipline of clinical, administrative and technical staff
+## 13. Removal and discipline of clinical, administrative and technical staff
 
 (1) If it appears to the Board that there are reasons for believing that any person employed as a member of the clinical, administrative or technical staff of the hospitals, other than the Medical Directors, should be removed from his office or employment, the Board shall require the secretary to-
 
@@ -272,7 +272,7 @@ and if the Board, after considering the report of the investigating committee, i
 
 (7) Regulations made under subsection (6) of this section need not be published in the Federal Gazette but the Board shall bring them to the notice of all affected persons in such manner as it may from time to time determine.
 
-14. Discipline of junior staff
+## 14. Discipline of junior staff
 
 (1) If any junior staff is accused of misconduct or inefficiency, the Medical Director may suspend him for not more than three months and forthwith shall direct a committee -
 
@@ -346,9 +346,11 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the Psychiatric Hospitals Management Board Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 2 (5).]
+## First Schedule
+
+[Section 2 (5).]
 
 Constitution, etc., of the Board
 
@@ -398,7 +400,9 @@ Miscellaneous
 
 9. Any member, and any person holding office on a committee of the Board, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board, shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE [Section 1 (1 ).]
+## Second Schedule
+
+[Section 1 (1 ).]
 
 Hospitals under the control and management of the Board
 
@@ -408,7 +412,9 @@ Hospitals under the control and management of the Board
 
 3. The Psychiatric Hospital, Uselu, Benin City.
 
-THIRD SCHEDULE [Section 11 (1 ).]
+## Third Schedule
+
+[Section 11 (1 ).]
 
 Affiliations
 
@@ -416,25 +422,19 @@ Hospital
 
 Name of teaching hospital to which affiliated
 
-1.
-
-The Psychiatric Hospital, Yaba, Lagos
+1. The Psychiatric Hospital, Yaba, Lagos
 
 Lagos University Teaching Hospital, Lagos.
 
-2.
-
-The Psychiatric Hospital Aro, Abeokuta.
+2. The Psychiatric Hospital Aro, Abeokuta.
 
 University College Hospital, Ibadan.
 
-3.
-
-The Psychiatric Hospital Uselu, Benin
+3. The Psychiatric Hospital Uselu, Benin
 
 University of Benin Teaching Hospital, Benin City. City.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

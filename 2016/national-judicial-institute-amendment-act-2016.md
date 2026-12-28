@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act amends the National Judicial Institute Act, Cap. N55, Laws of the Federation of Nigeria, 2004 to specify the tenure of the office of the Administrator.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Section:
 
@@ -24,11 +24,11 @@ AN Act to amend the National Judicial Institute Act, Cap. N55, Laws of the Feder
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
-Amendment of Cap. N55 LFN 2004
+## Amendment of Cap. N55 LFN 2004
 
 1. The National Judicial Institute Act, Cap. N55, Laws of the Federation of Nigeria, 2004 (in this Act referred to as “the Principal Act”) is amended as set out in this Act.
 
-Amendment of section 5
+## Amendment of section 5
 
 2. Section 5 of the Principal Act is amended by substituting for subsection (4), a new subsection “(4)”
 
@@ -38,7 +38,7 @@ Amendment of section 5
 
 (b) may be appointed to a further of four years and no more.”
 
-Citation
+## Citation
 
 3. This Act may be cited as the National Judicial Institute (Amendment) Act, 2016.
 

@@ -4,7 +4,7 @@ CAP. N5 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -80,13 +80,13 @@ Staff of the Council
 
 Financial provisions
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Operating zones
 
@@ -96,17 +96,17 @@ An Act to establish the National Agricultural Seeds Council and for matters conn
 
 [23rd November, 1992] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment, etc., of the National Agricultural Seeds Council
+### Establishment, etc., of the National Agricultural Seeds Council
 
-1. Establishment of the National Agricultural Seed Council
+### 1. Establishment of the National Agricultural Seed Council
 
 (1) There is hereby established a Council to be known as the National Agricultural Seed Council (in this Act referred to as "the Council") which shall be charged with responsibility for the overall policy guidelines and monitoring of the development of the national seed system.
 
 (2) The Council shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Membership of the Council
+### 2. Membership of the Council
 
 (1) The Council shall consist of-
 
@@ -146,7 +146,7 @@ Establishment, etc., of the National Agricultural Seeds Council
 
 (4) The supplementary provisions set out in the First Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters specified therein.
 
-3. Functions of the Council
+### 3. Functions of the Council
 
 The functions of the Council shall be-
 
@@ -174,15 +174,15 @@ The functions of the Council shall be-
 
 (h) perform such other related functions as may be required of the Council, from time to time.
 
-4. Incentives to seed companies
+### 4. Incentives to seed companies
 
 As from the commencement of this Act, every company incorporated in Nigeria for the purposes specified in paragraph (g) of section 3 of this Act, shall enjoy such incentives as are granted by the Federal Government to an agricultural enterprise.
 
-### PART II
+## PART II
 
 National Seed Service Unit and other bodies of the Council, etc.
 
-5. Establishment of National Seed Service Unit and other bodies of the Council
+### 5. Establishment of National Seed Service Unit and other bodies of the Council
 
 (1) There are hereby established for the Council, the following bodies, that is-
 
@@ -200,7 +200,7 @@ and such other departments or bodies as the Council may, from time to time, deem
 
 (2) Each of the bodies referred to in subsection (1) of this section shall be headed by a director.
 
-6. National Seed Service Unit
+### 6. National Seed Service Unit
 
 (1) The National Seed Service Unit (in this Act referred to as "the Unit") shall have responsibility for-
 
@@ -220,7 +220,7 @@ and such other departments or bodies as the Council may, from time to time, deem
 
 (3) Any person or organisation registered under subsection (2) of this section may, subject to the provisions of the National Phytosanitary Regulations, import duty free into Nigeria for use in the crop varieties development research, variety breeding and other propagating biological materials.
 
-7. Crop Variety Registrations and Release Committee
+### 7. Crop Variety Registrations and Release Committee
 
 (1) The Crop Variety Registration and Release Committee shall have responsibility for making recommendations to the Council on matters relating to-
 
@@ -230,25 +230,25 @@ and such other departments or bodies as the Council may, from time to time, deem
 
 (2) A crop kind variety intended to be registered under this section may be required to undergo a minimum of two years of test to determine its adaptability to a particular geographical area.
 
-8. Seeds Standard Committee
+### 8. Seeds Standard Committee
 
 The Seeds Standard Committee shall have responsibility for making recommendations to the Council on matters relating to seed standard and procedure pertaining thereto.
 
-9. Seed Industry and Skill Development Committee
+### 9. Seed Industry and Skill Development Committee
 
 The Seed Industry and Skill Development Committee shall have responsibility for making recommendations to the Council on matters relating to the seed industry and skill development.
 
-10. Department of Training and Information
+### 10. Department of Training and Information
 
 The Department of Training Information and Seed Extension shall have responsibility for training and information dissemination purposes.
 
-11. Operating zones and zonal secretariats
+### 11. Operating zones and zonal secretariats
 
 (1) The Council shall have five operating zones and five zonal secretariats as listed in the Second Schedule to this Act.
 
 (2) Each zonal secretariat shall consist of a director and such professional and non-professional staff as can gainfully operate the zone.
 
-12. Seed certification
+### 12. Seed certification
 
 (1) Any person who sells, keeps for sale, offers to sell, barters or· otherwise supplies any seed of any notified kind or variety shall apply to the Unit for the grant of a certification for the purpose.
 
@@ -256,7 +256,7 @@ The Department of Training Information and Seed Extension shall have responsibil
 
 (3) On receipt of an application for the grant of a certification, the Unit may, after making such enquiry as it thinks fit and after satisfying itself that the seed to which the application relates is a progeny of a pedigree seed and conforms to the field and laboratory standards for the seed under this Act, grant a certificate in such form and on such conditions as may be prescribed.
 
-13. Revocation of certification
+### 13. Revocation of certification
 
 (1) The Unit may revoke any certification granted under this Act if it is satisfied that the certification was obtained by misrepresentation or that the holder of the certification has contravened any of the provisions of this Act or any regulations made thereunder.
 
@@ -270,7 +270,7 @@ Provided that the appellate authority may entertain an appeal after the expiry o
 
 (5) Every order of the appellant authority shall be final.
 
-14. Genetic identity
+### 14. Genetic identity
 
 (1) Every certification shall specify that the genetic identity of the released variety is preserved through the various stages of multiplication of the seed.
 
@@ -282,11 +282,11 @@ Provided that the appellate authority may entertain an appeal after the expiry o
 
 (c) certified seed.
 
-15. Recognition of seed certification agencies of foreign countries
+### 15. Recognition of seed certification agencies of foreign countries
 
 The Minister may by notification in the Gazette recognise any seed certification agency established in any foreign country for the purposes of this Act.
 
-16. Importation or exportation of seeds
+### 16. Importation or exportation of seeds
 
 (1) An application to export or import seeds of a notified kind or variety into Nigeria shall be made to the Unit and the appellant shall forward a copy of such application to the Plant Quarantine Service.
 
@@ -294,7 +294,7 @@ The Minister may by notification in the Gazette recognise any seed certification
 
 (3) Seed imported into Nigeria shall, in addition to identification as to their origin, be clearly labelled with analysis.
 
-17. Prohibition of sale of falsely labelled seeds, etc.
+### 17. Prohibition of sale of falsely labelled seeds, etc.
 
 (1) As from the commencement of this Act, no person shall sell, offer or expose for sale, falsely labelled, tagged or untagged seeds of a notified kind, variety or hybrid.
 
@@ -328,7 +328,7 @@ The Minister may by notification in the Gazette recognise any seed certification
 
 Provided that the name of the original variety is also stated on the label.
 
-19. Restrictions on export and import of seeds of notified kinds of varieties
+### 19. Restrictions on export and import of seeds of notified kinds of varieties
 
 No person shall for the purpose of sowing or planting by any person (including him self) export or import or cause to be exported or imported any seed of any notified kind or variety, unless-
 
@@ -336,11 +336,11 @@ No person shall for the purpose of sowing or planting by any person (including h
 
 (b) its container bears in the prescribed manner the mark or label for the correct particulars thereof specified for that seed under sections 14, 15 and 16 of this Act.;
 
-20. Damaging of registered names, etc.
+### 20. Damaging of registered names, etc.
 
 Unless with the prior approval of the Council, no person shall damage any registered name, trade mark or brand of variety.
 
-21. Classification of persons engaged in seed production
+### 21. Classification of persons engaged in seed production
 
 There shall be maintained a register of persons and organisations licensed to engage in seed production and marketing under the following classification, namely-
 
@@ -356,27 +356,27 @@ There shall be maintained a register of persons and organisations licensed to en
 
 (f) seeds dealer whether as wholesaler or not.
 
-22. Prohibition on processing, etc., of seeds for commercial purposes
+### 22. Prohibition on processing, etc., of seeds for commercial purposes
 
 (1) Subject to subsection (2) of this section, no person other than a person registered under this Act shall produce or be engaged in the production, processing and marketing of seeds for commercial purposes.
 
 (2) The provisions of this section shall not apply to a person growing and delivering seeds of any variety direct to another person without monetary consideration for use by that other person for sowing on the latter's own farm.
 
-23. Central Seed Laboratory
+### 23. Central Seed Laboratory
 
 (1) The Minister may by notification in the Gazette designate any laboratory as a central seed testing laboratory (in this Act referred to as "a seed laboratory") for the purpose of carrying out the functions entrusted to a seed laboratory by or under this Act.
 
 (2) A seed analyst shall, at a seed laboratory, carry out in the prescribed manner an analysis of seeds of a notified kind or variety.
 
-24. Registration of seeds or plant of land races, etc.
+### 24. Registration of seeds or plant of land races, etc.
 
 The Genetic Resources Unit or any other agency or body within the National Agency for Science and Engineering Infrastructure so designated by the Minister shall be responsible for the collection, maintenance and registration of seeds or plants of land races and the varieties and accession from such collectors shall be available to public and private agencies for research purposes.
 
-### PART III
+## PART III
 
 Appointment of seed inspector, etc.
 
-25. Seed inspector
+### 25. Seed inspector
 
 The Council may, by notification in the Gazette, appoint such persons as it thinks fit, having the prescribe qualifications, to be seed inspectors and define the areas within which they shall exercise jurisdiction.
 
@@ -404,7 +404,7 @@ Provided that the power to break-open the door shall be exercised only after the
 
 (3) Where a seed inspector takes any action under paragraph (a) of subsection (1) of this section, he shall, as far as possible, call not less than two persons to be present at the time when such action is taken and take their signatures on a memorandum to be prepared in the prescribed form and manner.
 
-27. Offences and penalties
+### 27. Offences and penalties
 
 (1) If any person-
 
@@ -438,7 +438,7 @@ Provided that nothing contained in this subsection shall render any such person 
 
 Nothing in this Act shall apply to any seed of any notified kind or variety grown by a person and delivered by him on his own premises direct to another person without any monetary consideration for being used by that person for the purpose of sowing or planting.
 
-### PART IV
+## PART IV
 
 Staff of the Council
 
@@ -462,7 +462,7 @@ There shall be appointed by the President, on the recommendation of the Minister
 
 (2) For the purposes of application of the provisions of the Pension Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation (not being the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Council and not by any other person or authority.
 
-### PART V
+## PART V
 
 Financial provisions
 
@@ -570,9 +570,11 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Agricultural Seeds Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 2 (4).]
+## First Schedule
+
+[Section 2 (4).]
 
 Supplementary provisions relating to the Council Proceedings of the Council
 
@@ -598,7 +600,9 @@ Committees
 
 (2) Any contract or instrument which if made or executed by a person not being a body corporate, would not be required to be under seal may be made or executed on behalf of the Council by any person generally or specially authorised to act for that purpose by the contract.
 
-SECOND SCHEDULE [Section II (2).]
+## Second Schedule
+
+[Section II (2).]
 
 Operating zones
 
@@ -614,7 +618,7 @@ Operating zones
 
 NATIONAL AGRICULTURAL SEEDS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

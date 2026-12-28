@@ -4,7 +4,7 @@ CAP. N128 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Nigerian Press Council.
 
@@ -84,17 +84,17 @@ ARRANGEMENT OF SECTIONS
 
 39. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Forms
 
-THIRD SCHEDULE
+### Third Schedule
 
 Oath
 
@@ -106,11 +106,11 @@ An Act to provide for the repeal of the Nigerian Media Council Act 1988 and esta
 
 [10th December, 1992] [Commencement.]
 
-1. Establishment of the Nigerian Press Council
+## 1. Establishment of the Nigerian Press Council
 
 There is hereby established a body to be known as the Nigerian Press Council (in this Act referred to as "the Council') which shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name.
 
-2. Composition of the Council
+## 2. Composition of the Council
 
 (1) The Council shall consist of a chairman and the following other members, that is-
 
@@ -142,7 +142,7 @@ There is hereby established a body to be known as the Nigerian Press Council (in
 
 (4) The supplementary provisions set out in the First Schedule to this Act shall have effect with respect to the tenure of office and proceedings of the Council and the other matters contained therein.
 
-3. Functions of the Council
+## 3. Functions of the Council
 
 The Council shall be charged with the duty of-
 
@@ -160,7 +160,7 @@ The Council shall be charged with the duty of-
 
 (g) ensuring the protection of the rights and privileges of journalists in the lawful performance of their professional duties.
 
-4. Appointment and functions of the Executive Secretary
+## 4. Appointment and functions of the Executive Secretary
 
 (1) There shall be appointed for the Council an executive secretary by the President, on the recommendation of the Minister.
 
@@ -180,7 +180,7 @@ The Council shall be charged with the duty of-
 
 (g) the executive secretary may be removed from office on the recommendation of the Minister for inability to discharge the functions of his office arising from infirmity of mind or body or from any other cause.
 
-5. Appointment of other staff
+## 5. Appointment of other staff
 
 (1) The Council may appoint other employees as it may consider necessary for the efficient performance of the Council's duties under this Act.
 
@@ -188,7 +188,7 @@ The Council shall be charged with the duty of-
 
 (3) In carrying out the functions for which the Council is established under this Act, the Council shall be autonomous and shall not be subject to the direction or control of any other authority or person except as provided in this Act.
 
-6. Service in the Council to be pensionable
+## 6. Service in the Council to be pensionable
 
 (1) Service in the Council shall be approved service for purpose of the Pensions Act.
 
@@ -198,15 +198,15 @@ The Council shall be charged with the duty of-
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Council other than any other person or authority.
 
-7. Remuneration of staff
+## 7. Remuneration of staff
 
 Without prejudice to the provisions of section 6 of this Act, the terms and conditions of service including terms and conditions as to remuneration, allowance, retirement and other benefits of the staff and other employees of the Council shall be as may be determined by the Council with the approval of the Minister.
 
-8. Power of the Council
+## 8. Power of the Council
 
 In carrying out the functions for which the Council is established under this Act, the Council shall be autonomous and shall not be subject to the direction or control of any other authority or person except as provided in this Act.
 
-9. Code of Conduct
+## 9. Code of Conduct
 
 (1) The Nigeria Union of Journalists shall provide a Code of Professional and Ethical Conduct to guide the press and journalists in the performance of their duties.
 
@@ -216,11 +216,11 @@ In carrying out the functions for which the Council is established under this Ac
 
 (4) The Council shall cause to be published in the Nigeria Press Council Journal, the Code of Professional and Ethical Conduct as approved under subsection (3) of this section which shall be binding on every journalist in Nigeria.
 
-10. Subscription to oath
+## 10. Subscription to oath
 
 Every member of the Council shall be required on assuming office, to subscribe to an oath that he shall faithfully and impartially and to the best of his ability, discharge his duties with respect to any inquiry conducted by the Council under this Act, and if the inquiry is not held in public, that he shall not divulge the proceedings, the vote or opinion of the members or any other matter relevant to the inquiry.
 
-11. Power of the Council to conduct inquiry into complaints, etc.
+## 11. Power of the Council to conduct inquiry into complaints, etc.
 
 (1) Subject to the provisions of this Act the Council shall, following complaints lodged before it by any person, have the power to-
 
@@ -238,23 +238,23 @@ Every member of the Council shall be required on assuming office, to subscribe t
 
 (2) Summons issued under subsection (1) (b) of this section shall be in the form set out in the Second Schedule to this Act and shall be served by such persons as the Council may direct.
 
-12. Power of the chairman to issue summons, etc.
+## 12. Power of the chairman to issue summons, etc.
 
 The chairman shall have power to issue on behalf of the Council all summons and appoint such number of interpreters as may be required under this Act, either before or during the inquiry until the final determination.
 
-13. Interpreter
+## 13. Interpreter
 
 Any interpreter appointed under section 12 of this Act shall before assuming office, subscribe before the Council, to the oath specified in the Third Schedule to this Act.
 
-14. Remuneration of witnesses and interpreters
+## 14. Remuneration of witnesses and interpreters
 
 Witnesses and interpreters and any other persons attending the inquiry at the request of the Council or upon summons, shall be paid such sums, allowances or expenses, as the case may be, as the Council may, from time to time, direct and such payments shall be defrayed from the funds of the Council.
 
-15. Indemnity of members
+## 15. Indemnity of members
 
 No member shall be liable for any act done or omitted to be done in the performance of his duties under or pursuant to this Act.
 
-16. Complaints to the Council
+## 16. Complaints to the Council
 
 (1) Any person aggrieved-
 
@@ -266,7 +266,7 @@ No member shall be liable for any act done or omitted to be done in the performa
 
 (2) If the Council is satisfied that the performance of the press is not consistent with the provisions of the Code of Professional and Ethical Conduct, the executive secretary shall, in accordance with such general directions as may be given by the Council, lay before the Council all complaints made under subsection (1) of this section.
 
-17. Power of the Council to direct publication of apology or correction and to reprimand, etc.
+## 17. Power of the Council to direct publication of apology or correction and to reprimand, etc.
 
 (1) Where, after inquiring into a complaint under section 16 of this Act, the Council is satisfied that-
 
@@ -292,7 +292,7 @@ No member shall be liable for any act done or omitted to be done in the performa
 
 (5) The Council may cause to be published in the Press Journal and in such other manner as the Council may deem fit the name of any journalist reprimanded by the Council under subsection (1) of this section.
 
-18. Publication of register and list of corrections
+## 18. Publication of register and list of corrections
 
 (1) It shall be the duty of the executive secretary to maintain a register of accredited journalists compiled by the Council in collaboration with the Nigeria Union of Journalists and the Nigerian Guild of Editors.
 
@@ -300,7 +300,7 @@ No member shall be liable for any act done or omitted to be done in the performa
 
 (3) Where in accordance with subsection (2) of this section a person is in any proceedings shown to have been or not to have been so registered at a particular date with the Council he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be or not be so registered.
 
-19. Registration as Journalist
+## 19. Registration as Journalist
 
 (1) Subject to rules made under this Act, a person shall be entitled to be fully registered under this Act if-
 
@@ -348,7 +348,7 @@ No member shall be liable for any act done or omitted to be done in the performa
 
 (4) When the Council gives a direction under subsection (2) of this section, it shall cause notice of the direction to be served on the person to whom it relates.
 
-21. Offences
+## 21. Offences
 
 (1) Any person, not being a registered journalist, who-
 
@@ -374,7 +374,7 @@ Provided that nothing in this subsection shall be construed as amounting to a de
 
 (b) in a Magistrate Court, he shall be liable to a fine of N3,000 and to an additional fine of N100 for each day during which the offence continues.
 
-22. Approval of qualifications and institutions
+## 22. Approval of qualifications and institutions
 
 (1) Subject to subsection (2) of this section, the Council may approve for the purpose of section 19 of this Act-
 
@@ -402,7 +402,7 @@ Provided that nothing in this subsection shall be construed as amounting to a de
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-23. Relationship with training institutions
+## 23. Relationship with training institutions
 
 (1) It shall be the duty of the Council to keep itself informed of the nature of-
 
@@ -422,7 +422,7 @@ Provided that the person shall not interfere with the giving of any instruction 
 
 (3) On receiving a report made in pursuance of this section of this Act the Council shall, as soon as may be, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates requesting that person to make representations to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-24. Certificate of experience
+## 24. Certificate of experience
 
 (1) A person who, after obtaining an approved qualification, satisfies the conditions specified in subsection (2) of this section shall be entitled to receive free of charge a certificate of experience in the prescribed form from the person in charge of the institution.
 
@@ -444,15 +444,15 @@ Provided that the person shall not interfere with the giving of any instruction 
 
 (5) The Minister may make regulations for the issuance of certificates of experience in respect of employment and institutions outside Nigeria.
 
-25. Power of the Council to publish names of journalists reprimanded
+## 25. Power of the Council to publish names of journalists reprimanded
 
 The Council may cause to be published in the Press Journal and in such other manner as the Council may deem fit the name of any journalist or person reprimanded by the Council in the exercise of its powers under this Act.
 
-26. Publication of journal by the Council
+## 26. Publication of journal by the Council
 
 The Council may publish its journal and books, to publicise its activities and the result of its findings on adjudication and such other matters which relate to the development of mass media in Nigeria.
 
-27. Qualification, etc., for appointment as editor
+## 27. Qualification, etc., for appointment as editor
 
 (1) A person shall be qualified for appointment as an editor if-
 
@@ -478,11 +478,11 @@ The Council may publish its journal and books, to publicise its activities and t
 
 (3) The Council shall, within six months after the end of each year to which the accounts relate, cause the accounts to be audited by auditors appointed by the Council from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-29. Annual reports
+## 29. Annual reports
 
 The Council shall submit to the Minister not later than 30 September in each year a report on its activities during the preceding year which shall include a copy of the audited accounts of the Council for that year and the Minister shall cause the report to be laid before the President.
 
-30. Documentation of newspapers, etc.
+## 30. Documentation of newspapers, etc.
 
 (1) An application for documentation with the Council of a newspaper, magazine or journal shall be made in such form as may be prescribed by the Council from time to time.
 
@@ -502,27 +502,27 @@ The Council shall submit to the Minister not later than 30 September in each yea
 
 (3) The Council shall, pursuant to the provisions of subsection (1) of this section, have power to charge such administrative fees as may be determined from time to time.
 
-31. Renewal of documentation
+## 31. Renewal of documentation
 
 (1) The Council shall document a newspaper, magazine or journal if it is satisfied that the requirements of section 30 of this Act have been met.
 
 (2) The documentation of a newspaper, magazine and journal under this Act shall be renewed every year.
 
-32. Register of documented newspapers, etc.
+## 32. Register of documented newspapers, etc.
 
 The Council shall cause to be established and maintained a register into which shall be entered the names and addresses of every newspaper, magazine or journal documented under this Act.
 
-33. Offences and penalties
+## 33. Offences and penalties
 
 (1) Any person who, without documentation with the Council, owns, publishes or prints a newspaper, magazine, or journal commits an offence and is liable on conviction to a fine of N250,000 or to imprisonment for a term not exceeding three years or to both such fine and imprisonment and to an additional fine of N5,000 for every day the offence continues.
 
 (2) Any news agent who circulates for sale any copy of a newspaper, magazine, or journal which is not documented in accordance with the provisions of this Act commits an offence and is liable on conviction to a fine of N50,000 or to imprisonment for a term not exceeding one year or to both such fine and imprisonment.
 
-34. Proof of evidence and documentation
+## 34. Proof of evidence and documentation
 
 A copy of an entry in or an extract from the register referred to in section 32 of this Act purporting to be duly issued by the Council or certified by any person appointed for that purpose by the Council shall be received in evidence unless the contrary is proved be presumed contents of the documentation.
 
-35. Submission of annual performance returns
+## 35. Submission of annual performance returns
 
 (1) The owner or publisher of a newspaper, magazine or journal, shall submit to the Council not later than sixty days after the end of each year, a return on the performance of the newspaper, magazine or journal, in such form as may be specified by the Council, from time to time, restating its mission statement and objectives, any change in its name or confirming if the newspaper, magazine or journal has abided by its mission statement and objectives and that the newspaper, magazine or journal has kept to the Code of Professional and Ethical Conduct in the discussion of issues of public interest.
 
@@ -538,7 +538,7 @@ A copy of an entry in or an extract from the register referred to in section 32 
 
 (2) Any owner or publisher required by notice to deliver or send a copy of the returns on performance who fails to deliver or send the annual returns is guilty of an offence and liable on conviction to a fine of N10,000 for every day on which the offence continues.
 
-37. Interpretation
+## 37. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -566,17 +566,19 @@ In this Act, unless the context otherwise requires-
 
 "radio and television" include electronic means of mass communication which share in the formation of public opinion.
 
-38. Repeal of Cap. 316 L.F.N. 1990
+## 38. Repeal of Cap. 316 L.F.N. 1990
 
 The Nigerian Media Council Act is hereby repealed.
 
-39. Short title
+## 39. Short title
 
 This Act may be cited as the Nigerian Press Council Act.
 
-SCHEDULE
+## Schedule
 
-FIRST SCHEDULE [Section 2 (4).]
+## First Schedule
+
+[Section 2 (4).]
 
 Supplementary provisions relating to the Council
 
@@ -618,7 +620,7 @@ Supplementary provisions relating to the Council
 
 9. Any member of the Council and person holding office on a committee of the Council who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council or committee thereof, shall forthwith disclose his interest to the Council and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 11 (2).]
 
@@ -652,7 +654,9 @@ or so soon thereafter to give evidence with respect to inquiry into the conduct 
 
 (b) ………………………………………………………………………………………………... (c) …………………………………………………………………………………………………... (d) …………………………………………………………………………………………………... (e) …………………………………………………………………………………………………...
 
-THIRD SCHEDULE [Section 13.]
+## Third Schedule
+
+[Section 13.]
 
 Oath
 
@@ -660,7 +664,7 @@ Oath
 
 do swear (or solemnly affirm or declare), that I will faithfully perform the duties entrusted to me and will truly translate or explain all documents entrusted to me for such purpose to the best of my ability, and I will not, except as authorised by the Council directly or indirectly reveal the contents of such documents as may be entrusted to me or the evidence given by witnesses which may have been interpreted by me. “
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

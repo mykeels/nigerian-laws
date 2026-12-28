@@ -4,153 +4,87 @@ CAP. O7 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-### Part I: Preliminary Section
+### Part I : Preliminary Section
 
-1.
+1. Short title and extent.
 
-Short title and extent.
+2. Interpretation.
 
-2.
+3. Power to grant permit to survey and oil pipeline licence.
 
-Interpretation.
+### Part II : Permit to Survey
 
-3.
+4. Entitlement of discoverer of commercial quantities of oil to a permit to survey.
 
-Power to grant permit to survey and oil pipeline licence.
+5. Effect of permit to survey.
 
-### Part II: Permit to Survey
+6. Notice before entry, damage, compensation, etc.
 
-4.
+### Part III : Oil Pipeline Licence
 
-Entitlement of discoverer of commercial quantities of oil to a permit to survey.
+7. Holder of permit entitled to oil pipeline licence.
 
-5.
+8. Application for licence and notice thereof.
 
-Effect of permit to survey.
+9. Notice of objection.
 
-6.
+10. Inquiry and report thereafter.
 
-Notice before entry, damage, compensation, etc.
+11. Rights and obligations of the holder of a licence.
 
-### Part III: Oil Pipeline Licence
+12. Power to impose restrictions on use of adjoining lands.
 
-7.
+13. Deviations.
 
-Holder of permit entitled to oil pipeline licence.
+14. Restrictions in respect of certain public facilities.
 
-8.
+15. Restrictions upon entry in respect of venerated land.
 
-Application for licence and notice thereof.
+16. Obligations in respect of accommodation works.
 
-9.
+17. Terms and conditions of licences.
 
-Notice of objection.
+18. Use of oil pipeline by a person other than the owner.
 
-10.
+### Part IV : Compensation
 
-Inquiry and report thereafter.
+19. Court having jurisdiction as to compensation.
 
-11.
+20. Basis of assessment of compensation.
 
-Rights and obligations of the holder of a licence.
-
-12.
-
-Power to impose restrictions on use of adjoining lands.
-
-13.
-
-Deviations.
-
-14.
-
-Restrictions in respect of certain public facilities.
-
-15.
-
-Restrictions upon entry in respect of venerated land.
-
-16.
-
-Obligations in respect of accommodation works.
-
-17.
-
-Terms and conditions of licences.
-
-18.
-
-Use of oil pipeline by a person other than the owner.
-
-### Part IV: Compensation
-
-19.
-
-Court having jurisdiction as to compensation.
-
-20.
-
-Basis of assessment of compensation.
-
-21.
-
-Compensation where native community interested.
+21. Compensation where native community interested.
 
 22.
 
 ### Parties in possession as owners to be deemed entitled to lands.
 
-23.
+23. Exoneration upon payment.
 
-Exoneration upon payment.
+### Part V : Miscellaneous
 
-### Part V: Miscellaneous
+24. Proceedings where possession of land withheld.
 
-24.
+25. Penalty for hindering the taking possession of lands, etc.
 
-Proceedings where possession of land withheld.
+26. Deviation when land required for public purpose.
 
-25.
+27. Effect of breach of terms or conditions.
 
-Penalty for hindering the taking possession of lands, etc.
+28. Disposal of pipeline and installations on termination of licence
 
-26.
+29. Sale of licence by court to be approved by Minister.
 
-Deviation when land required for public purpose.
+30. Effect of this Act upon other enactments.
 
-27.
+31. Fees.
 
-Effect of breach of terms or conditions.
+32. Offences by bodies corporate.
 
-28.
+33. Regulations.
 
-Disposal of pipeline and installations on termination of licence
-
-29.
-
-Sale of licence by court to be approved by Minister.
-
-30.
-
-Effect of this Act upon other enactments.
-
-31.
-
-Fees.
-
-32.
-
-Offences by bodies corporate.
-
-33.
-
-Regulations.
-
-34.
-
-Delegation of powers of Minister.
+34. Delegation of powers of Minister.
 
 Oil Pipelines Act
 
@@ -162,7 +96,7 @@ COMMENCEMENT
 
 4th day of October 1956
 
-### Part I
+## Part I
 
 Preliminary
 
@@ -184,7 +118,7 @@ Preliminary
 
 Provided that each licence shall be issued in respect of and authorise this construction, maintenance and operation of one pipeline only.
 
-### Part II.
+## Part II .
 
 Permit to Survey
 
@@ -222,7 +156,7 @@ and shall entitle the holder, with such persons, equipment or vehicles as afores
 
 (4) In the event of dispute as to the amount of compensation to be paid as to whether or to whom any compensation shall be paid the provision of Part IV of this Act shall apply.
 
-### Part III
+## Part III
 
 Oil Pipeline Licence
 
@@ -382,7 +316,7 @@ but requirements imposed for the purpose specified in paragraph (a) of this subs
 
 (9) TheMinister may by notice to the owner of a pipeline whose failure to comply with any such requirement as aforesaid continues after his conviction of a first offence under subsection (8) of this section revoke the licence of such owner.
 
-### Part IV
+## Part IV
 
 Compensation
 
@@ -426,7 +360,7 @@ Providedthat nothing contained in this subsection shall preclude the court award
 
 Providedthat where any person is in possession of any land affected by the provisions of this Act by virtue of any estate less than an estate of inheritance, or where any person is in possession thereof in any fiduciary or representative character, the compensation may be paid to such persons and in such proportions and instalments and after such notices as the court may direct.
 
-### Part V
+## Part V
 
 Miscellaneous
 

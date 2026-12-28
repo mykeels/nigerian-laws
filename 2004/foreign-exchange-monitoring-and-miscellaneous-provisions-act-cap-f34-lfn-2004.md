@@ -4,189 +4,109 @@ CAP. F34 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-### Part 1: Establishment of the Autonomous Foreign Exchange Market and dealings in the Market
+### Part 1 : Establishment of the Autonomous Foreign Exchange Market and dealings in the Market
 
-1.
+1. Establishment of the Autonomous Foreign Exchange Market.
 
-Establishment of the Autonomous Foreign Exchange Market.
+2. Instruments of transactions in the Market.
 
-2.
-
-Instruments of transactions in the Market.
-
-3.
-
-Non-disclosure of sources of imported foreign currency.
+3. Non-disclosure of sources of imported foreign currency.
 
 4
 
 Sources of foreign currency in the Market.
 
-5.
+5. Appointment of Authorised Dealers and Authorised Buyers.
 
-Appointment of Authorised Dealers and Authorised Buyers.
+6. Revocation of appointment as Authorised Dealer or Authorised Buyer.
 
-6.
+7. Transactions in the Market
 
-Revocation of appointment as Authorised Dealer or Authorised Buyer.
+8. Supervision and monitoring of the Market
 
-7.
+9. Rate in the Market.
 
-Transactions in the Market
+10. Transactions permitted in the Market.
 
-8.
+11. Transactions not permitted, etc.
 
-Supervision and monitoring of the Market
+12. Importation and exportation of foreign currencies.
 
-9.
+13. Repatriation of funds.
 
-Rate in the Market.
+14. Importation and exportation of the naira.
 
-10.
+15. Investment of foreign currencies and capital in enterprises or securities in Nigeria.
 
-Transactions permitted in the Market.
+16. Authorised Dealers to submit returns.
 
-11.
+### Part II : Operation of foreign currency domiciliary accounts
 
-Transactions not permitted, etc.
+17. Domiciliary accounts.
 
-12.
+18. Rate of interest.
 
-Importation and exportation of foreign currencies.
+19. Exporters to open account.
 
-13.
+20. Monitoring and supervision by the Central Bank
 
-Repatriation of funds.
+21. Importation and exportation of foreign currency in cash.
 
-14.
+22. Payment for certain goods
 
-Importation and exportation of the naira.
+23. Special surveillance of certain transactions.
 
-15.
+24. Preservation of records.
 
-Investment of foreign currencies and capital in enterprises or securities in Nigeria.
+25. Duty to report international transfer of funds.
 
-16.
+### Part III : Securities
 
-Authorised Dealers to submit returns.
+26. Dealing in Securities.
 
-### Part II: Operation of foreign currency domiciliary accounts
+### Part IV : Export of goods and services
 
-17.
+27. Export of goods and services.
 
-Domiciliary accounts.
-
-18.
-
-Rate of interest.
-
-19.
-
-Exporters to open account.
-
-20.
-
-Monitoring and supervision by the Central Bank
-
-21.
-
-Importation and exportation of foreign currency in cash.
-
-22.
-
-Payment for certain goods
-
-23.
-
-Special surveillance of certain transactions.
-
-24.
-
-Preservation of records.
-
-25.
-
-Duty to report international transfer of funds.
-
-### Part III: Securities
-
-26.
-
-Dealing in Securities.
-
-### Part IV: Export of goods and services
-
-27.
-
-Export of goods and services.
-
-### Part V: Collection of debts
+### Part V : Collection of debts
 
 28
 
 Duty to collect debts.
 
-### Part VI: Offences
+### Part VI : Offences
 
-29.
+29. Offences under Part I.
 
-Offences under Part I.
+30. Offences under Part II.
 
-30.
+31. Offences by bodies corporate.
 
-Offences under Part II.
+### Part VII : Miscellaneous
 
-31.
+32. Blocked accounts.
 
-Offences by bodies corporate.
+33. Directives by the Minister.
 
-### Part VII: Miscellaneous
+34. Jurisdiction.
 
-32.
+35. Application to the State.
 
-Blocked accounts.
+36. Extent of this Act.
 
-33.
+37. Modification of existing legislation.
 
-Directives by the Minister.
+38. Repeals and savings.
 
-34.
+39. Transitional provisions.
 
-Jurisdiction.
+40. Regulations.
 
-35.
+41. Interpretation.
 
-Application to the State.
-
-36.
-
-Extent of this Act.
-
-37.
-
-Modification of existing legislation.
-
-38.
-
-Repeals and savings.
-
-39.
-
-Transitional provisions.
-
-40.
-
-Regulations.
-
-41.
-
-Interpretation.
-
-42.
-
-Short title.
+42. Short title.
 
 Foreign Exchange (Monitoring and Miscellaneous Provisions) Act
 
@@ -194,7 +114,7 @@ An Act to establish an Autonomous Foreign Exchange Market and to provide for the
 
 16th January, 1995
 
-### Part I: Establishment of the Autonomous Foreign Exchange Market and dealings in the Market
+## Part I : Establishment of the Autonomous Foreign Exchange Market and dealings in the Market
 
 1. (1) There is hereby established an Autonomous Foreign Exchange Market (in this Act referred to as “the Market”) where transactions in foreign exchange shall be conducted in accordance with the provisions of this Act.
 
@@ -314,7 +234,7 @@ An Act to establish an Autonomous Foreign Exchange Market and to provide for the
 
 (3) An Authorised Dealer or Authorised Buyer which contravenes the provisions of subsection (1) of this section, by failing, neglecting or refusing to submit the returns, is guilty of an offence and liable on conviction to be dealt with as provided in the Central Bank of Nigeria Act and the Banks and Other Financial Institutions Act as if it had contravened the provisions of those Acts relating to the submission of returns.
 
-### Part II: Operation of Foreign Currency Domiciliary Accounts
+## Part II : Operation of Foreign Currency Domiciliary Accounts
 
 17. (1) Anyperson may open, maintain and operate a domiciliary account designated in foreign currency with an Authorised Dealer.
 
@@ -360,7 +280,7 @@ An Act to establish an Autonomous Foreign Exchange Market and to provide for the
 
 25. For the purpose of determining and monitoring the flow of foreign currencies into Nigeria, an Authorised Dealer shall, notwithstanding any other requirement contained in any enactment or law, notify the Central Bank of any cash transfer to or from a foreign country of a sum greater than US $10,000 or its equivalent and the Central Bank shall furnish thereon returns to the Minister on a quarterly basis.
 
-### Part III: Securities
+## Part III : Securities
 
 26. (1) A person,whether—
 
@@ -372,7 +292,7 @@ may deal in, invest in, acquire or dispose of, create or transfer any interest i
 
 (2) A person may invest in securities traded on the Nigerian capital market or by private placements in Nigeria.
 
-### Part IV: Export of goods and services
+## Part IV : Export of goods and services
 
 27. A person may export goods or services from Nigeria if—
 
@@ -382,7 +302,7 @@ may deal in, invest in, acquire or dispose of, create or transfer any interest i
 
 (c) the amount of the payment made or to be made is such as to represent a fair return for the goods or services.
 
-### Part V: Collection of debts
+## Part V : Collection of debts
 
 28. (1) Exceptwith the permission of the Minister, no agency of the Government authorised to receive any foreign currency or to receive from a person resident outside Nigeria a payment in naira, shall do or refrain from doing any act with intent to secure or do any act which involves, or which is in association with, or is preparatory to any transactionsecuring—
 
@@ -394,7 +314,7 @@ may deal in, invest in, acquire or dispose of, create or transfer any interest i
 
 (3) The Minister may direct the assignment to the Accountant-General for the Federation the right to demand and receive the foreign currency or payment.
 
-### Part VI: Offences
+## Part VI : Offences
 
 29. (1) In relation to Part I of this Act, a person, who—
 
@@ -454,7 +374,7 @@ is guilty of an offence under this Act.
 
 31. Where an offence under this Act has been committed by a body corporate, every person who, at the time of the commission of the offence was a proprietor, director, manager, secretary or other similar officer of the body corporate, who was purporting to act in such capacity, shall be deemed to be guilty of that offence and liable to be punished as specified in this Part of this Act, unless he proves that the offence was committed without his consent or connivance and that he had exercised all such diligence as he ought to have exercised having regard to the nature of his functions in that capacity.
 
-### Part VII: Miscellaneous
+## Part VII : Miscellaneous
 
 32. (1) Where there is a seizure of foreign currency for any reason connected with the contravention of this Act, the foreign currency shall be lodged in a blocked account with the Central Bank.
 

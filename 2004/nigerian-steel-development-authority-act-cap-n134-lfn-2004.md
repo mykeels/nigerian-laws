@@ -4,55 +4,31 @@ CAP. N134 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-1.
+1. Establishment of the Authority.
 
-Establishment of the Authority.
+2. Responsibilities and functions of the Authority.
 
-2.
+3. Powers of the Authority
 
-Responsibilities and functions of the Authority.
+4. The chief executive and the secretary
 
-3.
+5. Staff generally
 
-Powers of the Authority
+6. Application of section 2 of Cap. S 12
 
-4.
+7. Financial provisions.
 
-The chief executive and the secretary
+8. Annual report.
 
-5.
+9. Compulsory acquisition of land.
 
-Staff generally
+10. Protection of Authority's land
 
-6.
+11. Interpretation
 
-Application of section 2 of Cap. S 12
-
-7.
-
-Financial provisions.
-
-8.
-
-Annual report.
-
-9.
-
-Compulsory acquisition of land.
-
-10.
-
-Protection of Authority's land
-
-11.
-
-Interpretation
-
-12.
-
-Short title
+12. Short title
 
 SCHEDULE: Supplementary provisions relating to the Authority
 
@@ -62,13 +38,13 @@ An Act to establish the Nigerian Steel Development Authority as a statutory corp
 
 [14th April, 1971] [Commencement.]
 
-1. Establishment of the Authority
+## 1. Establishment of the Authority
 
 (1) There shall be established a body by the name of the Nigerian Steel Development Authority, which shall be a body corporate with perpetual succession and a common seal.
 
 (2) The Schedule to this Act shall have effect with respect to the membership and procedure of the Authority and the other matters there mentioned.
 
-2. Responsibilities and functions of the Authority
+## 2. Responsibilities and functions of the Authority
 
 (1) Subject to and in accordance with this Act, the Authority shall be charged with the responsibility for-
 
@@ -106,7 +82,7 @@ An Act to establish the Nigerian Steel Development Authority as a statutory corp
 
 (m) carry on all such other activities as are necessary or expedient for the discharge of its responsibilities under subsection (1) of this section.
 
-3. Powers of the Authority
+## 3. Powers of the Authority
 
 (1) Subject to subsection (2) of this section, the Authority shall have power to do anything which in its opinion is calculated to facilitate the carrying on of its activities, including and without prejudice to the generality of the foregoing the power to-
 
@@ -118,7 +94,7 @@ An Act to establish the Nigerian Steel Development Authority as a statutory corp
 
 (2) Except with the general or special approval of the Minister, the Authority shall not have power to borrow money or dispose of any property (including land vested in the Authority pursuant to section 9 of this Act).
 
-4. The chief executive and the secretary
+## 4. The chief executive and the secretary
 
 (1) There shall be a general manager of the Authority who shall be the chief executive and shall be responsible for the day-to-day running of the Authority's iron and steel plants and their associated services and the day-to-day conduct of the Authority's activities.
 
@@ -130,7 +106,7 @@ An Act to establish the Nigerian Steel Development Authority as a statutory corp
 
 (3) There shall be a secretary to the Authority who shall be an officer but not a member of the Authority and shall keep the Authority's records and conduct its correspondence and perform such other duties of a clerical and secretarial nature as the Authority may, from time to time, direct and require.
 
-5. Staff generally
+## 5. Staff generally
 
 (1) Subject to this Act, the Authority may appoint such persons as members of its staff as it considers necessary and may approve conditions of service, including provision for the payment of pension: Provided that no pensions scheme shall be put into operation without the prior approval in writing of the Minister responsible for pensions.
 
@@ -146,7 +122,7 @@ An Act to establish the Nigerian Steel Development Authority as a statutory corp
 
 (b) that Act shall have effect as if that person's subsequent service with the Authority were service in the civil service of the Federation.
 
-6. Application of section 2 of Cap. S12
+## 6. Application of section 2 of Cap. S12
 
 Section 2 of the Statutory Corporations, etc. (Special Provisions) Act shall apply in relation to the Authority as if the Authority were a corporation affected by that Act so, however, that in the application of that section-
 
@@ -154,7 +130,7 @@ Section 2 of the Statutory Corporations, etc. (Special Provisions) Act shall app
 
 (b) references to appointments shall be construed as excluding references to the appointment of ex-officio membersof the Authority or their deputies.
 
-7. Financial provisions
+## 7. Financial provisions
 
 (1) There may be made to the Authority out of moneys provided by the Federal Government payments for the purposes of this Act, either by way of grant or by way of loan or both, of such amounts and on such terms as may be approved by the Minister; and the funds of the Authority shall consist of any payments so made and of all other moneys received by the Authority in the course of its activities under this Act.
 
@@ -166,7 +142,7 @@ Section 2 of the Statutory Corporations, etc. (Special Provisions) Act shall app
 
 (5) With the approval of the President, the Minister may issue to the Authority directives as to the disposal of surplus funds, and subject to any such directives the Authority may invest its funds and maintain a general financial reserve.
 
-8. Annual report
+## 8. Annual report
 
 (1) The Authority shall prepare and submit to the Minister not later than 30 June in each financial year a report in such form as the Minister may direct on the activities of the Authority during the immediately preceding financial year, and shall include in the report a copy of the audited accounts of the Authority for that year and of the auditor's report on the accounts.
 
@@ -174,7 +150,7 @@ Section 2 of the Statutory Corporations, etc. (Special Provisions) Act shall app
 
 (3) The Minister, if he thinks fit, may modify the requirements of subsections (1) and (2) of this section in respect of the financial year during which the Authority is established and the immediately preceding financial year.
 
-9. Compulsory acquisition of land
+## 9. Compulsory acquisition of land
 
 (1) Whenever there is any hindrance to the acquisition by the Authority of any land required for any purpose of the Authority under this Act (including any failure by the Authority to reach agreement as to the amount to be paid in respect of the acquisition), the Minister, on the application of the Authority and after such enquiry as he may think fit, may declare that the land is required for the service of the Authority.
 
@@ -196,7 +172,7 @@ Section 2 of the Statutory Corporations, etc. (Special Provisions) Act shall app
 
 (c) signed by the chief executive of the Authority, shall be a sufficient description of the land for the purpose of an application under that subsection.
 
-10. Protection of Authority's land
+## 10. Protection of Authority's land
 
 (1) Land vested in the Authority shall not be liable to be acquired compulsorily under any enactment; and notwithstanding anything in any other enactment, no mining operations shall be carried on in or under any land vested in the Authority or any land over which the Authority is entitled to rights of support for the benefit of land so vested except with the prior consent in writing of the Minister or the Authority.
 
@@ -208,7 +184,7 @@ Section 2 of the Statutory Corporations, etc. (Special Provisions) Act shall app
 
 (3) This section binds the State for the purposes of section 9 of the Interpretation Act.
 
-11. Interpretation
+## 11. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -220,11 +196,13 @@ In this Act, unless the context otherwise requires-
 
 "plants" includes machinery, buildings, furniture, fixtures and other equipment.
 
-12. Short title
+## 12. Short title
 
 This Act may be cited as the Nigerian Steel Development Authority Act
 
-SCHEDULE [Section 1 (2).]
+## Schedule
+
+[Section 1 (2).]
 
 Supplementary provisions relating to the Authority Members
 
@@ -290,7 +268,7 @@ Miscellaneous
 
 14. Any member of the Authority or a committee thereof who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Authority or committee shall forthwith disclose his interest to the Authority or committee and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

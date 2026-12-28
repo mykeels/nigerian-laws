@@ -4,7 +4,7 @@ CAP. I18 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Power to raise loans in Nigeria for development.
 
@@ -16,7 +16,7 @@ An Act to authorise the raising of development loans in Nigeria and for purposes
 
 [12th May, 1962] [Commencement.]
 
-1. Power to raise loans in Nigeria for development
+## 1. Power to raise loans in Nigeria for development
 
 (1) The Minister of the Government of the Federation charged with responsibility for finance may, in any manner authorised by the Local Loans (Registered Stocks and Securities) Act or the Government Promissory Notes Act, raise loans in Nigeria, the proceeds of which after deducting expenses in raising the loans, shall be paid to the Development Fund mentioned in the Finance (Control and Management) Act, and, notwithstanding the provisions of that Act relating to the purposes for which the fund may be used, but subject to the other provisions of that Act, shall be applied for both or either of the following purposes, that is to say −
 
@@ -30,13 +30,13 @@ An Act to authorise the raising of development loans in Nigeria and for purposes
 
 (3) In this section, "the development programme" means the Development Programme, 1962 to 1968, of the Government of the Federation set out in Sessional Paper No. 1 of 1962, with such modifications (either by way of addition, deletions or alterations) as may from time to time be set out in any subsequent Sessional Paper relating to the programme.
 
-2. Short title
+## 2. Short title
 
 This Act may be cited as the Internal Loans Act.
 
 INTERNAL LOANS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

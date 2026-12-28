@@ -4,7 +4,7 @@ CAP. N82 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -46,7 +46,7 @@ Financial provisions
 
 Miscellaneous and supplementary provisions
 
-SCHEDULE
+### Schedule
 
 Proceedings of the Board
 
@@ -58,11 +58,11 @@ An Act to establish the National War College to serve as a high level centre for
 
 [15th December, 1997] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the National War College, etc.
+### Establishment of the National War College, etc.
 
-1. Establishment of the National War College
+### 1. Establishment of the National War College
 
 (1) There is hereby established a body to be known as the National War College (in this Act referred to as "the College") which shall have the functions assigned to it by this Act.
 
@@ -74,7 +74,7 @@ Establishment of the National War College, etc.
 
 (c) may sue or be sued in its corporate name.
 
-2. Governing Board of the College
+### 2. Governing Board of the College
 
 (1) The government of the College and the direction of its affairs shall vest in the Board or Governors of the College (in this Act referred to as "the Board").
 
@@ -92,7 +92,7 @@ Establishment of the National War College, etc.
 
 (4) The decisions of the Board, on all matters pertaining to training, assessment, certification, award of fellowships and withdrawal of participants shall be final.
 
-3. Membership of the Board
+### 3. Membership of the Board
 
 The Board shall consist of-
 
@@ -112,7 +112,7 @@ The Board shall consist of-
 
 (2) The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters mentioned therein.
 
-4. Objectives and functions of the College
+### 4. Objectives and functions of the College
 
 (1) The objectives of the College shall be to serve as a high level centre where senior military personnel and selected civilians who are policy initiators and executors drawn from related strategic Ministries can reflect and exchange ideas on defence policy, military operations, strategy and geo-politics.
 
@@ -134,7 +134,7 @@ The Board shall consist of-
 
 (h) promote or undertake any other activity which, in the opinion of the Board, is calculated to help achieve the objectives of the College.
 
-5. Centre for Peace Research and Conflict Resolution
+### 5. Centre for Peace Research and Conflict Resolution
 
 (1) There is hereby established for the College a Centre for Peace Research and Conflict Resolution (in this Act referred to as "the Centre") which shall be charged with responsibility for conducting research into all facets of peace and proffer solutions to conflicts at both national and international levels.
 
@@ -152,11 +152,11 @@ The Board shall consist of-
 
 (f) promote or undertake such other activities which in the opinion of the Board are necessary or expedient for the purposes of achieving the objectives of the Centre.
 
-6. Repeal of 1993 No. 83
+### 6. Repeal of 1993 No. 83
 
 The International Training Institute Act is hereby consequentially repealed.
 
-7. Savings and transfer of liabilities, staff, etc.
+### 7. Savings and transfer of liabilities, staff, etc.
 
 (1) Accordingly, the statutory functions, rights, interests, obligations and liabilities of the Institute existing before the commencement of this Act under the enactment repealed by section 6 of this Act under any contract or instrument or in law or in equity apart from any contract or instrument shall, by virtue of this Act, be deemed to have been assigned to and vested in the Centre established by section 5 of this Act.
 
@@ -170,15 +170,15 @@ The International Training Institute Act is hereby consequentially repealed.
 
 (6) Any person who immediately before the coming into force of this Act is the holder of any office in the Institute existing before the commencement of this Act shall on the commencement of this Act, continue in office and be deemed to have been appointed to his office by the Centre established by this Act unless the authority by which the person was appointed terminates the appointment.
 
-8. Provision of library facilities
+### 8. Provision of library facilities
 
 The College shall establish and maintain a library comprising such books, records, reports and other publications as may be directed by the Board for the advancement of knowledge in the areas of work undertaken by it, for research purposes and for other purposes connected with the functions conferred on the College by or in pursuance of this Act.
 
-### PART II
+## PART II
 
 Staff of the College, etc.
 
-9. Appointment of the Commandant
+### 9. Appointment of the Commandant
 
 (1) There shall be appointed for the College an officer to be known as the Commandant whose appointment and removal from office shall be in accordance with military posting, and who shall be responsible to the Board for-
 
@@ -218,7 +218,7 @@ Provided that nothing in this Act shall be deemed to preclude the Armed Forces f
 
 (6) The post of the Commandant shall be rotated among the three services of the Armed Forces.
 
-10. Appointment of Deputy Commandant and College Secretary of the College
+### 10. Appointment of Deputy Commandant and College Secretary of the College
 
 (1) There shall be appointed for the College, by the Chief of Defence Staff, the following officers of the College, a Deputy Commandant and a Director of Studies whose appointment and removal from office shall be in accordance with military posting.
 
@@ -250,7 +250,7 @@ Provided that nothing in this Act shall be deemed to preclude the Armed Forces f
 
 (ii) the finances of the College.
 
-11. Appointment of Provost and Directors of the College
+### 11. Appointment of Provost and Directors of the College
 
 (1) There shall be appointed for the College by the Board the following officers-
 
@@ -274,7 +274,7 @@ Provided that nothing in this Act shall be deemed to preclude the Armed Forces f
 
 (b) responsible to the Commandant for the day-to-day running and administration of the Centre.
 
-12. Service in the College to be pensionable
+### 12. Service in the College to be pensionable
 
 (1) Notwithstanding the provisions of Pensions Act it is hereby declared that the service in the College or the Centre established by section 5 of this Act shall be approved service for the purpose of that Act and, accordingly, officers and other persons employed in the College or the Centre shall in respect of their service in the College or the Centre be entitled to pensions, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the public service of the Federation, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
@@ -318,7 +318,7 @@ Financial provisions
 
 (3) The accounts of the College shall be audited as soon as directed, or within six months after the end of each financial year by auditors appointed from the list of qualified auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation by the Board and the fees of the auditors and expenses for the audit generally shall be paid from funds of the College.
 
-### PART IV
+## PART IV
 
 Miscellaneous and supplementary provisions
 
@@ -360,7 +360,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National War College Act.
 
-SCHEDULE [Section 3 (2).]
+## Schedule
+
+[Section 3 (2).]
 
 Proceedings of the Board
 
@@ -382,7 +384,7 @@ Proceedings of the Board
 
 4. The fixing of the seal of the College shall be authenticated by the signature of the chairman or some other member authorised generally or specially by the Board for that purpose.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

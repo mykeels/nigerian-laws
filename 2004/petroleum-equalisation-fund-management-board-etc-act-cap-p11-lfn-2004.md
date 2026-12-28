@@ -4,7 +4,7 @@ CAP. P11 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Fund.
 
@@ -34,7 +34,7 @@ ARRANGEMENT OF SECTIONS
 
 14. Short title.
 
-SCHEDULE
+### Schedule
 
 Composition, etc., of the Petroleum Equalisation Fund Management Board
 
@@ -44,7 +44,7 @@ An Act to establish the Petroleum Equalisation Fund which is to be applied for t
 
 [15th October, 1975] [Commencement.]
 
-1. Establishment of the Fund
+## 1. Establishment of the Fund
 
 There is hereby established a Fund to be known as the Petroleum Equalisation Fund (in this Act referred to as "the Fund") into which shall be paid-
 
@@ -52,11 +52,11 @@ There is hereby established a Fund to be known as the Petroleum Equalisation Fun
 
 (b) such sums as may be provided for that purpose by the Federal Government.
 
-2. Utilisation of the Fund
+## 2. Utilisation of the Fund
 
 The Fund shall be utilised for the reimbursement of oil marketing companies for any loss sustained by them solely and exclusively as a result of the sale by them of petroleum products at uniform prices throughout Nigeria being prices fixed by the Minister pursuant to section 6 (1) of the Petroleum Act.
 
-3. Establishment, etc., of Petroleum Equalisation Fund Management Board
+## 3. Establishment, etc., of Petroleum Equalisation Fund Management Board
 
 (1) There shall be, for the purpose of administering the Fund in accordance with the provisions of this Act, a body to be known as the Petroleum Equalisation Fund Management Board (in this Act referred to as "the Board").
 
@@ -70,7 +70,7 @@ The Fund shall be utilised for the reimbursement of oil marketing companies for 
 
 (4) The provisions of the Schedule to this Act shall have effect with respect to the composition of the Board and the other matters contained therein.
 
-4. Secretary
+## 4. Secretary
 
 (1) The Board shall, from time to time, appoint a fit person to be called the secretary of the Petroleum Equalisation Fund Management Board.
 
@@ -88,11 +88,11 @@ The Fund shall be utilised for the reimbursement of oil marketing companies for 
 
 (3) The Board may also, from time to time, appoint as employees of the Board such number of persons as may be necessary for the administration of this Act, who shall be subject to the general control of the secretary and who shall perform such duties as the secretary may direct.
 
-5. Calculation of surplus revenue recoverable
+## 5. Calculation of surplus revenue recoverable
 
 The net surplus revenue recoverable from an oil marketing company under this Act shall be calculated by reference to the volume of the affected products sold on zonal basis and to the amount by which the uniform prices at which the products were sold exceeded, or were less than, the prices of those products prevailing immediately before the fixing of the uniform prices of the products.
 
-6. Prescribed dates for payment and penalty for non-payment
+## 6. Prescribed dates for payment and penalty for non-payment
 
 (1) The Board shall, from time to time, by notice served by registered post on the oil marketing company concerned, specify the date on which any net surplus revenue due from that oil marketing company shall be paid to the Board.
 
@@ -100,7 +100,7 @@ The net surplus revenue recoverable from an oil marketing company under this Act
 
 (3) The Board may, if it thinks fit, remit in whole or in part any penalty imposed under this section.
 
-7. Accounts and audit
+## 7. Accounts and audit
 
 (1) The Board shall keep proper accounts and proper records in relation thereto and shall prepare in respect of each financial year a statement of accounts in such form as the Minister may direct.
 
@@ -108,7 +108,7 @@ The net surplus revenue recoverable from an oil marketing company under this Act
 
 (3) The auditors shall on the completion of the audit of the accounts of each financial year prepare and submit to the Board a report setting out their observations and recommendations on all aspects of the accounts of the Board; and the Board shall forward a copy of the report to the Minister.
 
-8. Proceedings to recover unpaid net surplus revenue
+## 8. Proceedings to recover unpaid net surplus revenue
 
 (1) Notwithstanding any other provision of this Act, any net surplus revenue payable by an oil marketing company pursuant to this Act shall be recoverable by action as a debt owing to the Board at any time within six years from the date when payment of the sum became due.
 
@@ -116,15 +116,15 @@ The net surplus revenue recoverable from an oil marketing company under this Act
 
 (3) For the purposes of this section, the expression "net surplus revenue" includes any penalty payable or imposed for non-payment or for late payment, as the case may be.
 
-9. Certificate as evidence
+## 9. Certificate as evidence
 
 A copy of an entry in the accounts of the Board or other extract from the records of the Board shall, when certified by the secretary, be received in all courts as prima facie evidence of the truth of the contents thereof and, as the case may be, of the debt to the Board of any oil marketing company.
 
-10. Returns
+## 10. Returns
 
 The secretary may, with the approval of the Board, require any oil marketing company to furnish such returns and keep such records and produce them for examination by, or on behalf of, the secretary as appear to the secretary to be necessary for the carrying out of his functions under this Act.
 
-11. Offences and penalties
+## 11. Offences and penalties
 
 (1) Any person who fails to comply with any requirement made by the secretary under section 10 of this Act, shall be guilty of an offence and liable on conviction to a fine ofN50,000.
 
@@ -138,11 +138,11 @@ shall be guilty of an offence and liable on conviction to a tine of N50,000 or t
 
 (3) Where an offence under this Act committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary or other similar officer of the body corporate (or any person purporting to act in any such capacity) he, as well as the body corporate, shall be deemed to be guilty of the offence and may be proceeded against and punished accordingly.
 
-12. Regulations
+## 12. Regulations
 
 The Minister may, with the approval of the President, make regulations generally for the purposes of this Act.
 
-13. Interpretation
+## 13. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -158,11 +158,13 @@ In this Act, unless the context otherwise requires-
 
 "secretary" means the secretary of the Board appointed pursuant to section 4 of this Act.
 
-14. Short title
+## 14. Short title
 
 This Act may be cited as the Petroleum Equalisation Fund (Management Board, etc.) Act.
 
-SCHEDULE [Section 3 (4).]
+## Schedule
+
+[Section 3 (4).]
 
 Composition, etc., of the Petroleum Equalisation Fund Management Board 1. The Board shall consist of the following members, that is to say-
 
@@ -208,7 +210,7 @@ Composition, etc., of the Petroleum Equalisation Fund Management Board 1. The Bo
 
 9. Any member of the Board who has a personal interest in any matter to be considered by the Board or in any contract or arrangement entered into or proposed to be entered into by the Board shall forthwith disclose his interest to the Board and shall not vote on any question relating to such matter, contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

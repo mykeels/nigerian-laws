@@ -107,6 +107,7 @@ Preliminary
 1. This Act may be cited as the Oil Pipelines Act and shall apply Federation.
 
 2. In this Act, unless the context otherwise requires
+
 - "licence" means an oil pipeline licence granted under the provision of this Act;
 - "Minister" means the Minister for the time being charged with responsibility for matters incidental to oilfields and oil mining;
 - "oil pipeline" has the meaning given to it in section 11 (2) of this Act.
@@ -117,13 +118,14 @@ Preliminary
 
 Provided that each licence shall be issued in respect of and authorise this construction, maintenance and operation of one pipeline only.
 
-**Part II - Permit to Survey**
+## Part II - Permit to Survey
 
 4. (1) Any person may make an application to the Minister in accordance with the provisions of this Act and of any regulations made there under for the grant of a permit to survey the route for an oil pipeline for the transport of mineral oil, natural gas, or any product of such oil or such gas to any point of destination to which such person requires such oil, gas or product to be transported for any purpose connected with petroleum trade or operations.
 
 (2) Every application for a permit to survey shall specify the approximate route or alternative routes proposed.
 
 (3) The Minister may
+
 - grant the permit to survey on payment of the fees require of this Act to be paid by the applicant on the submission of the application and;
 - on grant of the permit to survey respectively; or for reasons which to him appear sufficient, refuse to grant the permit to survey.
 
@@ -139,9 +141,9 @@ The Minister may, upon application by the holder of a permit to survey, vary the
 
 6. Except with the previous consent of the owner or occupier no person shall under the authority of section 5 of this Act enter any building or upon any enclosed court or garden attached to any building, without having given the owner or occupier at least fourteen days' notice of his intention to do so, nor enter upon any cultivated land without without having given such notice to the owners or occupiers thereof or having affixed some prominent position upon such land. No person shall under the authority of section 5 of this Act enter any of the lands described in section 15 of this Act except with the prior assent of the owners or occupiers or persons in charge of such lands. The holder of a permit to survey acting under the authority of section 5 of this Act shall take all reasonable steps to avoid unnecessary damage to any land entered upon and any buildings, crops or profitable trees thereon, shall make compensation to the owners or occupiers for any damage done under such authority and not made good. In the event of dispute as to the amount of compensation to be paid as to whether or to whom any compensation shall be paid the provision of Part IV of this Act shall apply.
 
-**Part III**
+## Part III
 
-**Oil Pipeline Licence**
+### Oil Pipeline Licence
 
 7. (1) The holder of a permit to survey may make an application to the Minister in accordance with the Provisions of this Act and of any regulations made thereunder for the grant of an oil pipeline licence in respect of any oil pipeline the survey of the route for which has been completed by the applicant.
 

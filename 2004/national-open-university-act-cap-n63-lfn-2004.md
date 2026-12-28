@@ -4,7 +4,7 @@ CAP. N63 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Constitution and objects of the University and its constituent bodies
 
@@ -74,7 +74,7 @@ An Act to provide for the establishment of the National Open University and for 
 
 Constitution and objects of the University and its constituent bodies
 
-1. Incorporation and objects of the National Open University
+## 1. Incorporation and objects of the National Open University
 
 (1) There is hereby established a university to be known as the National Open University, which shall be a body corporate with perpetual succession and a common seal.
 
@@ -92,7 +92,7 @@ Constitution and objects of the University and its constituent bodies
 
 (e) to undertake any other activities appropriate for a university of the highest standard.
 
-2. Constitution and principal officers of the University
+## 2. Constitution and principal officers of the University
 
 (1) The University shall consist of—
 
@@ -122,7 +122,7 @@ Constitution and objects of the University and its constituent bodies
 
 (3) Provision shall be made by statute with respect to the constitution of the following bodies, namely the Council, the Senate, Congregation, the General Assembly and Convocation.
 
-3. Powers of the University and their exercise
+## 3. Powers of the University and their exercise
 
 (1) For the carrying out of its objects as specified in section 1 of this Act, the University shall have power—
 
@@ -166,13 +166,13 @@ Constitution and objects of the University and its constituent bodies
 
 (3) The power of the University to establish regional offices and local study centres thereof shall be exercisable by statute and not otherwise.
 
-4. Functions of Chancellor and Pro-Chancellor
+## 4. Functions of Chancellor and Pro-Chancellor
 
 (1) The Chancellor shall, in relation to the University, take precedence before all other members of the University and, when he is present, shall preside at all meetings of Convocation held for conferring degrees.
 
 (2) The Pro-Chancellor shall, in relation to the University, take precedence before all other members of the University except the Chancellor and except the Vice-Chancellor when acting as chairman of Congregation or Convocation and the Pro-Chancellor shall, when he is present, be the chairman at all meetings of the Council.
 
-5. Functions of the Council and its Finance and General Purposes Committee
+## 5. Functions of the Council and its Finance and General Purposes Committee
 
 (1) Subject to the provisions of this Act relating to the Visitor, the Council shall be the governing body of the University and shall be charged with general control and superintendence of the policy, finances and property of the University, including its public relations.
 
@@ -192,7 +192,7 @@ Constitution and objects of the University and its constituent bodies
 
 (9) If requested in writing by any members of the Council, the chairman shall within 28 days after the receipt of such request, call a meeting of the Council. The request shall specify business to be considered at the meeting and no business not so specified shall be transacted at that meeting.
 
-6. Functions of the Senate
+## 6. Functions of the Senate
 
 (1) Subject to section 5 of this Act and subsections (3) and (4) of this section and to the provisions of this Act relating to the Visitor, it shall be the general function of the Senate to organise and control the teaching by the University, the admission (where no other enactment provides to the contrary) of students and the discipline of students and to promote research at the University.
 
@@ -220,13 +220,13 @@ Constitution and objects of the University and its constituent bodies
 
 (6) Subject to a right of appeal to the Council from a decision of the Senate under this subsection, the Senate may deprive any person of any degree, diploma or other award of the University which has been conferred upon him if after due enquiry he is shown to have been guilty of dishonourable or scandalous conduct in gaining admission into the University or obtaining that award.
 
-7. Functions of the Vice-Chancellor
+## 7. Functions of the Vice-Chancellor
 
 (1) The Vice-Chancellor shall, in relation to the University, take precedence before all other members of the University, except the Chancellor and, subject to section 4 of this Act, except the Pro-Chancellor and any other person for the time being acting as chairman of the Council.
 
 (2) Subject to sections 5, 6 and 12 of this Act, the Vice-Chancellor shall have the general function, in addition to any other functions conferred on him by this Act or otherwise, of directing the activities of the University and shall be the chief executive and chief academic officer of the University and ex-officio chairman of the Senate.
 
-8. Transfer of property to the University
+## 8. Transfer of property to the University
 
 (1) All property held by or on behalf of the University by the provisional council shall, by virtue of this subsection and without further assurance, vest in the University and be held by it for the purposes of the University.
 
@@ -234,7 +234,7 @@ Constitution and objects of the University and its constituent bodies
 
 Statutes of the University
 
-9. Power of the University to make statutes
+## 9. Power of the University to make statutes
 
 (1) Subject to this Act, the University may make statutes for any of the following purposes, that is to say—
 
@@ -254,7 +254,7 @@ Statutes of the University
 
 (4) The power to make statutes conferred by this section, shall not be prejudiced or limited in any way by reason of the inclusion or omission of any matter in or from the statute contained in the Third Schedule to this Actor any subsequent statute.
 
-10. Mode of exercising power to make statutes
+## 10. Mode of exercising power to make statutes
 
 (1) The power of the University to make statutes shall be exercised in accordance with the provisions of this section and not otherwise.
 
@@ -270,13 +270,13 @@ Statutes of the University
 
 (5) A statute shall be treated as being made on the date on which it is duly approved by the Council after having been duly approved by the Senate, or on the date on which it is duly approved by the Senate after having been duly approved by the Council, as the case may be, or, in the case of a statute falling within subsection (4) of this section, on the date on which it is approved by the President.
 
-11. Proof of statutes
+## 11. Proof of statutes
 
 A statute may be proved in any court by the production of a copy thereof bearing or having affixed to it a certificate purporting to be signed by the Vice-Chancellor to the effect that the copy is a true copy of a statute of the University.
 
 Supervision and discipline
 
-12. Visitor
+## 12. Visitor
 
 (1) The President shall be the Visitor of the University.
 
@@ -288,13 +288,13 @@ Supervision and discipline
 
 (b) to give effect to any directives consistent with the provisions of this Act which may be given by the Visitor in consequence of a visitation.
 
-13. Removal of certain members of the Council
+## 13. Removal of certain members of the Council
 
 (1) If it appears to the Council that a member of the Council (other than the Pro-Chancellor or the Vice-Chancellor) should be removed from office on the ground of misconduct or inability to perform the functions of his office or employment, the Council shall make a recommendation to that effect, through the Minister, to the President and if the President, after making such enquiries (if any) as may be considered appropriate, approves the recommendation, the President may direct the removal of the person in question from office.
 
 (2) It shall be the duty of the Minister to use his best endeavours to cause a copy of the instrument embodying a direction under subsection (1) of this section to be served as soon as reasonably practicable on the person to whom it relates.
 
-14. Removal and discipline of academic, administrative and technical staff
+## 14. Removal and discipline of academic, administrative and technical staff
 
 (1) If it appears to the Council that there are reasons for believing that any person employed as a member of the academic or administrative or technical staff of the University, other than the Vice-Chancellor, should be removed from his office or employment on the ground of misconduct or of inability to perform the functions of his office or employment, the Council shall—
 
@@ -338,13 +338,13 @@ Supervision and discipline
 
 (b) prevent the Council from making regulations for the discipline of other category of workers of the University, as may be prescribed.
 
-15. Removal of examiners
+## 15. Removal of examiners
 
 (1) If, on the recommendation of the Senate, it appears to the Vice-Chancellor that a person appointed as an examiner for any examination of the University ought to be removed from his office or appointment, then, except in such case as may be prescribed, he may, after affording the examiner an opportunity of making representations in person on the matter to the Vice-Chancellor, remove the examiner from the appointment by an instrument in writing signed by the Vice-Chancellor and, subject to the provisions of regulations made in pursuance of section 6 (5) of this Act, the Vice-Chancellor may, on the recommendation of the Senate, appoint an appropriate person as examiner in the place of the examiner removed in pursuance of this subsection.
 
 (2) It shall be the duty of the Vice-Chancellor, on signing an instrument of removal in pursuance of this section, to use his best endeavours to cause a copy of the instrument to be served, as soon as reasonably practicable, on the person to which it relates.
 
-16. Discipline of students
+## 16. Discipline of students
 
 (1) Subject to the provisions of this section, where it appears to the Vice-Chancellor that any student of the University has been guilty of misconduct, the Vice-Chancellor may, without prejudice to any other disciplinary powers conferred on him by statute or regulations, direct—
 
@@ -366,23 +366,23 @@ Supervision and discipline
 
 Miscellaneous and supplementary
 
-17. Exclusion of discrimination on account of race, religion, etc.
+## 17. Exclusion of discrimination on account of race, religion, etc.
 
 No person shall be required to satisfy requirements as to any of the following matters, that is to say, race (including ethnic grouping), sex, place of birth or of family origin, or religious or political persuasion as a condition of becoming or continuing to be a student at the University, the holder of any degree of the University or of any appointment or employment at the University, of a member of anybody established by virtue of this Act; and no person shall be subjected to any disadvantage or accorded any advantage in relation to the University, by reference to any of these matters:
 
 Provided that nothing in this section shall be construed as preventing the University from imposing any disability or restriction on any of the aforementioned persons where such person wilfully refuses or fails on grounds of religious belief to undertake any duty generally and uniformly imposed on all such persons or any group of them, which duty, having regard to its nature and the special circumstances pertaining thereto, is in the opinion of the University reasonably justifiable in the national interest.
 
-18. Restriction on disposal of land by the University
+## 18. Restriction on disposal of land by the University
 
 Without prejudice to the provisions of the Land Use Act, the University shall not dispose of or charge any land or an interest in any land (including any land transferred to the University by this Act), except with the prior written consent, either general or special, of the President:
 
 Provided that such consent shall not be required in the case of any lease or tenancy at a rack-rent for a term not exceeding 21 years or any lease or tenancy to a member of the University for residential purposes.
 
-19. Quorum and procedure of bodies established by this Act
+## 19. Quorum and procedure of bodies established by this Act
 
 Except as may otherwise be provided by statute or by regulations, the quorum and procedure of any body of persons established by this Act shall be such as may be determined by that body.
 
-20. Appointment of committees, etc.
+## 20. Appointment of committees, etc.
 
 (1) Anybody of persons established by this Act, shall without prejudice to the generality of the powers of that body, have power to appoint committees which need not consist exclusively of members of that body, and to authorise a committee established by it—
 
@@ -402,7 +402,7 @@ Except as may otherwise be provided by statute or by regulations, the quorum and
 
 (5) The Pro-Chancellor and the Vice-Chancellor shall be members of every committee of which the members are wholly or partly appointed by the Council (other than a committee appointed to inquire into the conduct of a person pursuant to section 14 of this Act) and the Vice-Chancellor shall be a member of every committee of which the members are wholly or partly appointed by the Senate.
 
-21. Miscellaneous administrative provisions
+## 21. Miscellaneous administrative provisions
 
 (1) The seal of the University shall be such as may be determined by the Council and approved by the Chancellor; and the affixing of the seal shall be authenticated by any member of the Council and by the Vice-Chancellor, a Deputy Vice-Chancellor, Registrar or any other person authorised by statute.
 
@@ -420,7 +420,7 @@ Except as may otherwise be provided by statute or by regulations, the quorum and
 
 (8) Any notice or other instrument authorised to be served by virtue of this Act may, without prejudice to any other mode of service, be served by post.
 
-22. Interpretation
+## 22. Interpretation
 
 (1) In this Act, unless the context otherwise requires—
 
@@ -466,11 +466,11 @@ Except as may otherwise be provided by statute or by regulations, the quorum and
 
 (2) It is hereby declared that where in any provision of this Act it is laid down that proposals are to be submitted or a recommendation is to be made by one authority to another through one or more intermediate authorities, it shall be the duty of every such intermediate authority to forward any proposal or recommendation received by it in pursuance of that provision, to the appropriate authority; but any such intermediate authority may, if it thinks fit, forward therewith its own comments thereon.
 
-23. Short title
+## 23. Short title
 
 This Act may be cited as the National Open University Act.
 
-SCHEDULES
+## Schedules
 
 First Schedule: PRINCIPAL OFFICERS OF THE UNIVERSITY
 
@@ -564,7 +564,7 @@ Third Schedule: NATIONAL OPEN UNIVERSITY STATUTE NO. 1
 
 [Sections 9 (3) and 21 (3).]
 
-ARRANGEMENT OF ARTICLES
+## Arrangement of Articles
 
 1. The Council.
 
@@ -596,7 +596,7 @@ ARRANGEMENT OF ARTICLES
 
 15. Short title.
 
-The Council
+## The Council
 
 1. (1) The Council shall consist of—
 
@@ -630,7 +630,7 @@ The Council
 
 (8) Where the Council desires to obtain with respect to any particular matter, it may co-opt not more than two persons for that purpose; and the persons co-opted may take part in the deliberations of the Council at any meeting, but shall not be entitled to vote.
 
-The Finance and General Purposes Committee
+## The Finance and General Purposes Committee
 
 2. (1) The Finance and General Purposes Committee of the Council shall consist of—
 
@@ -646,7 +646,7 @@ The Finance and General Purposes Committee
 
 (3) Subject to any directions given by the Council, the Committee may regulate its own procedure.
 
-The Senate
+## The Senate
 
 3. (1) The Senate shall consist of—
 
@@ -684,7 +684,7 @@ The Senate
 
 (9) In this article, “total of non-elected members” means, as respects any year, such number as may be certified by the Vice-Chancellor on 30 April of that year to be the number of persons holding office as members of the Senate on that day otherwise than as elected members.
 
-Congregation
+## Congregation
 
 4. (1) Congregation shall consist of—
 
@@ -712,7 +712,7 @@ Congregation
 
 (6) Congregation shall be entitled to express, by resolution or otherwise, its opinion on all matters affecting the interest and welfare of the University and shall have such other functions, in addition to the functions of electing a member of the Council, as may be provided by statute or regulations.
 
-General Assembly
+## General Assembly
 
 5. (1) The General Assembly shall consist of—
 
@@ -736,7 +736,7 @@ General Assembly
 
 (5) The General Assembly shall be entitled to express, by resolution or otherwise, opinion on all matters affecting the interest and welfare of students and shall have such other functions, in addition to the function of electing a member of the Council, as may be provided by statute or regulations.
 
-Convocation
+## Convocation
 
 6. (1) Convocation shall consist of—
 
@@ -764,11 +764,11 @@ Convocation
 
 (8) Convocation shall have such functions, in addition to the function of appointing a member of the Council, as may be provided by statute.
 
-Organisation of faculties and branches thereof
+## Organisation of faculties and branches thereof
 
 7. Each faculty shall be divided into such number of branches as may be prescribed.
 
-Faculty Boards
+## Faculty Boards
 
 8. (1) There shall be established in respect of each faculty, a Faculty Board which, subject to the provisions of this statute, and subject to the directions of the Vice-Chancellor, shall—
 
@@ -794,7 +794,7 @@ Faculty Boards
 
 (4) In the conduct of examinations connected with the subjects assigned to the faculty, each Faculty Board shall make adequate arrangement for the correct identification of candidates presenting themselves for the examinations.
 
-Deans of faculties
+## Deans of faculties
 
 9. (1) The Board of each Faculty shall at a meeting in the third term of any academic year in which the term of office of the Dean expires, nominate one of its members, being a senior academic staff not below the rank of a senior lecturer and who is or has been a head of department, for appointment by the Senate as Dean of the faculty. The person so appointed shall act as Dean of the faculty and chairman at all meetings of the Faculty Board when he is present and shall be a member of all committees and other Boards appointed by the faculty.
 
@@ -808,7 +808,7 @@ Deans of faculties
 
 (6) In this article, “good cause” has the same meaning as in section 14 (3) of the Act.
 
-Selection of certain principal officers
+## Selection of certain principal officers
 
 10. (1) When a vacancy occurs in the office of a Deputy Vice-Chancellor, the Registrar, Bursar, Librarian or Director of Works, a selection board shall be constituted by the Council and shall consist of—
 
@@ -822,31 +822,31 @@ Selection of certain principal officers
 
 (2) The Selection Board shall, after making such inquiries as it thinks fit, recommend a candidate to the Council for appointment to the vacant office; and after considering the recommendation of the board, the Council may make an appointment to that office.
 
-Creation of academic posts
+## Creation of academic posts
 
 11. Recommendation for the creation of posts other than those mentioned in article 10 of this statute, shall be made by the Senate to the Council through the finance and general purposes committee.
 
-Appointment of academic staff
+## Appointment of academic staff
 
 12. Subject to the Act and the statutes, the filling of vacancies in academic posts (including newly created ones), shall be as prescribed from time to time by the Senate.
 
-Appointment of administrative and technical staff
+## Appointment of administrative and technical staff
 
 13. (1) The administrative and technical staff of the University, other than those mentioned in article 10 of this statute, shall be appointed by the Council or on its behalf by the Vice-Chancellor or a Deputy Vice-Chancellor, in accordance with any delegation of powers made by the Council in that behalf.
 
 (2) In the case of administrative or technical staff who have close and important contact with the academic staff, there shall be Senate participation in the process of selection.
 
-Interpretation
+## Interpretation
 
 14. In this statute, the expression “the Act”, means the National Open University Act and any expression defined in the Act, has the same meaning in this statute.
 
-Short title
+## Short title
 
 15. This statute may be cited as the National Open University Statute No. 1.
 
 NATIONAL OPEN UNIVERSITY ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -8,7 +8,7 @@ An Act to establish the Nigerian Educational Research and Development Council to
 
 [1st March, 1987] [Commencement.]
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Council and merger with certain bodies
 
@@ -58,11 +58,11 @@ ARRANGEMENT OF SECTIONS
 
 25. Short title
 
-Schedule
+### Schedule
 
 ### PART I - Establishment of the Nigerian Educational Research and Development Council, etc.
 
-1. Establishment of the Council and merger with certain bodies
+## 1. Establishment of the Council and merger with certain bodies
 
 (1) There is hereby established a body to be known as the Nigerian Educational Research and Development Council (in this Act referred to as “the Council”) which shall have the functions assigned to it by this Act.
 
@@ -78,7 +78,7 @@ Schedule
 
 (d) the Nigerian Language Centre, shall, as from the commencement of this Act, be merged with the Council established by subsection (1) of this section.
 
-2. Membership of the governing Board
+## 2. Membership of the governing Board
 
 (1) Subject to the provisions of this Act, there shall be a governing Board of the Council which shall consist of a chairman to be appointed by the President on the recommendation of the Minister and the following other members to be appointed by the Minister, that is to say—
 
@@ -116,7 +116,7 @@ Schedule
 
 (5) The provisions of the Schedule to this Act shall have effect with respect to tenure of office of members of the Board and proceedings of the Board and the other matters therein mentioned.
 
-3. Responsibility of the Council
+## 3. Responsibility of the Council
 
 The Council shall be charged with the general responsibility for the following, that is to say—
 
@@ -136,7 +136,7 @@ The Council shall be charged with the general responsibility for the following, 
 
 (h) establishment and maintenance of a research and development library to which new educational books and other related publications may be disposed.
 
-4. Curriculum development
+## 4. Curriculum development
 
 The Council shall—
 
@@ -150,7 +150,7 @@ The Council shall—
 
 (e) developand encourage the development of materials for various languages taught in schools.
 
-5. Book development
+## 5. Book development
 
 The Council shall—
 
@@ -168,7 +168,7 @@ The Council shall—
 
 (g) serveas a centre for the exchange of information on books and all related issues.
 
-6. General duty of the Council
+## 6. General duty of the Council
 
 It shall be the general duty of the Council to—
 
@@ -182,9 +182,9 @@ It shall be the general duty of the Council to—
 
 (e) carry out such other activities likely to assist in the performance of the functions imposed on the Council under this Act.
 
-### PART II - Executive secretary and other employees of the Council
+## PART II - Executive secretary and other employees of the Council
 
-7. Appointment of executive secretary to the Council
+### 7. Appointment of executive secretary to the Council
 
 (1) The President shall appoint a person with the appropriate qualification to be the executive secretary to the Council.
 
@@ -194,15 +194,15 @@ It shall be the general duty of the Council to—
 
 (4) Subject to the provisions of this section, the executive secretary shall hold office on such terms as to emoluments and otherwise as may be specified in his letter of appointment, and as may, from time to time, be approved by the President.
 
-8. Other employees of the Council
+### 8. Other employees of the Council
 
 The Board may appoint such other persons to be employees of the Council as the Board may determine to assist the executive secretary in the discharge of his functions under this Act.
 
-9. Remuneration of other employees of the Council
+### 9. Remuneration of other employees of the Council
 
 The remuneration and tenure of office of employees of the Council other than the executive secretary shall be determined by the Board.
 
-10. Applicationof Pensions Act
+### 10. Applicationof Pensions Act
 
 (1) It is hereby declared that services in the Council shall be pensionable under the Pensions Act, and accordingly employees of the Council shall in respect of their services in the Council be entitled to pensions, gratuities and other retirement benefits as are prescribed thereunder.
 
@@ -212,13 +212,13 @@ The remuneration and tenure of office of employees of the Council other than the
 
 (4) Subject to subsection (2) of this section, the Pensions Act shall, in its application by virtue of subsection (3) of this section to any office, have effect as if the office were in the civil service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
-11. Removalfrom office of member of the Board and the executive secretary
+### 11. Removalfrom office of member of the Board and the executive secretary
 
 (1) If it appears to the Board that a member of the Board (other than an ex-officio member) or the executive secretary should be removed from office on the grounds of misconduct or inability to perform the functions of his office, the Board shall make a recommendation to the Minister and if the Minister, after making such inquiries as he considers necessary, approves the recommendation, the Minister shall, in writing, declare the office of such member or executive secretary vacant.
 
 (2) The Minister may remove any member of the Board if he is satisfied that it is not in the public interest to retain him.
 
-12. Removaland discipline of senior staff
+### 12. Removaland discipline of senior staff
 
 (1) If it appears to the Board that there are reasons for believing that any person employed as a member of the senior staff of the Council other than the executive secretary should be removed from office on grounds of misconduct or inability to perform the functions of his office, the Board shall—
 
@@ -260,7 +260,7 @@ The remuneration and tenure of office of employees of the Council other than the
 
 (6) Nothing in the foregoing provisions of this section shall prevent the Board from making such regulations for the discipline of other categories of staff and workers of the Council as it may think fit.
 
-13. Disciplineof junior staff
+### 13. Disciplineof junior staff
 
 (1) If any junior staff is accused of misconduct or inefficiency, the executive secretary may suspend him for not more than three months and forthwith shall direct the matter to the Junior Staff Appointment and Promotion Committee—
 
@@ -274,13 +274,13 @@ The remuneration and tenure of office of employees of the Council other than the
 
 (4) Any person aggrieved by the executive secretary’s decision under subsection (3) of this section, may within a period of 21 days from the date of the receipt of the letter communicating the decision to him, address a petition to the Board to reconsider his case and the Board’s decision thereon shall be final.
 
-### PART III - Financial provisions
+## PART III - Financial provisions
 
-14. Powerto borrow
+### 14. Powerto borrow
 
 The Council may with the consent of the Minister borrow money on such terms and conditions as the Council may require in the exercise of its functions conferred on it under this Act or any other written law.
 
-15. Fundof the Council
+### 15. Fundof the Council
 
 (1) The Council shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Council.
 
@@ -304,7 +304,7 @@ The Council may with the consent of the Minister borrow money on such terms and 
 
 (c) securing the accounts to be audited annually by auditors appointed from the list approved by the Auditor-General for the Federation, and requiring copies of the accounts and of the auditors’ report to be furnished to the President through the Minister immediately after the end of the period to which the accounts relate.
 
-16. Expenditureof the Council
+### 16. Expenditureof the Council
 
 (1) TheCouncil may, from time to time, apply the funds at its disposal—
 
@@ -322,9 +322,9 @@ The Council may with the consent of the Minister borrow money on such terms and 
 
 (2) Except as provided for in subsection (1) of this section, no other remuneration shall be paid to any member of any committee appointed by the Board pursuant to this Act.
 
-### PART IV - Miscellaneous provisions
+## PART IV - Miscellaneous provisions
 
-17. Officeand premises
+### 17. Officeand premises
 
 (1) For the purpose of providing offices and premises necessary for the performance of its functions, the Council may—
 
@@ -334,15 +334,15 @@ The Council may with the consent of the Minister borrow money on such terms and 
 
 (2) The Council may, subject to the Land Use Act, sell or lease out any land, office or premises held by it which is no longer required for the performance of its functions under this Act.
 
-18. Annual report
+### 18. Annual report
 
 The Board shall at the end of each year submit to the President through the Minister, a report on the activities of the Council and research institutes under its administration during the preceding year.
 
-19. Preservationof pension and other rights
+### 19. Preservationof pension and other rights
 
 All appointments of officers made by the Nigerian Education Research Board, the Comparative Education Study and Adaptation Centre, the Nigerian Book Development Board and the Nigerian Language Centre prior to the date of commencement of this Act shall be deemed to have been validly made and the existing rights of such officers, if any, to pension and gratuities shall by virtue of this section be preserved.
 
-20. Researchinstitute to deposit project with the Council
+### 20. Researchinstitute to deposit project with the Council
 
 Any person in charge of any research institute or development project shall, within one month after the completion of the project, deposit with the Council three copies of his completed research projects.
 
@@ -356,17 +356,17 @@ Any person in charge of any research institute or development project shall, wit
 
 (4) Notwithstanding subsection (1) of this section, no person shall be convicted of any offence under this Act committed before the making of this section.
 
-22. Powerof Minister to give directives to the Board
+### 22. Powerof Minister to give directives to the Board
 
 Subject to this Act, the Minister may give the Board and the Council directives of a general character relating to the functions of the Board and of the Council and it shall be the duty of the Board and the Council to comply with such directives.
 
-23. Regulations
+### 23. Regulations
 
 (1) The Minister may make regulations for the effective implementation of this Act and may, by such regulations, provide for the functions and responsibilities of the executive secretary.
 
 (2) Regulations made under subsection (1) of this section shall not come into operation until after receiving the approval of the President and published in the Federal Gazette.
 
-24. Interpretation
+### 24. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -380,11 +380,11 @@ In this Act, unless the context otherwise requires—
 
 “Minister” means the Minister charged with responsibility for education.
 
-25. Short title
+### 25. Short title
 
 This Act may be cited as the Nigerian Educational Research and Development Council Act.
 
-Schedule
+## Schedule
 
 [Section 2 (5).]
 
@@ -466,7 +466,7 @@ Miscellaneous
 
 NIGERIAN EDUCATIONAL RESEARCH AND DEVELOPMENT COUNCIL ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 NoSubsidiary Legislation
 

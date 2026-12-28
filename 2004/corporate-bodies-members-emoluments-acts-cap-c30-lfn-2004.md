@@ -10,7 +10,7 @@ ARRANGMENTOF SECTIONS
 
 2. Amendment of various Acts.
 
-SCHEDULE
+## Schedule
 
 CORPORATEBODIES (MEMBERS' EMOLUMENTS) ACT
 
@@ -46,7 +46,7 @@ In the proviso to section 7 add at the end thereof the following "other-wise tha
 
 CORPORATE BODIES (MEMBERS' EMOLUMENTS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

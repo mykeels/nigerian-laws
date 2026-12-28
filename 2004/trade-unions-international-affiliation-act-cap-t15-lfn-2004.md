@@ -4,7 +4,7 @@ CAP. T15 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 TRADE UNIONS (INTERNATIONAL AFFILIATION) ACT
 
@@ -38,7 +38,7 @@ In this Act, unless the context otherwise requires-
 
 In this Act may be cited as the Trade Unions (International Affiliation) Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 NoSubsidiary Legislation
 

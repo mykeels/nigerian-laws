@@ -4,7 +4,7 @@ CAP. N59 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of National Medical College.
 
@@ -38,7 +38,7 @@ ARRANGEMENT OF SECTIONS
 
 16. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating tothe Governing Board, the Senate, etc.
 
@@ -48,15 +48,15 @@ An Act to establish a National Medical College to be charged with the responsibi
 
 [24th September, 1979] [Commencement.]
 
-1. Establishment of National Medical College
+## 1. Establishment of National Medical College
 
 There is hereby established a National Medical College (in this Act referred to as "the College") which shall be a body corporate with perpetual succession and a common seal.
 
-2. Functions of the College
+## 2. Functions of the College
 
 The College shall have responsibility for the conduct of professional post-graduate examination of candidates in the various specialised branches of medicine, surgery, obstetrics and gynaecology and dental surgery and making awards in relation thereto accordingly.
 
-3. Constitution of the College
+## 3. Constitution of the College
 
 (1) The College shall consist of all Fellows of the College and its affairs shall be managed by-
 
@@ -68,7 +68,7 @@ which shall each exercise such powers as are conferred on it by this Act.
 
 (2) The supplementary provisions in the Schedule to this Act shall have effect with respect to the proceedings of the Governing Board and the Senate and the other matters therein mentioned.
 
-4. Composition of the Governing Board
+## 4. Composition of the Governing Board
 
 The Governing Board of the College shall consist of—
 
@@ -88,11 +88,11 @@ The Governing Board of the College shall consist of—
 
 (h) one representative of the armed forces of the Federation, who shall be a registered medical practitioner or dental surgeon.
 
-5. Functions of the Board
+## 5. Functions of the Board
 
 The Governing Board shall be the governing body of the College and shall be charged with the general control and superintendence of the policy, finances and property of the College including its public relations.
 
-6. Composition of the Senate
+## 6. Composition of the Senate
 
 The Senate shall consist of-
 
@@ -102,7 +102,7 @@ The Senate shall consist of-
 
 (c) one representative elected by each faculty.
 
-7. Functions of the Senate
+## 7. Functions of the Senate
 
 The Senate shall have responsibility for the running of the academic affairs of the College including-
 
@@ -110,7 +110,7 @@ The Senate shall have responsibility for the running of the academic affairs of 
 
 (b) the award of degrees, diplomas and such other qualifications as may be prescribed in connection with examinations held as aforesaid.
 
-8. Appointment and tenure of office of President and members of the Governing Board and the Senate
+## 8. Appointment and tenure of office of President and members of the Governing Board and the Senate
 
 (1) Subject to paragraph I of the Schedule to this Act, the President shall be appointed by the Governing Board and shall hold office as such for two years.
 
@@ -120,7 +120,7 @@ The Senate shall have responsibility for the running of the academic affairs of 
 
 (4) Any of the members of the Governing Board or the Senate referred to in subsection (3) of this section, may by notice to the Governing Board or, as the case may be, to the Senate, resign his appointment and where any such member ceases to hold office before his term of office would have expired by the effluxion of time, the body by whom he was appointed or elected shall, as soon as may be, appoint or as the case may be, elect a person to fill the vacancy for the residue of the term aforesaid.
 
-9. Faculty Boards
+## 9. Faculty Boards
 
 (1) Each faculty shall comprise all fellows in the appropriate specialty and the faculties in the College shall be as follows, that is-
 
@@ -160,7 +160,7 @@ The Senate shall have responsibility for the running of the academic affairs of 
 
 (5) Members of a Faculty Board shall not be entitled to any emoluments, other than expenses reasonably incurred in travelling on the Board's business, but members of a court of examiners shall be entitled to such remuneration as the Governing Board of the College may authorise.
 
-10. Candidates for examinations
+## 10. Candidates for examinations
 
 Where a candidate offers himself for examination under this Act he shall satisfy the appropriate Faculty Board-
 
@@ -168,17 +168,17 @@ Where a candidate offers himself for examination under this Act he shall satisfy
 
 (b) that he is in possession of and is therein named as the holder of a certificate from an institution recognised by the College showing that he has satisfactorily attended the prescribed course of training in the particular speciatised branch and for the prescribed period of the course.
 
-11. Award of diploma
+## 11. Award of diploma
 
 Where the College awards its diploma under this Act, the holder shall be entitled to status as a fellow in the specialised branch of which the diploma is evidence.
 
-12. Award of honorary fellowships and election of fellows
+## 12. Award of honorary fellowships and election of fellows
 
 (1) The College may on the recommendation of the Senate, award honorary fellowships to persons of distinction in the community who need not be medical practitioners or dental surgeons and, subject to subsection (2) of this section, may on the like recommendation, elect fellows who need not have offered themselves for any postgraduate examination conducted by the College.
 
 (2) No person shall be eligible for election as a fellow unless he already possesses a postgraduate degree, diploma or other qualification registered with the Nigeria Medical Council and satisfies such other conditions as may be prescribed by the College.
 
-13. Publication of approved standards and institutions
+## 13. Publication of approved standards and institutions
 
 The College shall, from time to time, publish in the Federal Gazette and elsewhere as it may think fit-
 
@@ -186,13 +186,13 @@ The College shall, from time to time, publish in the Federal Gazette and elsewhe
 
 (b) the list of institutions recognised for the purposes of section 10 of this Act.
 
-14. Appointments of secretary and other staff
+## 14. Appointments of secretary and other staff
 
 (1) The Governing Board may employ such staff of the College as the Governing Board may consider necessary for the purpose of any of the functions conferred on any body under this Act.
 
 (2) The Governing Board shall from among the officers appointed pursuant to subsection (1) of this section, select a person to act both as its secretary and as secretary to the Senate.
 
-15. Interpretation
+## 15. Interpretation
 
 (1) In this Act, unless the context otherwise requires-
 
@@ -212,11 +212,13 @@ The College shall, from time to time, publish in the Federal Gazette and elsewhe
 
 (2) Unless the context otherwise requires, expressions used in this Act have the same meaning as in the Act.
 
-16. Short title
+## 16. Short title
 
 This Act may be cited as the National Medical College Act.
 
-SCHEDULE [Section 3 (2).]
+## Schedule
+
+[Section 3 (2).]
 
 Supplementaryprovisions relating to the Governing Board, the Senate, etc.
 
@@ -268,7 +270,7 @@ Miscellaneous
 
 8. Any member of the Governing Board, and any person holding office on a committee of the Board who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board or a committee thereof shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

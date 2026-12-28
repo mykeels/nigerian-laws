@@ -4,7 +4,7 @@ CAP. N116 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Establishment of the Nigerian Institute of Transport Technology
 
@@ -40,7 +40,7 @@ Financial provisions
 
 Miscellaneous and supplementary provisions
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Council
 
@@ -50,15 +50,15 @@ An Act to establish the Nigerian Institute of Transport Technology to, amongst o
 
 [14th March, 1986] [Commencement]
 
-Establishment of the Nigerian Institute of Transport Technology
+## Establishment of the Nigerian Institute of Transport Technology
 
-1. Establishment of the Nigerian Institute of Transport Technology
+## 1. Establishment of the Nigerian Institute of Transport Technology
 
 (1) There is hereby established a body to be known as the Nigerian Institute of Transport Technology (in this Act referred to as "the Institute") which shall have the functions assigned to it by this Act.
 
 (2) The Institute shall be a body corporate with perpetual succession and a common seal and shall have power to acquire property and may sue and be sued in its corporate name.
 
-2. Governing Council of the Institute
+## 2. Governing Council of the Institute
 
 (1) The government of the Institute and the direction of its affairs shall vest in the Governing Council of the Institute (in this Act referred to as "the Council").
 
@@ -72,7 +72,7 @@ Establishment of the Nigerian Institute of Transport Technology
 
 (d) the investment plans of the Institute.
 
-3. Membership of the Council
+## 3. Membership of the Council
 
 (1) The Council shall consist of a chairman to be appointed by the President, and the following other members, that is-
 
@@ -114,7 +114,7 @@ Establishment of the Nigerian Institute of Transport Technology
 
 (4) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Council and the other matters therein mentioned.
 
-4. Powers of the Council
+## 4. Powers of the Council
 
 (1) For the purpose of carrying out the functions of the Institute as specified in this Act, the Council shall have power to-
 
@@ -140,7 +140,7 @@ Establishment of the Nigerian Institute of Transport Technology
 
 (2) Notwithstanding any other provisions of this Act, the Council shall not establish additional educational unit within the Institute without the prior approval of the Minister.
 
-5. Objectives and functions of the Institute
+## 5. Objectives and functions of the Institute
 
 The objectives of the Institute shall be-
 
@@ -172,13 +172,13 @@ The objectives of the Institute shall be-
 
 (k) to promote or undertake such other activities (not inconsistent with the foregoing provisions of this section) as the Council considers will help to further the objectives of the Institute.
 
-6. Provision of library facilities
+## 6. Provision of library facilities
 
 The Institute shall establish and maintain a library comprising such books, records, reports and other publications as may be directed by the Council for the advancement of knowledge in the areas of work undertaken by it, for research purposes and for other purposes connected with the functions conferred on the Institute by or pursuant to this Act.
 
 Staff of the Institute
 
-7. The Director of the Institute
+## 7. The Director of the Institute
 
 (1) There shall be an officer of the Institute to be known as the Director.
 
@@ -188,7 +188,7 @@ Staff of the Institute
 
 (4) The Director shall hold office on such terms and conditions as may be specified in his letter of appointment and on such other terms and conditions as may be determined from time to time by the Council with the concurrence of the President.
 
-8. Appointment of other staff of the Institute
+## 8. Appointment of other staff of the Institute
 
 (1) There shall be appointed by the Council the following officers of the Institute, that is-
 
@@ -306,7 +306,7 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the Nigerian Institute of Transport Technology Act.
 
-SCHEDULE
+## Schedule
 
 [Section 3 (4).]
 
@@ -350,7 +350,7 @@ Miscellaneous
 
 NIGERIAN INSTITUTE OF TRANSPORT TECHNOLOGY ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

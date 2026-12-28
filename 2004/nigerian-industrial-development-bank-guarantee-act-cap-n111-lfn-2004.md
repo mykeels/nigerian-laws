@@ -4,7 +4,7 @@ CAP. N111 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Power to give guarantee in respect of proposed loan of six million dollars to the Nigerian Industrial Development Bank.
 
@@ -30,13 +30,13 @@ An Act to authorise the Federal Government to give guarantees in respect of prop
 
 (2) Subsections (2), (4) and (6) of section 3 of the Borrowing by Public Bodies Act, shall apply in relation to a guarantee under this section as they apply in relation to guarantee given under the said section 3.
 
-3. Short title
+## 3. Short title
 
 This Act may be cited as the Nigerian Industrial Development Bank (Guarantee) Act.
 
 NIGERIAN INDUSTRIAL DEVELOPMENT BANK (GUARANTEE) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 NoSubsidiary Legislation
 

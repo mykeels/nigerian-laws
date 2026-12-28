@@ -4,7 +4,7 @@ CAP. T7 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 The Council
 
@@ -14,13 +14,13 @@ Professional discipline
 
 Miscellaneous and Supplementary
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary provisions relating to the Disciplinary Tribunal and the Investigating Panel
 
@@ -396,9 +396,11 @@ In addition to any other power to make regulations under this Act, the Minister 
 
 This Act may be cited as the Town Planners (Registration, etc.) Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 1 (4).]
+## First Schedule
+
+[Section 1 (4).]
 
 Supplementary provisions relating to the Council
 
@@ -504,7 +506,7 @@ Miscellaneous
 
 11. Any expenses of the Tribunal or the Panel shall be defrayed by the Council.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

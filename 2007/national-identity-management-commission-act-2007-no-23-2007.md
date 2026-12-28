@@ -4,11 +4,11 @@ Act No. 23 of 2007
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act provides for the establishment of a National Identity Database and the National Identity Management Commission to be charged with the responsibilities for maintenance of the National Database, the registration of individuals, and the issuance of general Multi-purpose Identity Cards; and for related matters.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Establishment, etc. of the National Identity Management Commission
 
@@ -92,7 +92,7 @@ ARRANGEMENT OF SECTIONS
 
 34. Short title.
 
-SCHEDULES
+### Schedules
 
 FIRST SCHEDULE - Supplementary Provisions relating to the Commission
 
@@ -106,9 +106,9 @@ An Act to provide for the establishment of a National Identity Database and the 
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
-### PART I - Establishment, etc. of the National Identity Management Commission
+## PART I - Establishment, etc. of the National Identity Management Commission
 
-1. Establishment of a National Identity Management Commission
+### 1. Establishment of a National Identity Management Commission
 
 (1) There is hereby established a body to be known as the National Identity Management Commission (in this Act referred to as "the Commission").
 
@@ -120,7 +120,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (3) The Commission may hold, acquire and dispose of any property or interest in property, movable or immovable for the purpose of its functions under this Act.
 
-2. Membership of the Commission
+### 2. Membership of the Commission
 
 (1) There is hereby established for the Commission a governing board (in this Act referred to as "the Board") which shall consist of-
 
@@ -170,7 +170,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (4) The provisions of the First Schedule to this Act shall apply with respect to the proceedings of the Board and the other matters mentioned therein.
 
-3. Tenure of Office of the Chairman and members of the Board
+### 3. Tenure of Office of the Chairman and members of the Board
 
 (1) The Chairman and members of the Board, other than ex officio members, shall hold Office for a term of 4 years in the first instance and may be re-appointed for a further term of 4 years and no more.
 
@@ -190,13 +190,13 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria.
 
 (3) If a member of the Board dies or resigns or otherwise vacates his Office before the expiration of the term for which he is appointed, a fit and proper person shall be appointed for the remainder of the term of Office of the predecessor, so however that the successor shall represent the same interest.
 
-4. Emoluments, etc.
+### 4. Emoluments, etc.
 
 The Chairman and members of the Board shall be paid such emoluments, allowances and incidental expenses as the President may, from time to time, approve.
 
-### PART II - Functions and Powers of the Commission
+## PART II - Functions and Powers of the Commission
 
-5. Functions of the Commission
+### 5. Functions of the Commission
 
 The Commission shall-
 
@@ -232,7 +232,7 @@ The Commission shall-
 
 (p) collaborate with relevant bodies and agencies in the setting of standards and technical specifications for ICT links between organisations and for the devices utilised for such communications established or maintained pursuant to paragraphs (i) and (j) ofthis section.
 
-6. Powers of the Commission
+### 6. Powers of the Commission
 
 The Commission shall have the power to-
 
@@ -246,9 +246,9 @@ The Commission shall have the power to-
 
 (e) do such other things which by this Act or any other enactment are required or permitted to be done by the Commission.
 
-### PART III - Staff of the Commission
+## PART III - Staff of the Commission
 
-7. The Director-General
+### 7. The Director-General
 
 (1) There shall be for the Commission, a Director-General, who shall-
 
@@ -272,7 +272,7 @@ The Commission shall have the power to-
 
 (b) on such terms and conditions as to emolument and otherwise as may be specified in his letter of appointment.
 
-8. Appointment, dismissal, etc. of other staff of the Commission
+### 8. Appointment, dismissal, etc. of other staff of the Commission
 
 (1) The Board shall have power to appoint for the Commission such other employees as it may deem necessary for the efficient performance of its functions under this Act andshall have power to pay persons so employed such remuneration (including allowances) as the Commission may determine with the approval of the President.
 
@@ -284,7 +284,7 @@ The Commission shall have the power to-
 
 (3) The Board may delegate to the Director-General, generally or specifically, the power to appoint such categories of staff of the Commission as the Commission may from time to time specify.
 
-9. Staff regulations
+### 9. Staff regulations
 
 The Commission may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of its employees and without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -292,9 +292,9 @@ The Commission may, subject to the provisions of this Act, make staff regulation
 
 (b) appeals by such employees against dismissal or other disciplinary measures.
 
-### PART IV - Financial Provisions
+## PART IV - Financial Provisions
 
-10. Fund of the Commission
+### 10. Fund of the Commission
 
 (1) The Commission shall establish and maintain a fund which shall consist of-
 
@@ -320,13 +320,13 @@ The Commission may, subject to the provisions of this Act, make staff regulation
 
 (e) for and in connection with all or any of the functions of the Commission under this Act.
 
-11. Power to accept gifts
+### 11. Power to accept gifts
 
 (1) The Commission may accept any gift, grant or donation of land, money or other property from any person or organisation upon such terms and conditions (acceptable to the Commission), if any, as may be specified by the person or organisation making the gift or donation.
 
 (2) The Commission shall not accept any gift or donation if the conditions attached thereto by the person or organisation making the gift or donation are inconsistent with the functions of the Commission.
 
-12. Annual estimate and accounts
+### 12. Annual estimate and accounts
 
 (1) The Commission shall, not later than 30th September in each year, submit to the President an estimate of its expenditure and income (including estimates of expected payments into the fund of the Commission) during the next succeeding year.
 
@@ -334,19 +334,19 @@ The Commission may, subject to the provisions of this Act, make staff regulation
 
 (3) The accounts of the Commission shall be audited at the end of each calendar year by auditors appointed from the list and in accordance with the guidelines supplied by the Auditor-General for the Federation and the fees of the auditors and the expenses for the audit generally shall be paid from the fund of the Commission.
 
-13. Annual reports
+### 13. Annual reports
 
 The Commission shall, not later than six months after the end each year, submit to the President, a report on the activities of the Commission and its administration during the immediately preceding year and shall include in the report the audited accounts of the Commission and the auditors' comments thereon.
 
-### PART V - Establishment of the National Identity Database, etc.
+## PART V - Establishment of the National Identity Database, etc.
 
-14. Establishment of a National Identity Database
+### 14. Establishment of a National Identity Database
 
 (1) There is hereby established a National Identity Database (in this Act; referred to as "the Database") which shall contain registered information or data relating to citizens of Nigeria and non-Nigerian citizens who are registerable persons within the meaning of section 16 of this Act.
 
 (2) Any person in respect of whom an entry is made in the Database (in this Act referred to as "a registered person") shall be identified using unique and unambiguous features such as fingerprints and other biometric information.
 
-15. Objectives of the Database
+### 15. Objectives of the Database
 
 The objectives of the Database shall, be to-
 
@@ -362,7 +362,7 @@ The objectives of the Database shall, be to-
 
 (f) facilitate the provision of a convenient method for individuals who have been issued with the Multi-purpose Identity Cards to provide proof of facts entered about themselves in the Database to other persons who reasonably require such proof.
 
-16. Registrable persons
+### 16. Registrable persons
 
 This Act shall apply to the following persons, who shall be registerable persons in respect of whom entries shall be recorded in the Database, that is-
 
@@ -372,7 +372,7 @@ This Act shall apply to the following persons, who shall be registerable persons
 
 (c) any non-citizen of Nigeria who is lawfully resident in Nigeria for a period of two years or more.
 
-17. Contents of the Database
+### 17. Contents of the Database
 
 (1) The information that may be recorded in the Database shall be limited to-
 
@@ -396,7 +396,7 @@ This Act shall apply to the following persons, who shall be registerable persons
 
 (3) The Commission may by order approved by the Attorney-General of the Federation and published in the Gazette, modify the information for the time-being set out in the Second Schedule to this Act.
 
-18. Registration and issuance of Multi-purpose Identity Cards
+### 18. Registration and issuance of Multi-purpose Identity Cards
 
 (1) Every registerable person who, at the commencement of this Act has attained the age of sixteen years, shall within sixty days thereof or such longer period as the Commission may by order specify, attend before the Commission or at such other place designated by the Commission, for the purpose of being registered and shall-
 
@@ -420,7 +420,7 @@ This Act shall apply to the following persons, who shall be registerable persons
 
 (5) Upon the registration of a person under this Act, the Commission shall issue to the registered individual a Multi-purpose Identity Card with an identity number.
 
-19. Assignment of National Identity Cards
+### 19. Assignment of National Identity Cards
 
 The identity cards assigned to a registered individual shall be compiled in a prescribed manner and shall, in addition to a serial, index and control number, consist of a reproduction, in figure codes, of the following particulars, and no other particulars, of the registered person to whom it is assigned, namely-
 
@@ -428,7 +428,7 @@ The identity cards assigned to a registered individual shall be compiled in a pr
 
 (b) whether or not the registered person is a citizen of Nigeria.
 
-20. Provision of information by third parties
+### 20. Provision of information by third parties
 
 (1) The Commission may require any person to provide it with any information which, in the opinion of the Commission, is in the possession of such person and may be used for verifying-
 
@@ -442,7 +442,7 @@ The identity cards assigned to a registered individual shall be compiled in a pr
 
 Provided that the Commission may, in such cases (if any), make reasonable payments to the person providing information in accordance with this section in respect of the provision of the information.
 
-21. Contents of the Multi-purpose Identity Card
+### 21. Contents of the Multi-purpose Identity Card
 
 (1) For the purposes of this Act, a Multi-purpose Identity Card issued to a registered person by the Commission shall-
 
@@ -460,7 +460,7 @@ Provided that the Commission may, in such cases (if any), make reasonable paymen
 
 (d) remain the property of the Federal Republic of Nigeria.
 
-22. Change of circumstances and errors
+### 22. Change of circumstances and errors
 
 (1) A registered person shall notify the Commission about-
 
@@ -480,7 +480,7 @@ Provided that the Commission may, in such cases (if any), make reasonable paymen
 
 (d) otherwise to provide such information as may be required by the Commission.
 
-23. Security of the Multi-purpose Identity Card
+### 23. Security of the Multi-purpose Identity Card
 
 (1) It shall be the duty of every person to whom a Multi-purpose Identity Card is issued under this Act to secure its safety and preservation in good form and to notify the Commission, and such other persons as may be prescribed, if he knows or has reason to suspect that the card has been-
 
@@ -496,13 +496,13 @@ Provided that the Commission may, in such cases (if any), make reasonable paymen
 
 (2) Any person who finds or comes into possession of a Multi-purpose Identity Card, which is not issued to him, shall without delay, return it to the person to whom it is issued or forward it to the Commission.
 
-24. Production of a Multi-purpose Identity Card
+### 24. Production of a Multi-purpose Identity Card
 
 The Commission or any other person authorised by any law may require any person to whom a Multi-purpose Identity Card has been issued under this Act to produce such card and it shall be the duty of that person to produce such card if he has it on his person or within a specified period after he is required to do so:
 
 Provided that nothing in this Act shall require any person to carry a Multi-purpose Identity Card on his person at all times.
 
-25. Cancellation and withdrawal of Multi-purpose Identity Cards
+### 25. Cancellation and withdrawal of Multi-purpose Identity Cards
 
 (1) The Commission shall cancel a Multi-purpose Identity Card if it appears to it that-
 
@@ -526,7 +526,7 @@ Provided that nothing in this Act shall require any person to carry a Multi-purp
 
 (d) is in that person's possession in consequence of a contravention of a relevant requirement.
 
-26. Disclosure of registered information
+### 26. Disclosure of registered information
 
 (1) No person or body corporate shall have access to the data or information contained in the Database with respect to a registered individual entry except with the authorisation of the Commission and only if-
 
@@ -546,7 +546,7 @@ Provided that nothing in this Act shall require any person to carry a Multi-purp
 
 (4) The powers of the Commission to make regulations by virtue of this section authorising the provision of information to a person are exercisable for the purposes only of authorising the provision of information in circumstances in which its provision to the person in question is strictly necessary in the public interest.
 
-27. Mandatory use of the National Identification Number for transactions
+### 27. Mandatory use of the National Identification Number for transactions
 
 (1) As from the date specified in that regard in regulations made by the Commission, the National Identification Number issued to a registered individual must be presented for the following transactions, that is-
 
@@ -576,9 +576,9 @@ Provided that nothing in this Act shall require any person to carry a Multi-purp
 
 (2) Any authority or organisation to which a person applies to carry out any transaction listed under subsection (1) of this section shall request such person to produce his Multi-purpose Identity Card or National Identification Number.
 
-### PART VI - Offences and Penalties
+## PART VI - Offences and Penalties
 
-28. Unauthorised access, refusal to give information, etc.
+### 28. Unauthorised access, refusal to give information, etc.
 
 (1) Any person who-
 
@@ -592,7 +592,7 @@ Provided that nothing in this Act shall require any person to carry a Multi-purp
 
 (3) Where an offence under subsection (1) of this section is committed by a body corporate and is proved to have been committed with the connivance of or attributable to any neglect on the part of a director, manager, secretary or other similar officer of the body corporate, or any other person purporting to act in any such capacity, such person as well as the body corporate shall be deemed guilty of that offence and shall each be liable on conviction, if an offence under subsection (1) (a), to imprisonment for ten (10) years and the body corporate to a fine of N10,000,000.00, with regard to any other offence, such person shall be liable upon conviction to a fine of N l,000,000.00.
 
-29. Transactions without a National Identification Number
+### 29. Transactions without a National Identification Number
 
 A person who carries out or permits the carrying out of any transaction specified in section 27 of this Act without a National Identification Number commits an offence and shall-
 
@@ -600,7 +600,7 @@ A person who carries out or permits the carrying out of any transaction specifie
 
 (b) where the offence is committed by a body corporate, be liable on conviction to a fine of not less than N 1,000,000.00and in addition, the Chief Executive or the line manager or other similar officer of the body corporate, or any other person purporting to act in any such capacity shall be deemed guilty of that offence and shall be liable on conviction to a fine of N l ,000,000.00 each.
 
-30. Miscellaneous offences
+### 30. Miscellaneous offences
 
 (1) A person who-
 
@@ -626,9 +626,9 @@ A person who carries out or permits the carrying out of any transaction specifie
 
 (2) Any person who commits an offence under this Act for which no penalty is specifically provided shall be liable on conviction to a fine of not less than N100,000 or imprisonment for term of not less than 6 months or to both such fine and imprisonment.
 
-### PART VII - Miscellaneous Provisions
+## PART VII - Miscellaneous Provisions
 
-31. Power to make regulations
+### 31. Power to make regulations
 
 The Commission may make regulations for the effective operation of this Act and the due administration thereof and without prejudice to the generality of the foregoing, the Commission may by such regulations-
 
@@ -672,7 +672,7 @@ Provided that nothing in this paragraph authorises the making of regulations the
 
 (ii) as the registered individual's principal place of residence in Nigeria.
 
-32. Repeal, savings, etc.
+### 32. Repeal, savings, etc.
 
 (1) The National Civic Registration Act is hereby repealed.
 
@@ -686,7 +686,7 @@ Provided that nothing in this paragraph authorises the making of regulations the
 
 (6) Notwithstanding the provisions of any other Act or enactment, the provisions of this Act shall prevail and apply in cases of conflict between this Act and such other Act or enactment to the extent of the conflict.
 
-33. Interpretation
+### 33. Interpretation
 
 (1) In this Act-
 
@@ -736,11 +736,11 @@ Provided that nothing in this paragraph authorises the making of regulations the
 
 (b) the particular information is not recorded in that entry.
 
-34. Short title
+### 34. Short title
 
 This Act may be cited as the National Identity Management Commission Act, 2007.
 
-SCHEDULES
+## Schedules
 
 FIRST SCHEDULE - [Section 2 (4).]
 
@@ -910,7 +910,7 @@ The following may be recorded in the entry in the Database for a registered indi
 
 (c) other particulars, in relation to each occasion, of the provision of the information.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

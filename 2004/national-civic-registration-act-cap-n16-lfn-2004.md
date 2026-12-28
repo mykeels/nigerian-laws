@@ -4,7 +4,7 @@ CAP. N16 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Department of National Civic Registration.
 
@@ -54,7 +54,7 @@ An Act to introduce a system of national civic registration for all Nigerians an
 
 Commencement [1st September, 1979]
 
-1. Establishment of the Department of National Civic Registration
+## 1. Establishment of the Department of National Civic Registration
 
 (1) There is hereby established within the Federal Ministry of Internal Affairs, a department to be known as the Department of National Civic Registration (in this Act referred to as “the Department”) which shall be responsible in accordance with the following provisions of this Act, for national civic registration of all citizens of Nigeria of, or above the age of eighteen years.
 
@@ -62,7 +62,7 @@ Commencement [1st September, 1979]
 
 (3) The Director and the other members of staff of the Department shall be members of the public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999.
 
-2. Appointment of Chief Registrar and other staff
+## 2. Appointment of Chief Registrar and other staff
 
 (1) There shall, for the purposes of this Act, be a Chief Registrar, registrars and such other grades of registrars, as the Chief Registrar may consider necessary for the enforcement of the provisions of this Act.
 
@@ -70,7 +70,7 @@ Commencement [1st September, 1979]
 
 (3) Any act or thing required by this Act to be done by, to or before the Chief Registrar may be done by, to, or before any officer of the Department, authorised generally or specially in that behalf, in writing by the Chief Registrar.
 
-3. Functions of the Department
+## 3. Functions of the Department
 
 The Department shall be charged with the duty of—
 
@@ -82,7 +82,7 @@ The Department shall be charged with the duty of—
 
 (d) advising the Minister on all matters relating to the Minister’s functions under this Act.
 
-4. Registers
+## 4. Registers
 
 (1) The Chief Registrar shall cause to be kept and maintained as specified in Form ID 5 of the Second Schedule to this Act, a register of all persons in Nigeria to whom this Act applies, in which shall be recorded in so far as they can be ascertained, such particulars as are specified in the said Schedule and such other particulars as the Minister may by regulations prescribe.
 
@@ -92,19 +92,19 @@ The Department shall be charged with the duty of—
 
 (4) Upon compliance with the procedure referred to in the last foregoing subsection, the Chief Registrar shall cancel the national identity card issued to him by the registrar and cause the registered person to be issued with a new national identity card (bearing the same number as the national identity card surrendered by him), upon payment of the appropriate fee and the Chief Registrar shall alter the register accordingly.
 
-5. Alteration of registers
+## 5. Alteration of registers
 
 (1) No person may insert, delete, alter or cause to be inserted, deleted or altered, any material particular in the register relating to any registered person unless he is authorised in writing to do so by the Chief Registrar.
 
 (2) Any person duly authorised by the Chief Registrar to insert, delete or alter any particular in the register, shall forthwith make the insertion, deletion or alteration and shall notify the Chief Registrar in writing when such insertion, deletion or alteration has been completed.
 
-6. Custody of registers
+## 6. Custody of registers
 
 (1) The Chief Registrar and every registrar shall secure the safety of all registers maintained under this Act which are in his custody and, when not in use, the registers shall be kept in such a way as the Chief Registrar may direct.
 
 (2) The registers and microfilmed copies of application forms forwarded to the Chief Registrar under this Act, shall be kept at the Department’s head office in such order and manner as the Chief Registrar may direct.
 
-7. Registration and registration areas
+## 7. Registration and registration areas
 
 (1) Every person who attends before a registrar for the purpose of obtaining a national identity card, shall comply with the procedure specified in paragraph 1 of the First Schedule to this Act.
 
@@ -120,7 +120,7 @@ The Department shall be charged with the duty of—
 
 (7) The Minister, the Chief Registrar, a registrar, a police officer or a member of the armed forces, may require any person to whom an identity card has been issued under this Act, to produce such card and it shall be the duty of that person to produce such card if he has it on his person or within a specified period after he is required to do so.
 
-8. Issue of national identity card
+## 8. Issue of national identity card
 
 (1) Upon the registration of a person under this Act, the registrar shall, upon the payment of a fee of N1, issue to such person, a national identity card as in Form ID 1 as specified in the Second Schedule to this Act.
 
@@ -130,7 +130,7 @@ The Department shall be charged with the duty of—
 
 (3) Any person who finds or comes into possession of a national identity card which was not issued to him shall, without undue delay, return it to the person to whom it was issued or forward it to the nearest registrar.
 
-9. Replacement of lost, defaced or destroyed national identity card
+## 9. Replacement of lost, defaced or destroyed national identity card
 
 (1) In any case where a national identity card is lost, destroyed or materially damaged, the person to whom it was issued shall, without undue delay, report such loss, destruction or damage to the nearest registrar who, on compliance by the person reporting such loss, destruction or damage with the provisions of paragraph 3 of the First Schedule to this Act and subject to such other conditions as may be imposed by the Chief Registrar, shall issue to such a person anew national identity card upon payment of a fee of N2 and the national identity card so issued shall bear the same personal registration number as the card which was lost, destroyed or damaged.
 
@@ -142,7 +142,7 @@ The Department shall be charged with the duty of—
 
 (3) If a registered person considers that any particulars relating to his registration under this Act have altered materially, he may present himself before the appropriate registrar for re-registration and shall, prior to such re-registration, comply with the procedure set out in paragraph 1 of the First Schedule to this Act.
 
-10. Surrender of national identity card
+## 10. Surrender of national identity card
 
 (1) Any registered person who renounces his citizenship of Nigeria or otherwise ceases to be a citizen of Nigeria, shall forthwith surrender his national identity card to the nearest registrar, who shall issue him with a receipt, as specified in Form ID 4 of the Second Schedule to this Act.
 
@@ -152,13 +152,13 @@ The Department shall be charged with the duty of—
 
 (4) The registrar shall forward any national identity card of a deceased person surrendered under this section to the Chief Registrar, who shall cause it to be cancelled and shall amend the appropriate register accordingly.
 
-11. Power to require proof of information
+## 11. Power to require proof of information
 
 (1) A registrar may require any person giving any information in pursuance of this Act, to furnish such documentary proof or other evidence of the truth of such information as is within the power of such person to furnish.
 
 (2) Any dispute as to whether or not a person is a citizen of Nigeria, shall be referred to the Minister charged with responsibility for citizenship matters and his decision thereon shall be final.
 
-12. Establishment of committees
+## 12. Establishment of committees
 
 (1) There is hereby established, a committee to be known as the National Advisory Committee on Civic Registration, which shall comprise the following members—
 
@@ -176,7 +176,7 @@ The Department shall be charged with the duty of—
 
 (4) The National Advisory Committee or a State Advisory Committee shall have power to regulate its own proceedings and may make standing orders for that purpose and, subject to such standing orders and section 27of the Interpretation Act (which relates to special provisions, as to certain statutory bodies), may function notwithstanding any vacancy in its membership or the absence of any member.
 
-13. Production and inspection of national identity card
+## 13. Production and inspection of national identity card
 
 (1) Any authority to which a person applies for the grant of any licence, permit or other document may, in its discretion, request such person to produce his national identity card for inspection.
 
@@ -184,11 +184,11 @@ The Department shall be charged with the duty of—
 
 (3) When a person requested under subsection (1) of this section to produce his national identity card fails to do so and fails to satisfy the body, authority or person concerned by other proof that he is a registered person, the body, authority or person concerned may, notwithstanding any other written law for the time being in force, in his discretion, defer consideration of any such application until such person produces either his national identity card or proof that he is a registered person.
 
-14. Evidence
+## 14. Evidence
 
 Any document purporting to be a certificate signed by the Chief Registrar, registrar or any officer of the Department authorised in that behalf certifying a copy or extract of any record kept by the Chief Registrar under this Act shall, in all proceedings for an offence under this Act, be prima facie evidence of the facts stated therein, and shall, unless the contrary is proved, be presumed to be signed by the officer concerned, without production of proof of such signature, or, as the case may require, such authorisation.
 
-15. Offences and penalties
+## 15. Offences and penalties
 
 (1) Any person who—
 
@@ -220,11 +220,11 @@ Any document purporting to be a certificate signed by the Chief Registrar, regis
 
 (2) Any person found guilty of an offence, shall be liable on conviction for a first offence, to a fine not exceeding N200 or to imprisonment for a term not exceeding six months or to both such fine and imprisonment and for a second or subsequent offence, to a fine not exceeding N500 or to imprisonment for one year or to both such fine and imprisonment.
 
-16. Annual abstract of registered persons
+## 16. Annual abstract of registered persons
 
 The Chief Registrar shall prepare and submit to the Minister, not later than 30 September in each year, in such form as the Minister may, from time to time direct, a general abstract of the number of persons registered under this Act in all registration areas in the immediately preceding year and the Minister shall so soon after its receipt as is convenient, submit such abstract before the President.
 
-17. Regulations
+## 17. Regulations
 
 The Minister may, with the approval of the President, make regulations generally for the effective operation of this Act and the due administration thereof; and without prejudice to the generality of the foregoing, he may by such regulations—
 
@@ -238,7 +238,7 @@ The Minister may, with the approval of the President, make regulations generally
 
 (e) prescribe the fees which may be charged for extracts from the register.
 
-18. Interpretation
+## 18. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -256,13 +256,13 @@ In this Act, unless the context otherwise requires—
 
 “Registration area” means an area declared as such in accordance with the provisions of section 7 (5) of this Act.
 
-19. Short title
+## 19. Short title
 
 This Act may be cited as the National Civic Registration Act.
 
-SCHEDULES
+## Schedules
 
-First Schedule
+## First Schedule
 
 SUPPLEMENTARY PROVISIONS RELATING TO REGISTRATION [Section 7 and 9 (3).]
 
@@ -298,7 +298,9 @@ Procedure in case of loss, etc., of national identity card
 
 (3) In case of any inaccuracy or inconsistency, the Chief Registrar shall cause the registrar to rectify or reconcile same, failing which the Chief Registrar may direct such other action to be taken as may be appropriate in the circumstances.
 
-Second Schedule [S.I. 23 of 1983.]
+## Second Schedule
+
+[S.I. 23 of 1983.]
 
 Form ID. 1
 
@@ -638,7 +640,7 @@ Identity Card issued
 
 NATIONAL CIVIC REGISTRATION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

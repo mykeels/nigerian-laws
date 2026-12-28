@@ -4,7 +4,7 @@ CAP. C41 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Power to stop operation of irregular accounts, etc.
 
@@ -28,7 +28,7 @@ ARRANGEMENT OF SECTIONS
 
 11. Short title.
 
-SCHEDULE
+### Schedule
 
 FORM
 
@@ -40,7 +40,7 @@ An Act to enable the Governor of the Central Bank of Nigeria to order the stoppa
 
 [Commencement.] [27th March, 1971]
 
-1. Power to stop operation of irregular accounts, etc.
+## 1. Power to stop operation of irregular accounts, etc.
 
 (1) Where, in connection with any currency conversion operation in Nigeria-
 
@@ -50,11 +50,11 @@ An Act to enable the Governor of the Central Bank of Nigeria to order the stoppa
 
 (2) An order made under subsection (1) of this section shall be in the form prescribed in the Schedule to this Act, and the manager shall take necessary steps to comply with the requirements of the order.
 
-2. Validation of certain orders
+## 2. Validation of certain orders
 
 All orders issued or made by the Governor or any other officer of the Central Bank of Nigeria or purported to have been issued or made in connection with any currency conversion operation as provided for by the Central Bank (Currency Conversion) Act, shall be deemed to have been validly issued or made as from the date on which such order was issued or made, notwithstanding that the order was expressed to have effect for a specified period or that it had in due course been altered or expressly revoked by any person or authority having power so to do.
 
-3. Certificate to be conclusive evidence
+## 3. Certificate to be conclusive evidence
 
 If any question shall arise as to whether or not-
 
@@ -62,15 +62,15 @@ If any question shall arise as to whether or not-
 
 (b) any act, matter or thing was done, or purported to be done, pursuant to such order, a certificate issued by the Secretary to the Federal Government shall be conclusive evidence of the matter so certified.
 
-4. Variation or revocation of orders
+## 4. Variation or revocation of orders
 
 Notwithstanding the foregoing provisions of this Act, the Minister may with the approval of the President by a direction, vary any order issued or made under section 1 of this Act or validated by virtue of section 2 of this Act, and he may in like manner revoke any such order.
 
-5. Minister's powers to appoint an investigating panel
+## 5. Minister's powers to appoint an investigating panel
 
 Where the Minister has reasonable cause to suspect the legitimacy or otherwise of the sources of deposits and rates of conversion of old currency notes by any person or authority during or after any currency operation, he may by an order appoint a panel (in this Act referred to as "the Investigating Panel") which shall have and exercise the powers set out in the following provisions of this Act.
 
-6. Powers exercisable
+## 6. Powers exercisable
 
 (1) For the purposes of any investigation under this Act, the Investigating Panel may exercise so much of the powers of a bank examiner (other than the power to stop all outward payments, operations or transactions) under any enactment, including the Banking (Special Provisions) Act, as may be directed by the Minister under the instrument of appointment of the Panel; and, without prejudice to the generality of the foregoing, the powers shall include power-
 
@@ -84,7 +84,7 @@ Where the Minister has reasonable cause to suspect the legitimacy or otherwise o
 
 (2) The Investigating Panel shall have power to regulate its own proceedings, but no representation by a legal counsel shall be allowed in respect of any matter brought before the Panel, except that the Panel may allow agents or other representatives of the person or authority affected to appear before it for the sole purpose of making explanations in respect of matters of fact.
 
-7. Power to give orders and make recommendations
+## 7. Power to give orders and make recommendations
 
 On the receipt of the recommendations and findings of any investigating panel, the Minister may, after considering the recommendations and findings-
 
@@ -94,13 +94,13 @@ On the receipt of the recommendations and findings of any investigating panel, t
 
 and the said sections 1 and 9 and other provisions of this Act shall apply and, as the case may require, effect shall be given thereto subject as herein otherwise prescribed.
 
-8. Existing investigating panels
+## 8. Existing investigating panels
 
 (1) Any panel appointed pursuant to any enactment or any purported exercise of any powers under any enactment or howsoever appointed for the purposes of investigating any sources of deposit and rates of exchange of old currency notes in connection with any currency conversion operation before the commencement of this Act, shall be deemed to have been duly appointed under this Act by the Minister as from the date on which the panel was appointed or the date of its notification in the Federal Gazette, whichever first occurs.
 
 (2) Any power exercisable by the Minister in relation to an investigating panel under this Act, shall accordingly be exercisable by the Minister in relation to any such panel to which subsection (1) of this section relates, as if the panel were appointed pursuant to section 6 of this Act.
 
-9. Forfeiture
+## 9. Forfeiture
 
 (1) Notwithstanding the provisions of any enactment to the contrary and subject to the provisions of this Act, the President may in his discretion direct that any account or property, movable or immovable, of any person affected by section 1 or 2 of this Act shall be forfeited to the Federal Government, and effect shall be given to such direction according to its tenor.
 
@@ -108,7 +108,7 @@ and the said sections 1 and 9 and other provisions of this Act shall apply and, 
 
 (3) Any person who fails, refuses or neglects to comply with the direction shall be guilty of an offence under this Act and liable on conviction to a term of five years' imprisonment or N10,000 fine or to both.
 
-10. Interpretation
+## 10. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -122,11 +122,11 @@ In this Act, unless the context otherwise requires-
 
 (a) the reference to an order issued includes a reference to any order, direction or requirements addressed to the manager of a bank or any other officer of a bank which directs or purports to direct the manager or such officer to stop all outward payments, operations or transactions in respect of any account with that bank.
 
-11. Short title
+## 11. Short title
 
 This Act may be cited as the Currency Conversion (Freezing Orders) Act and shall apply throughout the Federation.
 
-SCHEDULE
+## Schedule
 
 FORM
 
@@ -166,7 +166,7 @@ Governor/Bank Examiner
 
 CURRENCY CONVERSION (FREEZING ORDERS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

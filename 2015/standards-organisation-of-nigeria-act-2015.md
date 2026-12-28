@@ -2,13 +2,13 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 SECTIONS
 
-## PART I —STANDARDS ORGANISATION OF NIGERIA
+### PART I —STANDARDS ORGANISATION OF NIGERIA
 
-## PART III - FUNCTIONS AND DUTIES OF THE ORGANISATION
+### PART III - FUNCTIONS AND DUTIES OF THE ORGANISATION
 
 5. Functions of the Organisation.
 
@@ -16,7 +16,7 @@ SECTIONS
 
 7. Power to charge for services.
 
-## PART IV - STAFF OF THE ORGANISATION
+### PART IV - STAFF OF THE ORGANISATION
 
 8. Appointment, etc. of Director-General.
 
@@ -50,7 +50,7 @@ SECTIONS
 
 23. Budget and expenditure.
 
-## PART VI - NIGERIAN INDUSTRIAL STANDARDS
+### PART VI - NIGERIAN INDUSTRIAL STANDARDS
 
 24. Procedure for establishment of Industrial Standards.
 
@@ -66,7 +66,7 @@ SECTIONS
 
 30. Powers of Director-General in relation to hazardous products.
 
-## PART VII – OFFENCES
+### PART VII – OFFENCES
 
 31. Powerto enter premises.
 
@@ -76,7 +76,7 @@ SECTIONS
 
 33. Offences by bodies corporate.
 
-## PART VIII – LEGAL PROCEEDINGS
+### PART VIII – LEGAL PROCEEDINGS
 
 34. Commencement of legal proceedings.
 
@@ -100,7 +100,7 @@ SECTIONS
 
 44. Reports
 
-## PART IX - MISCELLANEOUS PROVISIONS
+### PART IX - MISCELLANEOUS PROVISIONS
 
 45. Power to make test purchases.
 
@@ -236,7 +236,7 @@ Functions of the Council, etc
 
 ## PART III — FUNCTIONS AND DUTIES OF THE ORGANISATION
 
-Functions of the Organisation
+### Functions of the Organisation
 
 5.-(1) Subject to the provisions of section4 of this Act, and any other law in that regard, the Organisation shall-
 
@@ -256,11 +256,11 @@ Cap.W3. LFN, 2004
 
 (v) provide measurement and calibration services to industry and government;
 
-Indemnityof members and employees of the Organisation.
+### Indemnityof members and employees of the Organisation.
 
 38. Every member, agent, auditor or employee for the time being of the Organisation shall be indemnified out of the funds or assets of the Organisation against any liability incurred by him in defending any proceeding whether civil or criminal in which judgment is given against him in his capacity as a member, agent, auditor or employee.
 
-Limitation of suits against the Organisation.
+### Limitation of suits against the Organisation.
 
 39. (1) No suit against the Organisation, member or any employee of the Organisation, for any act done in pursuance or execution of any act, public duty or authority, shall lie or be instituted in any court unless it is commenced within 6 months next after the act, negligence or default complained of or, in the case of a continuance of damage or injury, within 6 months next after the cessation thereof.
 
@@ -268,25 +268,25 @@ Limitation of suits against the Organisation.
 
 (3) Such notice shall state the cause of action, the name and place of abode of the intending plaintiff and the relief which he claims.
 
-Service of processes documents, etc.
+### Service of processes documents, etc.
 
 40. The notice referred to in section 39 (2) of this Act and any summons, notice or other document required or authorized to be served upon the Organisation, under the provisions of this Act or any other enactment or law, may be served by delivering the same to the Director-General of the Organisation or by sending it by registered post addressed to the Director-General at the Head Office of the Organisation.
 
-Onus of proof in certain cases.
+### Onus of proof in certain cases.
 
 41. Where in any proceeding under this Act a person is summoned or otherwise dealt with as the manufacturer, importer or seller, and such person alleges that he is not as alleged, the burden of proof shall be upon such person.
 
-Restriction on execution against the property of the organisation.
+### Restriction on execution against the property of the organisation.
 
 42. In any action or suit against the Organisation, no execution or attachment or process in the nature thereof shall be issued against the Organisation, but any sum of money which may be the judgment of the court be awarded against the Organisation shall be, subject to any directive given by the court where notice of appeal has been given by the Organisation in respect of the said judgment, be paid by the Organisation from the funds of Organisation from the funds of Organisation.
 
-Certain acts not interpreted as assurances or guarantees.
+### Certain acts not interpreted as assurances or guarantees.
 
 43. Any function performed under this Act by the Minister, the Organisation, the Council, a member of the Council, a committee, or a member of a committee, the Director-General or an employee of the Organisation in connection with the certification of any commodity, product, material, substance, service, process, act or matter, shall not be interpreted as an assurance or a guarantee of any nature in respect of that commodity, product, material, substance, service, process, act or matter.
 
 ## PART IX – MISCELLANEOUS PROVISIONS
 
-Reports.
+### Reports.
 
 44. (1) The Council shall, within the first three months of the next year after the end of each year, submit to the Minister a report on the activities of the Council and the Organisation during the last preceding year.
 
@@ -296,11 +296,11 @@ Reports.
 
 (b) where appropriate, make copies available for sale to the public and other interested parties, and such reports shall be in addition to any other publication made by it under this Act.
 
-Power to make test purchases.
+### Power to make test purchases.
 
 45. The Director-General or any other officer of the Organisation designated in that behalf shall have power to make purchases of goods as may appear expedient for the purpose of determining whether or not the provisions of this Act are complied with.
 
-Recall of products.
+### Recall of products.
 
 46. (1) The Minister may, upon the recommendation of the Organisation require the supplier of any defective commodity certified by the Organisation to—
 
@@ -324,7 +324,7 @@ Recall of products.
 
 (2) Where an order made under this section is still in force, a supplier of a commodity to which the order relates, fails to comply with the requirements or direction in the order, he commits an offence.
 
-Destruction of violative goods.
+### Destruction of violative goods.
 
 47. (1) The Organisation may order the destruction of goods detained under this Act, if—
 
@@ -336,11 +336,11 @@ Destruction of violative goods.
 
 (3) At least 14 days notice shall be given of the order under subsection (1) of this section, either by giving the owner of the goods a written notice or by publishing a written notice in the Federal Gazette.
 
-Statement in document.
+### Statement in document.
 
 48. In every government procurement, where compliance with standards is a requirement, no payment for execution for such contract shall be made unless compliance to the relevant standards have been verified by the Organisation.
 
-Power to make rules.
+### Power to make rules.
 
 49. (1) The Council may make rules, not inconsistent with this Act, for the general and efficient performance of the functions of the Organisation.
 
@@ -362,7 +362,7 @@ Repeal and savings Cap. 123. LFN, 2004.
 
 (3) The offices, rights, interest obligations and liabilities of the Council or Organisation existing before the commencement of this Act under any contract or instrument or in law or in equity, shall, by virtue of this Act, become vested in the Council or Organisation, as the case may be, and shall be of the same force and effect against or in favour and shall be enforceable fully and effectively.
 
-Interpretation.
+### Interpretation.
 
 51. (1) In this Act ---
 

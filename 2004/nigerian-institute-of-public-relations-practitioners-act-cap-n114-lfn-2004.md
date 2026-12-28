@@ -4,7 +4,7 @@ CAP. N114 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -78,21 +78,21 @@ SECTION
 
 23. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary provisions relating to the Disciplinary Tribunal and Investigation Panel
 
-THIRD SCHEDULE
+### Third Schedule
 
 Transitional provisions as to property, etc.
 
-FOURTH SCHEDULE
+### Fourth Schedule
 
 Accepted minimum qualification for the purpose of registration on the register established under this Act
 
@@ -102,11 +102,11 @@ An Act to establish the Nigerian Institute of Public Relations Practitioners and
 
 [1st June, 1990] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment, etc., of the Nigerian Institute of Public Relations Practitioners
+### Establishment, etc., of the Nigerian Institute of Public Relations Practitioners
 
-1. Establishment of the Nigerian Institute of Public Relations Practitioners, etc.
+### 1. Establishment of the Nigerian Institute of Public Relations Practitioners, etc.
 
 (1) There is hereby established, a body to be known as the Nigerian Institute of Public Relations Practitioners (in this Act referred to as "the Institute"), which shall be a body corporate under that name and be charged with the general duty of—
 
@@ -120,7 +120,7 @@ Establishment, etc., of the Nigerian Institute of Public Relations Practitioners
 
 (3) The Institute may sue and be sued in its corporate name and may, subject to the Land Use Act, hold, acquire and dispose of any property, movable or immovable.
 
-2. Categories of membership of the Institute
+### 2. Categories of membership of the Institute
 
 (1) Subject to the provisions of this Act, members admitted to membership of the Institute shall-
 
@@ -156,7 +156,7 @@ Establishment, etc., of the Nigerian Institute of Public Relations Practitioners
 
 for the purpose of being registered as public relations practitioners in accordance with the provisions of the Act.
 
-3. Election of President and Vice-President of the Institute
+### 3. Election of President and Vice-President of the Institute
 
 (1) There shall be a president and a vice-president of the Institute who, subject to the provisions of section 21 of this Act and the Third Schedule hereto, shall be elected by the Council under this Act.
 
@@ -166,7 +166,7 @@ for the purpose of being registered as public relations practitioners in accorda
 
 (4) If the president or the vice-president ceases to be a member of the Institute he shall cease to hold any of the offices designated under this section.
 
-4. Council of the Institute
+### 4. Council of the Institute
 
 (1) There shall be, as the governing body of the Institute, a Council which shall be charged with the administration and general management of the Institute.
 
@@ -178,13 +178,13 @@ for the purpose of being registered as public relations practitioners in accorda
 
 (3) The provisions of the First Schedule to this Act, shall have effect with respect to the qualifications and tenure of office of members of the Council and other matters therein mentioned.
 
-5. Power of the Council
+### 5. Power of the Council
 
 The Council shall have power to do anything which in its opinion is calculated to facilitate the carrying on of the activities of the Institute under this Act.
 
-### PART II: Financial provisions
+## PART II : Financial provisions
 
-6. Fund of the Institute
+### 6. Fund of the Institute
 
 (1) The Council shall establish and maintain a fund which shall be managed and controlled by the Council and into which shall be paid all monies received by the Council.
 
@@ -196,17 +196,17 @@ The Council shall have power to do anything which in its opinion is calculated t
 
 (5) The Council may, from time to time, borrow money for the purposes of the Institute and any interest payable on monies so borrowed shall be paid out of the fund.
 
-7. Accounts, etc.
+### 7. Accounts, etc.
 
 (1) The Council shall keep proper accounts on behalf of the Institute in respect of each year and proper records in relation to those accounts; and the Council shall cause the accounts to be audited by an auditor and, when audited, the accounts shall be submitted to the members of the Institute for approval by them at the meeting of the Institute.
 
 (2) An auditor appointed for the purposes of this section shall be from the list and in accordance with the guidelines supplied by the Auditor-General.
 
-### PART III
+## PART III
 
 The Registrar and the register
 
-8. Appointment of Registrar, etc., and preparation of the register
+### 8. Appointment of Registrar, etc., and preparation of the register
 
 (1) The Council shall appoint a fit and proper person, to be the Registrar for the purposes of this Act.
 
@@ -254,7 +254,7 @@ The Registrar and the register
 
 Provided that the Council may direct the Registrar to restore to the appropriate part of the register, any particular removed therefrom under this subsection.
 
-9. Publication of register and list of corrections
+### 9. Publication of register and list of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -272,11 +272,11 @@ Provided that the Council may direct the Registrar to restore to the appropriate
 
 (4) Where in accordance with subsection (3) of this section, a person is in any proceeding shown to have been or not to have been registered or enrolled at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings, as having at all material times thereafter continued to be, or not to be so enrolled or registered.
 
-### PART IV
+## PART IV
 
 Registration
 
-10. Registration of public relations practitioners
+### 10. Registration of public relations practitioners
 
 (1) Subject to section 11 of this Act and to rules made under section 8 of this Act, a person shall be entitled to be registered as a public relations practitioner if—
 
@@ -304,7 +304,7 @@ Registration
 
 [Fourth Schedule.]
 
-11. Approval of qualifications, etc.
+### 11. Approval of qualifications, etc.
 
 (1) The Council may approve any institution for the purposes of this Act and may for those purposes approve-
 
@@ -330,7 +330,7 @@ Registration
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-12. Supervision of instructions, etc., and examinations leading to approved qualifications
+### 12. Supervision of instructions, etc., and examinations leading to approved qualifications
 
 (1) It shall be the duty of the members of the Council to keep themselves informed of the nature of-
 
@@ -350,11 +350,11 @@ and for the purposes of performing that duty the Council may appoint, either fro
 
 (3) On receiving a report made in pursuance of this section the Council may, if it thinks fit, and shall, if so required by the institution, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examination to which the report relates, requesting that person to make an observation on the report to the Council within such period as may be specified in the request not being less than one month beginning with the date of the request.
 
-### PART V
+## PART V
 
 Professional discipline
 
-13. Establishment of Disciplinary Tribunal and Investigating Panel
+### 13. Establishment of Disciplinary Tribunal and Investigating Panel
 
 (1) There shall be a tribunal to be known as the Public Relations Practitioners Disciplinary Tribunal (in this Act referred to as "the disciplinary tribunal") which shall be charged with the duty of considering and determining any case referred to it by the investigating panel established by subsection (3) of this section and any other case of which the disciplinary tribunal has cognisance under the following provisions of this Act.
 
@@ -372,7 +372,7 @@ Professional discipline
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-14. Penalties for unprofessional conduct, etc.
+### 14. Penalties for unprofessional conduct, etc.
 
 (1) Where-
 
@@ -404,13 +404,13 @@ Professional discipline
 
 (7) A person whose name is struck off the register in pursuance of a direction of the disciplinary tribunal under this section of this Act, shall not be entitled to be registered again, except in pursuance of a direction in that behalf; and a direction under this section for the striking off of a person's name from the register, may prohibit an application under this subsection by that person, until the expiration of such period, from the date of the direction (and where he has duly made such an application, from the date of his last application), as may be specified in the direction.
 
-### PART VI: Miscellaneous and general
+## PART VI : Miscellaneous and general
 
-15. Application of this Act to unenrolled persons
+### 15. Application of this Act to unenrolled persons
 
 Any person who is not a member of the Association of Public Relations (in this Act referred to as "the Association") who, but for this Act, would have been qualified to apply for and obtain membership of the former Institute may, within the period of three months beginning from the day this Act comes into force, apply for membership of the Institute, in such manner as may be prescribed by rules made by the Council; and if approved, he shall be enrolled or registered, as the case may be, according to his qualification.
 
-16. When a person is deemed to practise as a public relations practitioner
+### 16. When a person is deemed to practise as a public relations practitioner
 
 A person shall be deemed to practise as a public relations practitioner if, in consideration of remuneration received or to be received and whether by himself or in partnership with any other person, he-
 
@@ -420,7 +420,7 @@ A person shall be deemed to practise as a public relations practitioner if, in c
 
 (c) renders any other service which may, by regulations, be made by the Council.
 
-17. Rules as to practice, etc.
+### 17. Rules as to practice, etc.
 
 (1) The Council may make rules for-
 
@@ -438,7 +438,7 @@ A person shall be deemed to practise as a public relations practitioner if, in c
 
 (3) Rules when made under this section of this Act, shall be published in the Federal Gazette, aftersuch rules have been confirmed by the Institute, in accordance with the provisions of subsection (2) of section 20 of this Act.
 
-18. Provisions of library facilities, etc.
+### 18. Provisions of library facilities, etc.
 
 The Institute shall-
 
@@ -446,7 +446,7 @@ The Institute shall-
 
 (b) encourage research into public relations and public relations methods and allied subjects, to the extent that the Council may, from time to time, consider necessary.
 
-19. Offences
+### 19. Offences
 
 (1) If any person, for the purpose of procuring the registration of any name, qualification or other matter-
 
@@ -474,19 +474,19 @@ he is guilty of an offence.
 
 (6) In this section, "the relevant date" means the third anniversary of the coming into force of this Act or such earlier date as may be prescribed for the purposes of this section, by order of the Minister published in the Federal Gazette.
 
-20. Regulations and rules
+### 20. Regulations and rules
 
 (1) Any regulation made under this Act shall be published in the Federal Gazette assoon as may be, after they are made and a copy of any such regulations shall be sent to the Minister, not later than seven days before they are so published.
 
 (2) Rules made for the purposes of this Act shall be subject to confirmation by the Institute at its meeting, and if then annulled, shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance or intended pursuance of any such rules.
 
-21. Dissolution of the Association and transfer of certain property, etc.
+### 21. Dissolution of the Association and transfer of certain property, etc.
 
 (1) The Association of Public Relations is hereby dissolved and all the property held by or on behalf of the Association shall, by virtue of this section and without further assurance, vest in the Institute and be held by it, for the purposes of the Institute.
 
 (2) The provisions of the Third Schedule to this Act shall have effect with respect to matters arising from the transfer by this section to the Institute of the property of the Association and with respect to the other matters mentioned in that Schedule.
 
-22. Interpretation
+### 22. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -516,13 +516,15 @@ In this Act, unless the context otherwise requires-
 
 "registered public relations practitioner" means a member of the Institute who is not a fellow, member or an associate.
 
-23. Short title
+### 23. Short title
 
 This Act may be cited as the Nigerian Institute of Public Relations Practitioners Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 4 (3).]
+## First Schedule
+
+[Section 4 (3).]
 
 Supplementary provisions relating to the Council
 
@@ -596,7 +598,7 @@ Miscellaneous
 
 10. A person shall not by reason only of his membership of the Institute, be treated as holding an office in the public service of the Federation.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 13 (5).]
 
@@ -660,7 +662,9 @@ Miscellaneous
 
 10. Any expenses of the disciplinary tribunal or the investigating panel, shall be defrayed b the Institute.
 
-THIRD SCHEDULE [Sections 3 (1) and 21 (2).]
+## Third Schedule
+
+[Sections 3 (1) and 21 (2).]
 
 Transitional provisions as to property, etc.
 
@@ -696,7 +700,9 @@ Transfer of functions, etc.
 
 (6) All regulations, rules and similar instruments made for the purposes of the Association and in force immediately before the coming into force of this Act shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect, with any necessary modifications, as if duly made for the corresponding purposes of the Institute.
 
-FOURTH SCHEDULE [Sections 2 (3) and 10 (1) (c) (6).]
+## Fourth Schedule
+
+[Sections 2 (3) and 10 (1) (c) (6).]
 
 Accepted minimum qualification for the purpose of registration on the register established under this Act
 
@@ -708,7 +714,7 @@ Accepted Qualification for Registration
 
 NIGERIAN INSTITUTE OF PUBLIC RELATIONS PRACTITIONERS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

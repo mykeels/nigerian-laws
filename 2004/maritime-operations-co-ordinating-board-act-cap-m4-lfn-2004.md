@@ -4,7 +4,7 @@ CAP. M4 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Maritime Operations Co-ordinating Board.
 
@@ -36,11 +36,11 @@ An Act to establish the Maritime Operations Co-ordinating Board to formulate pol
 
 [24th November, 1992] [Commencement.]
 
-1. Establishment of the Maritime Operations Co-ordinating Board
+## 1. Establishment of the Maritime Operations Co-ordinating Board
 
 There is hereby established a body to be known as the Maritime Operations Co-ordinating Board (in this Act referred to as "the Board") to perform the functions assigned to it under this Act.
 
-2. Composition of the Board
+## 2. Composition of the Board
 
 The Board shall consist of-
 
@@ -70,7 +70,7 @@ The Board shall consist of-
 
 (m) the Director of Home Finance, to represent the Minister of Finance.
 
-3. Functions of the Board
+## 3. Functions of the Board
 
 The functions of the Board shall be-
 
@@ -82,7 +82,7 @@ The functions of the Board shall be-
 
 (d) to recruit, promote and discipline its secretariat staff, including the secretary to the Board.
 
-4. Proceedings
+## 4. Proceedings
 
 (1) The Board shall have power to regulate its proceedings and may make standing orders for that purpose and subject to any such standing orders and to subsection (2) of this section, may function notwithstanding-
 
@@ -98,7 +98,7 @@ The functions of the Board shall be-
 
 (4) Any person co-opted pursuant to subsection (3) of this section shall not count to- wards a quorum and shall not be entitled to vote in any meeting of the Board.
 
-5. Committees
+## 5. Committees
 
 (1) Subject to its standing orders, the Board may appoint such number of standing and ad hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned.
 
@@ -106,7 +106,7 @@ The functions of the Board shall be-
 
 (3) The quorum of any committee set up by the Board shall be as may be determined by the Board.
 
-6. Financial provisions
+## 6. Financial provisions
 
 (1) The Board shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Board.
 
@@ -122,7 +122,7 @@ The functions of the Board shall be-
 
 (5) The accounts of the Board shall be audited within six months after the end of each year by auditors appointed by the Board from the list and in accordance with guidelines supplied by the Auditor-General for the Federation and fees of the auditors and the expenses for the audit shall be paid from the fund of the Board.
 
-7. Secretary and other staff
+## 7. Secretary and other staff
 
 (1) The Board shall appoint a secretary who shall be charged with the general ad- ministration of the secretariat of the Board and perform such other functions as may be assigned to him from time to time by the Board.
 
@@ -134,7 +134,7 @@ The functions of the Board shall be-
 
 (3) Notwithstanding the provisions of subsection (1) and (2) of this section, the Board may appoint any of its officers and servants by way of transfer or secondment from any public service in the Federation.
 
-8. Pensions
+## 8. Pensions
 
 (1) Service in the Board shall be public service for the purposes of the Pensions Act.
 
@@ -146,11 +146,11 @@ The functions of the Board shall be-
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable by the Minister or other authority of the Federal Government (not being the power to make regulations under section 23) is hereby vested in and shall be exercisable by the Board and not by any other person or authority.
 
-9. Annual report
+## 9. Annual report
 
 The Board shall, not later than six months after the end of each year, submit to the Minister a report of the activities of the Board and its administration during the immediately preceding year and shall include in the report the audited accounts of the Board and the auditor's comments thereon.
 
-10. Interpretation
+## 10. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -162,13 +162,13 @@ In this Act, unless the context otherwise requires-
 
 "Secretary" means the person appointed as secretary of the Board under section 7 of this Act.
 
-11. Short title
+## 11. Short title
 
 This Act may be cited as the Maritime Operations Co-ordinating Board Act.
 
 MARITIME OPERATIONS CO-ORDINATING BOARD ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

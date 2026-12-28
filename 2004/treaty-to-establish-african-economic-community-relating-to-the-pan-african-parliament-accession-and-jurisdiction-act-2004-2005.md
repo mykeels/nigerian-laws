@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 ThisAct amends the Treaty to Establish African Economic Community Relating to the Pan-African Parliament (Accession and Jurisdiction) Act, 2004 (2005) by giving it additional powers to propose, submit or recommend Draft Model Laws to the Assembly.
 
-ARRANGEMENTOF SECTION
+## Arrangement of Section
 
 Section:
 
@@ -24,15 +24,15 @@ AnAct to amend the Treaty to Establish African Economic Community Relating to th
 
 ENACTEDby the National Assembly of the Federal Republic of Nigeria-
 
-Amendmentof Act, 2004 (2005)
+## Amendmentof Act, 2004 (2005)
 
 1. The Treaty to Establish African Economic community Relating to Pan-African Parliament (Accession and Jurisdiction) Act, 2004 (2005) (in this Act referred to as ‘the Principal Act’) is amended as set out in this Act.
 
-Amendment of Article II
+## Amendment of Article II
 
 2. Article II of the Principal Act is amended by inserting, after paragraph 8, a new paragraph “8A”
 
-Citation
+## Citation
 
 3. This Act may be cited as the Treaty to Establish African Economic Community Relating to the Pan-African Parliament (Accession and Jurisdiction) (Amendment) Act, 2016.
 

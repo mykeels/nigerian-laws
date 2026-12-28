@@ -4,11 +4,11 @@ CAP. A5 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act provides among others forthe extent of the jurisdiction of the Federal HighCourt in admiralty matters and other mattersconnected therewith.
 
-ARRANGEMENT OF SECTION
+## Arrangement of Section
 
 1. Extent of the admiralty jurisdiction of theFederal High Court.
 
@@ -66,7 +66,7 @@ An Act to provide for the extent ofthe jurisdiction of the Federal High Court in
 
 [Commencement] [30thDecember,1991]
 
-1. Extent of the admiralty jurisdiction ofthe Federal High Court
+## 1. Extent of the admiralty jurisdiction ofthe Federal High Court
 
 (1) The admiralty jurisdiction of the FederalHigh Court (in this Act referred to as "theCourt") includes the following, that is –
 
@@ -94,7 +94,7 @@ An Act to provide for the extent ofthe jurisdiction of the Federal High Court in
 
 (3) Any agreement or purported agreement,monetary or otherwise connected with or relatingto carriage of goods by sea, whether the contractof carriage is executed or not, shall be withinthe admiralty jurisdiction of the Court.
 
-2. Maritime claims
+## 2. Maritime claims
 
 (1) A reference in this Act to a maritime claimis a reference to a proprietary maritime claim ora general maritime claim.
 
@@ -188,11 +188,11 @@ Subject to the provisions of thisAct, the admiralty jurisdiction of the Court sh
 
 (b) all maritime claims, whereverarising.
 
-4. Aviation claims
+## 4. Aviation claims
 
 Any reference in this Act to a claimin respect of an aircraft includes a claim thatcan be made under any of the Conventions in forceto which Nigeria is a party.
 
-5. Mode of exercise of admiraltyjurisdiction
+## 5. Mode of exercise of admiraltyjurisdiction
 
 (1) Subject to section 6 of this Act, anaction in personam may be broughtin the Court in all cases within the admiraltyjurisdiction of the Court.
 
@@ -236,23 +236,23 @@ Any reference in this Act to a claimin respect of an aircraft includes a claim t
 
 in respect of a ship and hascommenced proceedings against a sister ship,subsection (9) of this Act shall not prevent thearrest of the first-mentioned ship in a proceedingon the maritime lien or other charge if the amountrecovered by the person in the proceeding is lessthan the amount of claim on the maritime lien orother charge.
 
-6. Re-arrest
+## 6. Re-arrest
 
 (1) A ship or other property arrested in aproceeding on a maritime claim shall not bere-arrested in the proceeding in relation to theclaim unless the Court so orders, because defaulthas been made in the performance of a guaranteeundertaking given to procure the release of theship or property from the earlier arrest or forsome other sufficient reason.
 
 (2) An order under subsection (1) of thissection may be made subject to such conditions asthe Court deems just in the circumstances.
 
-7. Service and arrest within jurisdiction
+## 7. Service and arrest within jurisdiction
 
 (1) A writ in a proceeding commenced as anaction in rem in the Court may beserved on a ship or other property.
 
 (2) A ship or other property may, in anyproceeding under subsection (1) of this section,be arrested at any place within the limits of theterritorial waters of Nigeria.
 
-8. Proceeds of sale
+## 8. Proceeds of sale
 
 Where, but for the sale of a ship orother property under this Act, a proceeding couldhave been commenced as an action inrem against the ship or property, theproceeding may be commenced as an action inrem against the proceeds of sale thathave been paid into a Court under this Act.
 
-9. Limitation of liability proceedings
+## 9. Limitation of liability proceedings
 
 (1) A person who apprehends that a claim forcompensation under any law, including the MerchantShipping Act, that gives effect to a LiabilityConvention may be made against him by some otherperson, may apply to the Court to determine thequestion whether the liability of thefirst-mentioned person in respect of the claim maybe limited under that law.
 
@@ -266,7 +266,7 @@ Where, but for the sale of a ship orother property under this Act, a proceeding 
 
 (3) Where the Court has jurisdiction under thisAct in respect of a proceeding, that jurisdictionshall extend to entertaining a defence in theproceeding by way of limitation of liability undera law that gives effect to the provisions of aLiability Convention.
 
-10. Retention of security where proceedingsare stayed or dismissed
+## 10. Retention of security where proceedingsare stayed or dismissed
 
 (1) Without prejudice to any other power of theCourt-
 
@@ -298,11 +298,11 @@ the Court may, order that theproceeding be stayed on condition that the arrestan
 
 then in addition to any otherproceeding that may be taken by the party toenforce the award or judgment, the party may applyto the Court in the stayed proceeding for anappropriate order in relation to the ship orproperty to give effect to the award or judgment.
 
-11. Liability not limited to value of ship orproperty
+## 11. Liability not limited to value of ship orproperty
 
 Where judgment is given for theplaintiff in any proceeding on a maritime claimcommenced as an action in rem againsta ship or other property, the extent to which adefendant in the proceeding, who has entered anappearance and is a relevant person in relation tothe claim, is personally liable to the judgmentshall not be limited by the valueof the ship or other property.
 
-12. Ownership disputes
+## 12. Ownership disputes
 
 In a proceeding on a maritime claimbetween co-owners of a ship relating topossession, ownership, operations or earnings ofthe ship, the orders that the Court may make shallinclude-
 
@@ -312,7 +312,7 @@ In a proceeding on a maritime claimbetween co-owners of a ship relating toposses
 
 (c) an order relating to entries in anddeletions from the Registry of Ships.
 
-13. Damages for wrongfularrest
+## 13. Damages for wrongfularrest
 
 (1) Where, in relation to a proceedingcommenced under this Act-
 
@@ -328,7 +328,7 @@ the party or person shall be liablein damages to a party to the proceeding, bein
 
 (2) The jurisdiction of the Court shall extendto determining summarily, in relation to theproceeding, a claim arising under subsection (1)of this section.
 
-14. Priorities: general maritime claims
+## 14. Priorities: general maritime claims
 
 Notwithstanding the provisions of anyother law, where-
 
@@ -336,7 +336,7 @@ Notwithstanding the provisions of anyother law, where-
 
 (b) in relation to a proceeding commencedunder this Act concerning a ship, a sister shiphas been arrested,the order in which general maritime claims againstboth ships shall be paid out of the proceeds ofthe sale of a sister ship shall be determined, asif all the claims were general maritime claimsagainst the sister ship.
 
-15. Statutory powers of detention
+## 15. Statutory powers of detention
 
 (1) Where a law, other than this Act, conferson a person a power to detain a ship-
 
@@ -348,7 +348,7 @@ Notwithstanding the provisions of anyother law, where-
 
 (3) If a ship that has been detained pursuantto a civil claim or would, but for paragraph (a) ofsubsection (1) of this section, be liable to bedetained under such a power, is arrested and soldunder this Act, then, the civil claim shall,unless the Court otherwise directs, be payable inpriority to any claim against the ship other thanthe claim of the Admiralty Marshal for expenses.
 
-16. Liability for principal and agent
+## 16. Liability for principal and agent
 
 (1) The charterer, manager, operator or masterof any ship in a Nigerian port or territorialwaterways who authorises an agent to act for theship, in relation to any purpose for which theship is in Nigeria, shall be liable for any act,declaration, default, omission or commission ofhis agent in carrying out his agency.
 
@@ -358,7 +358,7 @@ Notwithstanding the provisions of anyother law, where-
 
 (4) A person who does anything or carries outany duty under the provisions of this Act or underthe provisions of any law in force in Nigeria inrespect of any ship in the territorial waters ofNigeria shall by doing that thing or carrying outthat duty constitute himself the agent of theship.
 
-17. Currency clause
+## 17. Currency clause
 
 (1) The Court shall have the power to givejudgment in any monetary currency (accepted aslegal tender by the laws of any other country) inwhich any of the parties has suffered loss ordamage if-
 
@@ -370,7 +370,7 @@ Notwithstanding the provisions of anyother law, where-
 
 (2) A judgment awarded by the Court in anyforeign currency shall be recoverable as if itwere a judgment of the Court awarded in thecurrency of Nigeria.
 
-18. Limitation periods
+## 18. Limitation periods
 
 (1) A proceeding may be brought under this Acton a maritime claim or on a claim on a maritimelien or other charge, at any time before the endof—
 
@@ -380,11 +380,11 @@ Notwithstanding the provisions of anyother law, where-
 
 (2) The provisions of subsection (1) of thissection shall not apply if a limitation period isfixed in relation to the claim by any enactment orlaw.
 
-19. Exclusive jurisdiction
+## 19. Exclusive jurisdiction
 
 Notwithstanding the provisions of anyother enactment or law, the Court shall, as fromthe commencement of this Act, exercise exclusivejurisdiction in admiralty causes or matters,whether civil or criminal.
 
-20. Ouster of jurisdiction by agreementvoid
+## 20. Ouster of jurisdiction by agreementvoid
 
 Any agreement by any person or partyto any cause, matter or action which seeks to oustthe jurisdiction of the Court shall be null andvoid, if it relates to any admiralty matterfalling under this Act and if—
 
@@ -404,19 +404,19 @@ Any agreement by any person or partyto any cause, matter or action which seeks t
 
 (h) in the opinion of the Court, thecause, matter or action should be adjudicated uponin Nigeria.
 
-21. Practice and procedure
+## 21. Practice and procedure
 
 The Chief Judge may make rules ofpractice and procedure for carrying into effectthe objects of this Act.#
 
-22. Venue of proceedings
+## 22. Venue of proceedings
 
 Any proceeding which may be broughtpursuant to this Act may be filed in any judicialdivision of the Court in which the ship or otherproperty may be located.
 
-23. Appeals
+## 23. Appeals
 
 Appeals from any decision or order ofthe Court in admiralty matters shall be as inother civil or criminal cases under the provisionsof the Constitution of the Federal Republic ofNigeria 1999.
 
-24. Act to bind the State
+## 24. Act to bind the State
 
 (1) This Act binds the State in all itscapacities.
 
@@ -438,7 +438,7 @@ Appeals from any decision or order ofthe Court in admiralty matters shall be as 
 
 "Government property" means cargo or other property thatbelongs to the Federal or a State Government butdoes not include cargo or other property thatbelongs to a corporation that is an agency of theFederal or a State Government.
 
-25. Interpretation
+## 25. Interpretation
 
 (1) In this Act, unless the context otherwiserequires-
 
@@ -486,13 +486,13 @@ Appeals from any decision or order ofthe Court in admiralty matters shall be as 
 
 (2) A reference in this Act to the time when aproceeding is commenced is a reference to the timewhen the initiating process in relation to theproceeding is filed in or issued by the Court.
 
-26. Short title
+## 26. Short title
 
 This Act may be cited as theAdmiralty Jurisdiction Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of SubsidiaryLegislation
+### List of Subsidiary Legislation
 
 1. Admiralty Jurisdiction Procedure Rules.
 
@@ -714,7 +714,7 @@ ORDER XVII - Effect ofNon-compliance
 
 2. Application to set aside for irregularity
 
-SCHEDULE
+### Schedule
 
 Forms
 
@@ -1336,7 +1336,7 @@ Order XVII - Effect of Non-Compliance
 
 (2) An application under this rule may be madeby summons or motion and the grounds of objectionshall be stated in the summons or notice ofmotion.
 
-Schedule
+### Schedule
 
 Forms
 

@@ -4,9 +4,9 @@ CAP. C17 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I: Establishment of Commodity Boards
+### PART I : Establishment of Commodity Boards
 
 1. Establishment, etc., of Commodity Boards.
 
@@ -20,7 +20,7 @@ ARRANGEMENT OF SECTIONS
 
 6. Powers of each Board.
 
-### PART II: Financial provisions
+### PART II : Financial provisions
 
 7. Funds of each Board.
 
@@ -34,7 +34,7 @@ ARRANGEMENT OF SECTIONS
 
 12. Bad debts.
 
-### PART III: Price Fixing Authority, etc.
+### PART III : Price Fixing Authority, etc.
 
 13. Application of this Part.
 
@@ -48,7 +48,7 @@ ARRANGEMENT OF SECTIONS
 
 18. Sub-committees.
 
-### PART IV: Miscellaneous and supplementary
+### PART IV : Miscellaneous and supplementary
 
 19. Industrial processing.
 
@@ -68,7 +68,7 @@ ARRANGEMENT OF SECTIONS
 
 27. Short title.
 
-SCHEDULE
+### Schedule
 
 FIRST SCHEDULE: Supplementary provisions relating to the Commodity Boards
 
@@ -80,9 +80,9 @@ An Act to dissolve the Nigerian Produce Marketing Company Limited and all the St
 
 COMMENCEMENT [1st April, 1977]
 
-### PART I: Establishment of Commodity Boards
+## PART I : Establishment of Commodity Boards
 
-1. Establishment, etc., of Commodity Boards
+### 1. Establishment, etc., of Commodity Boards
 
 (1) There shall be established six bodies corporate (in this Act, referred to collectively as "Commodity Boards") to be known by the following names, that is to say-
 
@@ -114,7 +114,7 @@ which shall deal with such commodities and shall have such powers and exercise s
 
 V) Minna, in respect of the Nigerian Grains Board.
 
-2. Membership of each Board
+### 2. Membership of each Board
 
 (1) Each Commodity Board shall consist of a Chairman and the following other members, that is-
 
@@ -136,13 +136,13 @@ V) Minna, in respect of the Nigerian Grains Board.
 
 (3) The supplementary provisions contained in the First Schedule to this Act shall have effect with respect to the tenure of office of the members of each Commodity Board and the other matters therein mentioned.
 
-3. General Manager and Secretary
+### 3. General Manager and Secretary
 
 (1) There shall be appointed by the President, on the recommendation of the Minister, a General Manager for each Commodity Board who shall be the chief executive officer of the Board concerned and shall be responsible for the execution of the policy of such Board and the day-to-day running of the affairs of the Board.
 
 (2) Each Commodity Board shall appoint a Secretary to the Board who shall not be a member of the Board concerned and who shall keep the records and conduct the correspondence of the Board and perform all other duties as the Board, the Chairman or the General Manager may, from time to time, direct.
 
-4. Staff generally
+### 4. Staff generally
 
 (1) Subject to this Act, each Commodity Board may appoint such persons as members of staff of the Board as it considers necessary and may approve conditions of service including provision for the payment of pensions.
 
@@ -166,7 +166,7 @@ and for the avoidance of doubt, no Commodity Board shall have any exclusive righ
 
 (2) For the purpose of this section, the relevant commodities shall be as specified for each Board in the Second Schedule to this Act.
 
-6. Powers of each Board
+### 6. Powers of each Board
 
 (1) Without prejudice to the generality of section 5 of this Act but subject to the other provisions of this Act, each Board shall have power-
 
@@ -202,9 +202,9 @@ and for the avoidance of doubt, no Commodity Board shall have any exclusive righ
 
 (2) In the performance of its functions under this Act, every Board shall comply with any other enactment affecting or governing the performance of those functions.
 
-### PART II: Financial provisions
+## PART II : Financial provisions
 
-7. Funds of each Board
+### 7. Funds of each Board
 
 The funds and resources of each Commodity Board shall be-
 
@@ -218,7 +218,7 @@ The funds and resources of each Commodity Board shall be-
 
 (e) all sums or assets which may in any manner become payable to or vested in the Board in respect of any matter incidental to its functions.
 
-8. Expenditure
+### 8. Expenditure
 
 Each Commodity Board may, from time to time, apply the funds at its disposal-
 
@@ -234,11 +234,11 @@ Each Commodity Board may, from time to time, apply the funds at its disposal-
 
 (f) for and in connection with all or any of the functions of the Board under this Act or any other enactment.
 
-9. General power to borrow
+### 9. General power to borrow
 
 Each Commodity Board may from time to time borrow, whether by way of overdraft, mortgage or otherwise howsoever, such sums as it may require in the exercise of its functions under this Act, not being those referred to in section 10 of this Act.
 
-10. Central Bank's power to finance marketing operations
+### 10. Central Bank's power to finance marketing operations
 
 (1) Without prejudice to so much of section 26 of the Central Bank of Nigeria Act as relates to the powers of that Bank to grant advances and provisions for securities, the Central Bank shall, to the exclusion of any other bank (within the meaning of the Banks and other Financial Institutions Act) be responsible for granting advances to the Commodity Board for the purposes of this section.
 
@@ -262,7 +262,7 @@ Each Commodity Board may from time to time borrow, whether by way of overdraft, 
 
 (5) The reference in this section to the granting of advances includes a reference to the provision of credit facilities.
 
-11. Accounts and audit
+### 11. Accounts and audit
 
 (1) Each Commodity Board shall keep proper accounts in respect of each financial year and proper records in relation to such accounts.
 
@@ -272,17 +272,17 @@ Each Commodity Board may from time to time borrow, whether by way of overdraft, 
 
 (4) The financial year of each Board shall be such as may be determined by the Board concerned.
 
-12. Bad debts
+### 12. Bad debts
 
 Each Commodity Board may, with the approval of the President, write off bad debts.
 
-### PART III: Price Fixing Authority, etc.
+## PART III : Price Fixing Authority, etc.
 
 13 Application of this Part
 
 This Part shall apply to such of the commodities contained in the Second Schedule to this Act as may be determined by the Price Fixing Authority.
 
-14. Price Fixing Authority
+### 14. Price Fixing Authority
 
 (1) Subject to subsection (3) of this section, the President shall be the Price Fixing Authority.
 
@@ -296,7 +296,7 @@ This Part shall apply to such of the commodities contained in the Second Schedul
 
 (4) In this section and the other provisions of this Act, the references to season include references to any period which is shorter or longer than a cropping season.
 
-15. Technical Committee on Producer Prices
+### 15. Technical Committee on Producer Prices
 
 (1) There shall be established a body to be known as the Technical Committee on Producer Prices (hereinafter referred to as "the Technical Committee").
 
@@ -320,7 +320,7 @@ This Part shall apply to such of the commodities contained in the Second Schedul
 
 (3) The Secretary to the Technical Committee shall be a person designated as such in the Central Bank of Nigeria and such other staff as may be required to assist the Secretary in the discharge of his duties shall also be appointed from that Bank.
 
-16. Functions of the Technical Committee
+### 16. Functions of the Technical Committee
 
 The functions of the Technical Committee shall be-
 
@@ -334,7 +334,7 @@ The functions of the Technical Committee shall be-
 
 (e) to advise the Authority generally on the discharge of its duties under this Act or on such aspects thereof as he may from time to time direct.
 
-17. Proceedings of the Technical Committee, etc.
+### 17. Proceedings of the Technical Committee, etc.
 
 (1) Subject to this Act, the Technical Committee may make standing orders regulating the proceedings of the Technical Committee and its sub-committees.
 
@@ -356,15 +356,15 @@ The functions of the Technical Committee shall be-
 
 (6) The Technical Committee shall permit such number of advisers to accompany each member to the meetings of the Committee as it thinks fit and any such adviser may take part in the deliberations of the Committee but shall not have a right to vote.
 
-18. Sub-committees
+### 18. Sub-committees
 
 (1) Subject to its standing orders, the Technical Committee may from time to time appoint such sub-committees as it thinks fit to consider and report on any matter with which the Technical Committee is concerned.
 
 (2) Every sub-committee appointed under the foregoing provisions of this section shall be presided over by a member of the Technical Committee and shall be made up of such number of persons, not necessarily all members of the Technical Committee, as the Technical Committee may determine in each case.
 
-### PART IV: Miscellaneous and supplementary
+## PART IV : Miscellaneous and supplementary
 
-19. Industrial processing
+### 19. Industrial processing
 
 (1) Notwithstanding anything to the contrary in this Act, any person who engages in industrial processing of any commodity to which this Act applies-
 
@@ -378,11 +378,11 @@ The functions of the Technical Committee shall be-
 
 "Primaryproducer" means a person who grows or tends any commodity aforesaid.
 
-20. False representation
+### 20. False representation
 
 Any person who falsely holds himself out or represents himself to be a licensed agent or a person acting on the authority or instructions of a Commodity Board shall be guilty of an offence and shall be liable on conviction to a fine of N1,000 or imprisonment for twelve months or to both such fine and imprisonment.
 
-21. Appeals as to licenses
+### 21. Appeals as to licenses
 
 (1) Any person aggrieved by the refusal of a Commodity Board to grant or to renew an agent's license or by any conditions imposed by such a Board in connection with such license may within thirty days appeal to the Minister.
 
@@ -390,7 +390,7 @@ Any person who falsely holds himself out or represents himself to be a licensed 
 
 (3) The Minister shall cause to be given to the applicant notice in writing of his decision (which shall be subject to no appeal); and if the appeal is allowed, the Commodity Board concerned shall comply with such decision.
 
-22. Annual reports
+### 22. Annual reports
 
 (1) Each Commodity Board shall prepare and submit to the Minister not later than eighteen months after the establishment, and once every year thereafter, a report in such form as the Minister may direct on the activities of the Board during the last preceding financial year and shall include in the report a copy of the audited accounts of the Board for the year and of the auditor's report on the accounts.
 
@@ -398,7 +398,7 @@ Any person who falsely holds himself out or represents himself to be a licensed 
 
 (3) For the purposes of each Board's first report under this section, the last preceding financial year shall be deemed to include so much of any period before the beginning of that year commencing as begins with the date of the first meeting of the Board concerned.
 
-23. Dissolution of certain bodies and transfer of their assets and liabilities; repeals and savings
+### 23. Dissolution of certain bodies and transfer of their assets and liabilities; repeals and savings
 
 (1) The following enactments are hereby repealed and the respective bodies established by or pursuant to those enactments are hereby dissolved, that is to say-
 
@@ -434,11 +434,11 @@ Any person who falsely holds himself out or represents himself to be a licensed 
 
 (5) Without prejudice to section 4 (2) (c) of the Interpretation Act, any subsidiary instrument made under any enactment repealed by this section and which is still in force immediately before the date of commencement of this Act shall, in so far as such instrument is not inconsistent with the provisions of this Act, continue in force as if made under this Act.
 
-24. Power to amend Second Schedule, etc.
+### 24. Power to amend Second Schedule, etc.
 
 The President may by order published in the Federal Gazette delete from, add to or otherwise vary the list of commodities contained in the Second Schedule to this Act.
 
-25. Regulations
+### 25. Regulations
 
 Subject to the other provisions of this Act, the Minister may, with the prior approval of the President, make regulations generally for carrying into effect the provisions of this Act, and, without prejudice to the generality of the foregoing, such regulations may make provision-
 
@@ -450,7 +450,7 @@ Subject to the other provisions of this Act, the Minister may, with the prior ap
 
 (d) imposing penalties for offences against regulations made under this Act to a limit of a fine of N200 or imprisonment for six months or to both such fine and imprisonment.
 
-26. Interpretation
+### 26. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -472,11 +472,13 @@ In this Act, unless the context otherwise requires-
 
 "The Technical Committee" means the Technical Committee on Producer Prices established pursuant to section 15 of this Act.
 
-27. Short title
+### 27. Short title
 
 This Act may be cited as the Commodity Boards Act.
 
-FIRST SCHEDULE [Section 2 (3).]
+## First Schedule
+
+[Section 2 (3).]
 
 Supplementaryprovisions relating to the Commodity Boards
 
@@ -522,7 +524,7 @@ Miscellaneous
 
 15. The validity of any proceedings of a Board shall not be affected by any vacancy in the membership of such Board or by any defect in the appointment of a member of the Board.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 5 (2) and 13.
 
@@ -586,7 +588,7 @@ F. The Nigerian Grains Board
 
 (6) beans.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 23.]
 
@@ -610,7 +612,7 @@ Transitionalprovisions relating to the transfer of certain assets and staff, etc
 
 "The dissolved bodies" means the bodies dissolved pursuant to section 23 of this Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

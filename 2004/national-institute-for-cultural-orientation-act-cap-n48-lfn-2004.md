@@ -4,7 +4,7 @@ CAP. N48 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -60,7 +60,7 @@ Miscellaneous and supplementary
 
 17. Short title.
 
-Schedule
+### Schedule
 
 _____________________________________________________
 
@@ -70,17 +70,17 @@ An Act to establish the National Institute for Cultural Orientation with the obj
 
 [23rd August, 1993] [Commencement.]
 
-### PART I
+## PART I
 
-Establishment of the National Institute for Cultural Orientation
+### Establishment of the National Institute for Cultural Orientation
 
-1. Establishment of the National Institute for Cultural Orientation
+### 1. Establishment of the National Institute for Cultural Orientation
 
 (1) There is hereby established a body to be known as the National Institute for Cultural Orientation (in this Act referred to as “the Institute”) which shall have the functions assigned to it by this Act.
 
 (2) The Institute shall be a body corporate with perpetual succession and a common seal and may sue or be sued in its corporate name.
 
-2. Governing Board of the Institute, etc.
+### 2. Governing Board of the Institute, etc.
 
 (1) The governance of the Institute and the direction of its affairs shall vest in the Board of Governors of the Institute (in this Act referred to as “the Board”).
 
@@ -122,11 +122,11 @@ Establishment of the National Institute for Cultural Orientation
 
 (6) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Board and the other matters therein mentioned.
 
-### PART II
+## PART II
 
 Objectives, functions, powers
 
-3. Objectives and functions of the Institute
+### 3. Objectives and functions of the Institute
 
 (1) The objectives of the Institute shall be to-
 
@@ -150,7 +150,7 @@ Objectives, functions, powers
 
 (g) do anything or enter into any transaction which in the opinion of the Board is necessary to ensure the proper performance of its functions under this Act.
 
-4. Functions of the Board
+### 4. Functions of the Board
 
 The Board shall be responsible for-
 
@@ -168,7 +168,7 @@ The Board shall be responsible for-
 
 (g) carrying out such other activities connected with or incidental to the other functions of the Board.
 
-5. Powers of the Board
+### 5. Powers of the Board
 
 The Board shall have power-
 
@@ -178,11 +178,11 @@ The Board shall have power-
 
 (c) to do such other things as are necessary for the successful performance of its functions under this Act.
 
-### PART III
+## PART III
 
 Staff of the Institute
 
-6. Executive Secretary of the Institute
+### 6. Executive Secretary of the Institute
 
 (1) There shall be appointed by the President for the Institute an Executive Secretary, who shall be the chief executive of the Institute and be responsible to the Board for the detailed management of the affairs of the Institute.
 
@@ -192,7 +192,7 @@ Staff of the Institute
 
 (4) Subject to the provisions of this section, the Executive Secretary shall hold office on such terms as to emolument and otherwise as may be specified in his letter of appointment.
 
-7. Appointment of other staff
+### 7. Appointment of other staff
 
 (1) There may be appointed from time to time by the Board, such other staff as may be required for the purposes of the efficient performance of the functions conferred on the Institute under or pursuant to this Act.
 
@@ -204,17 +204,17 @@ Staff of the Institute
 
 (3) Staff regulations made under subsection (2) of this section, shall not have effect until approved by the President and, when so approved, they need not be published in the Gazette but the Board shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-8. Pensions
+### 8. Pensions
 
 (1) Notwithstanding the provisions of the Pensions Act, it is hereby declared that service in the Institute shall be approved service for the purposes of that Act and, accordingly, officers and other persons employed in the Institute shall, in respect of their service in the Institute, be entitled to pensions, gratuities and other retirement benefits as are enjoyed by persons holding equivalent grades in the public service of the Federation, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension and gratuity in respect of that office.
 
 (2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof, is hereby vested in and shall be exercisable by the Board and not by any other authority.
 
-### PART IV
+## PART IV
 
 Financial provisions
 
-9. Funds of the Institute
+### 9. Funds of the Institute
 
 (1) The Board shall establish and maintain a fund which shall be applied towards the promotion of the objectives and functions specified in this Act.
 
@@ -226,13 +226,13 @@ Financial provisions
 
 (c) subject to section 10 (2) of this Act, all sums accruing to the Institute by way of gifts, testamentary disposition and endowments or contributions from philanthropic persons or organisations or otherwise howsoever.
 
-10. Power to accept gifts
+### 10. Power to accept gifts
 
 (1) The Board may accept gifts of land, money or other property upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
 (2) The Board shall not accept any gift if the conditions attached by the person or organisation making the gift to the acceptance thereof, are inconsistent with the functions of the Institute.
 
-11. Power to borrow
+### 11. Power to borrow
 
 (1) The Board may, with the consent or in accordance with the general authority given by the Federal Government, borrow by way of loan or overdraft, from any source, any monies required by the Institute for meeting its obligations and discharging its functions under this Act.
 
@@ -240,7 +240,7 @@ Financial provisions
 
 (3) The Board may invest any surplus funds of the Institute in such securities as may be approved by the Federal Government.
 
-12. Estimates, accounts and audit
+### 12. Estimates, accounts and audit
 
 (1) The Board shall cause to be prepared not later than 31 October in each year, an estimate of the expenditure and income of the Institute during the next succeeding financial year and when prepared, they shall be submitted to the President through the Ministry.
 
@@ -248,23 +248,23 @@ Financial provisions
 
 (3) The accounts of the Institute shall be audited as soon as may be after the end of each year by auditors appointed from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation, and the fees of the auditors and the expenses of the audit generally shall be paid from the funds of the Institute.
 
-13. Annual report
+### 13. Annual report
 
 The Institute shall, not later than 30 September in each year, submit to the President a report on the activities of the Institute and its administration during the immediately preceding year and shall include in such report the audited accounts of the Institute.
 
-### PART V
+## PART V
 
 Miscellaneous and supplementary
 
-14. Establishment of library
+### 14. Establishment of library
 
 The Institute shall establish and maintain a library comprising such books, records, reports, guides, catalogues, creative bibliographics and other publications as may be directed by the Board for innovative study and advancement of Nigeria’s culture and history for research purposes and for other purposes connected with the functions conferred on the Institute by or pursuant to this Act.
 
-15. Regulations
+### 15. Regulations
 
 The Board may, with the approval of the Minister, make regulations generally for the purpose of giving effect to the provisions of this Act.
 
-16. Interpretation
+### 16. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -282,11 +282,11 @@ In this Act, unless the context otherwise requires-
 
 “Secretary” means the secretary charged with responsibility for culture.
 
-17. Short title
+### 17. Short title
 
 This Act may be cited as the National Institute for Cultural Orientation Act.
 
-Schedule
+## Schedule
 
 [Section 2 (6).]
 
@@ -328,7 +328,7 @@ Committees
 
 NATIONAL INSTITUTE FOR CULTURAL ORIENTATION ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

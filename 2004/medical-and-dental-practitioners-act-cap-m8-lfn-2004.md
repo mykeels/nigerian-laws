@@ -58,13 +58,13 @@ Miscellaneousand general
 
 22. Short title.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 Supplementaryprovisions relating to the Council.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Supplementaryprovisions relating to the Disciplinary Tribunal and Investigating Panel
 
@@ -622,9 +622,9 @@ Registered Dental Surgeon may scale and polish teeth, extract and scale, polish 
 
 ThisAct may be cited as the Medical and Dental practitioners Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section2 (2)]
 
@@ -694,7 +694,7 @@ being a body corporate, would not be required to be under seal may be made or ex
 
 9. A person shall not, by reason of his membership of the Council, be treated as holding an office in the public service of the Federation.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Section15 (5)
 
@@ -784,9 +784,9 @@ divisions.
 
 MEDICALAND DENTAL PRACTITIONERS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-Listof Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Medical and Dental Practitioners (Disciplinary Tribunal) Rules.
 
@@ -794,7 +794,7 @@ MEDICALAND DENTAL PRACTITIONERS (DISCIPLINARY TRIBUNAL)
 
 RULES
 
-ARRANGEMENTOF RULES
+### Arrangement of Rules
 
 RULE
 
@@ -848,11 +848,11 @@ underparagraph 2 of the Second Schedule
 
 [19thMarch, 1993] [Commencement]
 
-1. Reference to the Tribunal
+### 1. Reference to the Tribunal
 
 Inany case where in pursuance of section 15 (3) of the Act, the Panel is of the opinion that a prima facie caseis shown against a medical practitioner or a dental surgeon the Panel shall prepare a report of the case and formulate any appropriate charge or charges and forward them to the Registrar together with all the documents considered by the Panel.
 
-2. Chairman to convene the Tribunal
+### 2. Chairman to convene the Tribunal
 
 TheRegistrar shall refer the report and the charges of the chairman of the
 
@@ -860,7 +860,7 @@ Medicaland Dental Practitioners Registration Council of Nigeria who shall
 
 convenea meeting of the Tribunal, as set up in accordance with rule 3 of these Rules.
 
-3. Composition of the Tribunal
+### 3. Composition of the Tribunal
 
 (1) Whenever any case of professional misconduct against medical practitioner or a dental surgeon is referred to the Tribunal by the Panel such a case shall be heard by the chairman of the Council and ten other members of the Council appointed by the Council who shall include not less than two persons who are fully registered dental surgeons.
 
@@ -876,7 +876,7 @@ assessor on questions of laws as to evidence, procedure and as so compliance wit
 
 (6) Every party or his representative shall be informed whenever the advice tendered by the assessor has not been accepted.
 
-4. Parties to the proceedings before the Tribunal
+### 4. Parties to the proceedings before the Tribunal
 
 (1) Theparties to the proceedings before the Tribunal shall be:
 
@@ -890,25 +890,25 @@ assessor on questions of laws as to evidence, procedure and as so compliance wit
 
 subject matter of the proceedings may appear either in person or be represented and the Tribunal may also employ the services of a legal practitioner to present the case before it.
 
-5. Fixing of hearing day and service of notice, etc, thereof by the Registrar.
+### 5. Fixing of hearing day and service of notice, etc, thereof by the Registrar.
 
 (1) On the direction of the chairman of the Tribunal the Registrar shall fix a day for the hearing of the case and shall serve notice thereof on each party to the proceedings.
 
 (2) The Registrar shall serve on each party, other than the complainant, copies of report and all the charges prepared by the Panel and all the documents considered by the Panel. Service of any document on the medical practitioner or the dental surgeon whose conduct is the subject matter of the proceedings may be effected either by handing the documents to him personally or by sending it bay registered post to the address recorded in the register maintained under section 6 of the Act.
 
-6. Hearing in absence of parties
+### 6. Hearing in absence of parties
 
 (1) If any party fails to appear at the hearing, the Tribunal may, upon proof of service on such party of the notice of hearing, proceed to hear and determine the case in his absence.
 
 (2) Any party to a proceeding before the Tribunal who fails to appear at the hearing may within one calendar month from the pronouncement of the findings and directions of the Tribunal and upon giving notice to every other party and to Registrar, apply to the Tribunal for a hearing. The Tribunal, if satisfied that it is just that the case should be reheard, may grant the application on such terms and costs or otherwise as it thinks fit.
 
-7. Hearing of witnesses and reception of documents
+### 7. Hearing of witnesses and reception of documents
 
 TheTribunal may in the course of its proceedings hear such witnesses and
 
 receivesuch documentary evidence as in its opinion may assist it in arriving at a conclusion as to the truth or otherwise of the allegation of misconduct referred to it by the Panel.
 
-8. Amendment of charges before the Tribunal
+### 8. Amendment of charges before the Tribunal
 
 Ifin the course of proceedings it appears to the Tribunal that the charges
 
@@ -916,19 +916,19 @@ forwardedto it by the Panel require to be amended or added to, the Tribunal
 
 maypresent such amendments or addition, as it shall think fit.
 
-9. Holding of proceedings in public
+### 9. Holding of proceedings in public
 
 Theproceedings of the Tribunal shall be held and its findings and directions
 
 shallbe pronounced, in public.
 
-10. Adjournment
+### 10. Adjournment
 
 TheTribunal may, of its own motion, or upon the application of any party,
 
 adjournthe hearing on such terms as to cost or otherwise as the Tribunal may think fit.
 
-11. Penalty for giving false evidence
+### 11. Penalty for giving false evidence
 
 Ifany person willfully gives false evidence on oath before the Tribunal during
 
@@ -936,23 +936,23 @@ thecourse of any proceedings or willfully makes a false statement in any
 
 affidavitsworn for the purpose of any such proceedings, the Tribunal may refer the matter to the Attorney General of the Federation for necessary action.
 
-12. Findings of not guilty
+### 12. Findings of not guilty
 
 Ifafter the hearing, the Tribunal adjudges that the allegations of infamous
 
 conductin a professional respect have not been proved, the Tribunal shall record a finding that the medical practitioner or the dental surgeon is not guilty of such conduct in respect of the matter to which the allegations relates.
 
-13. Costs
+### 13. Costs
 
 TheTribunal may without finding any misconduct proved against a medical
 
 practitioneror a dental surgeon nevertheless order any party to pay the costs of the proceedings if, having regard to his conduct and to all the circumstances of the case, the Tribunal shall think fit so to order.
 
-14. Publication of directions of Tribunal
+### 14. Publication of directions of Tribunal
 
 Subjectto the provisions of section 16 of the Act (relating to the lodging of appeal against the direction of the Tribunal) any direction given by the Tribunal in accordance with section 16 (1) of the Act shall be published in the Gazette as soon as such direction takes effect.
 
-15. Record of proceedings
+### 15. Record of proceedings
 
 (1) Shorthand notes of proceedings may be taken by a person appointed by the Tribunal and any party who appeared at the proceedings shall be entitled to inspect the transcript thereof.
 
@@ -962,21 +962,21 @@ appeal against the directions of the Tribunal and to the Medical and Dental Prac
 
 (3) If no shorthand notes be taken, the Chairman of the Tribunal shall take a note of the proceedings and the provisions of these Rules as to inspection and taking of copies shall apply to such notes accordingly.
 
-16. Dispensing with provisions
+### 16. Dispensing with provisions
 
 TheTribunal may dispense with any requirement of these Rules respecting
 
 notices,affidavits, documents, service or time in any case where it appears to the Tribunal to be just so to do.
 
-17. Extension of time
+### 17. Extension of time
 
 TheTribunal may in any given case extend the time to do anything under these Rules.
 
-18. Exhibits and books
+### 18. Exhibits and books
 
 TheTribunal may order that any books or other exhibits, produced or used at a hearing, shall be retained by the Registrar until the time within which an appeal may be entered has expired, and if notice of appeal is given, until the appeal is heard or otherwise disposed of.
 
-19. Interpretation
+### 19. Interpretation
 
 Inthese Rules, unless the context otherwise requires:
 

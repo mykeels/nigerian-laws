@@ -4,7 +4,7 @@ CAP. A23 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### Part/Sections
 
@@ -22,7 +22,7 @@ III/12-17
 
 Miscellaneous and Supplementary
 
-SCHEDULES
+### Schedules
 
 2ND SCHEDULE
 
@@ -174,7 +174,7 @@ Provided that-
 
 (c) a step-child or a child adopted in a manner recognized by law (including customary or Moslem law).
 
-### PART II: Disablement Provisions relating to War Service
+## PART II : Disablement Provisions relating to War Service
 
 Award for disablement
 
@@ -188,7 +188,7 @@ Retrospection
 
 11. Gratuity for war service where no eligibility otherwise where a serviceman with war service is not, on the termination of his service, eligible for a pension or gratuity under this Act, the Minister may grant to the serviceman on the termination of his service either a gratuity calculated by multiplying one tenth of the serviceman's last pay by the number of completed months of his service or a gratuity equivalent to the serviceman's salary for one year, whichever is the greater.
 
-### PART III
+## PART III
 
 Miscellaneous and Supplementary
 
@@ -290,9 +290,9 @@ In this Act, unless the context otherwise requires-
 
 (2) The enactments set out in the Third Schedule to this Act are hereby repealed, so however that pensions and gratuities already granted under the repealed enactments shall continue to be paid, or as the case may require, be paid as if granted under this Act and such pension and gratuity shall accordingly be recalculated in order to take account of the provisions of the Act where applicable or, as the case may require, of the Pensions Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 1 (1).]
 
@@ -378,7 +378,7 @@ Officer or other Rank Retiring on Account of Injuries
 
 (ii) be granted on retirement a pension appropriate to his case as shown in Table A of the Second Schedule to this Act.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Officers holding Short Service Commission Retirement on account of injuries
 
@@ -662,7 +662,7 @@ Other Ranks
 
 ** For coloured servicemen
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 9.]
 
@@ -792,7 +792,7 @@ Loss of terminal phalanges right thumb
 
 20
 
--
+\-
 
 In the case of a left-handed person certified to be such, the degree of disablement appropriate to an injury specified above affecting the left arm, hand, etc., shall be that indicated above as appropriate to an injury affecting the right arm, etc., and vice versa.
 
@@ -936,7 +936,7 @@ Military Pensions (Disability Provisions) Act 1976
 
 No. 2 of 1976
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

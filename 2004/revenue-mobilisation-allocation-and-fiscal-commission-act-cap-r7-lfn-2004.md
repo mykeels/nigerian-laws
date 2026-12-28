@@ -4,7 +4,7 @@ CAP. R7 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -58,9 +58,9 @@ Interpretations
 
 16. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 ### PART A
 
@@ -70,7 +70,7 @@ Offices
 
 Offices
 
-SECOND SCHEDULE
+### Second Schedule
 
 Proceedings of the Commission
 
@@ -80,19 +80,19 @@ An Act to establish the Revenue Mobilisation, Allocation and Fiscal Commission w
 
 [29th December, 1989] [Commencement.]
 
-### PART I
+## PART I
 
 Establishment and composition of Commission, etc.
 
-1. Establishment of the Revenue Mobilisation, Allocation and Fiscal Commission
+### 1. Establishment of the Revenue Mobilisation, Allocation and Fiscal Commission
 
 There shall be established for the Federation a Revenue Mobilisation, Allocation and Fiscal Commission (in this Act referred to as "the Commission") which, under that name, shall be a body corporate with perpetual succession and a common seal and may sue and be sued in its corporate name, and whose members shall exercise the functions specified in the Constitution of the Federal Republic of Nigeria, 1999 and in this Act.
 
-2. Composition of the Commission
+### 2. Composition of the Commission
 
 The Commission shall consist of a chairman and one member from each State of the Federation and the Federal Capital Territory, Abuja, who are persons of unquestionable integrity with requisite qualifications and experience, to be appointed by the President.
 
-3. Qualification, etc., of members of the Commission
+### 3. Qualification, etc., of members of the Commission
 
 (1) Any person employed in the public service of the Federation or of a State shall not be disqualified for appointment as chairman or member of the Commission:
 
@@ -100,19 +100,19 @@ Provided that where that person has been duly appointed he shall, on his appoint
 
 (2) No person shall be qualified for further appointment to the Commission if, having previously been appointed as a member otherwise than as an ex-officio member of the Commission, he has been re-appointed for a further term as a member of the Commission.
 
-4. Tenure of office
+### 4. Tenure of office
 
 Subject to the provisions of section 5 of this Act and section 155 (1) of the Constitution of the Federal Republic of Nigeria 1999, a member of the Commission shall hold office for a period of five years from the date of his appointment as a member.
 
-5. Removal of member and cessation of membership
+### 5. Removal of member and cessation of membership
 
 A member of the Commission may only be removed from that office by the President acting on an address supported by two-thirds majority of the Senate praying that he be removed for inability to discharge the functions of his office (whether arising from infirmity of mind or body or any other cause) or for misconduct.
 
-### PART II
+## PART II
 
 Powers and functions of Commission
 
-6. Powers of the Commission
+### 6. Powers of the Commission
 
 (1) The Commission shall have power to-
 
@@ -158,19 +158,19 @@ Powers and functions of Commission
 
 (3) It shall be the duty of the Government agencies referred to in this section to comply with requests made by the Commission pursuant to subsection (1) of this section.
 
-7. Independence of the Commission
+### 7. Independence of the Commission
 
 The Commission shall be an independent and autonomous body and shall not be subject to the direction or control of any other authority or person in the exercise of its power to make appointments or to exercise disciplinary control over persons.
 
-8. Proceedings of the Commission
+### 8. Proceedings of the Commission
 
 The provisions of the Second Schedule to this Act shall apply with respect to the proceedings of the Commission and the other matters provided therein.
 
-### PART III
+## PART III
 
 Organisation and staff
 
-9. Appointment and functions of the secretary
+### 9. Appointment and functions of the secretary
 
 There shall be appointed by the President, a secretary who shall carry out such duties as may be prescribed in this Act and such other duties as may be directed by the Commission, and he shall-
 
@@ -186,13 +186,13 @@ There shall be appointed by the President, a secretary who shall carry out such 
 
 (f) perform such other functions as may be determined by the Commission.
 
-10. Special provisions as regards personnel
+### 10. Special provisions as regards personnel
 
 (1) The Federal Government or a State Government may, on an application made to it by the Commission in that behalf, second to the Commission officers in the public service of the Federation or, as the case may be, of a State, to assist the Commission in the discharge of its functions under this Act.
 
 (2) The Commission may, if it deems it necessary to do so and with approval of the President, appoint persons not in the public service of the Federation to perform such duties as the Commission may direct.
 
-11. Service in the Commission to be pensionable
+### 11. Service in the Commission to be pensionable
 
 (1) Service in the Commission is hereby declared as public service for the purpose of the Pensions Act.
 
@@ -200,11 +200,11 @@ There shall be appointed by the President, a secretary who shall carry out such 
 
 (3) Nothing in this section shall prevent the appointment of a person to any office in the Commission on terms and conditions which preclude the grant of a pension or gratuity in respect of services in that office.
 
-### PART IV
+## PART IV
 
 Financial provisions and reports
 
-12. Establishment of fund by the Commission
+### 12. Establishment of fund by the Commission
 
 (1) The Commission shall establish and maintain a fund consisting of such moneys as may in each financial year be appropriated by the government of the Federation for the purposes of the Commission.
 
@@ -222,7 +222,7 @@ Financial provisions and reports
 
 (3) The chairman of the Commission shall be the accounting officer for the purpose of controlling and disbursing amounts from the fund established pursuant to this section.
 
-13. Accounts and audit
+### 13. Accounts and audit
 
 (1) The secretary to the Commission shall, in each year, prepare estimates of recurrent and capital expenditure and which shall be approved by the Commission and for- warded for approval to the Federal Government.
 
@@ -230,15 +230,15 @@ Financial provisions and reports
 
 (3) The accounts of the Commission shall be audited annually by external auditors appointed annually by the Commission on such terms as the Commission may, after consultation with the Auditor-General for the Federation, determine.
 
-14. Annual report
+### 14. Annual report
 
 In addition to any other report prescribed under this Act, the Commission shall prepare and submit to the President not later than the 30th day of June in each financial year a report on the accounts of the Commission during the immediately preceding financial year, and shall include in that report a copy of the audited accounts of the Commission for that year and the auditor's report thereon.
 
-### PART V
+## PART V
 
-Interpretation
+### Interpretation
 
-15. Interpretation
+### 15. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -254,13 +254,15 @@ meanings assigned to them respectively in subsection (1) of section 318 of the C
 
 "secretary" means the secretary of the Commission appointed under section 9 of this Act.
 
-16. Short title
+### 16. Short title
 
 This Act may be cited as the Revenue Mobilisation, Allocation and Fiscal Commission Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 6 (1) (d)]
+## First Schedule
+
+[Section 6 (1) (d)]
 
 ### PART A
 
@@ -274,7 +276,9 @@ Offices
 
 Governor, Chief Judge of a State and Judge of the High Court of a State, Grand Kadi and Kadi of the Sharia Court of Appeal of a State, President and Judge of the Customary Court of Appeal of a State, the Auditor-General of a State, Auditor-General of the Local Government Councils of a State and Chairmen and members of the following bodies, that is to say, the State Civil Service Commission, the State Judicial Service Commission and the State Local Government Service Commission.
 
-SECOND SCHEDULE [Section 8.]
+## Second Schedule
+
+[Section 8.]
 
 Proceedings of the Commission
 
@@ -298,7 +302,7 @@ Proceedings of the Commission
 
 6. The fixing of the seal of the Commission shall be authenticated by the signature of the chairman or of some other members authorised generally or specially by the Commission to act for that person.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

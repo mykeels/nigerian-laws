@@ -4,7 +4,7 @@ CAP. C18 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of a Community Bank, etc.
 
@@ -88,7 +88,7 @@ An Act to provide for the establishment of Community Banks and for matters conne
 
 COMMENCEMENT [28th April, 1990]
 
-1. Establishment of a Community Bank, etc.
+## 1. Establishment of a Community Bank, etc.
 
 (1) A community or group of communities may establish a Community Bank (in this Act referred to as a "bank") for the purpose of-
 
@@ -126,7 +126,7 @@ COMMENCEMENT [28th April, 1990]
 
 (ii) in all other respects suitable persons to be granted a license, recommend to the Governor the granting of license, subject to such conditions as may be imposed or as may be attached thereto.
 
-2. Establishment of the National Board for Community Banks, etc.
+## 2. Establishment of the National Board for Community Banks, etc.
 
 (1) There is hereby established for the promotion, development, monitoring and general supervision of a bank under this Act, a National Board for Community Banks (in this Act referred to as "the Board").
 
@@ -160,7 +160,7 @@ COMMENCEMENT [28th April, 1990]
 
 (8) The Board shall have the power to appoint its officers and other employees on such terms and conditions as the Board may, from time to time, determine.
 
-3. Functions of the Board
+## 3. Functions of the Board
 
 (1) Notwithstanding the provisions of subsection (1) of section 2 of this Act, the Board shall have responsibility for-
 
@@ -186,7 +186,7 @@ COMMENCEMENT [28th April, 1990]
 
 (2) In this Act, "banks" means community banks.
 
-4. Establishment of the fund
+## 4. Establishment of the fund
 
 (1) The Board shall establish and maintain a fund for the promotion and development of banks under this Act.
 
@@ -198,7 +198,7 @@ COMMENCEMENT [28th April, 1990]
 
 (c) all sums accruing to the Board by way of gifts, testamentary dispositions and endowments or contributions from philanthropic persons or organisations or otherwise howsoever.
 
-5. Power to accept gifts
+## 5. Power to accept gifts
 
 (1) The Board may accept gifts, grants, gifts of land, donations, money, voluntary subscriptions or other property bequests upon such terms and conditions, if any, as may be specified by the person or organisation making the gift.
 
@@ -206,7 +206,7 @@ COMMENCEMENT [28th April, 1990]
 
 (3) The Board may, subject to the provisions of this Act and the conditions of any trust created in respect of any property, invest its funds, including any of its surplus funds, in any securities as it may approve.
 
-6. Functions of a bank
+## 6. Functions of a bank
 
 Withoutprejudice to the provisions of section 1 of this Act, a bank licensed under this Act shall-
 
@@ -230,7 +230,7 @@ Withoutprejudice to the provisions of section 1 of this Act, a bank licensed und
 
 (j) do anything in connection with or incidental to the functions conferred on the bank by this Act.
 
-7. Restriction on certain transactions
+## 7. Restriction on certain transactions
 
 (1) A bank shall not without the prior approval of the Board and the Central Bank of Nigeria-
 
@@ -240,7 +240,7 @@ Withoutprejudice to the provisions of section 1 of this Act, a bank licensed und
 
 (2) Any bank which acts in contravention of the provisions of subsection (1) of this section commits an offence and is liable on conviction to a fine of N200 for each day during which the offence continues.
 
-8. Restructuring of banks, etc.
+## 8. Restructuring of banks, etc.
 
 Except with the prior approval of the Board and the Central Bank of Nigeria, no bank shall enter into an agreement or arrangement-
 
@@ -254,23 +254,23 @@ Except with the prior approval of the Board and the Central Bank of Nigeria, no 
 
 (e) to employ a management agent or to transfer its business to any such agent.
 
-9. Minimum paid-up share capital
+## 9. Minimum paid-up share capital
 
 (1) The minimum paid-up share capital of a bank shall be N250,000.
 
 (2) Notwithstanding the provisions of subsection (1) of this section, the Board shall, subject to the approval of the Governor, have power, from time to time, to vary the minimum paid-up share capital.
 
-10. Shareholder's voting rights
+## 10. Shareholder's voting rights
 
 Notwithstandingthe provisions of the Companies and Allied Matters Act or any agreement or contract, the voting rights of every shareholder in the bank shall be proportional to his contribution to the paid-up share capital of the bank.
 
-11. Restriction of legal proceedings in respect of shares held in the name of another
+## 11. Restriction of legal proceedings in respect of shares held in the name of another
 
 (1) Notwithstanding anything contained in any law or in any contract or instrument, no suit or other proceeding shall be maintained against any person registered as the holder of any share in a bank on the ground that the title to the said share vests in any person other than the registered holder.
 
 (2) Nothing in this section shall bar a suit or other proceeding on behalf of a minor or person suffering from any mental illness on the grounds that the registered holder holds the share on behalf of the minor or person suffering from the mental illness.
 
-12. Notification of change
+## 12. Notification of change
 
 (1) If, at any time after the grant of a license to a bank, a change occurs in-
 
@@ -282,7 +282,7 @@ the bank shall within one month serve on the Board a notice giving details of th
 
 (2) Any bank which fails to comply with the provisions of subsection (1) of this section commits an offence and is liable on conviction to a fine of N50,000.
 
-13. Power to grant loans or advances
+## 13. Power to grant loans or advances
 
 (1) For the purpose of improving the working capital of a bank, a bank may upon application to the Board request for a matching loan or advance not exceeding N500,000 at such rate of interest not more than the Central Bank of Nigeria minimum re-discount rate or at a percentage to be determined, from time to time, by the Governor.
 
@@ -292,7 +292,7 @@ the bank shall within one month serve on the Board a notice giving details of th
 
 (b) not be written off and shall, for winding-up purposes, rank in priority to wages or tax.
 
-14. Restriction on dividend
+## 14. Restriction on dividend
 
 No bank shall pay any dividend on its shares unless-
 
@@ -302,13 +302,13 @@ No bank shall pay any dividend on its shares unless-
 
 (c) it has complied with any requirement of the Board pursuant to section 17 of this Act.
 
-15. Display of interest rate
+## 15. Display of interest rate
 
 (1) A bank shall at all times display at its office its lending and deposit interest rates and shall render to the Board information on such rates as may be specified, from time to time, by the Board.
 
 (2) A bank found in breach of the provisions of subsection (1) of this section commits an offence and is liable on conviction to a fine of N50 for every day during which the offence continues.
 
-16. Books of accounts
+## 16. Books of accounts
 
 (1) A bank shall cause to be kept at its office, proper books of account with respect to the transactions of the bank.
 
@@ -318,7 +318,7 @@ No bank shall pay any dividend on its shares unless-
 
 (b) has by his willful act, been the cause of any default thereof by the bank, he commits an offence under this section and is liable on conviction to a fine of N500 or to imprisonment for a term of three months or to both such fine and imprisonment.
 
-17. Returns
+## 17. Returns
 
 (1) A bank shall submit to the Board not later than 28 days after the last day of each month or such other interval as the Board and the Central Bank of Nigeria may specify, a statement showing-
 
@@ -336,15 +336,15 @@ No bank shall pay any dividend on its shares unless-
 
 (5) A bank which fails to comply with the provisions of subsections (1) and (2) of this section commits an offence under this Act and is liable on conviction to a fine of N100 for each day during which the offence continues.
 
-18. Power to require information
+## 18. Power to require information
 
 In addition to the powers conferred on it under this Act, the Board may require any lawfully authorised person having access to a bank at all reasonable times to supply to it information in such form as the Board and the Central Bank of Nigeria may, from time to time, require, relating to, or touching on or concerning matters affecting the interest of depositors or shareholders of the bank.
 
-19. Annual accounts of the bank
+## 19. Annual accounts of the bank
 
 Subject to the prior approval of the Board, a bank shall not later than 4 months after the end of the financial year cause to be exhibited at the office copies of its balance sheet and profit and loss accounts duly signed and containing the full and correct names of its directors.
 
-20. Appointment, power and report of auditor
+## 20. Appointment, power and report of auditor
 
 (1) There shall be appointed annually by every bank, an auditor whose duties shall be to make to the shareholders, a report upon the annual balance sheet and profit and loss account of the bank and every such report shall contain a statement as to the matters and such other information as may be prescribed, from time to time, by the Board.
 
@@ -378,7 +378,7 @@ Subject to the prior approval of the Board, a bank shall not later than 4 months
 
 (d) becomes indebted to the bank, shall cease to be such an auditor.
 
-21. Prohibition of certain persons, etc.
+## 21. Prohibition of certain persons, etc.
 
 (1) No bank shall-
 
@@ -394,7 +394,7 @@ Subject to the prior approval of the Board, a bank shall not later than 4 months
 
 (3) Every director, secretary or officer of a bank shall sign a code of conduct in such form as the Board may, from time to time, prescribe.
 
-22. Appointment of directors
+## 22. Appointment of directors
 
 (1) Every bank shall before appointing a director or manager seek and obtain the Board's written consent for the proposed appointment.
 
@@ -418,7 +418,7 @@ Subject to the prior approval of the Board, a bank shall not later than 4 months
 
 (6) It shall not be a defense for any director, secretary or officer of a bank, to claim that he is not aware of the provisions of subsection (4) of this section, except he can prove that he had obtained prior clearance of such a person from the secretary of the Banker's Committee who maintains a register of terminated, dismissed or convicted staff of banks on the ground of fraud or dishonesty.
 
-23. Disclosure of interest by manager, etc.
+## 23. Disclosure of interest by manager, etc.
 
 (1) No manager or any other officer of a bank shall-
 
@@ -430,7 +430,7 @@ Subject to the prior approval of the Board, a bank shall not later than 4 months
 
 (2) Any manager or officer who contravenes or fails to comply with the provisions, of subsection (1) of this section, commits an offence and is liable on conviction to a fine of N10,000 or imprisonment for a term of one year or to both such fine and imprisonment and in addition, any gains or benefits accruing to a person convicted under this section by reason of such contravention, shall be forfeited to the Government of the Federation and the gains and benefit shall vest accordingly in the Government.
 
-24. Prohibition of the receipts of commissions, etc., by director, secretary or officer of the bank
+## 24. Prohibition of the receipts of commissions, etc., by director, secretary or officer of the bank
 
 (1) Any director, secretary, officer or employee of a bank or any other person receiving remuneration from such bank, who asks for or receives, consents or agrees to any gift, commission or employment, service, gratuity, money, property or thing of value for his own personal benefit or advantage or for that of any of his relations from any person other than from his bank-
 
@@ -440,7 +440,7 @@ Subject to the prior approval of the Board, a bank shall not later than 4 months
 
 (2) The provisions of subsection (1) of this section shall not in any manner derogate from and shall be without prejudice to any other enactment relating to corruption or illegal gratification.
 
-25. Appointment of examiner
+## 25. Appointment of examiner
 
 TheGovernor or the Board shall have power to appoint such number of examiners who shall-
 
@@ -452,7 +452,7 @@ TheGovernor or the Board shall have power to appoint such number of examiners wh
 
 (d) have access to any account, returns and information with respect to any bank under the provisions of this Act which are in the possession of the Board.
 
-26. Examiner to exercise duty of care
+## 26. Examiner to exercise duty of care
 
 (1) In the exercise of the functions of an examiner appointed pursuant to section 25 of this Act, an examiner shall exercise reasonable care to prevent unreasonable hindrance to the day-to-day activities of a bank and confine the investigation to matters of facts deemed necessary for the examination.
 
@@ -468,7 +468,7 @@ TheGovernor or the Board shall have power to appoint such number of examiners wh
 
 (5) An examiner shall forward a report of his findings direct to the Governor of the Board.
 
-27. Special examination
+## 27. Special examination
 
 (1) The Governor may at any time appoint two or more qualified persons to make a special examination of the books and affairs of a bank under conditions of secrecy where the Governor is of the opinion that a bank-
 
@@ -480,7 +480,7 @@ TheGovernor or the Board shall have power to appoint such number of examiners wh
 
 (2) The Governor shall have power to order that expenses incidental to an examination or investigation be paid by the bank examined or investigated.
 
-28. Revocation of license
+## 28. Revocation of license
 
 (1) Where the Board has reasonable grounds for believing that a bank has-
 
@@ -496,7 +496,7 @@ TheGovernor or the Board shall have power to appoint such number of examiners wh
 
 (2) If the bank fails to comply with the requirements of a notice under subsection (1) of this section before the date specified therein, the Board may, after calling on the bank to show cause why its license should not be cancelled, recommend to the Governor the revocation of the license.
 
-29. Failure to supply information
+## 29. Failure to supply information
 
 Where a person lawfully required to supply information necessary to achieve the objectives and purposes of the Board and the Central Bank of Nigeria-
 
@@ -506,13 +506,13 @@ Where a person lawfully required to supply information necessary to achieve the 
 
 the supply or failure to supply as the case may be, as therein provided, shall be an offence under this section punishable upon conviction by payment of a fine of not less than N1,000 or to imprisonment for a term of not less than four months.
 
-30. Insurable deposit
+## 30. Insurable deposit
 
 (1) As from the commencement of this Act, every bank with a deposit of not less than N5 million or such amount as may be determined, from time to time, by the Governor, shall insure its deposit liabilities with the Nigerian Deposit Insurance Corporation.
 
 (2) The provisions of the Nigerian Deposit Insurance Corporation Act shall have effect as if such a bank is a participating institute under that Act.
 
-31. Duty of care
+## 31. Duty of care
 
 Any person who, being a director, secretary or an officer of a bank, fails to take all reasonable care to secure-
 
@@ -520,27 +520,27 @@ Any person who, being a director, secretary or an officer of a bank, fails to ta
 
 (b) the authenticity of any statements submitted pursuant to the provisions of this Act, commits an offence and is liable on conviction to imprisonment for a term not exceeding six months or to a fine not exceeding N2,000 or to both such imprisonment and fine.
 
-32. Power to provide course of training
+## 32. Power to provide course of training
 
 In the discharge of its duties under this Act, the Board shall have power to provide the officers and other staff of the banks as it may determine courses of training for the purpose of improving their efficiency.
 
-33. Act subject to Cap. 29
+## 33. Act subject to Cap. 29
 
 Theprovisions of this Act shall be subject to the provisions of the Banks and Other Financial Institutions Act.
 
-34. Delegation of functions
+## 34. Delegation of functions
 
 TheGovernor may, if he deems it fit, delegate to the Board any of his functions under this Act.
 
-35. Regulations
+## 35. Regulations
 
 The Board may with the approval of the Governor make such regulations as may be required, from time to time, for the carrying into effect of the objects of this Act.
 
-36. Jurisdiction to try offences
+## 36. Jurisdiction to try offences
 
 Notwithstandingthe provisions of any other enactment, the Federal High Court shall have jurisdiction to try any offence against this Act and to impose the full penalty prescribed.
 
-37. Interpretation
+## 37. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -556,11 +556,11 @@ In this Act, unless the context otherwise requires-
 
 "License"means a license issued under this Act.
 
-38. Short title
+## 38. Short title
 
 The Act may be cited as the Community Banks Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

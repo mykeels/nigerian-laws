@@ -2,7 +2,7 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - ESTABLISHMENT, FUNCTIONS, POWERS, ETC. OF THE SOVEREIGN INVESTMENT AUTHORITY
 
@@ -18,7 +18,7 @@ ARRANGEMENT OF SECTIONS
 
 6. Assets managers and custodians
 
-### PART II- GOVERNING COUNCIL, BOARD OF' DIRECTORS AND EXECUTIVE MANAGEMENT
+### PART II - GOVERNING COUNCIL, BOARD OF' DIRECTORS AND EXECUTIVE MANAGEMENT
 
 7. Establishment of the Governing Council of the Authority
 
@@ -146,7 +146,7 @@ An Act to establish the Nigeria Sovereign Investment Authority to receive, manag
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
-### PART I - ESTABLISHMENT, FUNCTIONS, POWERS ETC OF THE NIGERIA SOVEREIGN INVESTMENT AUTHORITY
+## PART I - ESTABLISHMENT, FUNCTIONS, POWERS ETC OF THE NIGERIA SOVEREIGN INVESTMENT AUTHORITY
 
 1. Establishment of the Sovereign Investment Authority.
 
@@ -162,11 +162,11 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (4) Except as otherwise provided in this Act, the Authority shall be independent in the discharge of its functions and shall not be subject to the direction or control of any other person or authority.
 
-Head Office of the Authority.
+### Head Office of the Authority.
 
 2. The Authority shall have its Head Office in the Federal Capital Territory.
 
-Objects of the Authority.
+### Objects of the Authority.
 
 3. The objects of the Authority are to:
 
@@ -178,7 +178,7 @@ Objects of the Authority.
 
 (d) Carryout such other matters as may be related to the above objects.
 
-4. Functions of the Authority.
+### 4. Functions of the Authority.
 
 (1) TheAuthority shall establish a ring – fenced:
 
@@ -222,7 +222,7 @@ Objects of the Authority.
 
 (x) Any other factor reflective of best practices in investment and asset management which the Authority considers relevant to the achievement of its objects, including such more detailed factors as may be included in the investment policies and guidelines developed by the Authority from time to lime and reported upon pursuant to this Act.
 
-5. Powers of the Authority.
+### 5. Powers of the Authority.
 
 (1) TheAuthority shall have powers:
 
@@ -248,7 +248,7 @@ Objects of the Authority.
 
 (c) By or through an agent, a subsidiary or affiliate of the Authority, joint venture, contractor, factor, or trustee.
 
-6. Assets managers and custodians
+### 6. Assets managers and custodians
 
 (1) The Authority may at any time appoint asset managers outside the Authority to manage its assets as may be specified by the Board.
 
@@ -258,9 +258,9 @@ Objects of the Authority.
 
 (4) The Board shall, in consultation with the Minister, ensure that custodianship of the Federation's assets is appropriately diversified, and appoint one or more custodians in respect of the Authority's assets and the Minister shall consult with the National Economic Council in this regard.
 
-### PART II - GOVERNING COUNCIL, BOARD OF DIRECTORS AND EXECUTIVE MANAGEMENT
+## PART II - GOVERNING COUNCIL, BOARD OF DIRECTORS AND EXECUTIVE MANAGEMENT
 
-7. Establishment of the Governing Council of the Authority.
+### 7. Establishment of the Governing Council of the Authority.
 
 (1) There shall be for the Authority the Governing Council (in this Act referred to as the "Governing Council").
 
@@ -270,7 +270,7 @@ Objects of the Authority.
 
 (4) Unless otherwise stated in this Act, any resolution of the Council shall be passed by simple majority vote of the members of the Council.
 
-8. Membership of the Governing Council.
+### 8. Membership of the Governing Council.
 
 (1) TheCouncil shall consist of:
 
@@ -300,13 +300,13 @@ Objects of the Authority.
 
 (4) The appointments in subsection (1) (j), (k), (l) shall be subject to confirmation by the Senate.
 
-9. Tenure of office members of Governing Council
+### 9. Tenure of office members of Governing Council
 
 (1) The President (or, as the case may be, the Vice-President) and the members of the Council, referred to in section 8(1) (b), ( c), (d), (e), f), (g) and (h) of this Act shall serve on the Council during such time as they are in office.
 
 (2) Members of the Council referred to in section 8(1) (h), (i), (j), (k) and (l) of this Act shall serve for one term of 4 years only.
 
-10. Removal of members of Governing Council
+### 10. Removal of members of Governing Council
 
 A member of the Council, referred to in section 8(4) of this Act, may be removed from office by the President if the member:
 
@@ -318,17 +318,17 @@ A member of the Council, referred to in section 8(4) of this Act, may be removed
 
 (d) Has been found wanting in the discharge of his or her duties on grounds of misconduct.
 
-11. Remuneration of the members of Governing Council
+### 11. Remuneration of the members of Governing Council
 
 (1) Members of the Council shall not be paid for the performance of their duties on the Council.
 
 (2) Members of the Council are however entitled to reasonable sitting allowances, their individual travel expenses, and such other appropriate entitlements as the Board may determine from time to time consistent with best practice and the mission of the Authority to grow the Federation's resources.
 
-12. Reporting obligation of the Authority
+### 12. Reporting obligation of the Authority
 
 The Authority shall provide to the Council every 12 months a report, in writing, on the assets, liabilities, redemptions, realizations, sales, general performance by asset class and significant trends affecting the Authority's investment objectives.
 
-13. Proceedings of the Governing Council
+### 13. Proceedings of the Governing Council
 
 (1) The Council shall hold one annual meeting on a date that is not less than 4 and not more than 6 weeks following the issuance by the Authority of the report referred to in section 12 of this Act.
 
@@ -336,17 +336,17 @@ The Authority shall provide to the Council every 12 months a report, in writing,
 
 (3) At the annual meeting of the Counci1, the Board shall make a presentation of the information provided in accordance with section 12 of this Act and members of the Council shall have the opportunity to raise questions of, and give counsel to the Board.
 
-14. Advisory Sub-Committee of the Governing Council
+### 14. Advisory Sub-Committee of the Governing Council
 
 (1) The Council may constitute a sub-committee comprising members of the Council with demonstrated experience in the international investment industry to assist in the discharge of its functions under this Act.
 
 (2) Any such committee constituted pursuant to subsection (l) of this section shall be entitled to meet with the Board twice a year to raise questions.
 
-15. Establishment of the Board of Directors of the Authority
+### 15. Establishment of the Board of Directors of the Authority
 
 There shall be for the Authority the Board of Directors (in this, Act referred to as "the Board") which shall be responsible for the attainment of the objects of the Authority, the making of the policy and general supervision of the management and affairs of the Authority and such other functions conferred upon it by any other provision of this Act.
 
-16. Composition and appointment of the Board
+### 16. Composition and appointment of the Board
 
 (1) TheBoard shall consist of:
 
@@ -364,11 +364,11 @@ There shall be for the Authority the Board of Directors (in this, Act referred t
 
 (3) For the purpose of making the recommendations for the appointments of individuals set out in subsection (1) of this section, the Minister shall constitute an independent committee (the "Executive Nomination Committee") of 5 persons including the Minister to act as liaison for consultations with the National Economic Council and recommendations to the President, with proven qualifications and tested market experience to identify highly-qualified candidates for such positions.
 
-17. Qualificationfor appointment to the Board
+### 17. Qualificationfor appointment to the Board
 
 Except for the non-Executive Director to be appointed pursuant to section 16 (1) (d) of this Act, a person shall not be appointed to the Board unless such a person is a holder of a university degree or its equivalent in economics, finance or a related subject and possesses at least 10 years relevant financial or related business experience at a senior management level.
 
-18. Disqualification
+### 18. Disqualification
 
 A person shall not be appointed to the Board if he or she is:
 
@@ -380,7 +380,7 @@ A person shall not be appointed to the Board if he or she is:
 
 (d) Disqualified or restricted from being a director of any corporate institution by any law or regulatory body.
 
-19. Resignation and Removal
+### 19. Resignation and Removal
 
 (1) A member of the Board may at any time resign his or her appointment by giving at least one month's prior notice in writing to the Authority through the Managing Director of his or her intention to do so.
 
@@ -464,7 +464,7 @@ There shall be for the Authority, a Managing Director appointed by the President
 
 The supplementary provisions set out in the Schedule to this Act shall have effect with respect to the proceedings of the Board.
 
-### PART III - FINANCIAL PROVISIONS: FUNDING, DISTRIBUTION, ACCOUNTS, AUDIT AND REPORTING
+## PART III - FINANCIAL PROVISIONS: FUNDING, DISTRIBUTION, ACCOUNTS, AUDIT AND REPORTING
 
 28. Initial funding.
 
@@ -538,7 +538,7 @@ The Authority shall cause to be kept proper books of accounts with respect to al
 
 (2) The Authority's operations and financial statements shall be audited annually in accordance with International Financial Reporting Standards, as applied in the Federal Republic of Nigeria and Nigerian generally accepted principles of accounting by an internationally recognized accounting firm, through such firm's local Nigerian branch approved by the Auditor General for the Federation.
 
-### PART IV – FUTURE GENERATIONS FUND
+## PART IV – FUTURE GENERATIONS FUND
 
 38. Investment Plan for the Future Generations Funds
 
@@ -550,7 +550,7 @@ The Authority shall cause to be kept proper books of accounts with respect to al
 
 The Authority shall, subject to the provisions of this Act with respect to distributions and with respect to the reasonable costs and expenses of the Authority, reinvest all realized proceeds and dividends from and interest on portfolio investments of the Future Generations Fund into new or existing assets of the Future Generations funds.
 
-### PART V- NIGERIA INFRASTRUCTURE FUND
+## PART V - NIGERIA INFRASTRUCTURE FUND
 
 40. Investment Plan for the Nigeria Infrastructure Fund.
 
@@ -602,7 +602,7 @@ The Authority shall not provide any guarantee or surety, whether of payment or o
 
 (1) of this section, shall exercise any voting right its equity share may entitle it to in a financial1y prudent and economically focused manner.
 
-### PART VI – STABILISATION FUND
+## PART VI – STABILISATION FUND
 
 43. Stabilisation objective.
 
@@ -614,7 +614,7 @@ The Authority shall not provide any guarantee or surety, whether of payment or o
 
 The Minister may, at the end of any financial quarter, request, and the Authority shall upon such request pay from the Stabilisation Fund, an amount equal to the difference, if negative, between the actual quarterly Federation Account revenues generated through the sale of Benchmark Hydrocarbons and the Projected Federation 'Hydrocarbon Revenues for such quarter, provided that such amount will only be drawn after the depletion of the Budgetary Smoothing Amount.
 
-### PART VII - COMMUNICATIONS POLICIES AND PROCEDURES.
+## PART VII - COMMUNICATIONS POLICIES AND PROCEDURES.
 
 45. Communications.
 
@@ -622,7 +622,7 @@ The Minister may, at the end of any financial quarter, request, and the Authorit
 
 (2) The Authority's communications shall have due regard to the Authority's potential influence on financial and other markets.
 
-### PART VIII - DIRECTORS' AND OFFICERS' INSURANCE AND INDEMNITIES
+## PART VIII - DIRECTORS' AND OFFICERS' INSURANCE AND INDEMNITIES
 
 46. Insurance and indemnity.
 
@@ -630,7 +630,7 @@ The Minister may, at the end of any financial quarter, request, and the Authorit
 
 (2) The Authority shall indemnify each Director and officer of the Authority out of the Authority's assets or insurance for and against all losses, charges, claims, expenses and liabilities incurred by such director or officer in the actual or purported execution or discharge of his or her duties, or in relation to him or her defending any criminal or civil proceedings in which judgment is given in his or her favour or in which he or she is otherwise acquitted or the proceeding are otherwise disposed of without any finding or admission of any material breach of duty on his or her part or in which the court grants him or her, in such capacity as a relevant Director or officer, relief from liability for negligence, default, breach of duty or breach of trust in relation to the Authority's or any affiliated company's affairs.
 
-### PART IX - MISCELLANEOUS
+## PART IX - MISCELLANEOUS
 
 47. Regulations, guidelines and procedures
 
@@ -680,7 +680,7 @@ A notice summons or any other document required or authorised to be served upon 
 
 Nothing in this Act shall be construed as a waiver of any regulatory or statutory power or function of the Central Bank of Nigeria or the Ministry of Finance.
 
-Limitationof suits against the Authority, etc.
+### Limitationof suits against the Authority, etc.
 
 53. (1J Subject to the provisions of this Act, the provisions of the Public Officers Protection Act shall apply in relation to any suit instituted against any officer or employee of the Authority or any affiliate or subsidiary thereof.
 
@@ -744,7 +744,7 @@ In this Act:
 
 9. This Act may be cited as the Nigeria Sovereign Investment Authority (Establishment, Etc.) Act, 2011.
 
-SCHEDULE
+## Schedule
 
 SUPPLEMENTARY PROVIONS RELATING TO THE BOARD
 

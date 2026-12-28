@@ -4,7 +4,7 @@ CAP. A9 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 SECTION
 
@@ -12,7 +12,7 @@ SECTION
 
 2. Short title.
 
-SCHEDULE
+### Schedule
 
 Text of African Charter on Human and Peoples' Rights
 
@@ -20,7 +20,7 @@ An Act to enable effect to be given in the Federal Republic of Nigeria to the Af
 
 [Commencement.] [17th March, 1983]
 
-### Part I
+## Part I
 
 Rights and duties
 
@@ -222,7 +222,7 @@ The individual shall also have the duty:
 
 8. To contribute to the best of his abilities, at all times and at all levels, to the promotion and achievement of African Unity.
 
-### Part II
+## Part II
 
 Measures of Safeguard
 
@@ -444,7 +444,7 @@ Article 63
 
 3. The present Charter shall come into force three months after the reception by the Secretary-General of the instruments of ratification or adherence of a simple majority of the member states of the Organisation of African Unity.
 
-### Part III
+## Part III
 
 General Provisions
 

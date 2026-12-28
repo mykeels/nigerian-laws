@@ -4,19 +4,15 @@ CAP. B8 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-### Part I: Preliminary
+### Part I : Preliminary
 
 General
 
-1.
+1. Short title.
 
-Short title.
-
-2.
-
-Interpretation.
+2. Interpretation.
 
 ### Part II
 
@@ -24,155 +20,83 @@ Bills of Exchange
 
 Form and Interpretation
 
-3.
+3. Bill of exchange defined.
 
-Bill of exchange defined.
+4. Inland and foreign bills.
 
-4.
+5. Effect where different parties to a bill are the same person.
 
-Inland and foreign bills.
+6. Address to drawee.
 
-5.
+7. Certainty required as to payee.
 
-Effect where different parties to a bill are the same person.
+8. What bills are negotiable.
 
-6.
+9. Sum payable.
 
-Address to drawee.
+10. Bill payable on demand.
 
-7.
+11. Bill payable at a future time.
 
-Certainty required as to payee.
+12. Omission of date in bill payable after date.
 
-8.
+13. Ante-dating and post-dating.
 
-What bills are negotiable.
+14. Computation of time of payment.
 
-9.
+15. Case of need.
 
-Sum payable.
+16. Optional stipulations by drawer or endorser.
 
-10.
+17. Definition and requisites of acceptance.
 
-Bill payable on demand.
+18. Time for acceptance.
 
-11.
+19. General and qualified acceptance.
 
-Bill payable at a future time.
+20. Inchoate instruments.
 
-12.
-
-Omission of date in bill payable after date.
-
-13.
-
-Ante-dating and post-dating.
-
-14.
-
-Computation of time of payment.
-
-15.
-
-Case of need.
-
-16.
-
-Optional stipulations by drawer or endorser.
-
-17.
-
-Definition and requisites of acceptance.
-
-18.
-
-Time for acceptance.
-
-19.
-
-General and qualified acceptance.
-
-20.
-
-Inchoate instruments.
-
-21.
-
-Delivery.
+21. Delivery.
 
 Capacity and Authority of Parties
 
-22.
+22. Capacity of parties.
 
-Capacity of parties.
+23. Signature essential to liability.
 
-23.
+24. Forged or unauthorised signature.
 
-Signature essential to liability.
+25. Procuration signatures.
 
-24.
-
-Forged or unauthorised signature.
-
-25.
-
-Procuration signatures.
-
-26.
-
-Person signing as agent or in representative capacity.
+26. Person signing as agent or in representative capacity.
 
 The Consideration for a Bill
 
-27.
+27. Value and holder for value.
 
-Value and holder for value.
+28. Accommodation bill or party.
 
-28.
+29. Holder in due course.
 
-Accommodation bill or party.
+30. Presumption of value and good faith.
 
-29.
-
-Holder in due course.
-
-30.
-
-Presumption of value and good faith.
-
-31.
-
-Negotiation of bill.
+31. Negotiation of bill.
 
 Negotiation of Bills
 
-32.
+32. Requisites of a valid endorsement.
 
-Requisites of a valid endorsement.
+33. Conditional endorsement.
 
-33.
+34. Endorsement in blank and special endorsement.
 
-Conditional endorsement.
+35. Restrictive endorsement.
 
-34.
+36. Negotiation of overdue or dishonoured bill.
 
-Endorsement in blank and special endorsement.
+37. Negotiation of bill to party already liable thereon
 
-35.
-
-Restrictive endorsement.
-
-36.
-
-Negotiation of overdue or dishonoured bill.
-
-37.
-
-Negotiation of bill to party already liable thereon
-
-38.
-
-Rights of the holder
+38. Rights of the holder
 
 General Duties of the Holder
 
@@ -180,269 +104,151 @@ u
 
 When presentment for acceptance is necessary.
 
-40.
+40. Time for presenting bill payable after sight.
 
-Time for presenting bill payable after sight.
+41. Rules as to presentment for acceptance and excuses for non-presentment.
 
-41.
+42. Non-acceptance.
 
-Rules as to presentment for acceptance and excuses for non-presentment.
+43. Dishonour by non-acceptance and its consequences.
 
-42.
+44. Duties as to qualified acceptances.
 
-Non-acceptance.
+45. Rules as to presentment for payment.
 
-43.
+46. Excuses for delay or non-presentment for payment.
 
-Dishonour by non-acceptance and its consequences.
+47. Dishonour by non-payment.
 
-44.
+48. Notice of dishonour and effect of non-notice.
 
-Duties as to qualified acceptances.
+49. Rules as to notice of dishonour.
 
-45.
+50. Excuses for non-notice and delay.
 
-Rules as to presentment for payment.
+51. Noting of protest of bill.
 
-46.
-
-Excuses for delay or non-presentment for payment.
-
-47.
-
-Dishonour by non-payment.
-
-48.
-
-Notice of dishonour and effect of non-notice.
-
-49.
-
-Rules as to notice of dishonour.
-
-50.
-
-Excuses for non-notice and delay.
-
-51.
-
-Noting of protest of bill.
-
-52.
-
-Duties of holder as regards acceptor.
+52. Duties of holder as regards acceptor.
 
 Liabilities of Parties
 
-53.
+53. Bill not assignment of funds in hands of drawee.
 
-Bill not assignment of funds in hands of drawee.
+54. Liability of acceptor.
 
-54.
+55. Liability of drawer or endorser.
 
-Liability of acceptor.
+56. Stranger signing bill liable as endorser.
 
-55.
+57. Measure of damages against parties to dishonoured bill.
 
-Liability of drawer or endorser.
-
-56.
-
-Stranger signing bill liable as endorser.
-
-57.
-
-Measure of damages against parties to dishonoured bill.
-
-58.
-
-Transferor by delivery and transferee.
+58. Transferor by delivery and transferee.
 
 Discharge of Bill
 
-59.
+59. Payment in due course.
 
-Payment in due course.
+60. Banker paying demand draft whereon endorsement is forged.
 
-60.
+61. Acceptor the holder at maturity.
 
-Banker paying demand draft whereon endorsement is forged.
+62. Express waiver.
 
-61.
+63. Cancellation.
 
-Acceptor the holder at maturity.
-
-62.
-
-Express waiver.
-
-63.
-
-Cancellation.
-
-64.
-
-Alteration of bill.
+64. Alteration of bill.
 
 Acceptance and Payment for Honour
 
-65.
+65. Acceptance for honour supra protest.
 
-Acceptance for honour supra protest.
+66. Liability of acceptor for honour.
 
-66.
+67. Presentment to acceptor for honour.
 
-Liability of acceptor for honour.
-
-67.
-
-Presentment to acceptor for honour.
-
-68.
-
-Payment for honour supra protest.
+68. Payment for honour supra protest.
 
 Lost Instruments
 
-69.
+69. Holder's right to duplicate of lost bill.
 
-Holder's right to duplicate of lost bill.
-
-70.
-
-Action on lost bill.
+70. Action on lost bill.
 
 Bill in a Set
 
-71.
-
-Rules as to sets.
+71. Rules as to sets.
 
 Conflict of Laws
 
-72.
-
-Rules where laws conflict.
+72. Rules where laws conflict.
 
 ### Part III
 
 Cheques on a Banker
 
-73.
+73. Cheque defined.
 
-Cheque defined.
+74. Presentment of cheque for payment.
 
-74.
+75. Revocation of banker's authority.
 
-Presentment of cheque for payment.
+76. Payment by bankers of unendorsed cheques and other instruments.
 
-75.
-
-Revocation of banker's authority.
-
-76.
-
-Payment by bankers of unendorsed cheques and other instruments.
-
-77.
-
-Protection of collecting banks.
+77. Protection of collecting banks.
 
 Crossed Cheques
 
-78.
+78. General and special crossings defined.
 
-General and special crossings defined.
+79. Crossing by drawer or after issue.
 
-79.
+80. Crossing a material part of cheque.
 
-Crossing by drawer or after issue.
+81. Duties of banker as to crossed cheques.
 
-80.
+82. Protection to banker and drawer where cheque is crossed.
 
-Crossing a material part of cheque.
+83. Effect of crossing on holder.
 
-81.
-
-Duties of banker as to crossed cheques.
-
-82.
-
-Protection to banker and drawer where cheque is crossed.
-
-83.
-
-Effect of crossing on holder.
-
-84.
-
-Extension of enactments relating to crossed cheques.
+84. Extension of enactments relating to crossed cheques.
 
 ### Part IV
 
 Promissory Notes
 
-85.
+85. Promissory note defined.
 
-Promissory note defined.
+86. Delivery necessary.
 
-86.
+87. Joint and several notes.
 
-Delivery necessary.
+88. Note payable on demand.
 
-87.
+89. Presentment of note for payment.
 
-Joint and several notes.
+90. Liability of maker.
 
-88.
-
-Note payable on demand.
-
-89.
-
-Presentment of note for payment.
-
-90.
-
-Liability of maker.
-
-91.
-
-Application of Part I I to notes.
+91. Application of Part I I to notes.
 
 ### Part V
 
 Supplementary
 
-92.
+92. Good faith.
 
-Good faith.
+93. Signature.
 
-93.
+94. Computation of time.
 
-Signature.
+95. When noting equivalent to protest.
 
-94.
+96. Protest when notary not accessible.
 
-Computation of time.
+97. Dividend warrants may be crossed.
 
-95.
+98. Savings.
 
-When noting equivalent to protest.
-
-96.
-
-Protest when notary not accessible.
-
-97.
-
-Dividend warrants may be crossed.
-
-98.
-
-Savings.
-
-Schedule
+### Schedule
 
 Bills of Exchange Act
 
@@ -450,7 +256,7 @@ An Act to codify the law relating to bills of exchange, cheques and promissory n
 
 [Commencement] 9th day of August 1917
 
-### Part I Preliminary
+## Part I Preliminary
 
 1. This Act may be cited as the Bills of Exchange Act.
 
@@ -488,7 +294,7 @@ An Act to codify the law relating to bills of exchange, cheques and promissory n
 
 "value" means valuable consideration.
 
-### Part II
+## Part II
 
 Bills of Exchange
 
@@ -548,7 +354,7 @@ Any other bill is a foreign bill.
 
 (3) Where a bill is expressed to be payable with interest, unless the instrument otherwise provides, interest runs from the date of the bill, and if the bill is undated from the issue thereof.
 
-10. (1) A bill is payable on demand--
+### 10. (1) A bill is payable on demand--
 
 (a) which is expressed to be payable on demand or at sight or on presentation; or
 
@@ -1154,7 +960,7 @@ Provided that where an inland bill is endorsed in a foreign country the endorsem
 
 (e) where a bill is drawn in one country and is payable in another, the due date thereof is determined according to the law of the place where it is payable.
 
-### Part III
+## Part III
 
 Cheques on a Banker
 
@@ -1230,7 +1036,7 @@ Provided that where a cheque is presented for payment which does not at the time
 
 84. The provisions of this Act relating to crossed cheques shall, so far as applicable, have effect in relation to a prescribed instrument other than a cheque as those provisions have effect in relation to a cheque.
 
-### Part IV
+## Part IV
 
 Promissory Notes
 
@@ -1284,7 +1090,7 @@ Promissory Notes
 
 (4) Where a foreign note is dishonoured, protest thereof is unnecessary.
 
-### Part V
+## Part V
 
 Supplementary
 
@@ -1322,7 +1128,7 @@ Supplementary
 
 (b) the validity of any usage relating to dividend warrants, or the endorsements thereof.
 
-Schedule
+## Schedule
 
 Form of Protest which may be used when the services of a Notary cannot be obtained
 

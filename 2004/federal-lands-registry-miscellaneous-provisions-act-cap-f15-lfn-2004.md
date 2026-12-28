@@ -4,7 +4,7 @@ CAP. F15 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of a Federal Lands Registry, etc.
 
@@ -40,7 +40,7 @@ WHEREAS the Federal Government is desirous of effecting proper control over the 
 
 AND WHEREAS it is essential to ascertain the extent of Federal Government lands and keep proper accounts of all Federal Government acquisitions throughout the Federal Republic of Nigeria and to prevent illegal encroachment on Federal lands registered in State Land Registries.
 
-1. Establishment of a Federal Lands Registry, etc.
+## 1. Establishment of a Federal Lands Registry, etc.
 
 (1) There is hereby established under this Act, a registry to be known as the Federal Lands Registry (in this Act referred to as "the Registry").
 
@@ -64,7 +64,7 @@ AND WHEREAS it is essential to ascertain the extent of Federal Government lands 
 
 (c) administration and finance.
 
-2. Functions of the Registry
+## 2. Functions of the Registry
 
 The functions of the Registry shall be-
 
@@ -92,7 +92,7 @@ The functions of the Registry shall be-
 
 (l) the production of certified true copies of any instrument such as deeds, plans or sheets.
 
-3. Appointment of the Registrar of Deeds
+## 3. Appointment of the Registrar of Deeds
 
 (1) There shall be appointed for the Registry, a Registrar of Deeds who shall be qualified to practice as a legal practitioner in Nigeria and shall have been so qualified for not less than ten years and in addition shall not be below the level of a Deputy Director in the public service of the Federation.
 
@@ -102,11 +102,11 @@ The functions of the Registry shall be-
 
 (4) The Registrar of Deeds shall be the Accounting Officer of the Registry for the purpose of controlling and disbursing sums of money from the fund established pursuant to section 6 of this Act.
 
-4. Appointment of other staff
+## 4. Appointment of other staff
 
 The Registry may appoint such other staff as it may deem necessary for the efficient performance of its functions under or pursuant to this Act.
 
-5. Service in the Registry to be pensionable
+## 5. Service in the Registry to be pensionable
 
 (1) Service in the Registry shall be approved service for the Pensions Act. [Cap. P4.]
 
@@ -114,11 +114,11 @@ The Registry may appoint such other staff as it may deem necessary for the effic
 
 (3) Nothing in this Act shall prevent the appointment of a person to any office in the Registry on terms which preclude the grant of a pension and gratuity in respect of that office.
 
-6. Fund of the Registry
+## 6. Fund of the Registry
 
 The Registry shall establish a fund which shall consist of such sums as may be allocated to it by the Federal Government and such other funds as may accrue to it in the discharge of its functions under this Act.
 
-7. Expenditure of the Registry
+## 7. Expenditure of the Registry
 
 The Registry may, from time to time, apply the proceeds of the fund established in pursuance of section 6 of this Act-
 
@@ -130,7 +130,7 @@ The Registry may, from time to time, apply the proceeds of the fund established 
 
 (d) for and in connection with all or any of the functions of the Registry under or pursuant to this Act.
 
-8. Annual estimates, accounts and audit
+## 8. Annual estimates, accounts and audit
 
 (1) The Registry shall submit to the Minister not later than 30 September in each year, an estimate of its expenditure and income during the next succeeding year.
 
@@ -138,15 +138,15 @@ The Registry may, from time to time, apply the proceeds of the fund established 
 
 (3) The accounts of the Registry shall be audited, not later than six months after the end of the year to which such accounts relate, by auditors appointed by the Registry from the list and in accordance with the guidelines supplied by the Auditor-General of the Federation.
 
-9. Annual report
+## 9. Annual report
 
 The Registry shall prepare and submit to the President, through the Minister, not later than 30 June in each year, a report in such form as the Minister may direct on the activities of the Registry during the immediately preceding year, and shall include in such report a copy of the audited accounts of the Registry for the year and the auditors' report thereon.
 
-10. Power of the Minister to give directives
+## 10. Power of the Minister to give directives
 
 Subject to the provisions of this Act, the Minister may give to the Registry directives of a general character or relating generally to particular matters with regard to the Registry or its functions under this Act and it shall be the duty of the Registry to comply with such directives.
 
-11. Interpretation
+## 11. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -154,13 +154,13 @@ In this Act, unless the context otherwise requires-
 
 "Registry" means the Federal Lands Registry established by section 1 of this Act.
 
-12. Short title
+## 12. Short title
 
 This Act may be cited as Federal Lands Registry (Miscellaneous Provisions) Act.
 
 FEDERAL LANDS REGISTRY (MISCELLANEOUS PROVISIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

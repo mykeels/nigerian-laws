@@ -4,7 +4,7 @@ CAP. V1 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I Imposition, etc., of Value Added Tax
 
@@ -116,13 +116,13 @@ Miscellaneous
 
 47. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Goods and services exempt
 
-SECOND SCHEDULE
+### Second Schedule
 
 Establishment of Value Added Tax Tribunal
 
@@ -132,9 +132,9 @@ An Act to impose and charge Value Added Tax on certain goods and services and to
 
 [Commencement.] [1st December 1993]
 
-### PART I - IMPOSITION, ETC. OF VALUE ADDED TAX
+## PART I - IMPOSITION, ETC. OF VALUE ADDED TAX
 
-1. Imposition, etc. of Value Added Tax.
+### 1. Imposition, etc. of Value Added Tax.
 
 There is hereby imposed and charged a tax to be known as the Value Added Tax (in this Act referred to as “the tax”) which shall be administered in accordance with the provisions of this Act.
 
@@ -142,7 +142,7 @@ There is hereby imposed and charged a tax to be known as the Value Added Tax (in
 
 The tax shall be charged and payable on the supply of all goods and services (in this Act referred to as “taxable goods and services”) other than those goods and services listed in the First Schedule to this Act.
 
-3. Goods and services exempt
+### 3. Goods and services exempt
 
 There shall be exempt from the tax the goods and services listed in the First Schedule to this Act.
 
@@ -170,15 +170,15 @@ The value of imported taxable goods for the purposes of this Act shall be the am
 
 (b) all costs by way of commission, parking, transport and insurance up to the port or place of importation.
 
-### PART II - ADMINISTRATION
+## PART II - ADMINISTRATION
 
-7. Administration of the tax.
+### 7. Administration of the tax.
 
 (1) The tax shall be administered and managed by the Federal Board of Inland Revenue (in this Act referred to as “ the Board”).
 
 (2) The Board may do such things as it may deem necessary and expedient for the assessment and collection of the tax and shall account for all amounts so collected in accordance with the provisions of this Act.
 
-8.- Registration.
+### 8. - Registration.
 
 (1) A taxable person shall, within six months of the commencement of the Act or within six months of the commencement of business, whichever is earlier, register with the Board for the purpose of the tax.
 
@@ -188,7 +188,7 @@ The value of imported taxable goods for the purposes of this Act shall be the am
 
 (b) N5,000 for each subsequent month in which the failure continues.
 
-9. Registration by Government Ministries, etc. as agents of the Board.
+### 9. Registration by Government Ministries, etc. as agents of the Board.
 
 (1) Every Government Ministry, statutory body and other agency of Government shall register as agents of the Board for the purpose of collection of tax under this Act.
 
@@ -204,9 +204,9 @@ The value of imported taxable goods for the purposes of this Act shall be the am
 
 A person who is registered under section 8 of this Act (in this Act referred to as “a registered person”) shall keep such records and books of all transactions, operations, imports and other activities relating to taxable goods and services as are sufficient to determine the correct amount of tax due under this Act .
 
-### PART III - RETURNS, REMITTANCES, RECOVERY AND REFUND OF TAX
+## PART III - RETURNS, REMITTANCES, RECOVERY AND REFUND OF TAX
 
-12. Payment of tax by taxable person.
+### 12. Payment of tax by taxable person.
 
 (1) A taxable person shall pay to the supplier the tax on taxable goods and services purchased by or supplied to him.
 
@@ -234,7 +234,7 @@ A person who is registered under section 8 of this Act (in this Act referred to 
 
 (3) The Nigerian Customs Service shall, before releasing taxable goods to its importer, demand the Value Added Tax Compliance certificate issued by the Board on those goods.
 
-“Allowable input tax, etc
+### “Allowable input tax, etc
 
 17. (1) Forpurposes of section 13(1) of this Act , the input tax to be allowed as a deduction from output tax shall be limited to the tax on goods purchased or imported directly for resale and goods which form the stock-in-trade used for the direct production of any new product on which the output tax is charged
 
@@ -246,17 +246,17 @@ A person who is registered under section 8 of this Act (in this Act referred to 
 
 shall not be allowed as a deduction from output tax.”
 
-18. Effect of failure to render returns.
+### 18. Effect of failure to render returns.
 
 Where a taxable person fails to render returns or renders an incomplete or inaccurate returns, the Board shall assess, to the best of its judgement, the amount of tax due on the taxable goods and services purchased or supplied by the taxable person.
 
-19. Effect of non-remittance of tax.
+### 19. Effect of non-remittance of tax.
 
 (1) If a taxable person does not remit the tax within the time specified in section 16 of this Act, a sum equal to five per centum per annum (plus interest at the commercial rate) of the amount of tax remittable shall be added to the tax and the provisions of this Act relating to collection and recovery of unremitted tax, penalty and interest shall apply.
 
 (2) The Board should notify the taxable person or his agent of the tax due together with the penalty and interest and if payment is not made within thirty days of such notification, the Board may proceed to enforce payment as provided in section 16 of this Act.
 
-20. Recovery of tax.
+### 20. Recovery of tax.
 
 (1) Any tax, penalty or interest which remains unpaid after the period specified for payment may be recovered by the Board through proceedings in the Value Added Tax Tribunal.
 
@@ -264,9 +264,9 @@ Where a taxable person fails to render returns or renders an incomplete or inacc
 
 (3) Appeal from the Value Added Tax Tribunal shall be made to the Federal Court of Appeal.”
 
-### PART IV - VALUE ADDED TAX TECHNICAL COMMITTEE
+## PART IV - VALUE ADDED TAX TECHNICAL COMMITTEE
 
-21. Establishment and composition of the Value Added Tax Technical Committee.
+### 21. Establishment and composition of the Value Added Tax Technical Committee.
 
 There is hereby established a committee to be known as the Value Added Tax Technical Committee (in this Act referred to as “the Technical Committee”) which shall comprise -
 
@@ -280,7 +280,7 @@ There is hereby established a committee to be known as the Value Added Tax Techn
 
 (e) three representatives of the State Governments who shall be members of the Joint Tax Board.
 
-22. Functions.
+### 22. Functions.
 
 The functions of the Technical Committee shall be to -
 
@@ -290,17 +290,17 @@ The functions of the Technical Committee shall be to -
 
 (c) attend to such other matters as the Board may, from time to time, refer to it.
 
-23. Proceedings.
+### 23. Proceedings.
 
 Subject to such directions as the Board may, from time to time, give, the Technical Committee shall determine its quorum and otherwise regulate its own procedure.
 
-24. Staff.
+### 24. Staff.
 
 The Federal Inland Revenue Service may post to the Technical Committee such staff as the Technical Committee may require for the discharge of its functions.
 
-### PART V - OFFENCES AND PENALTIES
+## PART V - OFFENCES AND PENALTIES
 
-25. Furnishing of false document, etc.
+### 25. Furnishing of false document, etc.
 
 A person who -
 
@@ -310,7 +310,7 @@ A person who -
 
 is guilty of an offence and liable on conviction to a fine of twice the amount under-declared.
 
-26. Evasion of tax.
+### 26. Evasion of tax.
 
 A person who -
 
@@ -318,7 +318,7 @@ A person who -
 
 (b) takessteps with a view to make evasion of the tax by him or any other person, is guilty of an offence and liable on conviction to a fine of N30,000 or two times the amount of the tax being evaded, whichever is greater, or to imprisonment for term not exceeding three years.
 
-27. Failure to make attribution.
+### 27. Failure to make attribution.
 
 A person required to make an attribution, who -
 
@@ -326,15 +326,15 @@ A person required to make an attribution, who -
 
 (b) having done so, fails to notify the Board, is liable to pay a penalty of N5,000.
 
-28. Failure to notify change of address.
+### 28. Failure to notify change of address.
 
 A person who fails to notify the Board of any change of address within one month of such change, is liable to pay a penalty of N5,000.
 
-29. Failure to issue tax invoice.
+### 29. Failure to issue tax invoice.
 
 A person who fails to issue tax invoice for goods sold or services rendered, is guilty of an offence and liable on conviction to a fine of 50 per cent of the cost of the goods or services for which the invoice was not issued.
 
-30. Resisting, etc. an authorised officer.
+### 30. Resisting, etc. an authorised officer.
 
 A person who -
 
@@ -348,7 +348,7 @@ A person who -
 
 is guilty of an offence and liable on conviction to a fine of N10,000 or imprisonment for a term of 6 months or to both such fine and imprisonment.
 
-31. Issuing of tax invoice by an unauthorised person.
+### 31. Issuing of tax invoice by an unauthorised person.
 
 A person who, other than -
 
@@ -358,29 +358,29 @@ A person who, other than -
 
 issues an invoice purporting to be attributable to tax, is guilty of an offence and is liable on conviction to a fine of N10,000 or imprisonment for a term of 6 months.
 
-32. Failure to register.
+### 32. Failure to register.
 
 A taxable person who fails to register under this Act, is guilty of an offence and liable on conviction to a fine of N5,000 and, if after one month, the person is not registered, the premises where the business is carried on shall be liable to be sealed up.
 
-33. Failure to keep proper records and accounts.
+### 33. Failure to keep proper records and accounts.
 
 A taxable person who fails to keep records and accounts of his business transactions to allow for the correct ascertainment of tax and filing of returns is liable to pay a penalty of N2,000 for every month in which the failure continues.
 
-34. Failure to collect tax.
+### 34. Failure to collect tax.
 
 A taxable person, who fails to collect tax under this Act , is liable to pay as penalty 150 per cent of the amount not collected, plus 5 per cent interest above the Central Bank of Nigeria rediscount rate.
 
-35. Failure to submit returns.
+### 35. Failure to submit returns.
 
 A taxable person, who fails to submit returns to the Board is liable to a fine of N5,000 for every month in which the failure continues.
 
-36. Aidingand abetting commission of offence, etc.
+### 36. Aidingand abetting commission of offence, etc.
 
 (1) An officer of the Board or any other person, who aids or abets the commission of any of the offences under this Act, is guilty of an offence and is liable on conviction to a fine of N50,000 or to imprisonment for a term of 5 years.
 
 (2) Where a person’s conduct during any specified period has involved the commission or omission by him of any one or more of the foregoing offences under this Act, then whether or not the particulars of the offences are known, he shall, by virtue of this section, be guilty of an offence and liable to pay a fine of N10,000 or whichever is greater, four times the amount of any tax that was, or was intended to be evaded by his conduct or to imprisonment for a term not exceeding 6 months or to both such fine and imprisonment.
 
-37. Offence by body corporate, etc.
+### 37. Offence by body corporate, etc.
 
 Where an offence under this Act is committed by a body corporate or firm or other association of individuals -
 
@@ -394,9 +394,9 @@ Where an offence under this Act is committed by a body corporate or firm or othe
 
 is severally guilty of that offence and liable to be proceeded against and punished for the offence in like manner as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-### PART VI - MISCELLANEOUS
+## PART VI - MISCELLANEOUS
 
-38. Powers of Minister to vary Schedules
+### 38. Powers of Minister to vary Schedules
 
 The Minister may by order published in the Gazette -
 
@@ -404,13 +404,13 @@ The Minister may by order published in the Gazette -
 
 (b) amend, vary or modify the list set out in the First Schedule to this Act .
 
-39. Power of inspection
+### 39. Power of inspection
 
 (1) Anauthorised officer may at any time enter without warrant any premises upon which he has reasonable grounds to believe that a person is carrying on business in order to ascertain whether this Act is being complied with (whether on the part of the occupier of the premises or any other person) and on entry he may carry out such inspections and make such requirements as may be specified by the Board.
 
 (2) Where an authorised officer enters any premises in exercise of the power conferred on him by subsection (1) of this section, he may take with him such persons as he considers necessary for carrying out his functions under this Act.
 
-40. Distribution of revenue
+### 40. Distribution of revenue
 
 Notwithstanding any formula that may be prescribed by any other law, the revenue accruing by virtue of the operation of this Act shall be distributed as follows, that is- 1999 No. 30
 
@@ -420,7 +420,7 @@ Notwithstanding any formula that may be prescribed by any other law, the revenue
 
 (c) 35 per cent to the Local Governments.
 
-41. Appointment of agent for manufacturer or importer
+### 41. Appointment of agent for manufacturer or importer
 
 (1) The Board may, by notice in writing, appoint any person to be the agent of any manufacturer or importer and the person so appointed shall be the agent of the manufacturer or importer for the purposes of this Act
 
@@ -428,23 +428,23 @@ Notwithstanding any formula that may be prescribed by any other law, the revenue
 
 (3) For the purpose of this section, the Board may require a person to give information as to any money, fund or other assets which may be held by him for, or of any money due from him to a manufacturer or an importer.
 
-42. Signification
+### 42. Signification
 
 Anything required to be done by the Board under this Act may be signified under the hand of the Chairman or any other senior officer assigned to do so by him.
 
-43. Forms
+### 43. Forms
 
 The Board may, from time to time, specify the forms, statements and notices to be used under this Act.
 
-44. Regulations
+### 44. Regulations
 
 The Board may, with the approval of the secretary, make regulations for giving effect to the provisions of this Act.
 
-45. Repeal .
+### 45. Repeal .
 
 Subject to section 6 of the Interpretation Act, the Sales Tax Act is hereby repealed.
 
-46. Interpretation.
+### 46. Interpretation.
 
 In this Act, unless the context otherwise requires -
 
@@ -536,7 +536,7 @@ invoice” means any document issued as an evidence of demand for payment;
 
 This Act may be cited as the Value Added Tax Act.
 
-FIRSTSCHEDULE
+## Firstschedule
 
 Sections 2 and 3
 
@@ -572,7 +572,7 @@ GOODS AND SERVICES EXEMPT
 
 4. All exported services.
 
-SECOND SCHEDULE
+## Second Schedule
 
 ESTABLISHMENT OF THE VALUE ADDED TAX TRIBUNAL [Section 20 (2)]
 
@@ -664,13 +664,13 @@ the Minister shall make a determination that his office as a member is vacant.
 
 25. ThePresident of the Court of Appeal may make rules providing for the procedure in respect of appeals made under this Act and until such rules are made, the Court of Appeal Rules relating to the hearing of appeals shall apply to the hearing and determination of an appeal under this Act.
 
-Listof Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Value Added Tax Tribunals Rules, 2003.
 
 Value Added Tax Tribunals Rules, 2003
 
-ARRANGEMENTOF RULES
+### Arrangement of Rules
 
 ORDER I
 
@@ -964,7 +964,7 @@ Costs
 
 1. Costs at the discretion of Tribunal.
 
-VALUE ADDED TAX TRIBUNALS RULES, 2003
+### VALUE ADDED TAX TRIBUNALS RULES, 2003
 
 [S.I. 14 of 2003.]
 

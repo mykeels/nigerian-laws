@@ -4,7 +4,7 @@ CAP. S11 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Statutory corporations, etc., affected.
 
@@ -24,7 +24,7 @@ An Act to make special provisions for certain statutory corporations listed ther
 
 [1st April, 1969] [Commencement.]
 
-1. Statutory corporations, etc., affected
+## 1. Statutory corporations, etc., affected
 
 (1) The statutory corporations and companies controlled by the Federal Government mentioned in subsection (2) of this section (in this Act individually referred to as “corporation affected”) shall operate and have effect subject to this Act; and where constituted under any special enactment, that enactment shall be affected by this Act and be deemed to have been amended to any extent necessary to give effect hereto.
 
@@ -54,7 +54,7 @@ An Act to make special provisions for certain statutory corporations listed ther
 
 subsection (2) of this section.
 
-2. Powers of and appointments to boards of corporations affected
+## 2. Powers of and appointments to boards of corporations affected
 
 (1) The board of any corporation affected shall be responsible for the determination of the overall policy of the corporation, and in particular with regard to the financial, economic and operational programmes of the corporation affected, and for ensuring the implementation of such policy.
 
@@ -68,7 +68,7 @@ subsection (2) of this section.
 
 (6) Persons, when appointed pursuant to subsection (5) of this section, shall thereafter be removable only on the grounds of misbehaviour, or inability from any cause to discharge their functions as aforesaid.
 
-3. Composition of boards of corporations affected
+## 3. Composition of boards of corporations affected
 
 (1) The board of any corporation affected—
 
@@ -78,23 +78,23 @@ subsection (2) of this section.
 
 (2) The voting by ex-officio members shall not in any event influence decisions taken at any meeting of the board of a corporation affected.
 
-4. Provisions as to registered companies
+## 4. Provisions as to registered companies
 
 (1) If there is lodged with the Corporate Affairs Commission a copy of this Act together with a certificate as to any company controlled by the Federal Government that it is a corporation affected, the Commission shall file the copy and certificate without fee and when so filed the memorandum and articles of association of the company shall be deemed to be amended to the extent necessary to give effect to this Act
 
 (2) A certificate for the purposes of this section may be signed by the Secretary to the Government of the Federation and when purporting to be so signed shall be accepted by all courts and persons without proof of signature, unless the contrary appears.
 
-5. Extended meaning of “Minister”
+## 5. Extended meaning of “Minister”
 
 For the avoidance of doubt, it is declared that where a function is conferred by this Act on a Minister in respect of any other enactment the reference to “Minister” where used herein shall, in proper case, include the President.
 
-6. Short title
+## 6. Short title
 
 This Act may be cited as the Statutory Corporations, etc. (Special Provisions) Act.
 
 STATUTORY CORPORATIONS, ETC. (SPECIAL PROVISIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 NoSubsidiary Legislation
 

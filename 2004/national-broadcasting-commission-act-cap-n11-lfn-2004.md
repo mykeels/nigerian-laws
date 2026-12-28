@@ -6,105 +6,57 @@ CAP. N11 L.F.N. 2004
 
 [NOTE: This Act has been amended by National Broadcasting Commission (Amendment) Act No. 55 of 1999]
 
-Arrangement of Sections
+## Arrangement of Sections
 
-1.
+1. Establishment of the National Broadcasting Commission.
 
-Establishment of the National Broadcasting Commission.
+2. Powers of the Commission
 
-2.
+3. Composition of the commission
 
-Powers of the Commission
+4. Tenure of office, etc.
 
-3.
+5. Director General and other staff of the commission
 
-Composition of the commission
+6. Power of the Minister to give directions
 
-4.
+7. Conditions of service
 
-Tenure of office, etc.
+8. Service in the Commission to be pensionable,
 
-5.
+9. Power of the Commission to grant licences
 
-Director General and other staff of the commission
+10. Persons disqualified from the grant of a licence.
 
-6.
+11. Method of application for a licence.
 
-Power of the Minister to give directions
+12. Terms and conditions for a licence
 
-7.
+13. Power of the commission with respect to licences.
 
-Conditions of service
+14. Fund of the Commission
 
-8.
+15. Expenditure of the commission
 
-Service in the Commission to be pensionable,
+16. Power to accept gifts
 
-9.
+17. Borrowing power
 
-Power of the Commission to grant licences
+18. Annual estimates, accounts and audit
 
-10.
+19. Annual reports
 
-Persons disqualified from the grant of a licence.
+20. Regulations
 
-11.
+21. Savings
 
-Method of application for a licence.
+22. Repeal of certain sections of certain enactments
 
-12.
+23. Interpretation
 
-Terms and conditions for a licence
+24. Citation
 
-13.
-
-Power of the commission with respect to licences.
-
-14.
-
-Fund of the Commission
-
-15.
-
-Expenditure of the commission
-
-16.
-
-Power to accept gifts
-
-17.
-
-Borrowing power
-
-18.
-
-Annual estimates, accounts and audit
-
-19.
-
-Annual reports
-
-20.
-
-Regulations
-
-21.
-
-Savings
-
-22.
-
-Repeal of certain sections of certain enactments
-
-23.
-
-Interpretation
-
-24.
-
-Citation
-
-Schedules
+### Schedules
 
 National Broadcasting Commission Decree
 
@@ -324,7 +276,7 @@ The Federal Military Government hereby decrees as follows:-
 
 24. ThisDecree may be cited as the National Broadcasting Commission Decree 1992.
 
-Schedules
+## Schedules
 
 First Schedule: Proceedings of the Commission
 
@@ -354,7 +306,7 @@ First Schedule: Proceedings of the Commission
 
 (3) Anydocument purporting to be a document duly executed under the seal of the Commission shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
 
-Second Schedule
+## Second Schedule
 
 Form for application for a grant of licence.
 
@@ -422,7 +374,7 @@ Signed
 
 (d) Evidence of the undertaking required under section 9(e) of he Decree.
 
-Third Schedule
+## Third Schedule
 
 Terms of a licence
 

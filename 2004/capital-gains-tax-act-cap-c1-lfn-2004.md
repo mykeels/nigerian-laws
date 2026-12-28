@@ -4,71 +4,41 @@ CAP. C1 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Section
 
 Section
 
-1
+1. Taxation of capital gains
 
-Taxation of capital gains
+2. Capital gains tax
 
-2
+3. Chargeable assets
 
-Capital gains tax
+4. Assets situated outside Nigeria
 
-3
+5. Exclusion of losses
 
-Chargeable assets
+6. Disposal of assets
 
-4
+7. Disposal of assets; provisions as to considerations
 
-Assets situated outside Nigeria
+8. Death
 
-5
+9. Compulsory acquisition of land
 
-Exclusion of losses
+10. Date of acquisition or disposal, etc.
 
-6
+11. Computation of capital gains
 
-Disposal of assets
+12. Exclusion from consideration for disposals of sums chargeable to income tax
 
-7
+13. General provision as to allowable expenditure
 
-Disposal of assets; provisions as to considerations
+14. Exclusion of expenditure deductible for income tax purposes
 
-8
-
-Death
-
-9
-
-Compulsory acquisition of land
-
-10
-
-Date of acquisition or disposal, etc.
-
-11
-
-Computation of capital gains
-
-12
-
-Exclusion from consideration for disposals of sums chargeable to income tax
-
-13
-
-General provision as to allowable expenditure
-
-14
-
-Exclusion of expenditure deductible for income tax purposes
-
-15
-
-Special provisions as to deductions allowable: insurance premiums
+15. Special provisions as to deductions allowable: insurance premiums
 
 16
 
@@ -198,7 +168,7 @@ Interpretation and other supplemental provisions
 
 Short title
 
-Schedule
+### Schedule
 
 Provisions of the Income Tax Acts applied to Capital Gains Tax
 
@@ -214,7 +184,7 @@ CAPITAL GAINS TAX
 
 General
 
-Taxation of capital gains
+## Taxation of capital gains
 
 1. (1) Subject to the provisions of this Act there shall be charged a tax to be called capital gains tax for the year of assessment 1967-68 and for subsequent years of assessment in respect of any capital gains, that is to say, gains accruing to any person on or after 1 April 1967 on a disposal of assets.
 
@@ -222,7 +192,7 @@ Taxation of capital gains
 
 (3) In this Act, unless the context otherwise requires, any reference to a person shall include a reference to any person to whom section 2 of the Personal Income Tax Act applies.
 
-Capital gains tax
+## Capital gains tax
 
 2. (1) The rate of capital gains tax shall be ten per cent.
 
@@ -230,7 +200,7 @@ Capital gains tax
 
 (3) Capital gains tax to be assessed on any person under this Act shall be computed and charged in accordance with the provisions of this Act.
 
-Chargeable assets
+## Chargeable assets
 
 3. Subject to any exceptions provided by this Act, all forms of property shall be assets for the purposes of this Act, whether situated in Nigeria or not, including-
 
@@ -240,7 +210,7 @@ Chargeable assets
 
 (c) any form of property created by the person disposing of it, or otherwise coming to be owned without being acquired, and without prejudice to the foregoing provisions, this section shall have effect, notwithstanding that the property is an asset in respect of which qualifying expenditure had been incurred under the Schedule to the Personal Income Tax Act, the Third Schedule to the Companies Income Tax Act or the Petroleum Profits Tax Act.
 
-Assets situated outside Nigeria
+## Assets situated outside Nigeria
 
 4. Without prejudice to the foregoing provisions of this Act, as respects any chargeable gains accruing in the year 1967-68 or a later year of assessment from a disposal of assets situated outside Nigeria-
 
@@ -254,11 +224,11 @@ Assets situated outside Nigeria
 
 (c) where the disposal is by a company, which is not a Nigerian company within the meaning of section 105 of the Companies Income Tax Act, that is to say, a company whose activities are managed and controlled outside Nigeria during the whole of that year of assessment, capital gains tax shall be charged on the amounts (if any) received or brought into Nigeria in respect of any chargeable gains, such amounts being treated as gains accruing when they are received or brought into Nigeria.
 
-Exclusion of losses
+## Exclusion of losses
 
 5. In the computation of chargeable gains under this Act the amount of any loss which accrues to a person on a disposal of any asset shall not be deductible from gains accruing to any persons on a disposal of such asset.
 
-Disposal of assets
+## Disposal of assets
 
 6. (1) Subject to any exceptions provided by this Act there is, for the purposes of this Act, a disposal of assets by a person where any capital sum is derived from a sale, lease, transfer, an assignment, a compulsory acquisition or any other disposition of assets, notwithstanding that no asset is acquired by the person paying the capital sum, and in particular-
 
@@ -282,7 +252,7 @@ Disposal of assets
 
 (ii) where, on a person making a disposal, any description of property derived from the assets remains indisposed of.
 
-Disposal of assets; provisions as to considerations
+## Disposal of assets; provisions as to considerations
 
 7. (1) Subject to the provisions of this Act, a person's acquisition of an asset and the disposal of it to him shall, for the purposes of this Act, be deemed to be for a consideration equal to the market value of the asset-
 
@@ -308,7 +278,7 @@ Disposal of assets; provisions as to considerations
 
 (7) Where an asset is acquired by a creditor in satisfaction of his debt or part thereof, the asset shall not be treated as disposed of by the debtor or acquired by the creditor for a consideration greater than its market value at the time of the creditor's acquisition of it, and if a chargeable gain accrues to the creditor on a disposal by him of the asset the amount of the chargeable gain (where necessary) shall be reduced so as not to exceed the chargeable gain which would have accrued if he had acquired the property for a consideration equal to the amount of the debt or that part thereof.
 
-Death
+## Death
 
 8. (1) On the death of an individual any assets of which he was competent to dispose of shall for the purposes of this Act be deemed to be disposed of by him at the date of his death and acquired by the personal representatives or other person on whom the assets devolve for a consideration equal to-
 
@@ -340,7 +310,7 @@ Death
 
 (b) persons having in relation to the deceased under the law of another country any functions corresponding to the functions for administration purposes under any law in force in Nigeria or personal representatives as defined under paragraph (a) of this subsection, and references to personal representatives as such shall be construed as references to the personal representatives in their capacity as having such functions as aforesaid.
 
-Compulsory acquisition of land
+## Compulsory acquisition of land
 
 9. (1) A person shall not be chargeable to tax under this Act in respect of any acquisition and the disposal of land by reference to a disposal to an authority exercising or having compulsory powers, if that person had not-
 
@@ -350,7 +320,7 @@ Compulsory acquisition of land
 
 (2) In this section "authority exercising or having compulsory powers" means, in relation to any disposal of land, an authority, a person or body of persons acquiring the land compulsorily under the Land Use Act, or any other enactment or law of a country other than Nigeria, or who has or have been, or could be, authorized to acquire it compulsorily for the purposes for which it is acquired, or for whom another authority, person or body of persons has or have been, or could be, authorized so to acquire it.
 
-Date of acquisition or disposal, etc.
+## Date of acquisition or disposal, etc.
 
 10. For the purposes of this Act, any asset acquired or disposed of by any person chargeable to capital gains tax shall subject to section 23 (4) of this Act, be deemed to have been so acquired or disposed of at the date at which there is an enforceable right to acquire or a binding duty to dispose of the asset or any right or interest therein, and in particular-
 
@@ -360,17 +330,17 @@ Date of acquisition or disposal, etc.
 
 CAPITAL GAINS Computation
 
-Computation of capital gains
+## Computation of capital gains
 
 11. In the computation of any chargeable gains under this Act, such gains as may be chargeable to tax shall, subject to the provisions of this Act, be the difference between the consideration accruing to any person on a disposal of assets and any sum to be excluded from that consideration, and there shall be added to that sum the amount of the value of any expenditure allowable to such person on such disposal by virtue of this Act.
 
-Exclusion from consideration for disposals of sums chargeable to income tax
+## Exclusion from consideration for disposals of sums chargeable to income tax
 
 12. (1) There shall be excluded from the consideration for a disposal of assets taken into account in the computation of the gain accruing on that disposal any money or money's worth charged to income tax as income of, or taken into account as a receipt in computing income or profits or gains or losses of the person making the disposal for the purposes of the Personal Income Tax Act, the Companies Income Tax Act or the Petroleum Profits Tax Act, which Acts are hereafter jointly referred to as "the Income Tax Acts".
 
 (2) Subsection (1) above shall not be taken as excluding from the consideration for the disposal of an asset any money or money's worth which is taken into account in the making of a balancing charge under the Income Tax Acts.
 
-General provision as to allowable expenditure
+## General provision as to allowable expenditure
 
 13. (1) In the computation of capital gains the sums allowable as a deduction from the consideration accruing to a person on the disposal of an asset shall be restricted to-
 
@@ -388,7 +358,7 @@ General provision as to allowable expenditure
 
 (b) in the case of a disposal, with costs of advertising to find a buyer and costs reasonably incurred in making any valuation or apportionment required for the purposes of the computation of the capital gains, including in particular, expenses reasonably incurred in ascertaining market value where required under this Act.
 
-Exclusion of expenditure deductible for income tax purposes
+## Exclusion of expenditure deductible for income tax purposes
 
 14. (1) There shall be excluded from the sum allowable under section 13 of this Act as a deduction in the computation under this Act any expenditure allowable as a deduction in computing the profits or gains or losses of a trade, business, profession or vocation for the purposes of income tax or allowable as a deduction in computing any other income or profits or gains or losses for the purposes of the income or profits or gains or losses for the purposes of the Income Tax Acts and any expenditure which, although not so allowable as a deduction in computing any losses, would be so allowable but for an insufficiency of income or profits or gains: and this section applies irrespective of whether effect is or would be given to the deduction in computing the amount of tax chargeable or by discharge of payment of tax or in any other way.
 
@@ -396,7 +366,7 @@ Exclusion of expenditure deductible for income tax purposes
 
 (3) The foregoing provisions of this section shall not require the exclusion from the sums allowable as a deduction in the computation under this Act of any expenditure as being expenditure in respect of which capital allowances are granted under the Income Tax Acts.
 
-Special provisions as to deductions allowable: insurance premiums
+## Special provisions as to deductions allowable: insurance premiums
 
 15. Without prejudice to section 13 of this Act, there shall be excluded from the sums allowable as a deduction in the computation under this Act of the gain accruing to a person, on the disposal of an asset, any premiums or other payments made under a policy of insurance against the risks of any kind of damage or injury to, loss or depreciation of, any asset.
 
@@ -844,15 +814,15 @@ Short title
 
 47. This Act may be cited as the Capital Gains Tax Act.
 
-SCHEDULE
+## Schedule
 
 Provisions of the Income Tax Acts applied to capital gains tax Companies Income Tax Act
 
 ### PART II ………………......... (administration) except sections 4 (1), 5, 45, and 67
 
-### PART VIII……………….. (persons chargeable, agents, liquidators, etc.)
+### PART VIII ……………….. (persons chargeable, agents, liquidators, etc.)
 
-### PART IX………………….. (returns)
+### PART IX ………………….. (returns)
 
 ### PART X …………………... (assessments)
 
@@ -868,7 +838,7 @@ Personal Income Tax Act
 
 Sections 46, 48 and 50 ….. (disclosure and procurement of information, power to appoint agent andreturns)
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

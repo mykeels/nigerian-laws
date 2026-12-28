@@ -4,7 +4,7 @@ CAP. N66 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the National Planning Commission.
 
@@ -38,7 +38,7 @@ Relationship with other bodies 11. Commission to provide Secretariat for certain
 
 Miscellaneous and supplementary
 
-SCHEDULE
+### Schedule
 
 Proceedings of the Commission
 
@@ -48,13 +48,13 @@ An Act to establish the National Planning Commission to, among other things, det
 
 [23rd August, 1993] [Commencement.]
 
-1. Establishment of the National Planning Commission
+## 1. Establishment of the National Planning Commission
 
 (1) There is hereby established a Commission to be known as the National Planning Commission (in this Act referred to as "the Commission").
 
 (2) The Commission shall be structured into various activity departments, as it deems appropriate for the effective discharge of its functions.
 
-2. Objectives of the Commission
+## 2. Objectives of the Commission
 
 The objectives of the Commission shall be to-
 
@@ -78,7 +78,7 @@ The objectives of the Commission shall be to-
 
 (j) determine how Nigeria can best adapt to realise the objectives set out in paragraph (i) of this section and compete efficiently in the global system.
 
-3. Membership of the Commission
+## 3. Membership of the Commission
 
 (1) The Commission shall consist of-
 
@@ -118,7 +118,7 @@ The objectives of the Commission shall be to-
 
 (7) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Commission and the other matters contained therein.
 
-4. Functions of the Commission
+## 4. Functions of the Commission
 
 The functions of the Commission shall be to-
 
@@ -144,7 +144,7 @@ The functions of the Commission shall be to-
 
 (k) carry out such other activities as are necessary or expedient for the full discharge of all or any of the functions conferred on the Commission under this Act.
 
-5. Powers of the Commission
+## 5. Powers of the Commission
 
 In the discharge of its duties under this Act, the Commission shall have power to-
 
@@ -170,7 +170,7 @@ In the discharge of its duties under this Act, the Commission shall have power t
 
 (k) express its opinion on any matter it considers pertinent to the national development process.
 
-6. Other officers of the Commission
+## 6. Other officers of the Commission
 
 (1) There shall be appointed, by the President, a secretary to the Commission who shall hold a rank not below that of a Permanent Secretary in the civil service of the Federation.
 
@@ -180,11 +180,11 @@ In the discharge of its duties under this Act, the Commission shall have power t
 
 (4) The Commission may appoint such number of other persons to be employees of the Commission as it may deem fit.
 
-7. Conditions of service
+## 7. Conditions of service
 
 The Commission shall develop and submit to the President appropriate conditions of service covering remunerations, fringe benefits, pension scheme and other benefits which would enable it attract and retain high quality manpower.
 
-8. Tenure of office
+## 8. Tenure of office
 
 (1) The deputy chairman and the secretary of the Commission shall hold office for five years renewable for one further period of five years.
 
@@ -204,7 +204,7 @@ The Commission shall develop and submit to the President appropriate conditions 
 
 Financial provisions
 
-9. Funds of the Commission
+## 9. Funds of the Commission
 
 The Commission shall-
 
@@ -218,7 +218,7 @@ The Commission shall-
 
 (e) not invest its funds with intent to charging or receiving interests on such investments.
 
-10. Annual estimates and account
+## 10. Annual estimates and account
 
 The Commission shall not later than 31 October in each year submit to the President an estimate of its expenditure and income during the next succeeding financial year.
 
@@ -236,15 +236,15 @@ The Commission shall provide the Secretariat for the following planning bodies, 
 
 (d) the National Economic Advisory Council.
 
-12. Relationship with other bodies
+## 12. Relationship with other bodies
 
 The Commission shall maintain liaison with the private sector, labour unions, universities, research institutes, non-governmental organisations and such other bodies as may be useful in promoting plan formulation, acceptability and implementation.
 
-13. Representation on boards and governing council of certain bodies
+## 13. Representation on boards and governing council of certain bodies
 
 The Commission shall be represented on the boards and governing councils of such bodies as the President may decide and, without prejudice to the foregoing provisions the Commission shall, on the commencement of this Act, be represented on the boards and councils on which the Planning Office of the former Ministry of Budget and Planning served.
 
-14. Affiliated bodies
+## 14. Affiliated bodies
 
 As from the commencement of this Act, the following bodies shall become subsidiary organs of the Commission that is-
 
@@ -326,7 +326,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Planning Commission Act.
 
-SCHEDULE [Section 3 (7).]
+## Schedule
+
+[Section 3 (7).]
 
 Proceedings of the Commission
 
@@ -362,7 +364,7 @@ Miscellaneous
 
 (3) Any document purporting to be a document duly executed under the seal of the Commission shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

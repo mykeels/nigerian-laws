@@ -4,73 +4,41 @@ CAP. O1 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-1.
+1. Oaths to be taken.
 
-Oaths to be taken.
+2. Officers to take oaths.
 
-2.
+3. Unnecessary repetition of oath.
 
-Officers to take oaths.
+4. Omission or irregularity as to oath, etc.
 
-3.
+5. Form and manner in which oath may be taken.
 
-Unnecessary repetition of oath.
+6. Place and date of oath.
 
-4.
+7. Absence of religious belief.
 
-Omission or irregularity as to oath, etc.
+8. Affirmations.
 
-5.
+9. Persons under age.
 
-Form and manner in which oath may be taken.
+10. Authority to administer oaths.
 
-6.
+11. Taking oaths out of Nigeria.
 
-Place and date of oath.
+12. Power of Nigerian officials abroad.
 
-7.
+13. Voluntary declaration.
 
-Absence of religious belief.
+14. Additional oaths.
 
-8.
+15. Effect of oath of allegiance, etc., on persons not citizens of Nigeria.
 
-Affirmations.
+16. Short title and repeal.
 
-9.
-
-Persons under age.
-
-10.
-
-Authority to administer oaths.
-
-11.
-
-Taking oaths out of Nigeria.
-
-12.
-
-Power of Nigerian officials abroad.
-
-13.
-
-Voluntary declaration.
-
-14.
-
-Additional oaths.
-
-15.
-
-Effect of oath of allegiance, etc., on persons not citizens of Nigeria.
-
-16.
-
-Short title and repeal.
-
-Schedules
+### Schedules
 
 Oaths Act 2003
 
@@ -168,17 +136,17 @@ Provided that, if any person declining or objecting to take an oath is, in the o
 
 (3) Nothing in this Act shall be construed to the prejudice of the allegiance which any such person may owe irrespective of the taking of the oath of allegiance for the time being to Nigeria.
 
-Short Title and Repeal.
+## Short Title and Repeal.
 
 16. (1)This Act may be cited as the Oaths Act, and shall in so far as other provisions to the contrary is not made by any State acting within the scope of its legislative authority, apply throughout the Federation.
 
 (2) The enactments mentioned in the Third Schedule to this Act are hereby repealed.
 
-SCHEDULES
+## Schedules
 
 Section 1
 
-FIRST SCHEDULE
+## First Schedule
 
 OATH OF ALLEGIANCE
 
@@ -416,7 +384,7 @@ Before me
 
 Section 2
 
-SECOND SCHEDULE
+## Second Schedule
 
 Nature of Oath
 
@@ -552,7 +520,7 @@ the Supreme Court or of the Federal High Court authorised in that behalf by the 
 
 Section 16(2)
 
-Third Schedule
+## Third Schedule
 
 Enactments Repealed
 
@@ -580,7 +548,7 @@ Official Oaths Act
 
 The whole Act
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

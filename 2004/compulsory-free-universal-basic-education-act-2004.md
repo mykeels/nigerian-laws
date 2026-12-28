@@ -2,9 +2,9 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PART I- COMPULSORY, FREE UNIVERSAL BASIC EDUCATION, ETC.
+### PART I - COMPULSORY, FREE UNIVERSAL BASIC EDUCATION, ETC.
 
 1. Federal Government intervention for uniform and qualitative basic education.
 
@@ -28,7 +28,7 @@ ARRANGEMENT OF SECTIONS
 
 10. Appointment of Executive Secretary and other staff of the Commission, etc.
 
-### PART III- FINANCING OF THE UNIVERSAL BASIC EDUCATION
+### PART III - FINANCING OF THE UNIVERSAL BASIC EDUCATION
 
 11. Financing of the Universal Basic Education.
 
@@ -52,7 +52,7 @@ COMPULSORY, FREE UNIVERSAL BASIC EDUCATION ACT 2004
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
-### PART I – COMPULSORY FREE UNIVERSAL BASIC EDUCATION, ETC
+## PART I – COMPULSORY FREE UNIVERSAL BASIC EDUCATION, ETC
 
 1. Without prejudice to the provisions of item 30 of Part II of the Second Schedule and item 2 (a) of the Fourth Schedule to the 1999 Constitution dealing with primary school education, the Federal Government's intervention under this Act shall only be an assistance to the States and Local Government's in Nigeria for the purposes of uniform and qualitative basic education throughout Nigeria.
 
@@ -86,7 +86,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 6. The Magistrate Court or any other State Court of competent jurisdiction shall have jurisdiction to hear and determine cases arising under section 2 of this Act and to impose the punishment specified.
 
-### PART II - ESTABLISHMENT AND MEMBERSHIP OF THE UNIVERSAL BASIC EDUCATION COMMISSION, ETC.
+## PART II - ESTABLISHMENT AND MEMBERSHIP OF THE UNIVERSAL BASIC EDUCATION COMMISSION, ETC.
 
 7.-(1) There is established a body to be known as the Universal Basic Education Commission (in this Act referred to as "the Commission") which shall have a Board with the following as members -
 
@@ -206,7 +206,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (7) Forthe purpose of the application of the provisions of the Pensions Act, any power exercisable by the Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Pensions Act is vested in and shall be exercisable by the Commission, and not by any other person or authority.
 
-### PART III - FINANCING OF THE UNIVERSAL BASIC EDUCATION
+## PART III - FINANCING OF THE UNIVERSAL BASIC EDUCATION
 
 11. (1) The implementation of the Universal Basic Education shall be financed from-
 
@@ -220,7 +220,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 (3) theadministration and disbursement of funds shall be through the State Universal Basic Education Board.
 
-### PART IV - ESTABLISHMENT, ETC. OF STATES BASIC EDUCATION BOARD AND LOCAL GOVERNMENT EDUCATION AUTHORITY
+## PART IV - ESTABLISHMENT, ETC. OF STATES BASIC EDUCATION BOARD AND LOCAL GOVERNMENT EDUCATION AUTHORITY
 
 12. (1) There shall be established for each State, a State Universal Basic Education Board (in this Act referred to as the "Education Board").
 
@@ -274,7 +274,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria -
 
 16. This Act may be cited as the Compulsory, Free Universal Basic Education Citation Act, 2004.
 
-SCHEDULE
+## Schedule
 
 SupplementaryProvisions Relating to the Commission, etc.
 

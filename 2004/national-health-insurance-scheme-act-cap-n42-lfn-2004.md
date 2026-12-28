@@ -4,229 +4,127 @@ CAP. N42 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-### Part I: Establishment Of The National Health Insurance Scheme, Etc.
+### Part I : Establishment Of The National Health Insurance Scheme, Etc.
 
-1.
+1. Establishment of the National Health Insurance Scheme.
 
-Establishment of the National Health Insurance Scheme.
+2. Establishment of the Governing Council.
 
-2.
+3. Tenure of office.
 
-Establishment of the Governing Council.
+4. Cessation of membership.
 
-3.
+### Part II : Objectives, Functions And Powers Of The Scheme
 
-Tenure of office.
+5. Objectives of the Scheme.
 
-4.
+6. Functions of the Scheme.
 
-Cessation of membership.
+7. Functions of the Council.
 
-### Part II: Objectives, Functions And Powers Of The Scheme
+### Part III :Staff Of The Scheme
 
-5.
+8. Executive Secretary and other staff of the Scheme.
 
-Objectives of the Scheme.
+9. Appointment of an actuary for the Scheme.
 
-6.
+10. Service in the Scheme to be pensionable.
 
-Functions of the Scheme.
+### Part IV : Financial Provisions
 
-7.
+11. Fund, etc.
 
-Functions of the Council.
+12. Power to accept gifts.
 
-### Part III:Staff Of The Scheme
+13. Annual estimate, account and audit.
 
-8.
+14. Annual report.
 
-Executive Secretary and other staff of the Scheme.
+15. Exemption from tax.
 
-9.
+### Part V : Contributions, Etc.
 
-Appointment of an actuary for the Scheme.
+16. Duty to pay contributions under the Scheme.
 
-10.
+17. Registration: employers and employees.
 
-Service in the Scheme to be pensionable.
+18. Registration: health care providers.
 
-### Part IV: Financial Provisions
+19. Registration: health maintenance organisations.
 
-11.
+20. Functions of organisations.
 
-Fund, etc.
+### Part VI : Zones and Zonal Health Insurance Offices
 
-12.
+21. Establishment of Zones and Zonal Health Insurance Offices.
 
-Power to accept gifts.
+22. Functions of Zonal Offices.
 
-13.
+23. Fund of Zonal Offices.
 
-Annual estimate, account and audit.
+24. Revision of rates of contributions.
 
-14.
+25. Inspection of books of account by auditors.
 
-Annual report.
+### Part VII : Arbitration
 
-15.
+26. Establishment and functions of State and Federal Capital Territory, Abuja Arbitration Board.
 
-Exemption from tax.
+27. Membership of Arbitration Board.
 
-### Part V: Contributions, Etc.
+## Part VII : Offences, Penalties And Legal Proceedings
 
-16.
+28. Offences and penalties.
 
-Duty to pay contributions under the Scheme.
+29. Offences by bodies corporate, etc.
 
-17.
+30. Prosecution of offenders.
 
-Registration: employers and employees.
+31. Jurisdiction.
 
-18.
+32. Court to order payment of contributions together with interest and penalty.
 
-Registration: health care providers.
+33. Commencement of proceedings.
 
-19.
+34. Limitation of suits against the Scheme, etc.
 
-Registration: health maintenance organisations.
+35. Service of documents.
 
-20.
+36. Restriction on execution against property of the Scheme.
 
-Functions of organisations.
+37. Indemnity of officers.
 
-### Part VI: Zones and Zonal Health Insurance Offices
+38. Secrecy.
 
-21.
+39. Contributions to be inalienable.
 
-Establishment of Zones and Zonal Health Insurance Offices.
+40. Contributions to be deductible.
 
-22.
+41. Transfer of liability to contribute in the case of mergers, acquisitions, etc.
 
-Functions of Zonal Offices.
+## Part IX : Miscellaneous
 
-23.
+42. Exclusion from application of Cap. 449 LFN.
 
-Fund of Zonal Offices.
+43. Reciprocal agreement with other countries..
 
-24.
+44. Contributions by members of the armed forces and the police.
 
-Revision of rates of contributions.
+45. Insurance indemnity of health care providers.
 
-25.
+46. Establishment of a Standard Committee, etc.
 
-Inspection of books of account by auditors.
+47. Power of the Minister to give directives.
 
-### Part VII: Arbitration
+48. Guidelines.
 
-26.
+49. Regulations.
 
-Establishment and functions of State and Federal Capital Territory, Abuja Arbitration Board.
+50. Interpretation.
 
-27.
-
-Membership of Arbitration Board.
-
-### Part VII: Offences, Penalties And Legal Proceedings
-
-28.
-
-Offences and penalties.
-
-29.
-
-Offences by bodies corporate, etc.
-
-30.
-
-Prosecution of offenders.
-
-31.
-
-Jurisdiction.
-
-32.
-
-Court to order payment of contributions together with interest and penalty.
-
-33.
-
-Commencement of proceedings.
-
-34.
-
-Limitation of suits against the Scheme, etc.
-
-35.
-
-Service of documents.
-
-36.
-
-Restriction on execution against property of the Scheme.
-
-37.
-
-Indemnity of officers.
-
-38.
-
-Secrecy.
-
-39.
-
-Contributions to be inalienable.
-
-40.
-
-Contributions to be deductible.
-
-41.
-
-Transfer of liability to contribute in the case of mergers, acquisitions, etc.
-
-### Part IX: Miscellaneous
-
-42.
-
-Exclusion from application of Cap. 449 LFN.
-
-43.
-
-Reciprocal agreement with other countries..
-
-44.
-
-Contributions by members of the armed forces and the police.
-
-45.
-
-Insurance indemnity of health care providers.
-
-46.
-
-Establishment of a Standard Committee, etc.
-
-47.
-
-Power of the Minister to give directives.
-
-48.
-
-Guidelines.
-
-49.
-
-Regulations.
-
-50.
-
-Interpretation.
-
-51.
-
-Citation.
+51. Citation.
 
 National Health Insurance Scheme Act
 
@@ -236,7 +134,7 @@ COMMENCEMENT
 
 The [Federal Government] Hereby Enacts As Follows
 
-### Part I: Establishment, etc. of the National Health Insurance Scheme
+## Part I : Establishment, etc. of the National Health Insurance Scheme
 
 1. (1) There is hereby established a scheme to be known as the National Health Insurance Scheme (in this Act referred to as "the Scheme") for the purpose of providing health insurance which shall entitle insured persons and their dependants the benefit of prescribed good quality and cost effective health services as set out in this Act.
 
@@ -300,7 +198,7 @@ The [Federal Government] Hereby Enacts As Follows
 
 (3) Where a vacancy occurs in the membership of the Council, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of his predecessor, so however, that the successor shall represent the same interest and shall be appointed by the Head of State, Commander-in-Chief of the Armed Forces.
 
-### Part II: Objectives, Functions and Powers of the Scheme
+## Part II : Objectives, Functions and Powers of the Scheme
 
 5. Theobjectives of the Scheme shall be to -
 
@@ -366,7 +264,7 @@ The [Federal Government] Hereby Enacts As Follows
 
 (j) carry out such other activities as are necessary and expedient for the purpose of achieving the objectives of the Scheme as set out in this Act.
 
-### Part III: Staff of the Scheme
+## Part III : Staff of the Scheme
 
 8. (1) There shall be appointed by the Head of State, Commander-in-Chief of the Armed Forces, on the recommendation of the Minister, an Executive Secretary
 
@@ -412,7 +310,7 @@ The [Federal Government] Hereby Enacts As Follows
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Act, is hereby vested in and shall be exercisable by the Council and not by any other person or authority
 
-### Part IV: Financial Provisions
+## Part IV : Financial Provisions
 
 11. (1) he Council shall establish and maintain for the Scheme a fund from which shall be defrayed all expenditure incurred for the purposes of the Scheme.
 
@@ -466,7 +364,7 @@ The [Federal Government] Hereby Enacts As Follows
 
 (2) Theprovisions of any enactment relating to the taxation of companies or trust funds shall not apply to the Scheme or the Council.
 
-### Part V: Contributions, etc.
+## Part V : Contributions, etc.
 
 16. (1) An employer who has a minimum often employees may, together with every person in his employment, pay contributions under the Scheme, at such rate and in such manner as may be determined, from time to time, by the Council
 
@@ -538,9 +436,9 @@ The [Federal Government] Hereby Enacts As Follows
 
 (g) establishinga quality assurance system to ensure that qualitative care is given by the health care providers.
 
-### Part VI: Zones and Zonal Health Insurance Offices
+## Part VI : Zones and Zonal Health Insurance Offices
 
-Establishment, etc. of Zones and Zonal Health Insurance Offices
+### Establishment, etc. of Zones and Zonal Health Insurance Offices
 
 21. TheCouncil shall divide the country into such number of Zones as it may, from time to time, determine, and establish in each one, a Zonal Health Insurance Office (in this Act referred to as "Zonal Office").
 
@@ -608,7 +506,7 @@ Financial Provisions Relating to the Zonal Offices
 
 (2) Anymember, agent or employee of a Zonal Office who fails, without reasonable cause, to comply with a requirement of an auditor under subsection (1) of this section, commits an offence and is liable on conviction to a fine not exceeding N10,000 or imprisonment for a term not exceeding three months or to both such fine and imprisonment.
 
-### Part VII: Arbitration
+## Part VII : Arbitration
 
 26. (1) There shall be established for each State of the Federation and the Federal Capital Territory, Abuja, as and when necessary, a State Health Insurance Arbitration Board and a Federal Capital Territory Health Insurance Arbitration Board, respectively, (in this Act referred to as "Arbitration Board").
 
@@ -656,7 +554,7 @@ Financial Provisions Relating to the Zonal Offices
 
 (6) Thereshall be for the Arbitration Board a secretary who shall be appointed by the Council on such terms and conditions as the Council may determine.
 
-### Part VIII: Offences, Penalties and Legal Proceedings
+## Part VIII : Offences, Penalties and Legal Proceedings
 
 28. (1) Any person who -
 
@@ -734,7 +632,7 @@ is deemed to have committed the offence and liable to be prosecuted and punished
 
 (2) Any person who contravenes the provisions of subsection (1) of this section commits an offence and is liable on conviction to a fine of not less than N20,000 or imprisonment for a term not exceeding two years or to both such fine and imprisonment.
 
-### Part IX: Miscellaneous
+## Part IX : Miscellaneous
 
 39. Contributionspayable under the Scheme shall be inalienable and shall not be assets for the benefit of creditors in the event of the bankruptcy or insolvency of a contributor or an organisation.
 

@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to provide and protect the rights of a Nigerian child; and other related matters.
 
-## ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I - Best Interest of a Child to be of Paramount Consideration in all Actions.
 
@@ -236,7 +236,7 @@ Care and Supervision
 
 92. Saving of existing orders and jurisdiction of the Court.
 
-### PART V - Wardship
+## PART V - Wardship
 
 93. Jurisdictionof Court.
 
@@ -252,7 +252,7 @@ Care and Supervision
 
 99. Rules for application for wardship.
 
-### PART XI - Fostering
+## PART XI - Fostering
 
 100. Applicationfor fostering.
 
@@ -304,7 +304,7 @@ Care and Supervision
 
 124. Offences under this Part.
 
-### PART XII
+## PART XII
 
 Adoption
 
@@ -384,7 +384,7 @@ Adoption
 
 162. Exclusive jurisdiction.
 
-### PART XIV - Child Minding and Day Care of Young Children
+## PART XIV - Child Minding and Day Care of Young Children
 
 163. Registration, etc., of child minding and day care centre.
 
@@ -402,7 +402,7 @@ Adoption
 
 170. Offences under this Part.
 
-### PART XV - State Government Support for Children and Families
+## PART XV - State Government Support for Children and Families
 
 171. Provision of services for children in need, etc.
 
@@ -434,7 +434,7 @@ Adoption
 
 185. Miscellaneous.
 
-### PART XVI - Community Homes
+## PART XVI - Community Homes
 
 186. Securing community homes.
 
@@ -446,7 +446,7 @@ Adoption
 
 190. Closure by State Government of controlled or assisted community homes.
 
-### PART XVII - Voluntary Homes and Voluntary Organisations
+## PART XVII - Voluntary Homes and Voluntary Organisations
 
 191. Provision of accommodation by voluntary organisations.
 
@@ -456,7 +456,7 @@ Adoption
 
 194. Duties of the State Government.
 
-### PART XVIII - Registered Children’s Homes
+## PART XVIII - Registered Children’s Homes
 
 195. Registration, etc., of children’s homes.
 
@@ -464,7 +464,7 @@ Adoption
 
 197. Persons disqualified from managing, or being employed in children’s homes.
 
-### PART XIX
+## PART XIX
 
 Supervisory Functions and Responsibilities of the Minister
 
@@ -480,7 +480,7 @@ Supervisory Functions and Responsibilities of the Minister
 
 203. Power of Minister to declare State Government, etc., to be default.
 
-### PART XX - Child Justice Administration
+## PART XX - Child Justice Administration
 
 General
 
@@ -564,7 +564,7 @@ Research, Planning, Policy Formulation and Evaluation
 
 238. Research as a basis for planning, policy formulation, etc.
 
-### PART XXI - Supervision
+## PART XXI - Supervision
 
 239. Appointment of supervision officer.
 
@@ -582,7 +582,7 @@ Research, Planning, Policy Formulation and Evaluation
 
 246. Power of Court to vary suspension order.
 
-### PART XXII
+## PART XXII
 
 Approved Institutions and Post‐Release Supervision
 
@@ -614,7 +614,7 @@ Release and Post‐Release supervision
 
 259. Post‐release supervision of children offenders.
 
-### PART XXIII - The National, State and Local Government Child Rights Implementation Committees
+## PART XXIII - The National, State and Local Government Child Rights Implementation Committees
 
 National Child Rights Implementation Committee
 
@@ -648,7 +648,7 @@ Committee.
 
 271. Secretariat of the Local Government Committee.
 
-### PART XXIV - Miscellaneous
+## PART XXIV - Miscellaneous
 
 272. Offences by bodies corporate.
 
@@ -664,7 +664,7 @@ Committee.
 
 278. Citation.
 
-SCHEDULES
+## Schedules
 
 FIRST SCHEDULE -Financial Provision for Children
 
@@ -6376,9 +6376,9 @@ A reference in this section‐
 
 This Act may be cited as the Child's Rights Act, 2003.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 55 (14).]
 
@@ -6680,7 +6680,7 @@ Interpretation
 
 (b) except paragraphs 2 and 15 of this Schedule, "parent" includes any party to a marriage (whether or not subsisting) in relation to whom the child concerned is a child of the family, and for this purpose any reference to either parent or both parents shall be constituted as a references to any parent of the child and to all of his parents.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 57 (2), 58 (8) and 60 (9).]
 
@@ -6984,7 +6984,7 @@ Miscellaneous
 
 20. The Minister may by regulations make provisions modifying, or displacing, the provisions of any enactment about education in relation to any child with respect to whom an education supervision order is in force to such extent as appears.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 100.]
 
@@ -6996,7 +6996,7 @@ Application for wardship shall‐
 
 (b) state the relationship of the plaintiff to the ward.
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 [Sections 112 (2), 120 (3), 122 (5)]
 
@@ -7546,7 +7546,7 @@ Disqualification in relation to Voluntary Homes
 
 (4) Any person who contravenes Subparagraph (1) or (2) of this paragraph commits an offence and is liable on summary conviction to imprisonment for a term not exceeding three months or to a fine not exceeding two thousand five hundred naira or to both such imprisonment and fine.
 
-FIFTH SCHEDULE
+## Fifth Schedule
 
 [Section 130 (2) and (142) (2).]
 
@@ -7578,7 +7578,7 @@ Date of fostering Order and description of Court by which made(entry to be as ap
 
 Signature of Officer deputed by Chief Registrar to attest entry
 
-SIXTH SCHEDULE
+## Sixth Schedule
 
 [Sections 166(1) (2), 169(1) (c), and (d), 170(9) (10) and (11).]
 
@@ -7776,7 +7776,7 @@ Annex, including‐
 
 (e) the penalty imposed.
 
-SEVENTH SCHEDULE
+## Seventh Schedule
 
 [Section 174 (4), (5), and 178(9).]
 
@@ -8510,7 +8510,7 @@ Regulations
 
 (b) the managers of a controlled or assisted community home, regulations under this paragraph may confer functions in relation to a controlled or assisted community home, on the State Government named in the instrument of management for the home.
 
-NINTH SCHEDULE
+## Ninth Schedule
 
 [Section 194 (5) (c).]
 
@@ -8712,7 +8712,7 @@ Disqualification
 
 8. The Minister may by regulations make provision with respect to the disqualification of persons in relation to voluntary homes of a kind similar to that made in relation to children's homes by Section 201 of this Act.
 
-TENTH SCHEDULE
+## Tenth Schedule
 
 [Section 195 (8).]
 
@@ -8942,7 +8942,7 @@ Regulations and Interpretation
 
 "responsible authority" in relation to a registered children's home means the State Government which register the children's home.
 
-ELEVENTH SCHEDULE
+## Eleventh Schedule
 
 [Section 276.]
 
@@ -9300,7 +9300,7 @@ _________________
 
 CHILD’SRIGHT ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 ___________________________
 

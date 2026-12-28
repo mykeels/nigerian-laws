@@ -6,83 +6,47 @@ CAP. N7 L.F.N. 2004
 
 [REPEALED BY THE NATIONAL ASSEMBLY SERVICE COMMISSION, 2014]
 
-Arrangement of Sections
+## Arrangement of Sections
 
-1.
+1. Repeal of cap. 236 LFN
 
-Repeal of cap. 236 LFN
+2. Establishment of National Assembly Service Commission.
 
-2.
-
-Establishment of National Assembly Service Commission.
-
-3.
-
-Membership of the Commission.
+3. Membership of the Commission.
 
 4
 
 Qualification for Membership.
 
-5.
+5. Removal from office.
 
-Removal from office.
+6. Appointment of Secretary to the Commission.
 
-6.
+7. Functions of the Commission.
 
-Appointment of Secretary to the Commission.
+8. Power of delegation and certain restriction thereon.
 
-7.
+9. Staff of National Assembly Prescribed.
 
-Functions of the Commission.
+10. Appointment of Acting Clerk to the National Assembly.
 
-8.
+11. Tenure of Office of the Clerk to the National Assembly.
 
-Power of delegation and certain restriction thereon.
+12. Pensions.
 
-9.
+13. Staff regulations.
 
-Staff of National Assembly Prescribed.
+14. Fund of the Commission.
 
-10.
+15. Annual Estimates and Expenditures.
 
-Appointment of Acting Clerk to the National Assembly.
+16. Borrowing.
 
-11.
+17. Offices and Premises of the Commission.
 
-Tenure of Office of the Clerk to the National Assembly.
+18. Interpretation.
 
-12.
-
-Pensions.
-
-13.
-
-Staff regulations.
-
-14.
-
-Fund of the Commission.
-
-15.
-
-Annual Estimates and Expenditures.
-
-16.
-
-Borrowing.
-
-17.
-
-Offices and Premises of the Commission.
-
-18.
-
-Interpretation.
-
-19.
-
-Short Title.
+19. Short Title.
 
 National Assembly Service Commission Act
 
@@ -238,7 +202,7 @@ Staff of the National Assembly
 
 (2) Any regulations made under Subsection (1) of this section, need not be published in the Federal Gazette but the Commission shall cause them to be laid before each Mouse of the National Assembly and to be brought to the notice of all affected persons through publications in the House Journal of either the Senate or the House of Representatives or in such manner as it may from time to time, determine.
 
-Fund of the Commission
+## Fund of the Commission
 
 14. (1) The National Assembly shall establish a fund for the National Assembly Service Commission and provision for the fund shall be made in the annual budget of the National Assembly
 
@@ -258,7 +222,7 @@ Fund of the Commission
 
 (c) anything done in connection with any of its functions under this Act.
 
-Annual Estimates and Expenditure
+## Annual Estimates and Expenditure
 
 15. (1) The Commission shall not later than 30th September in each year, submit to the National Assembly an estimate of the income and expenditure of the Commission during the succeeding year.
 
@@ -286,7 +250,7 @@ Supplementary
 
 19 This Act may be cited as the National Assembly Service Commission Act, 2000.
 
-First Schedule
+## First Schedule
 
 Section 3 (7)
 
@@ -302,7 +266,7 @@ Proceedings of the Commission
 
 5. The Commission may co-opt persons who are not members of the Commission to any meeting of the Commission or any Committee and such persons may take part in the deliberations of the Commission or any committee but shall not be entitled to vote.
 
-Second Schedule
+## Second Schedule
 
 Section 9 (g)
 
@@ -358,9 +322,7 @@ Divisions and Heads
 
 IV. Departments of the National Assembly
 
-1.
-
-Personnel Department
+1. Personnel Department
 
 Director
 
@@ -368,41 +330,7 @@ Deputy Director
 
 Deputy Director
 
-2.
-
-Finance and Supplies department
-
-Director
-
-Deputy Director
-
-Deputy Director
-
-Deputy Director
-
-3.
-
-Legislative Budget and Planning Department
-
-Director
-
-Deputy Director
-
-Deputy Director
-
-4.
-
-Library, Research and Computer Service Department
-
-Director
-
-Deputy Director
-
-Deputy Director
-
-5.
-
-Information and Publication department
+2. Finance and Supplies department
 
 Director
 
@@ -412,9 +340,7 @@ Deputy Director
 
 Deputy Director
 
-6.
-
-Legal Services Department
+3. Legislative Budget and Planning Department
 
 Director
 
@@ -422,9 +348,33 @@ Deputy Director
 
 Deputy Director
 
-8.
+4. Library, Research and Computer Service Department
 
-Estate and Works Department
+Director
+
+Deputy Director
+
+Deputy Director
+
+5. Information and Publication department
+
+Director
+
+Deputy Director
+
+Deputy Director
+
+Deputy Director
+
+6. Legal Services Department
+
+Director
+
+Deputy Director
+
+Deputy Director
+
+8. Estate and Works Department
 
 Director
 

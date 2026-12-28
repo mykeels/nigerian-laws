@@ -4,35 +4,21 @@ CAP. P40 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-1.
+1. Public Holidays
 
-Public Holidays
+2. Power to appoint special days to be public holidays
 
-2.
+3. Power to alter day appointed to be a public holiday
 
-Power to appoint special days to be public holidays
+4. Provisions as to acts on public holidays
 
-3.
+5. Days to be kept as public holidays when public holidays fall on Fridays to Mondays
 
-Power to alter day appointed to be a public holiday
+6. Provisions as to Government Departments working on Saturdays, Sundays and public holidays
 
-4.
-
-Provisions as to acts on public holidays
-
-5.
-
-Days to be kept as public holidays when public holidays fall on Fridays to Mondays
-
-6.
-
-Provisions as to Government Departments working on Saturdays, Sundays and public holidays
-
-7.
-
-Short title, etc
+7. Short title, etc
 
 Public Holidays Act
 
@@ -78,7 +64,7 @@ Provided that where a day declared to be kept as a public holiday for the celebr
 
 (2) It is hereby declared that notwithstanding the provisions of any other enactment or law, any day appointed as a public holiday by or on the direction of the Minister, during the period commencing from 1st September, 1976 and ending immediately before the coming into operation of this Act shall be deemed to have been validly so appointed.
 
-Schedule
+## Schedule
 
 1. New Year's Day
 

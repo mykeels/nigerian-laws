@@ -4,7 +4,7 @@ CAP. W7 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -12,17 +12,17 @@ ARRANGEMENT OF SECTIONS
 
 3. Penalties.
 
-Schedule
+### Schedule
 
 An Act to make provision for the prevention of abuse of the official seal, emblem and name of the World Meteorological Organisation.
 
 [30th September, 1960] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the World Meteorological Organisation (Protection) Act.
 
-2. Improper use of W.M.O official seal, emblem and name prohibited
+## 2. Improper use of W.M.O official seal, emblem and name prohibited
 
 It shall not be lawful for any person, without the authority of the Minister charged with responsibility for trademarks, to use for any purpose whatsoever any of the following, that is to say—
 
@@ -32,13 +32,13 @@ It shall not be lawful for any person, without the authority of the Minister cha
 
 (b) the designation “World Meteorological Organisation” or any abbreviation of that designation.
 
-3. Penalties
+## 3. Penalties
 
 If any person contravenes the provisions of section2 of this Act, he shall be guilty of an offence and shall be liable to a fine of N200, and to forfeit any goods upon or in connection with which the seal, emblem or designation was used.
 
 WORLD METEOROLOGICAL ORGANISATION (PROTECTION) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

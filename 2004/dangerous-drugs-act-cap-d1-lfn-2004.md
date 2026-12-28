@@ -4,7 +4,7 @@ CAP. D1 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Preliminary
 
@@ -62,7 +62,7 @@ Preliminary
 
 21. Power of arrest.
 
-SCHEDULE
+### Schedule
 
 DANGEROUS DRUGS ACT
 
@@ -72,11 +72,11 @@ An Act to regulate the importation, exportation, manufacture, sale and use of op
 
 Preliminary
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Dangerous Drugs Act.
 
-2. Interpretation
+## 2. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -118,25 +118,25 @@ In this Act, unless the context otherwise requires-
 
 "The Hague Convention" meansthe International Opium Convention signed at the Hague on the 23rd day of January, 1912.
 
-### PART I
+## PART I
 
 Raw opium, coca leaves and Indian hemp
 
-3. Power to make regulations controlling drugs to which this Part applies
+### 3. Power to make regulations controlling drugs to which this Part applies
 
 The President may make regulations for controlling or restricting the importation, exportation, transit, production, possession, sale and distribution of drugs to which this Part applies, and in particular, but without prejudice to the generality of the foregoing power, for prohibiting the production, possession, sale or distribution of such drugs except by persons licensed or otherwise authorised in that behalf.
 
-4. Drugs to which Part I applies
+### 4. Drugs to which Part I applies
 
 The drugs to which this applies are raw opium, coca leaves and Indian hemp.
 
-### PART II - Prepared opium
+## PART II - Prepared opium
 
-5. Prohibition of exportation or importation of prepared opium
+### 5. Prohibition of exportation or importation of prepared opium
 
 It shall not be lawful for any person to import or bring into, or to export from Nigeria, any prepared opium.
 
-6. Penalty for dealing in prepared opium
+### 6. Penalty for dealing in prepared opium
 
 If any person-
 
@@ -152,9 +152,9 @@ If any person-
 
 (f) smokes or otherwise uses prepared opium, or frequents any place used for the purpose of opium smoking, he shall be guilty of an offence under this Act.
 
-### PART III -Cocaine, morphine and other drugs to which this Part applies
+## PART III -Cocaine, morphine and other drugs to which this Part applies
 
-7. Power to make regulations controlling the handling of cocaine and certain other drugs
+### 7. Power to make regulations controlling the handling of cocaine and certain other drugs
 
 (1) For the purpose of preventing the improper use of the drugs to which this Part applies, the President may make regulations for controlling the importation, exportation, transit, manufacture, sale, possession and distribution of those drugs and in particular, but without prejudice to the generality of the foregoing power, for-
 
@@ -176,7 +176,7 @@ If any person-
 
 (4) Without prejudice to the provisions of the Indian Hemp Act relating respectively to medical preparations of Indian hemp and to Indian hemp in transit and its diversion, nothing in any regulations made under this section shall render lawful anything which is an offence under the Indian Hemp Act.
 
-8. Drugs to which Part III applies
+### 8. Drugs to which Part III applies
 
 (1) The drugs to which this Part of this Act applies are-
 
@@ -210,11 +210,11 @@ If any person-
 
 (4) If the President thinks fit, by order, to declare that a finding with respect to any preparation containing any of the drugs to which this Part applies has in pursuance of Article 8 of the Geneva Convention (No.1) been communicated by the Secretary-General of the United Nations to the parties to the said Convention, the provisions of this Part shall, as from such date as may be specified in the order, cease to apply to the preparations specified therein.
 
-### PART IV -
+## PART IV -
 
-Prohibition of trade in new drugs, and power to apply Part Ill, with or without modifications, to certain drugs
+### Prohibition of trade in new drugs, and power to apply Part Ill, with or without modifications, to certain drugs
 
-9. Prohibition of trade in new drugs, and power to apply Part III, with or without modifications, to certain drugs
+### 9. Prohibition of trade in new drugs, and power to apply Part III, with or without modifications, to certain drugs
 
 (1) It shall not be lawful for any person in Nigeria to trade in or manufacture for the purpose of trade any products obtained from any of the phenanthrene alkalids of opium or from the ecgonine alkaloids of the coca leaf, not being a product which was on the 13th day of July, 1931, being used for medical or scientific purposes:
 
@@ -226,11 +226,11 @@ Provided that if the President is at any time satisfied as respects any such pro
 
 (4) The President may by order apply Part III of this Act, with such modifications as may be specified in the order, to any of the following drugs, that is to say, methylmorphine (commonly known as codeine), ethylmorphine (commonly known as dionin) and their respective salts.
 
-### PART V
+## PART V
 
 Control of external trade in dangerous drugs
 
-10. Definitions for purpose of Part V
+### 10. Definitions for purpose of Part V
 
 For the purposes of this Part-
 
@@ -256,7 +256,7 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 "Import certificate"means a certificate substantially as in Form A in the Schedule to this Act, issued by a competent authority in a country into which it is intended to import dangerous drugs.
 
-11. Export of dangerous drugs
+### 11. Export of dangerous drugs
 
 (1) Upon the production of an import certificate duly issued by the competent authority in any country, it shall be lawful for the Comptroller-General of the Customs Services to issue an export authorisation as in Form B in the Schedule to this Act, in respect of any drug referred to in the import certificate, to any person who is named as the exporter in such certificate, and is, under the provisions of this Act, otherwise lawfully entitled to export such drug from Nigeria.
 
@@ -270,7 +270,7 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 (6) No person shall export, cause to be exported, or take any steps preparatory to exporting any dangerous drug from Nigeria except in pursuance of and in accordance with provisions of this Act.
 
-12. Import of dangerous drugs
+### 12. Import of dangerous drugs
 
 (1) An import authorisation as in Form C in the Schedule to this Act permitting the importation into Nigeria of any dangerous drug specified therein, may be granted by the Minister of Health, subject to such conditions as he shall deem fit, to any person who may lawfully import such drug and in all cases it shall be within the absolute discretion of the Minister of Health to issue or refuse an import authorisation, as he may see fit.
 
@@ -282,7 +282,7 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 (5) No person shall import, cause to be imported, or take any steps preparatory to importing, any dangerous drug into Nigeria except in pursuance of and in accordance with the provisions of this Act.
 
-13. Dangerous drugs in transit
+### 13. Dangerous drugs in transit
 
 (1) No person shall bring any dangerous drug to Nigeria in transit unless-
 
@@ -298,7 +298,7 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 (5) Nothing in this section contained shall be deemed to apply to any dangerous drug in transit by post or in transit by air if the aircraft passes over Nigeria without landing, or to such quantities of dangerous drugs as may, bonafide, reasonably form part of the medical stores of any ship or aircraft.
 
-14. Removal licences
+### 14. Removal licences
 
 (1) No person shall-
 
@@ -310,11 +310,11 @@ Provided that the expression shall not be deemed to include any drug mentioned i
 
 (3) The provisions of this section shall not apply to dangerous drugs in transit by post.
 
-15. Drugs not to be tampered with
+### 15. Drugs not to be tampered with
 
 It shall be unlawful for any person to cause any dangerous drug in transit to be subjected to any process, which would alter its nature, or wilfully to open or break any package containing a dangerous drug in transit except upon the instructions of the Comptroller-General of the Customs Services and in such manner as he may direct.
 
-16. Diversion of dangerous drugs
+### 16. Diversion of dangerous drugs
 
 (1) No person shall, except under the authority of a diversion certificate as in Form E in the Schedule to this Act, cause or procure any dangerous drug brought into Nigeria in transit to be diverted to any destination other than that to which it was originally consigned and in the case of any drug in transit accompanied by an export authorisation or a diversion certificate issued by a competent authority of some other country, the country to which the drug was originally consigned shall be deemed to be the country stated in such export authorisation or diversion certificate to be the country of destination.
 
@@ -324,11 +324,11 @@ It shall be unlawful for any person to cause any dangerous drug in transit to be
 
 (4) Upon the issue of a diversion certificate, the export authorisation or diversion certificate (if any) accompanying the drug on its arrival in Nigeria, shall be detained by the Comptroller-General of the CustomsServices and returned to the authority issuing such authorisation or diversion certificate, together with a notification of the name of the country to which such drug has been diverted.
 
-### PART VI
+## PART VI
 
 General
 
-17. Powers of inspection
+### 17. Powers of inspection
 
 (1) Any police officer or other person authorised in that behalf by any general or special order of the Minister of Health of the Federal Government of Nigeria shall, for the purposes of the execution of this Act, have power to enter the premises of any person carrying on the business of a producer, manufacturer, seller or distributor of any drugs to which any Part of this Act applies, and to demand the production of and to inspect any book or documents relating to dealings in any such drugs and to inspect any stocks of any such drugs.
 
@@ -336,11 +336,11 @@ General
 
 (3) If any person wilfully delays or obstructs any person in the exercise of his powers under this section or fails to produce or conceals or attempts to conceal any such books, stocks, drugs or documents as aforesaid, he shall be guilty of an offence under this Act.
 
-18. Fees for licences and authorities
+### 18. Fees for licences and authorities
 
 For any licence or other authority issued under this Act by the Minister of Health or the Comptroller-General of the Customs Services there shall be paid such fee, if any, as the regulations relating to such licence, certificate or other authority may prescribe or, subject to such regulations, if any, as the Minister of Health or the Comptroller-General of the Customs Services, as the case may be, shall deem proper.
 
-19. Offences and penalties
+### 19. Offences and penalties
 
 (1) Any person-
 
@@ -364,15 +364,15 @@ Nigeria of any offence punishable under the provisions of any corresponding law 
 
 (6) Every magistrate, whether in Federal Capital Territory, Abuja or in any State, shall, notwithstanding anything contained in any enactment, have jurisdiction for the summary trial of any offence under this Act and may impose the punishment provided by this section for that offence.
 
-20. Burden of proof
+### 20. Burden of proof
 
 In any proceedings against any person for an offence under this Act, it shall not be necessary to negative by evidence any licence, authority or other matter of exception or defence, and the burden of proving any such matter shall lie on the person seeking to avail himself thereof.
 
-21. Power of arrest
+### 21. Power of arrest
 
 Any police officer may arrest without warrant any person who has committed, or attempted to commit, or is reasonably suspected by the police officer of having committed or attempted to commit an offence under this Act.
 
-SCHEDULE
+## Schedule
 
 FORM A
 
@@ -532,7 +532,7 @@ Minister of Health)
 
 (Date) ………………..............
 
-SCHEDULE
+## Schedule
 
 specifyingthe drugs and quantities thereof to be imported.
 

@@ -4,7 +4,7 @@ CAP. I15 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -76,17 +76,17 @@ Regulations and rules.
 
 21. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Transition provisions as to property, etc.
 
-THIRD SCHEDULE
+### Third Schedule
 
 Supplementary provisions relating to the Disciplinary Tribunal and Investigating Panel
 
@@ -96,9 +96,9 @@ An Act to provide for the establishment of the Institute of Personnel Management
 
 [23rd November, 1992] [Commencement.]
 
-### PART I
+## PART I
 
-1. Establishment of the Institute of Personnel Management of Nigeria
+### 1. Establishment of the Institute of Personnel Management of Nigeria
 
 (1) There is hereby established a body to be known as the Institute of Personnel Management of Nigeria (in this Act referred to as "the Institute") which shall be a body corporate under that name and be charged with the general duty of-
 
@@ -162,7 +162,7 @@ An Act to provide for the establishment of the Institute of Personnel Management
 
 (c) Associates of the Institute of Personnel Management shall be "AIPM".
 
-2. Election of President, Vice-President and National Treasurer of the Institute
+### 2. Election of President, Vice-President and National Treasurer of the Institute
 
 (1) There shall be a President, Vice-President and a National Treasurer of the Institute who shall be financial members in the grades of Associate, Member and Fellow of the Institute, to be elected annually at general meetings, and hold the same office for not more than three years continuously.
 
@@ -172,7 +172,7 @@ An Act to provide for the establishment of the Institute of Personnel Management
 
 (4) If the President or the Vice-President or the National Treasurer ceases to be a member of the Institute he shall ipso facto cease to hold any of the offices designated under this section.
 
-3. Governing Council
+### 3. Governing Council
 
 (1) There shall be, as the governing body of the Institute, a Council charged with responsibility for the administration and general management of the Institute.
 
@@ -198,17 +198,17 @@ An Act to provide for the establishment of the Institute of Personnel Management
 
 (3) The provisions of the First Schedule to this Act shall have effect with respect to the qualifications and tenure of office of members of the Council and the other matters therein mentioned.
 
-4. Appointment of a Board of Fellows
+### 4. Appointment of a Board of Fellows
 
 (1) There shall be appointed annually by the Council, a Board of Fellows, to coordinate the activities of fellows of the Institute.
 
 (2) The Board of Fellows shall consist of persons who have been duly elected as fellows of the Institute.
 
-### PART II
+## PART II
 
 Financial provisions
 
-5. Management of the Institute's fund
+### 5. Management of the Institute's fund
 
 (1) The Council shall establish and maintain a fund, the management and control of which shall be in the hands of the Council and into which shall be paid-
 
@@ -234,11 +234,11 @@ Financial provisions
 
 (6) The auditor, appointed for the purposes of this section, shall not be a member of the Council.
 
-### PART III
+## PART III
 
 The Registrar
 
-6. Appointment and duties of the Registrar and preparation of the register
+### 6. Appointment and duties of the Registrar and preparation of the register
 
 (1) It shall be the duty of the Council to appoint a fit person to be the Registrar for the purposes of this Act and such other persons as the Institute may, from time to time, think necessary.
 
@@ -276,7 +276,7 @@ The Registrar
 
 (b) upon the expiration of that period send in the like manner to the person in question a second similar letter and receives no reply to that letter within three months from the date of posting it, the Registrar may remove the particulars relating to the person in question from the register; so however that the Council may for any reason which seems to it sufficient direct the Registrar to restore to the appropriate part of the register any particulars removed therefrom under this subsection.
 
-7. Publication of register and list of corrections
+### 7. Publication of register and list of corrections
 
 (1) It shall be the duty of the Registrar-
 
@@ -290,11 +290,11 @@ The Registrar
 
 (3) Where in accordance with subsection (2) of this section, a person is in any proceedings shown to have been or not to have been registered at a particular date, he shall, unless the contrary is proved, be taken for the purposes of those proceedings as having at all material times thereafter continued to be or not to be so registered.
 
-### PART IV
+## PART IV
 
 Registration
 
-8. Registration of personnel management practitioners
+### 8. Registration of personnel management practitioners
 
 (1) Subject to rules under section 7 of this Act, a person shall be entitled to be en- rolled or registered as a personnel management practitioner if-
 
@@ -314,7 +314,7 @@ Registration
 
 (3) The Council shall, from time to time, publish particulars of qualifications for the time being accepted by the Council for registration.
 
-9. Approval of qualifications, etc.
+### 9. Approval of qualifications, etc.
 
 (1) The Council may approve any institution for the purposes of this Act and may for those purposes approve-
 
@@ -338,7 +338,7 @@ Registration
 
 (b) not later than seven days before its publication as aforesaid, send a copy of the instrument to the Minister.
 
-10. Supervision of instruction and examinations leading to approved qualifications
+### 10. Supervision of instruction and examinations leading to approved qualifications
 
 (1) It shall be the duty of the members of the Council to keep them informed of the nature of-
 
@@ -356,11 +356,11 @@ Registration
 
 (3) On receiving a report made in pursuance of this section, the Council may, if it thinks fit and shall, if so required by the Institute, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report to the Council within such period as may be specified in the request, not being less than one month beginning with the date of the request.
 
-### PART V
+## PART V
 
 Professional discipline
 
-11. Establishment of Disciplinary Tribunal and Investigating Panel
+### 11. Establishment of Disciplinary Tribunal and Investigating Panel
 
 (1) There shall be a tribunal to be known as the Personnel Management Disciplinary Tribunal (in this Act hereafter referred to as "the Tribunal"), which shall be charged with the duty of considering and determining any case referred to it by the Panel established by the following provisions of this section, and any other case of which the Tribunal has cognisance under the following provisions of this Act.
 
@@ -378,7 +378,7 @@ Professional discipline
 
 (6) The Council may make rules not inconsistent with this Act as to acts which constitute professional misconduct.
 
-12. Penalties for unprofessional conduct, etc.
+### 12. Penalties for unprofessional conduct, etc.
 
 (1) Where-
 
@@ -410,15 +410,15 @@ Professional discipline
 
 (7) A person whose name is removed from the register in pursuance of a direction of the Tribunal under this section shall not be entitled to be registered again except in pursuance of a direction in that behalf given by the Tribunal on the application of that person; and a direction under this section for the removal of a person's name from the register, may prohibit an application under this subsection by that person until the expiration of such period from the date of the direction (and where he has duly made such an application, from the date of his last application) or as may be specified in the direction.
 
-### PART VI
+## PART VI
 
 Miscellaneous and general
 
-13. Application of Act to enrolled persons
+### 13. Application of Act to enrolled persons
 
 At the commencement of this Act, any person not a member of the former Institute who, but for this Act, would have been qualified to apply for and obtain membership of the profession may, within a period of three months beginning with the date of commencement of this Act, apply for membership of the Institute in such manner as may be prescribed by rules made by the Council and if approved, he shall be enrolled or registered, as the case may be, according to his qualifications.
 
-14. When person deemed practitioner in personnel management
+### 14. When person deemed practitioner in personnel management
 
 A person shall be deemed as a personnel management practitioner if, in consideration of remuneration received or to be received, and whether by himself or in partnership with any other person he-
 
@@ -428,7 +428,7 @@ A person shall be deemed as a personnel management practitioner if, in considera
 
 (c) renders any other service which may by regulations made by the Council be designated as service constituting practice as personnel management practitioner.
 
-15. Rules as to practising fees, etc.
+### 15. Rules as to practising fees, etc.
 
 (1) The Council may make rules for -
 
@@ -444,11 +444,11 @@ A person shall be deemed as a personnel management practitioner if, in considera
 
 (3) Rules when made shall, if the chairman of the Council so directs, be published in the print media.
 
-16. Honorary Membership
+### 16. Honorary Membership
 
 The Council shall be free to award honorary membership of the Institute to persons whom it considers worthy of such honour, on terms and conditions prescribed by Council and approved by the Institute in general meeting.
 
-17. Provision of library facilities, etc.
+### 17. Provision of library facilities, etc.
 
 The Institute shall-
 
@@ -532,9 +532,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the Institute of Personnel Management of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 3 (3).]
 
@@ -612,7 +612,7 @@ Miscellaneous
 
 11. A person shall not by reason only of his membership of the Institute be required to disclose any interest relating solely to the audit of the accounts to the Institute.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Section 19 (2).]
 
@@ -654,7 +654,7 @@ Transfer of functions, etc.
 
 (6) All regulations, rules and similar instruments made for the purposes of the former Institute and in force immediately before the commencement of this Act, shall, except in so far as they are subsequently revoked or amended by any authority having power in that behalf, have effect, with any necessary modifications, as if duly made for the corresponding purposes of the Institute.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 11 (5).]
 
@@ -720,7 +720,7 @@ Miscellaneous
 
 INSTITUTE OF PERSONNEL MANAGEMENT OF NIGERIA ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

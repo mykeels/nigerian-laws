@@ -4,7 +4,7 @@ CAP. W2 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Vesting of rights and control of water in the Federal Government.
 
@@ -58,7 +58,7 @@ An Act to promote the optimum planning, development and use of the Nigeria’s w
 
 [23rd August, 1993] [Commencement.]
 
-1. Vesting of rights and control of water in the Federal Government
+## 1. Vesting of rights and control of water in the Federal Government
 
 (1) The right to the use and control of all surface and groundwater and of any watercourse affecting more than one State as described in the Schedule to this Act, together with the bed and banks thereof, are by virtue of this Act and without further assurance vested in the Government of the Federation for the purpose of—
 
@@ -74,7 +74,7 @@ An Act to promote the optimum planning, development and use of the Nigeria’s w
 
 (2) The provisions of subsection (1) of this section, shall not be construed as infringing or constituting a compulsory acquisition of any right over, or interest in property.
 
-2. Rights to take and use of water
+## 2. Rights to take and use of water
 
 Notwithstanding the provisions of section 1 of this Act—
 
@@ -86,13 +86,13 @@ Notwithstanding the provisions of section 1 of this Act—
 
 (iii) who has a statutory or customary right of occupancy to any land, may take and use water from the underground water source or if abutting on the bank of any watercourse, from that watercourse, without charge for domestic purposes, for watering livestock and for personal irrigation schemes.
 
-3. Acquisition for rights to use or take water
+## 3. Acquisition for rights to use or take water
 
 Any person or any public authority may acquire a right to use or take water from any watercourse or any groundwater described in the Schedule to this Act for any purpose in accordance with the provisions of this Act and any regulations made pursuant thereto.
 
 [Schedule.]
 
-4. Control of groundwater
+## 4. Control of groundwater
 
 Notwithstanding the provisions of section 2 of this Act, the Minister shall have power to—
 
@@ -110,7 +110,7 @@ Notwithstanding the provisions of section 2 of this Act, the Minister shall have
 
 (g) define the times at which water may be taken from such borehole or well.
 
-5. Administration of provisions of Act
+## 5. Administration of provisions of Act
 
 The Minister shall, in the discharge of his duties under this Act, have regard to the need to make proper provision for—
 
@@ -138,15 +138,15 @@ The Minister shall, in the discharge of his duties under this Act, have regard t
 
 (h) the procedures for technical assistance and rehabilitation and improvement support to public authorities having responsibility for public water supply.
 
-6. Master plan
+## 6. Master plan
 
 It shall be the duty of the Minister to draw up from time to time, an up-to-date comprehensive master plan for the development, use, control, protection, management and administration of all water resources and to periodically review in the light of prevailing economic, financial or technological conditions, activities, plans and proposals of public authorities exercising powers relating to water resources.
 
-7. Power to withhold release of fund
+## 7. Power to withhold release of fund
 
 The President may direct a Ministry or appropriate agency not to release any fund for a water project that has been included in the master plan prepared by the Minister pursuant to section 6 of this Act.
 
-8. Powers of the Minister
+## 8. Powers of the Minister
 
 In the discharge of his duties under this Act, the Minister shall have power to—
 
@@ -164,17 +164,17 @@ In the discharge of his duties under this Act, the Minister shall have power to�
 
 (g) supply or sell raw water to any person or public authority on such terms or conditions as the Minister may determine.
 
-9. Unlawful diversion of water, etc.
+## 9. Unlawful diversion of water, etc.
 
 (1) As from the commencement of this Act, the diversion, storage, pumping or use on a commercial scale of any water or the construction, maintenance, operation, repair of any borehole or any hydraulic works shall be carried out only in accordance with a licence issued pursuant to this Act or regulations made thereunder.
 
 (2) A person in breach of the provisions of subsection (1) of this section commits an offence under this Act.
 
-10. Application for licence
+## 10. Application for licence
 
 An application for the grant of a licence for the purposes mentioned in section 9 of this Act shall be made to the Minister in such form and manner and shall contain or be accompanied by such information and documents as the Minister may, from time to time, prescribe.
 
-11. Issuing of licence
+## 11. Issuing of licence
 
 The Minister shall, before issuing a licence, consider the allocation of usable water in the watercourse or groundwater in the particular area, the anticipated shortage of water and may—
 
@@ -184,11 +184,11 @@ The Minister shall, before issuing a licence, consider the allocation of usable 
 
 (c) modify, suspend or cancel any licence granted under this Act on account of non-use of a licence for such terms as he may determine.
 
-12. Power to order removal of hydraulic work
+## 12. Power to order removal of hydraulic work
 
 The Minister may require any person who has a statutory or customary right of occupancy over any land served by any hydraulic works, which has been constructed, maintained, operated, repaired or altered without, or in breach of the provisions of any licence, either to remove such hydraulic works or to modify its construction, operation or maintenance within a specified time.
 
-13. Licence fee
+## 13. Licence fee
 
 The Minister shall have power to impose a fee at such rates as may be determined on the issue of a licence to—
 
@@ -196,17 +196,17 @@ The Minister shall have power to impose a fee at such rates as may be determined
 
 (b) any person or public authority seeking to construct, operate, maintain, repair or alter any hydraulic works in or adjacent to any water source.
 
-14. Power to impose fees, rates and charges
+## 14. Power to impose fees, rates and charges
 
 The Minister may by regulations or otherwise, and subject to such terms and conditions as he may prescribe, authorise any authority to impose charges in connection with the provision of any service prescribed pursuant to this Act or regulations made thereunder including any charge by way of contribution to the costs of any works associated with the provision of such services paid for from public funds.
 
-15. Power to fix and levy rates
+## 15. Power to fix and levy rates
 
 (1) The Minister may, by regulations or otherwise, fix the maximum rates which may be levied in connection with the abstraction and use of water and may authorise any authority to assess, levy and recover any rate so prescribed.
 
 (2) A water abstraction rate levied under this section, shall not be levied in respect of water abstracted from a water-related work paid for from public funds if the charges are levied on such water for the recovery of the cost of the works made pursuant to section 14 of this Act.
 
-16. Recovery of unpaid money
+## 16. Recovery of unpaid money
 
 Whenever any charge or rate imposed or levied pursuant to this Act remains unpaid for a period of thirty days from the due date thereof the Minister may—
 
@@ -214,21 +214,21 @@ Whenever any charge or rate imposed or levied pursuant to this Act remains unpai
 
 (b) suspend any licence to which the unpaid charges or rates relates until such time as they are paid or recovered.
 
-17. Delegation of power
+## 17. Delegation of power
 
 The Minister may delegate in writing to any person such of his powers or functions under this Act as he may deem appropriate, but the delegation effected under this section shall not prevent the exercise by the Minister of the power so delegated.
 
-18. Penalties
+## 18. Penalties
 
 (1) Any person who contravenes or fails to comply with any provisions of this Act, or any regulation made thereunder, commits an offence and is liable upon conviction to a fine not exceeding N2,000 or to a term of imprisonment not exceeding six months or to both such fine and imprisonment, and, in the case of a continuing offence to an additional fine not exceeding N100 for every day or part of a day that the offence continues.
 
 (2) Where an offence under this Act has been committed by a body corporate or firm or other association of individuals, a person who at the time of the commission of the offence was any officer thereof or was purporting to act in such capacity, is severally guilty of that offence and liable to be prosecuted against and punished for the offence in like manner as if he had himself committed the offence, unless he proves that the act or omission constituting the offence took place without his knowledge, consent or connivance.
 
-19. Regulations
+## 19. Regulations
 
 The Minister may make regulations generally for the due administration of the provisions of this Act.
 
-20. Interpretation
+## 20. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -266,11 +266,11 @@ In this Act, unless the context otherwise requires—
 
 “Waterworks” means reservoir, dam, tank, cistern, tunnel, treatment plant, conduit, main, pipe, fountain, valve, pump, engine or other source of supply and such structures or appliances as are used or constructed for the storage, conveyance, supply, measurement or regulation of water.
 
-21. Short title
+## 21. Short title
 
 This Act may be cited as the Water Resources Act.
 
-SCHEDULE
+## Schedule
 
 WATER SOURCES DECLARED AS AFFECTING MORE THAN ONE STATE
 
@@ -356,7 +356,7 @@ The Cross River from the boundary between the Federal Republic of Nigeria and th
 
 WATER RESOURCES ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

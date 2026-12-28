@@ -1348,7 +1348,7 @@ Oil tanker, including combination carrier*
 
 Asphalt carrier*
 
-Ship other than oil tanker with cargo tanks coming under Regulation 2(2) of Annex I of the Convention* Ship other than any of the above*
+Ship other than oil tanker with cargo tanks coming under Regulation 2(2) of Annex I of the Convention*Ship other than any of the above*
 
 New/existing ship*
 
@@ -2327,15 +2327,15 @@ sec-Butyl acetate .......1124 D n-Butyl acrylatc......... - D Butyl butyrate*...
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
-Chlorosulphonic acid.....1754 C para-Chlorotoluene ...... - B Citric acid (10Ñ25%)..... - D Creosote ................1334 A 0.1 0.05 Cresols .................2076 A 0.1 0.05 Cresylic acid ...........2022 A 0.1 0.05 Crotonaldehyde...........1143 B Cumene ..................1918 C Cyclohexane .............1145 C Cyclohexanol ............ - D Cyclohexanone ...........1915 D Cyclohexylamine* ........ - D para-Cymene (Isopro-
- pyltoluene)* ...........2046 D Decahydronaphthalene ....1147 D Decane* ................. - D Diacetone alcohol*.......1148 D Dibenzyl ether*.......... - C
+Chlorosulphonic acid.....1754 C para-Chlorotoluene ...... - B Citric acid (10Ñ25%)..... - D Creosote ................1334 A 0.1 0.05 Cresols .................2076 A 0.1 0.05 Cresylic acid ...........2022 A 0.1 0.05 Crotonaldehyde...........1143 B Cumene ..................1918 C Cyclohexane .............1145 C Cyclohexanol ............ - D Cyclohexanone ...........1915 D Cyclohexylamine*........ - D para-Cymene (Isopro-
+ pyltoluene)* ...........2046 D Decahydronaphthalene ....1147 D Decane*................. - D Diacetone alcohol*.......1148 D Dibenzyl ether*.......... - C
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
 Dichlorobenzenes ........1591 A 0.1 0.05 Dichloroethyl ether .....1916 B Dichloropropene Ñ Dichloro-
  propane mixture (D D.
  Soil fumigant) .........2047 B Diethylamine ............1154 C Diethylbenzene (mixed
- isomers)................2049 C Diethyl ether............1155 D Diethylene triamine* ....2079 C Diethylene glycol
+ isomers)................2049 C Diethyl ether............1155 D Diethylene triamine*....2079 C Diethylene glycol
  monocthyl ether......... - C Diethylketone (3-Penta-
  none)...................1156 D Diisobutylene* ..........2050 D Diisobutyl ketone .......1157 D Diisopropanolamine ...... - C Diisopropylamine ........1158 C Diisopropyl ether*.......1159 D
 
@@ -2352,10 +2352,10 @@ Dimethylamine (40%
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
 Ethylbenzene .............1175 C Ethyl cyclohexane ........ - D Ethylene chlorohydrin
- (2-Chloro-ethanol) ......1135 D Ethylene cyanohydrin* .... - D Ethylenediamine ..........1604 C Ethylene dibromide .......1605 B Ethylene dichloride ......1184 B Ethylene glycol monethyl
+ (2-Chloro-ethanol) ......1135 D Ethylene cyanohydrin*.... - D Ethylenediamine ..........1604 C Ethylene dibromide .......1605 B Ethylene dichloride ......1184 B Ethylene glycol monethyl
  ether (Methyl cello-
- solve) ..................1171 D 2-Ethylhexyl acrylate* ... - D 2-Ethylhexyl alcohol...... - C Ethyl lactate* ...........1192 D 2-Ethyl 3-propylacrolein*. - B Formaldehyde (37Ñ50%
- solution) ...............1198 C Formic acid...............1779 D Furfuryl alcohol.......... - C Heptanoic acid* :......... - D Hexamethylenediamine* ....1783 C
+ solve) ..................1171 D 2-Ethylhexyl acrylate* ... - D 2-Ethylhexyl alcohol...... - C Ethyl lactate*...........1192 D 2-Ethyl 3-propylacrolein*. - B Formaldehyde (37Ñ50%
+ solution) ...............1198 C Formic acid...............1779 D Furfuryl alcohol.......... - C Heptanoic acid*:......... - D Hexamethylenediamine* ....1783 C
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
@@ -2369,11 +2369,11 @@ Methyl acetate ...........1231 D Methyl acrylate ..........1919 C Methylamyl alc
 
  Substance I II III IV
 
-Methylene Chloride ........1593 B 2-Methyl-5-Ethylpyridine* . - B Methyl methacrylate........1247 D 2-Methypentene* ........... - D alpha-Methylstyrene* ...... - D Monochlorobenzene .........1134 B Monoethanolamine .......... - D Monoisopropanolamine ...... - C Monomethyl ethanolamine ... - C Mononitrobenzene .......... - C Monoisopropylamine ........ - C Morpholine* ...............2054 C Naphthalene (molten) ......1334 A 0.1 0.05 Naphthenic acids* ......... - A 0.1 0.05
+Methylene Chloride ........1593 B 2-Methyl-5-Ethylpyridine*. - B Methyl methacrylate........1247 D 2-Methypentene* ........... - D alpha-Methylstyrene*...... - D Monochlorobenzene .........1134 B Monoethanolamine .......... - D Monoisopropanolamine ...... - C Monomethyl ethanolamine ... - C Mononitrobenzene .......... - C Monoisopropylamine ........ - C Morpholine* ...............2054 C Naphthalene (molten) ......1334 A 0.1 0.05 Naphthenic acids* ......... - A 0.1 0.05
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 
-Nitric acid (90%) .........2031/2032 C 2-Nitropropane ............ - D ortho-Nitrotoluene ........1664 C Nonyl alcohol* ............ - C Nonylphenol ............... - C n-Octanol ................. - C Oleum .....................1831 C Oxalic acid ((10Ñ25%) ..... - D Pentachloroethane .........1669 B n-Pentane .................1265 C Perchlorocthylene
+Nitric acid (90%) .........2031/2032 C 2-Nitropropane ............ - D ortho-Nitrotoluene ........1664 C Nonyl alcohol*............ - C Nonylphenol ............... - C n-Octanol ................. - C Oleum .....................1831 C Oxalic acid ((10Ñ25%) ..... - D Pentachloroethane .........1669 B n-Pentane .................1265 C Perchlorocthylene
  (Tetrachloroethylene).....1897 B Phenol ....................1671 B Phosphoric acid ...........1805 D Phosphorus (elemental) ....1338 A 0.1 0.005 Phthalic Anhydride
  (molten) ................. - C beta-Propiolactone* ....... - B Propionaldehyde ...........1275 D Propionic acid.............1848 D Propionic anhydride. ...... - D n-Propyl acetate* .........1276 C
 
@@ -2386,8 +2386,8 @@ n-Propyl alcohol...........1274 D n-Propylamine .............1277 C Pyridine ...
 
  Substance I II III IV
 
-Tetramethylbenzene ........ - D Tetramethyl Lead ..........1649 A 0.1 0.05 Titranium tetrachloride ...1838 D Toluene ...................1294 C Toluene diisocyanate* .....2078 B Trichloroethane ........... - C Trichloroethylene .........1710 B Triethanolamine ........... - D Triethylamine .............1296 C Trimethylbenzene* . ....... - C Tritoly phosphate
- (Tricresyl phosphate)* ... - B Turpentine (wood) .........1299 B Vinyl acetate .............1301 C Vinylidene chloride* ......1303 B Xylenes (mixed isomers) ...1307 C
+Tetramethylbenzene ........ - D Tetramethyl Lead ..........1649 A 0.1 0.05 Titranium tetrachloride ...1838 D Toluene ...................1294 C Toluene diisocyanate*.....2078 B Trichloroethane ........... - C Trichloroethylene .........1710 B Triethanolamine ........... - D Triethylamine .............1296 C Trimethylbenzene* . ....... - C Tritoly phosphate
+ (Tricresyl phosphate)*... - B Turpentine (wood) .........1299 B Vinyl acetate .............1301 C Vinylidene chloride* ......1303 B Xylenes (mixed isomers) ...1307 C
 
 * Asterisk indicates that the substance has been provisionally included in this list and that further data are necessary in order to complete the evaluation of its environmental hazards, particularly in relation to living resources.
 

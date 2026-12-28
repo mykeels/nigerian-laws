@@ -4,7 +4,7 @@ CAP. A7 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### Part
 
@@ -62,7 +62,7 @@ An Act to establish a council for advertising practitioners and to make provisio
 
 COMMENCEMENT: 27th December, 1988
 
-### PART I: Establishment of the Advertising Practitioners Council of Nigeria, etc.
+## PART I : Establishment of the Advertising Practitioners Council of Nigeria, etc.
 
 1. There is hereby established for advertising practitioners a body to be known as the Advertising Practitioners Council of Nigeria (in this Act referred to as "the Council") which shall be charged with the general duty of-
 
@@ -144,7 +144,7 @@ Registrar and other staff of the Council
 
 (5) The Registrar and other employees of the Council shall hold office on such terms and conditions as the Council may, with the approval of the Minister, determine.
 
-### PART II: Registration
+## PART II : Registration
 
 Preparation and maintenance of register
 
@@ -230,7 +230,7 @@ Registration
 
 (6) The Council shall, from time to time, publish in the Federal Gazette particulars of the qualifications for the time being accepted for registration.
 
-### PART III: Training
+## PART III : Training
 
 Approval of courses
 
@@ -282,7 +282,7 @@ Power of the Council to consider matters relating to training, etc.
 
 (2) The Minister may require the Council to advise him on any matter referred to in subsection (1) of this section.
 
-### PART IV: Privileges of Registered Persons and Offences by Unregistered Persons
+## PART IV : Privileges of Registered Persons and Offences by Unregistered Persons
 
 Certificate invalid if given by unregistered person
 
@@ -324,7 +324,7 @@ Burden of proof
 
 21. In any criminal proceedings against any person upon a charge of having performed an act which constitutes an offence if performed by an unregistered person, the person charged shall be deemed to be unregistered unless he proves the contrary.
 
-### PART V: Discipline
+## PART V : Discipline
 
 Establishment of the Disciplinary Committee and Investigating Panel
 
@@ -456,7 +456,7 @@ Appeal to the Court of Appeal 28. (1) Where the Disciplinary Committee-
 
 (d) make such other order as to costs or otherwise as may to it seem just, but no proceedings before the Disciplinary Committee shall be set aside by reason only of informality in those proceedings which did not embarrass or prejudice the appellant.
 
-### PART VI: Supplementary
+## PART VI : Supplementary
 
 Regulations
 
@@ -492,7 +492,7 @@ Short title
 
 31. This Act may be cited as the Advertising Practitioners (Registration, etc.) Act.
 
-SCHEDULES
+## Schedules
 
 FIRST SCHEDULE: Section 2 (2)
 
@@ -600,21 +600,19 @@ Miscellaneous
 
 10. Any expenses of the Disciplinary Committee, the Investigating Panel or the Standards Panel shall be defrayed by the Council.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Advertising Practitioners (Disciplinary Committee) Rules: S.1. 2 of 1999
 
-ARRANGEMENT OF RULES
+### Arrangement of Rules
 
 RULE NO.
 
 RULE TITLE
 
-1
-
-Reference of case to Committee
+1. Reference of case to Committee
 
 2
 
@@ -672,7 +670,7 @@ ADVERTISING PRACTITIONERS (DISCIPLINARY COMMITTEE) RULES: UNDER PARAGRAPH 1, SEC
 
 Proceedings before the Committee
 
-Reference of case to Committee
+### Reference of case to Committee
 
 1. Inany case where in pursuance of section 21 (3) of the Act the Panel is of the opinion that a prima facie case is made against an advertising practitioner, the Panel shall prepare a report of the case and formulate any appropriate charge or charges and forward them to the Secretary together with all the documents considered by the Panel.
 
@@ -762,7 +760,7 @@ Citation
 
 SCHEDULE: [Rule 3.]
 
-HEARING NOTICE
+### HEARING NOTICE
 
 Notice of Hearing by the Advertising Practitioners Disciplinary Committee
 

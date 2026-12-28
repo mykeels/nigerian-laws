@@ -4,7 +4,7 @@ CAP. P32 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -60,13 +60,13 @@ ARRANGEMENT OF SECTIONS
 
 28. Repeal of No. 24 of 1950.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Produce to which Act applies
 
-SECOND SCHEDULE
+### Second Schedule
 
 Constitution and proceedings of Board
 
@@ -74,11 +74,11 @@ An Act to make provision for the inspection of commodities for export from Niger
 
 [1st December, 1959] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Produce (Enforcement of Export Standards) Act.
 
-2. Interpretation
+## 2. Interpretation
 
 (1) In this Act, unless the context otherwise requires-
 
@@ -138,7 +138,7 @@ agent, whether the person so placing such produce states that he intends to offe
 
 (3) Subsection (2) of this section shall not come into operation until the Minister shall have notified in the Gazette of the Federation the consent of the Governors of Ekiti, Ogun, Ondo, Oshun and Oyo States thereto.
 
-3. Produce to which Act applies
+## 3. Produce to which Act applies
 
 (1) This Act shall apply to the produce described in the First Schedule to this Act, being produce intended for export, and the word "produce" inthis Act shall be construed accordingly.
 
@@ -420,13 +420,17 @@ In any action relating to the quality or purity of any produce inspected and pas
 
 (2) Without prejudice to the continuance of any provision of the regulations made under the Produce Inspection Act, which has State application until amended or revoked in accordance with any law enacted or taking effect as if enacted by any State legislature, such regulations shall continue in effect in accordance with section 6 of the Interpretation Act in respect of ports of shipment of produce and the port of Lagos until amended or revoked in accordance with section 7 of this Act
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 3.]
+## First Schedule
+
+[Section 3.]
 
 Produce to which the Act applies
 
-SECOND SCHEDULE [Section 6.]
+## Second Schedule
+
+[Section 6.]
 
 Constitution and proceedings of the Board
 
@@ -464,19 +468,19 @@ the Minister may declare his seat upon the Board vacant and shall notify the fac
 
 (7) The Board shall not be disqualified for the transaction of business by reason only of any vacancy among the members, and in case of the absence of the chairman from any meeting the Board may appoint a temporary chairman from amongst their own number.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 1. Copra (Inspection for Export) Regulations.
 
 2. Coffee (Inspection for Export) Regulations.
 
-COPRA (INSPECTION FOR EXPORT) REGULATIONS
+### COPRA (INSPECTION FOR EXPORT) REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
-### PART I
+##### PART I
 
 Inspection, packing, etc.
 
@@ -500,7 +504,7 @@ REGULATION
 
 9. Offences and penalties.
 
-### PART II
+##### PART II
 
 Check-test of copra at Ports
 
@@ -512,7 +516,7 @@ Check-test of copra at Ports
 
 13. Application of regulation 4 to defective copra after check-tests etc.
 
-### PART III
+##### PART III
 
 Provisions for pest control in copra 14. Treatment of copra by fumigation.
 
@@ -520,7 +524,7 @@ IS. Warning notice.
 
 16. Interference by unauthorised person.
 
-### PART IV
+##### PART IV
 
 General
 
@@ -528,11 +532,11 @@ COPRA (INSPECTION FOR EXPORT) REGULATIONS [under section 7]
 
 [6th March, 1979] [Commencement.]
 
-### PART I
+#### PART I
 
 Inspection, packing, etc.
 
-1. Inspection processes
+##### 1. Inspection processes
 
 (1) Any Produce Inspector (in these Regulations called "the Inspector") carrying out an inspection shall-
 
@@ -550,15 +554,15 @@ Inspection, packing, etc.
 
 (6) The Inspector shall cause the result to be recorded in the register subject to paragraph (1) above, and where the result of examination shows that a particular parcel falls within a grade prescribed, it shall be so graded.
 
-2. Examination to be discontinued in certain cases
+##### 2. Examination to be discontinued in certain cases
 
 Where upon examination the Inspector is satisfied that the copra in any bag or a sample therefrom is not dry, he shaJl so notify the owner and shall discontinue further examination.
 
-3. Destruction of copra not of exportable quality, etc.
+##### 3. Destruction of copra not of exportable quality, etc.
 
 Where copra has been inspected whether it has been graded or not, the storekeeper shall so soon thereafter ensure that such pieces of copra which are not of exportable quality as well as other extraneous substances are removed from the registered produce store and destroyed at a distance reasonably removed from the store.
 
-4. Copra of inferior quality
+##### 4. Copra of inferior quality
 
 (1) Without prejudice to regulation 3 of these Regulations, where copra is found to be of inferior quality, the Produce Officer shall-
 
@@ -566,7 +570,7 @@ Where copra has been inspected whether it has been graded or not, the storekeepe
 
 (b) notify the owner of the Produce Officer's application for a court order.
 
-5. Packing
+##### 5. Packing
 
 (1) After examination and grading, the copra shall immediately be packed in clean, sound and dry B-twill bags, and the bags shall-
 
@@ -576,7 +580,7 @@ Where copra has been inspected whether it has been graded or not, the storekeepe
 
 (2) The twine used in the sewing of the bags shall be strong and continuous with the end so disposed that no nuts are exposed and that the ends can be securely sealed.
 
-6. Sealing
+##### 6. Sealing
 
 The Inspector who graded the copra shall seal each bag with the official seal issued to him for that purpose and each seal shall bear the design and letters, if any, of the seal press officially allotted to the Inspector.
 
@@ -604,11 +608,11 @@ Any person who-
 
 shall be guilty of an offence and shall be liable on summary conviction to a fine of N 100 or to imprisonment for six months, or to both such fine and imprisonment.
 
-### PART II
+#### PART II
 
 Check-tests of copra at Ports
 
-10. Check-tests of copra at ports of shipment
+##### 10. Check-tests of copra at ports of shipment
 
 (1) At any port of shipment where copra produce which has been inspected, graded, sealed and marked for export by the Produce Inspection Service of a State is delivered or presented for export, officers of the Federal Produce Inspection Service shall conduct check-tests on such copra produce.
 
@@ -632,25 +636,25 @@ Check-tests of copra at Ports
 
 (f) are extraneous substances.
 
-11. Weighing of pieces of unsuitable copra and extraneous substances
+##### 11. Weighing of pieces of unsuitable copra and extraneous substances
 
 (1) The Inspector shall weigh the pieces of unsuitable cobra and extraneous substances which have been sifted, and the result shall be calculated as a percentage of each representative sample examined.
 
 (2) The Inspector who check-tested and passed such copra for shipment as export, shall ensure that all the bags in a parcel or lot are stamped with the letter stamp officially issued for that purpose.
 
-12. Rejection of copra for shipment
+##### 12. Rejection of copra for shipment
 
 (1) If upon final check-test, a lot or parcel of copra already inspected, graded, sealed and marked for export by the Produce Inspection Service of a State, is found to be not of exportable quality, or if evidence exists that it has been tampered with, the copra shall not be passed for export but shall be rejected for shipment.
 
 (2) A written report of this finding shall be made by the Federal Produce Officer to the Head of the Federal Inspection Service located in the State concerned.
 
-13. Application of regulation 4 to defective copra after check-tests, etc.
+##### 13. Application of regulation 4 to defective copra after check-tests, etc.
 
 (1) The provisions of regulation 4 of these Regulations (which relate to the destruction of copra not of exportable quality) shall apply to all defective copra and all extraneous substances found during check-tests.
 
 (2) Any person who contravenes or defaults in complying with the provisions of this regulation shall be guilty of an offence and shall be liable on summary conviction to a fine of N50 or three months imprisonment or to both such fine and imprisonment.
 
-### PART III
+#### PART III
 
 Provisions for pest control in copra
 
@@ -662,7 +666,7 @@ Whenever in the opinion of an Inspector it is desirable that a parcel of copra b
 
 During the process of fumigation, notice shall be duly put up warning any unauthorised persons to keep off the area.
 
-16. Interference by unauthorised person
+##### 16. Interference by unauthorised person
 
 (1) If in defiance of an express warning given under regulation 15 of these Regulations any unauthorised person-
 
@@ -674,7 +678,7 @@ he shall be forthwith ordered by a Produce officer or an Assistant Produce Offic
 
 (2) Where such an unauthorised person has been ordered to withdraw from the vicinity of the fumigation and he refuses to comply with the order he shall be guilty of an offence and shall on summary conviction be liable to a fine of N50 or to three months imprisonment or to both such fine and imprisonment.
 
-### PART IV
+#### PART IV
 
 General
 
@@ -700,11 +704,11 @@ In these Regulations, unless the context otherwise requires-
 
 These Regulations may be cited as the Copra (Inspection for Export) Regulations.
 
-COFFEE (INSPECTION FOR EXPORT) REGULATIONS
+### COFFEE (INSPECTION FOR EXPORT) REGULATIONS
 
-ARRANGEMENT OF REGULATIONS
+#### Arrangement of Regulations
 
-### PART I
+##### PART I
 
 Inspection, packing, ete.
 
@@ -722,7 +726,7 @@ REGULATION
 
 6. Offences and penalties.
 
-### PARTII
+##### PART II
 
 Check-tests of coffee at Ports
 
@@ -736,11 +740,11 @@ REGULATION
 
 10. Destruction of defective, etc., coffee.
 
-### PART III
+##### PART III
 
 Provisions for pest control in coffee
 
-### PART IV
+##### PART IV
 
 General
 
@@ -748,11 +752,11 @@ COFFEE (INSPECTION FOR EXPORT) REGULATIONS [under section 7]
 
 [6th March, 1979] [Commencement. ]
 
-### PART I
+#### PART I
 
 Inspection, packing, ete.
 
-1. Inspection processes
+##### 1. Inspection processes
 
 (1) Any Inspector carrying out an inspection shall-
 
@@ -774,25 +778,25 @@ Inspection, packing, ete.
 
 (4) Where upon examination a parcel of coffee qualifies as being of exportable quality, it shall be sifted with a sieve of suitable mesh.
 
-2. Packing
+##### 2. Packing
 
 (1) Where coffee has been inspected, and riddled as provided in regulation I of these Regulations, the Inspector shall soon thereafter bag the produce in sound dry B-twill bags.
 
 (2) The bags shall be sewn up at once by means of lock stitches placed not more than 2.5 cm apart and the twine shall be strong and continuous with the end so disposed that no knots are accessible and that the ends can be securely sealed.
 
-3. Sealing
+##### 3. Sealing
 
 So soon as practicable after the inspection of the coffee, the Inspector who graded the coffee shall cause each bag of coffee to be sealed with the official seal issued to him for that purpose.
 
-4. Entry into the store register
+##### 4. Entry into the store register
 
 The storekeeper or his agent shall take charge of the produce and shall enter into his register kept for that purpose the number of bags of coffee graded parcel by parcel on the same day, and shall sign against each entry in the register and the Inspector shall counter-sign each such entry in the register immediately after such entries have been made.
 
-5. Stacking
+##### 5. Stacking
 
 The storekeeper shall ensure that the bags of coffee which have been sealed and marked are forthwith stored on wooden platforms or such dunnage as a Produce Officer, an Assistant Produce Officer, a Produce Superintendent or an Inspector may consider suitable and adequate so however that no part of any bag shall come into contact with the floor or a wall of the store.
 
-6. Offences and penalties
+##### 6. Offences and penalties
 
 (1) Any person who-
 
@@ -808,11 +812,11 @@ shall be guilty of an offence.
 
 (3) Any person who commits an offence under paragraph (1) (c) above shall on summary conviction be liable to a fine of N400 or to imprisonment for six months or to both such fine and imprisonment.
 
-### PART II
+#### PART II
 
 Check-tests of coffee at Ports
 
-7. Check-testing of coffee for shipment
+##### 7. Check-testing of coffee for shipment
 
 (1) Where coffee produce inspected, graded, sealed and marked for export by the Produce Inspection Service of any State is delivered at any port for shipment, officers of the Federal Produce Inspection Service shall conduct check-tests on the coffee produce.
 
@@ -834,21 +838,21 @@ Check-tests of coffee at Ports
 
 (7) The Inspector who check-tested and passed such coffee for shipment for export shall ensure that all the bags of such coffee in a parcel or lot are stamped with the letter stamp officially issued to him for that purpose.
 
-8. Rejection of coffee for shipment
+##### 8. Rejection of coffee for shipment
 
 Without prejudice to regulation 7 (3) of these Regulations, where upon final check-test, a lot or parcel of coffee in bags which has already been inspected, graded, sealed and marked for export by the Produce Inspection Service of a State, is found not to be of exportable quality or if evidence of tampering is found, the coffee shall not be passed for export but shall be rejected for shipment for export and a written report of any such rejection shall be made by the Federal Produce Officer to the Head of the Produce Inspection Service of the State from where the coffee was delivered to the port of shipment.
 
-9. Scoop surplus
+##### 9. Scoop surplus
 
 Surplus coffee after check-tests by the Federal Produce Inspectors shall be weighed and a note of the weight of the surplus and the date of the check-test written in ink in the special register provided in the store concerned for this purpose and signed by the store-keeper of the store, and the surplus coffee shall be re-bagged and taken into stock.
 
-10. Destruction of defective, etc., coffee
+##### 10. Destruction of defective, etc., coffee
 
 (1) So soon after the checklist, and whether or not the coffee has been passed for shipment for export, the storekeeper shall ensure that all defective coffee beans and all other extraneous matters removed in the course of inspection and subsequent check-test are taken away from the registered produce store and destroyed at a safe distance from the store.
 
 (2) Any person who contravenes or fails to comply with any of the provisions of this regulation shall be guilty of an offence and shall be liable on summary conviction to a fine of N50 or to imprisonment for three months or to both such fine and imprisonment.
 
-### PART III
+#### PART III
 
 Provisions for pest control in coffee
 
@@ -872,7 +876,7 @@ he shall be ordered by a responsible officer or any officer authorised in that b
 
 (3) Where a person charged with an offence under this regulation contends that he was an authorised person at the time of the offence, the onus shall be on him to prove that he had such an authority.
 
-### PART IV
+#### PART IV
 
 General
 

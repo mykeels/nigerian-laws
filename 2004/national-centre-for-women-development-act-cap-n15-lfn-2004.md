@@ -4,7 +4,7 @@ CAP. N15 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -62,7 +62,7 @@ SECTION
 
 26. Short title.
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Council
 
@@ -74,11 +74,11 @@ An Act to establish the National Centre for Women Development for the general pu
 
 [15th June, 1995] [Commencement.]
 
-### PART I
+## PART I
 
 Establishment and composition, etc., of the National Centre for Women Development and Governing Council
 
-1. Establishment of' the National Centre for Women Development
+### 1. Establishment of' the National Centre for Women Development
 
 (1) There is hereby established a body to be known as the National Centre for Women Development (in this Act referred to as "the Centre").
 
@@ -90,7 +90,7 @@ Establishment and composition, etc., of the National Centre for Women Developmen
 
 (3) The Centre shall be located in the Federal Capital Territory, Abuja and shall not be subject to the direction, control or supervision of any other authority or person in the performance of its functions under this Act other than the President or such other person as he may designate from time to time.
 
-2. Establishment of' the Governing Council of the Centre
+### 2. Establishment of' the Governing Council of the Centre
 
 (1) There is hereby established for the management of the affairs of the Centre, a governing council to be known as the National Centre for Women Development Council (in this Act referred to as "the Council") which shall, subject to this Act, have general control of the Centre.
 
@@ -110,7 +110,7 @@ Establishment and composition, etc., of the National Centre for Women Developmen
 
 (4) The supplementary provisions contained in the Schedule to this Act shall have effect with respect to the proceedings of the Council and other matters mentioned therein.
 
-3. Tenure of office
+### 3. Tenure of office
 
 (1) The members of the Council appointed under section 2 (2) (a) and (b) ofthis Act shall hold office for a period of 4 years in the first instance and may be eligible for reappointment for a further period of 4 years and no more.
 
@@ -118,7 +118,7 @@ Establishment and composition, etc., of the National Centre for Women Developmen
 
 (3) A member of the Council other than an ex-officio member,may resign his appointment by a notice in writing under his hand, addressed to the President and which resignation shall take effect only upon acknowledgement by the President.
 
-4. Cessation of membership
+### 4. Cessation of membership
 
 (1) A member of the Council shall cease to hold office if-
 
@@ -134,11 +134,11 @@ Establishment and composition, etc., of the National Centre for Women Developmen
 
 (3) Where a vacancy occurs in the membership of the Council, it shall be filled by the appointment of a successor to hold office for the remainder of the term of office of his predecessor, so however that the successor shall represent the same interest and shall be appointed by the President.
 
-### PART II
+## PART II
 
-Functions of the Centre, etc.
+### Functions of the Centre, etc.
 
-5. Functions of the Centre
+### 5. Functions of the Centre
 
 (1) The Centre shall primarily be charged with responsibility to stimulate consciousness towards the attainment of higher levels of development and activity for Nigerian women and promote international co-operation for the attainment of this objective.
 
@@ -156,7 +156,7 @@ Functions of the Centre, etc.
 
 (f) liaise with national, regional and international agencies involved in women development programmes.
 
-6. Functions of the Council
+### 6. Functions of the Council
 
 (1) Notwithstanding the provisions of subsection (2) of this section, the Council shall be responsible for-
 
@@ -182,11 +182,11 @@ Functions of the Centre, etc.
 
 (5) Nothing in this section shall preclude the Council from exercising any of the powers delegated pursuant to subsection (4) of this section.
 
-### PART III
+## PART III
 
 Staff of the Centre
 
-7. Appointment of Executive Director, etc.
+### 7. Appointment of Executive Director, etc.
 
 (1) There shall be appointed for the Centre, an Executive Director who shall be appointed by the President.
 
@@ -200,7 +200,7 @@ Staff of the Centre
 
 (3) The Executive Director shall hold office for such period of time as may be determined by the President.
 
-8. The secretary and other staff of the Centre, etc.
+### 8. The secretary and other staff of the Centre, etc.
 
 (1) The Council shall appoint for the Centre an officer to be known as the secretary to the Council who shall perform the functions of keeping the record of proceedings and decisions of the Council and such other functions as the Council may, from time to time, direct.
 
@@ -208,7 +208,7 @@ Staff of the Centre
 
 (3) The terms and conditions of service (including terms and conditions as to remuneration, allowances, pensions, gratuities and other benefits) of the persons employed by the Centre shall be as determined by the Council from time to time.
 
-9. Staff regulations
+### 9. Staff regulations
 
 (1) The Council may, subject to the provisions of this Act, make staff regulations relating generally to the conditions of service of the employees of the Centre and without prejudice to the generality of the foregoing, such regulations may provide for-
 
@@ -220,13 +220,13 @@ and until such regulations are made, any instrument relating to the conditions o
 
 (2) Staff regulations made under subsection (1) of this section shall not have effect until approved by the President and when so approved they need not be published in the Gazette but the Council shall cause them to be brought to the notice of all affected persons in such manner as it may, from time to time, determine.
 
-10. Pensions
+### 10. Pensions
 
 (1) It is hereby declared that service in the Centre shall be public service for the purposes of the Pensions Act and, accordingly, officers and other persons employed in the Centre shall, in respect of their service in the Centre, be entitled to pension, gratuities and other retirement benefits as are prescribed thereunder, so however that nothing in this Act shall prevent the appointment of a person to any office on terms which preclude the grant of a pension or gratuity in respect of that office.
 
 (2) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by a Minister or other authority of the Government of the Federation (not being the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Council and not by any other person or authority.
 
-### PART IV
+## PART IV
 
 Financial provisions
 
@@ -292,7 +292,7 @@ The Council shall, notwithstanding the provisions of section 19 of this Act and 
 
 The Council shall not later than three months before the end of each year submit to the President a report on the activities and the administration of the Council in relation to the Centre during the immediately preceding year and shall include in such reports the auditor's report thereon.
 
-### PART V
+## PART V
 
 Supplemental
 
@@ -302,11 +302,11 @@ Supplemental
 
 (2) The Council shall prescribe the fees payable by organisations and persons elected as associate members of the Centre.
 
-21. Transitional provisions relating to the Maryam Babangida Centre for Women Development
+### 21. Transitional provisions relating to the Maryam Babangida Centre for Women Development
 
 All assets, funds, resources and other movable or immovable property which immediately before the commencement of this Act, were vested in the body known and referred to as the Maryam Babangida Centre for Women Development (in this Part of this Act referred to as "the Centre existing before the commencement of this Act") shall by virtue of this Act and without further assurance, be vested in the Centre established by this Act.
 
-22. Savingsand transfer of liabilities, staff, etc.
+### 22. Savingsand transfer of liabilities, staff, etc.
 
 (1) Accordingly, the functions, rights, interests, obligations and liabilities of the Centre existing before the commencement of this Act under any contract or instrument, or in law or in equity apart from any contract or instrument shall by virtue of this Act, be deemed to have been assigned to and vested in the Centre established by this Act.
 
@@ -318,15 +318,15 @@ All assets, funds, resources and other movable or immovable property which immed
 
 (5) Any person who immediately before the coming into force of this Act is the holder of any office in the Centre existing before the commencement of this Act shall, on the commencement of this Act, continue in office and be deemed to have been appointed to his office by the Centre established by this Act.
 
-23. Power of the President to give directives
+### 23. Power of the President to give directives
 
 Subject to the provisions of this Act, the President may give to the Council such directives of a general nature with regard to the exercise by the Council of its functions under this Act and it shall be the duty of the Council to comply with the directives.
 
-24. Regulations
+### 24. Regulations
 
 The President may make such regulations as he deems to be necessary or expedient for giving full effect to the provisions of this Act.
 
-25. Interpretation
+### 25. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -338,7 +338,7 @@ In this Act, unless the context otherwise requires-
 
 "Secretary" means the secretary to the Council appointed under section 8 of this Act.
 
-26. Short title
+### 26. Short title
 
 This Act may be cited as the National Centre for Women Development Act.
 
@@ -376,7 +376,9 @@ Miscellaneous
 
 5. The validity of any proceeding of the Council or of a committee thereof shall not be adversely affected by any vacancy in the membership of the Council or committee, or by any defect in the appointment of a member of the Council or of a committee, or by reason that a person not entitled to do so took part in the proceedings of the Council or committee.
 
-SUBSIDIARY LEGISLATION No Subsidiary Legislation
+## Subsidiary Legislation
+
+No Subsidiary Legislation
 
 ## Reference
 

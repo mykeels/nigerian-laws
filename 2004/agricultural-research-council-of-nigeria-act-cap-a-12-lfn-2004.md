@@ -6,7 +6,7 @@ CAP. A12 L.F.N. 2004
 
 ARRANGEMENT OF PARTS AND SECTIONS
 
-### Part/Sections
+## Part/Sections
 
 ### Part/Sections
 
@@ -34,9 +34,9 @@ VI/15-20
 
 Miscellaneous Provisions
 
-FIRST SCHEDULE
+## First Schedule
 
-SECOND SCHEDULE
+## Second Schedule
 
 CITATION
 
@@ -44,7 +44,7 @@ An Act to establish the Agricultural Research Council of Nigeria and to provide 
 
 COMMENCEMENT: 26th May, 1999
 
-### PART I: Establishment, etc., of the Agricultural Research Council of Nigeria
+### PART I : Establishment, etc., of the Agricultural Research Council of Nigeria
 
 1. There is hereby established a body to be known as the Agricultural Research Council of Nigeria (in this Act referred to as "the Council") which under that name shall be a body corporate with perpetual succession and a common seal, and may sue or be sued in its corporate name.
 
@@ -92,7 +92,7 @@ Remuneration and allowances
 
 4. The members of the Board shall be paid such remunerations and allowances as the Federal Government may, from time to time, determine for the chairmen and members of statutory boards generally.
 
-### PART II: Functions
+### PART II : Functions
 
 Functions of the Council
 
@@ -118,7 +118,7 @@ Functions of the Council
 
 (j) carry out such activities as may, in the opinion of the Council, further the advancement of research, training and extension in the agricultural sciences.
 
-### PART III: Staff of the Council
+### PART III : Staff of the Council
 
 Executive Secretary and other staff of the Council
 
@@ -166,7 +166,7 @@ Application of Pensions Act
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable there under by a Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 of the Act, is hereby vested in and shall be exercisable by the Council and not by any other person or authority.
 
-### PART IV: Financial and related Provisions
+### PART IV : Financial and related Provisions
 
 Establishment of the National Agricultural Research and Extension Endowment Fund
 
@@ -222,7 +222,7 @@ Annual report
 
 13. The Council shall, not later than six months immediately following the end of a year, submit to the Minister a report on the activities and the administration of the Council and the research institutes under its administration during the immediately preceding year and shall include in the report the audited accounts of the Council and the auditor's report on the accounts.
 
-### PART V: Establishment of Research Institutes
+### PART V : Establishment of Research Institutes
 
 Power of the Minister to establish research institutes
 
@@ -240,7 +240,7 @@ Power of the Minister to establish research institutes
 
 (e) a suitable association or other forms of relationship of the institute with any university or institution of higher learning in Nigeria.
 
-### PART VI: Miscellaneous Provisions
+### PART VI : Miscellaneous Provisions
 
 Offices and premises
 
@@ -288,9 +288,11 @@ Short title
 
 20. This Act may be cited as the Agricultural Research Council of Nigeria Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 2 (2).]
+## First Schedule
+
+[Section 2 (2).]
 
 Supplementary Provisions relating to the Board, etc.
 
@@ -398,7 +400,7 @@ Power to borrow money
 
 9. Each Institute may borrow or lend money only with the approval of the Council.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. N30 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART 1 - Establishment of the National Drug Law Enforcement Agency, etc
 
@@ -122,15 +122,15 @@ ARRANGEMENT OF SECTIONS
 
 53. Short title
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary provisions relating to the agency
 
 Second schedule
 
-Third Schedule
+### Third Schedule
 
 Assets Declaration Form
 
@@ -140,7 +140,7 @@ An Act to establish the National Drug Law Enforcement Agency to enforce laws aga
 
 [29th December, 1989] [Commencement]
 
-### PART 1. – Establishment of the National Drug Law Enforcement Agency, etc.
+## PART 1. – Establishment of the National Drug Law Enforcement Agency, etc.
 
 1. There is hereby established a body to be known as the National Drug Law Enforcement Agency (hereafter in this Act referred to as “the Agency”).
 
@@ -646,7 +646,7 @@ importation or exportation of any narcotic drug or psychotropic substance shall 
 
 (3) Property taken or detained under this section shall be deemed to be in the custody of the Agency, subject only to orders of a Tribunal.
 
-### Part III. –
+## Part III . –
 
 Forfeiture of Assets of Persons Arrested for Offences under this Act.
 
@@ -726,7 +726,7 @@ Provided that property may still be attached where an acquittal is merely given 
 
 34. The Agency may seek the authority of the President, Commander-in-Chief of the Armed Forces to conduct investigation on any person whose life-style appears to the Agency to be beyond his source of income and the provisions of this Act, including declaration of assets and forfeiture of assets and properties, shall apply to such person as if he were a person committing an offence under this Act.
 
-### Part IV. –
+## Part IV . –
 
 Application of Certain Enactments
 
@@ -758,7 +758,7 @@ Application of Certain Enactments
 
 (h) information about the proceeds of property derived from the commission of such offence.
 
-### Part V. –
+## Part V . –
 
 Miscellaneous and Supplemental Provisions
 
@@ -854,7 +854,7 @@ Drugs or Psychotropic Substances 1971.
 
 45. This Act may be cited as the National Drug Law Enforcement Agency Act.
 
-FIRST SCHEDULE
+## First Schedule
 
 Section 2(4)
 
@@ -902,7 +902,7 @@ interest in any contract or arrangement entered into or proposed to be
 
 considered by the Agency or committee shall forthwith disclose his interest to the Agency or committee and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Section 3 (p) (iii) and 11(1)(e)(h)
 

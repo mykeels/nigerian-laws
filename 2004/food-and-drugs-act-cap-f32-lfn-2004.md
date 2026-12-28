@@ -4,7 +4,7 @@ CAP. F32 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Food, drugs, cosmetics and devices
 
@@ -62,25 +62,25 @@ General
 
 22. Short title.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Diseases, etc., referred to in section 2
 
-SECOND SCHEDULE
+### Second Schedule
 
 Drugs referred to in section 3
 
-THIRD SCHEDULE
+### Third Schedule
 
 Publications referred to in section 5
 
-FOURTH SCHEDULE
+### Fourth Schedule
 
 Drugs referred to in section 7 (1 )
 
-FIFTH SCHEDULE
+### Fifth Schedule
 
 Drugs referred to in section 7 (2)
 
@@ -92,7 +92,7 @@ An Act to make provision for the regulation of the manufacture, sale and adverti
 
 Food, drugs, cosmetics and devices
 
-1. Prohibition of sale of certain food, drugs, cosmetic and devices
+## 1. Prohibition of sale of certain food, drugs, cosmetic and devices
 
 (1) No person shall sell, import, manufacture or store any article of food which-
 
@@ -140,7 +140,7 @@ Food, drugs, cosmetics and devices
 
 3. Prohibition of importation, exportation, distribution, etc., of specified drugs except as authorised by regulations, no person shall import into Nigeria or export therefrom, manufacture, sell, distribute or cause to be distributed (whether as samples or otherwise) any of the drugs specified in the Second Schedule to this Act.
 
-4. Power of Minister to obtain particulars in respect of certain substances
+## 4. Power of Minister to obtain particulars in respect of certain substances
 
 (1) Where any person carries on any business in the course of which any substance-
 
@@ -168,7 +168,7 @@ Food, drugs, cosmetics and devices
 
 (c) for the purposes of any proceedings under this Act.
 
-5. Prohibition of various misleading practices
+## 5. Prohibition of various misleading practices
 
 No person shall-
 
@@ -186,11 +186,11 @@ No person shall-
 
 (ii) sell that drug as complying with some other standard unless the drug complies with the professed standard under which it is sold.
 
-6. Manufacture, etc., of food, etc., under un-sanitary conditions
+## 6. Manufacture, etc., of food, etc., under un-sanitary conditions
 
 No person shall under unsanitary conditions manufacture, prepare, preserve, package or store for the purpose of selling, any food, drug or cosmetic.
 
-7. Minister's certificate for manufacture, etc., of drugs specified in the Fourth or Fifth Schedule
+## 7. Minister's certificate for manufacture, etc., of drugs specified in the Fourth or Fifth Schedule
 
 (1) No person shall manufacture for sale any drug specified in the Fourth Schedule to this Act without first obtaining, in accordance with the regulations, a certificate of the Minister to the effect that premises in which the drug intended to be manufacture and the process and conditions by and under which the manufacture is to be carried on are in the opinion of the Minister suitable for ensuring that the drug will be safe for use.
 
@@ -204,7 +204,7 @@ No person shall under unsanitary conditions manufacture, prepare, preserve, pack
 
 [Fourth or Fifth Schedule.]
 
-8. Declaration by manufacturer
+## 8. Declaration by manufacturer
 
 (1) The Minister or any person authorised by him in that behalf may order the manufacture of any article of food, drug, cosmetic or device to furnish a declaration in the prescribed form that the article in question was manufactured in accordance with the provisions of this Act and the regulations, and it shall be the duty of the manufacturer to comply with the requirements of the order.
 
@@ -216,7 +216,7 @@ No person shall under unsanitary conditions manufacture, prepare, preserve, pack
 
 (3) Notwithstanding anything contained in the foregoing provisions of this section, the Minister may by regulations provide that any such article as is mentioned in subsection (2) of this section shall be imported into Nigeria unless it was manufactured in accordance with any standards that may be specified in the regulations.
 
-9. Designation of inspecting officers and analysts
+## 9. Designation of inspecting officers and analysts
 
 (1) The Minister may, on the recommendation of the Food and Drugs Advisory Council, and subject to the provisions of this section, designate-
 
@@ -242,7 +242,7 @@ No person shall under unsanitary conditions manufacture, prepare, preserve, pack
 
 (c) has had not less than five years' continuous post-qualification experience in the analysis of drugs in an approved laboratory.
 
-10. Powers of inspecting officers
+## 10. Powers of inspecting officers
 
 (1) An inspecting officer may, in the course of his duty, at any reasonable time and on production of his certificate of designation if so required-
 
@@ -274,11 +274,11 @@ No person shall under unsanitary conditions manufacture, prepare, preserve, pack
 
 (6) In this section, "animals" includes birds and fishes.
 
-11. False statement
+## 11. False statement
 
 No person shall wilfully make or insert any false statement in any certificate or other document required by this Act or the regulations to be issued, made or furnished.
 
-12. Obstruction of inspecting officers
+## 12. Obstruction of inspecting officers
 
 No person shall-
 
@@ -290,7 +290,7 @@ No person shall-
 
 [1999 No. 21.]
 
-13. Power of inspecting officers on importation of food, etc.
+## 13. Power of inspecting officers on importation of food, etc.
 
 (1) An inspecting officer shall have the right to examine any customs entries of any food, drug or cosmetic imported for use in Nigeria and for the purposes of analysis or examination thereof to take samples of any such food, drug, or cosmetic while still in any customs shed or government warehouse in Nigeria.
 
@@ -298,9 +298,9 @@ No person shall-
 
 (3) Where, in the course of his duties under this Act or the regulations an inspecting officer takes a sample of any food, drug or cosmetic for the purposes of analysis, he shall, in the presence of the owner or importer or any person in apparent control of the food, drug or cosmetic, seal the article in triplicate, one copy of which shall be sent to the analyst, the second retained by him and the third delivered to the owner, importer, or person in apparent control, as the case may be.
 
-Forfeiture
+## Forfeiture
 
-14. Forfeiture
+## 14. Forfeiture
 
 (1) Where the owner of an article seized under this Act consents to the forfeiture thereof the article shall thereupon be forfeited to the Minister.
 
@@ -312,7 +312,7 @@ Forfeiture
 
 Advisory Council
 
-15. Food and Drugs Advisory Council
+## 15. Food and Drugs Advisory Council
 
 (1) The Minister may set up a Council to be known as the Food and Drugs Advisory Council, to assist and advise him in the preparation and review of regulations for carrying out the purposes and provisions of this Act and with respect to any other matters connected with this Act.
 
@@ -326,9 +326,9 @@ Advisory Council
 
 (c) as representing the interests of consumers or users thereof.
 
-Regulations
+## Regulations
 
-16. Regulations
+## 16. Regulations
 
 (1) The Minister may make regulations for carrying out the purposes and provisions of this Act and with respect to any other matter connected with this Act.
 
@@ -380,7 +380,7 @@ Regulations
 
 Penalties and legal proceedings
 
-17. Penalties
+## 17. Penalties
 
 (1) Any person who contravenes any of the provisions of this Act or the regulations made under it or fails to comply with any requirement imposed on him by a notice under subsection (1) of section 4 of this Act shall be guilty of an offence and liable on conviction to a fine of not less than fifty thousand naira or imprisonment for a term not exceeding two years or to both such fine and imprisonment.
 
@@ -388,13 +388,13 @@ Penalties and legal proceedings
 
 (2) Where an offence under this section committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly.
 
-18. Trial of offences
+## 18. Trial of offences
 
 The Federal High Court shall have exclusive jurisdiction to try offences under this Act.
 
 [1999 No. 62.]
 
-19. Defence in proceedings for sale of food, etc.
+## 19. Defence in proceedings for sale of food, etc.
 
 (1) Subject to subsection (2) of this section, it shall be a defence in any proceedings for an offence consisting of the sale of any article in contravention of this Act or the regulations to prove-
 
@@ -404,7 +404,7 @@ The Federal High Court shall have exclusive jurisdiction to try offences under t
 
 (2) A person charged with an offence under this Act shall not be entitled to avail himself of the provisions of subsection (1) of this section unless he has given notice of this intention to do so at least ten days before the date of the trial and has at the same time disclosed to the prosecution the name of the person from whom he bought the article in question and the date of the purchase thereof.
 
-20. Certificates and presumptions
+## 20. Certificates and presumptions
 
 (1) In any proceedings under this Act or the regulations the production of a certificate purporting to be signed by an analyst shall be prima facie evidence of the matters stated therein; but the party against whom the certificate is produced may require the attendance of the analyst for the purpose of cross-examination.
 
@@ -416,7 +416,7 @@ The Federal High Court shall have exclusive jurisdiction to try offences under t
 
 General
 
-21. Interpretation
+## 21. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -468,9 +468,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the Food and Drugs Act.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 Diseases, etc., referred to in section 2
 
@@ -608,7 +608,7 @@ Yaws
 
 Yellow fever.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Drugs referred to in section 3
 
@@ -760,7 +760,7 @@ CAFFEINE
 
 EPHEDRIN AND ITS SALT
 
-THIRD SCHEDULE
+## Third Schedule
 
 Publications referred to in section 5
 
@@ -768,7 +768,7 @@ Pharmacopoeia Internationalis
 
 Any other pharmacopoeia published under the authority of a recognised medical or pharmaceutical council of any country.
 
-FOURTH SCHEDULE
+## Fourth Schedule
 
 Drugs referred to in section 7 (1)
 
@@ -788,7 +788,7 @@ Sera and drugs analogous thereto, for parenteral use
 
 Antibiotics for parenteral use.
 
-FIFTH SCHEDULE
+## Fifth Schedule
 
 Drugs referred to in section 7 (2)
 
@@ -806,7 +806,7 @@ Sulpharsphenamine.
 
 FOOD AND DRUGS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

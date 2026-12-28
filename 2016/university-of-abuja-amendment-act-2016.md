@@ -2,11 +2,11 @@
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act amends the University of Abuja Act, Cap. U2, Laws of the Federation of Nigeria, 2004 by correcting the marginal note to section 3 to confine the exercise of powers to only the University of Abuja.
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 Section:
 

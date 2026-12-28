@@ -4,7 +4,7 @@ CAP. W1 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Industrial wages boards
 
@@ -70,7 +70,7 @@ Miscellaneous and supplemental
 
 28. Short title.
 
-SCHEDULES
+### Schedules
 
 First Schedule Composition, etc., or certain bodies established pursuant to Section 24
 
@@ -92,7 +92,7 @@ industries.
 
 Industrial Wages Boards
 
-1. Establishment of industrial wages boards
+## 1. Establishment of industrial wages boards
 
 (1) The Minister may by order direct that an industrial wages board be established to perform, in relation to the workers described in the order and their employers, the functions specified in the subsequent provisions of this Act, if he is of the opinion that wages are unreasonably low or that no adequate machinery exists for the effective regulation of wages or other conditions of employment of those workers:
 
@@ -100,7 +100,7 @@ Provided that no such order shall be made in respect of local government workers
 
 (2) The Minister shall, in any order establishing an industrial wages board under this section, determine the area with respect to which the board may exercise any of its powers and perform any of its duties.
 
-2. Exercise of powers in the States
+## 2. Exercise of powers in the States
 
 (1) If and so long as no order by the Minister subsists under section 1 the appropriate authority in a State may, after consultation with the Minister, make an order within the State to the like extent and subject to the same conditions as an order of the Minister under that section, and the appropriate authority may make such an order in respect of local government workers in the State.
 
@@ -110,11 +110,11 @@ Provided that no such order shall be made in respect of local government workers
 
 (4) Where the appropriate authority in a State is enabled to exercise powers under this section, the expressions “Minister” and “Federal Gazette” in sections 3 to 15 of this Act shall be construed as references to the appropriate authority and the State Gazette, respectively.
 
-3. References to commission of inquiry
+## 3. References to commission of inquiry
 
 Without prejudice to section 1 of this Act, the Minister, if he is of the opinion that wages are unreasonably low or that no adequate machinery exists for the effective regulation of wages or other conditions of employment of any workers, may refer to a commission of inquiry the question whether an industrial wages board should be established with respect to any of those workers and their employers.
 
-4. Procedure of commission of inquiry
+## 4. Procedure of commission of inquiry
 
 (1) Where the Minister refers to a commission of inquiry under section 3 of this Act the question whether an industrial wages board should be established, and the commission is of opinion with respect to the workers with whom it is concerned—
 
@@ -134,7 +134,7 @@ Without prejudice to section 1 of this Act, the Minister, if he is of the opinio
 
 (4) Where the Minister receives an industrial wages board recommendation, he may, subject to this Act, if he thinks fit, make an industrial wages board order giving effect to the recommendation.
 
-5. Making of industrial wages board order
+## 5. Making of industrial wages board order
 
 (1) The Minister shall, before making any industrial wages board order, whether under section 4 of this Act or not, publish a notice in the Federal Gazette of his intention to make the order.
 
@@ -158,11 +158,11 @@ Without prejudice to section 1 of this Act, the Minister, if he is of the opinio
 
 (6) Where the Minister makes an industrial wages board order, he shall publish it (and the report of any commission of inquiry relating to the order) in the Federal Gazette, and the order shall come into operation on the date on which it is so published or on such later date as may be specified therein.
 
-6. Abolition of industrial wages board
+## 6. Abolition of industrial wages board
 
 If at any time the Minister considers that the wages or other conditions of employment of workers to whom an industrial wages board order relates or the machinery for the regulation of those wages or conditions have been so altered as to render the industrial wages board unnecessary, he may by order abolish the industrial wages board in question; and section 5 of this Act shall apply in relation to any such order as it applies in relation to industrial wages board orders.
 
-7. General provisions as to commissions of inquiry
+## 7. General provisions as to commissions of inquiry
 
 (1) Where any question or other matter is referred under section 3 of this Act to a commission of inquiry, the commission shall—
 
@@ -174,7 +174,7 @@ If at any time the Minister considers that the wages or other conditions of empl
 
 (2) Where the Minister receives any report from a commission of inquiry he may, if he thinks fit, refer the report back to the commission, and the commission shall thereupon reconsider it having regard to any observations made by the Minister and shall make a further report; and the like proceeding may take place on receipt of any further report from the commission in the same manner.
 
-8. Wages
+## 8. Wages
 
 (1) Subject to this section, any industrial wages board may recommend the wages to be paid by the employers to their workers described in the order establishing the said industrial wages board.
 
@@ -188,7 +188,7 @@ If at any time the Minister considers that the wages or other conditions of empl
 
 (4) Where it is proposed to recommend the cancellation or variation of wages fixed under section 10 of this Act, the provisions of this section as to notice shall apply in the same manner as they apply where it is proposed to recommend the said wages.
 
-9. Conditions of employment other than wages
+## 9. Conditions of employment other than wages
 
 (1) An industrial wages board may, if the Minister has given his permission for the board to consider the making of a recommendation for a condition or conditions of employment other than wages, either generally or for any particular work, make such a recommendation for the workers to whom the said industrial wages board refers.
 
@@ -202,7 +202,7 @@ If at any time the Minister considers that the wages or other conditions of empl
 
 (4) Where it is proposed to recommend the cancellation or variation of a condition fixed under section 10 of this Act, the provisions of this section as to notice shall apply in the same manner as they apply where it is proposed to recommend the said condition.
 
-10. Provisions as to orders fixing wages and other conditions
+## 10. Provisions as to orders fixing wages and other conditions
 
 (1) Where an industrial wages board has recommended any wages or any other condition of employment, or the cancellation or variation of any such wages or condition fixed under subsection (2) of this section, the board shall forthwith send notification thereof to the Minister; and the notification may include a statement of the date from which the board recommends that the wages or condition, or the cancellation or variation, as the case may be, shall become effective.
 
@@ -220,11 +220,11 @@ Provided that—
 
 (4) Wages and conditions fixed under this section are hereafter in this Act referred to as “statutory minimum wages” or “statutory minimum conditions”.
 
-11. Saving as to rights under other laws
+## 11. Saving as to rights under other laws
 
 No order made under section 10 of this Act shall have effect so as to prejudice any rights touching conditions of employment, holidays or wages conferred upon any worker by or under any other enactment or other written law.
 
-12. Employers’ obligations in respect of orders fixing statutory minimum wages or other conditions
+## 12. Employers’ obligations in respect of orders fixing statutory minimum wages or other conditions
 
 (1) Where any statutory minimum wages have become effective under section 10 of this Act, an employer shall, in cases to which the statutory minimum wages are applicable, pay to the worker wages not less than the statutory minimum wages, clear of all deductions (except any deductions required by law or deductions in respect of contributions to provident or pension funds or schemes agreed to by the workers and approved by the Governor of the appropriate State);and, if the employer fails to do so, he shall be guilty of an offence and on conviction shall be liable to a fine not exceeding N200 and in the case of a continuing offence to a fine not exceeding N50 for each day or period during which the offence continues.
 
@@ -238,17 +238,17 @@ No order made under section 10 of this Act shall have effect so as to prejudice 
 
 (6) Any agreement for the payment of wages or the application of any other condition of employment in contravention of the provisions of this section shall be void.
 
-13. Permit of exemption for workers affected by infirmity or physical injury
+## 13. Permit of exemption for workers affected by infirmity or physical injury
 
 (1) If the Minister is satisfied that any worker employed, or desiring to be employed, in an occupation to which statutory minimum wages are applicable is affected by any infirmity or physical injury which renders him incapable of earning the statutory minimum wages, the Minister may, if he thinks fit, grant to the worker (subject to such conditions, if any, as he may impose) a permit exempting the worker from the provisions of this Act relating to the payment of wages less than the statutory minimum wages; and, while the permit is in force and any conditions imposed thereon are complied with, the employer shall not be guilty of an offence if he pays to the worker less wages than the statutory minimum wages.
 
 (2) A permit granted under this section may be so granted as to have effect from the date on which the application therefore was made to the Minister, and may be suspended or revoked at any time by the Minister.
 
-14. Duties of industrial wages board in relation to references by the Minister
+## 14. Duties of industrial wages board in relation to references by the Minister
 
 Any industrial wages board shall consider, as occasion requires, any matter referred to it by the Minister with reference to the conditions of employment of the workers in respect of whom and in respect of whose employers the board has been appointed, and shall make a report thereon to the Minister.
 
-15. Employer to keep records
+## 15. Employer to keep records
 
 It shall be the duty of every employer of workers in respect of whom an industrial wages board has been made or a notice has been published under section 5 (1) of this Act—
 
@@ -260,9 +260,9 @@ It shall be the duty of every employer of workers in respect of whom an industri
 
 (ii) such abstract from every such notice or order as the Minister may approve, and, if he fails to do so, he shall be guilty of an offence and on conviction shall be liable to a fine not exceeding N100 and to a daily penalty not exceeding N10.
 
-National Wages Board and Area Minimum Wages Committees
+## National Wages Board and Area Minimum Wages Committees
 
-16. National Wages Board and Area Minimum Wages Committees
+## 16. National Wages Board and Area Minimum Wages Committees
 
 (1) The Minister may by order establish for the Federation, a Board to be known as the National Wages Board (referred to in this section and in section 17 of this Act, as “the Board”), and the Minister may, after prior consultation with the appropriate authority, set up an area minimum wages committee for the State.
 
@@ -292,7 +292,7 @@ National Wages Board and Area Minimum Wages Committees
 
 (d) to determine urban and rural sub-areas in its area.
 
-17. Minimum wage recommendations
+## 17. Minimum wage recommendations
 
 (1) In the execution of its functions under section 16 (2) (d) of this Act, the Board may recommend minimum wages to be paid by employers to workers in any specified area; and any such recommendation may include a further recommendation to cancel or vary any wages fixed under section 10 of this Act.
 
@@ -304,7 +304,7 @@ National Wages Board and Area Minimum Wages Committees
 
 Joint Industrial Councils
 
-18. Establishment of joint Industrial Councils
+## 18. Establishment of joint Industrial Councils
 
 (1) Employers and workers in an industry may establish a joint industrial council (referred to in this section and section 19 of this Act as “a Council”) for the purpose of negotiating and reaching agreements relating to such matters as are considered by those employers and workers to be matters for negotiating.
 
@@ -312,7 +312,7 @@ Joint Industrial Councils
 
 (3) Where a Council has agreed on any matter concerning wages or conditions of employment for any specified workers or groups of workers in an industry, it shall register the agreement with the Minister for his information; and the Minister may by an order declare that the provisions of any agreement or part thereof in pursuance of this subsection shall be binding on the workers to whom they relate, and that effect shall be given to them, accordingly.
 
-19. Extension of agreements
+## 19. Extension of agreements
 
 (1) A Council may apply to the Minister to have the terms of any such agreement as is mentioned in section 18 (3) of this Act extended to cover other employers and workers within the industry to which the agreement relates.
 
@@ -340,7 +340,7 @@ Joint Industrial Councils
 
 (6) Wages or conditions of employment fixed by an order made under this section shall have effect as if they were statutory minimum wages or, as the case may be, statutory minimum conditions fixed under section 10of this Act.
 
-20. Exemption of marginal employers
+## 20. Exemption of marginal employers
 
 (1) An employer affected by an order made under section 19 of this Act, may appeal in writing to the Minister for a permit of exemption from the order; and on receipt of such an appeal the Minister may reject it or refer it to any person or persons appointed by himself for investigation.
 
@@ -354,7 +354,7 @@ Joint Industrial Councils
 
 Miscellaneous and supplemental
 
-21. Officers and their powers
+## 21. Officers and their powers
 
 (1) The Minister may appoint any public officer to act for the purposes of this Act; and every authorised labour officer within the meaning of the Labour Act shall be deemed to have been so appointed.
 
@@ -384,7 +384,7 @@ Attorney-General means Attorney-General of the Federation or, as appropriate, At
 
 Provided that the existence of such a delegation shall not prevent the continued exercise of the power by the Minister.
 
-22. Offences by agent, etc.
+## 22. Offences by agent, etc.
 
 (1) Where an offence for which an employer is by virtue of this Act liable to penalty has in fact been committed by some agent of the employer or by some other person, that agent or other person shall be liable to be proceeded against for the offence in the same manner as if he were the employer, and either together with or before or after the conviction of the employer, and shall be liable on conviction to the same penalty as that to which the employer is liable.
 
@@ -398,7 +398,7 @@ Provided that the existence of such a delegation shall not prevent the continued
 
 (4) Where it appears to an appointed officer that an offence has been committed in respect of which proceedings might be taken under this Act against an employer, and the officer is reasonably satisfied that the offence of which complaint is made was due to an act or default of some other person and that the employer could establish a defence under subsection (2) of this section, the officer may cause proceedings to be taken against that other person without first causing proceedings to be taken against the employer, and in any such proceedings the defendant may be charged with, and on proof that the offence was due to his act or default, be convicted for the offence for which the employer might have been charged.
 
-23. Offences and penalties
+## 23. Offences and penalties
 
 Any person who—
 
@@ -416,7 +416,7 @@ Any person who—
 
 (g) fails to comply with an order given under section 21 (3) (d) of this Act, shall be guilty of an offence and shall be liable on conviction to a fine not exceeding N200 or to imprisonment for a period not exceeding three months, or to both.
 
-24. General provisions for certain bodies established in pursuance of this Act
+## 24. General provisions for certain bodies established in pursuance of this Act
 
 (1) Any person or persons appointed under section 20 (1) of this Act, as an industrial wages board, a commission of inquiry, the National Wages Board or an area minimum wages committee, is a relevant body for the purposes of this section.
 
@@ -446,7 +446,7 @@ Any person who—
 
 (8) It shall be the responsibility of the Federal Government to provide the funds needed for payment under section 20 (5) or the First Schedule to this Act.
 
-25. Regulations
+## 25. Regulations
 
 The Minister may make regulations—
 
@@ -456,7 +456,7 @@ The Minister may make regulations—
 
 (c) prescribing any matter of a procedural or administrative nature which in his opinion is necessary or expedient to facilitate the proper operation of this Act.
 
-26. Repeal, and transitional and saving provisions
+## 26. Repeal, and transitional and saving provisions
 
 (1) The Wages Boards Act is hereby repealed.
 
@@ -466,7 +466,7 @@ The Minister may make regulations—
 
 [Second Schedule.]
 
-27. Interpretation
+## 27. Interpretation
 
 (1) In this Act, unless the context otherwise requires—
 
@@ -484,13 +484,13 @@ The Minister may make regulations—
 
 (2) Section 90 of the Labour Act shall apply for the interpretation of this Act as it applies for the interpretation of the said Labour Act.
 
-28. Short title
+## 28. Short title
 
 This Act may be cited as the Wages Boards and Industrial Councils Act.
 
-Schedules
+## Schedules
 
-First Schedule
+## First Schedule
 
 COMPOSITION, ETC., OF BODIES ESTABLISHED PURSUANT TO SECTION 24
 
@@ -590,7 +590,7 @@ Interpretation
 
 (b) in the opinion of the Minister, independent of the representatives of the employers and workers in the relevant industry in as much as he is detached from and has no interest in the industry or in the issues in question.
 
-Second Schedule
+## Second Schedule
 
 TRANSITIONAL AND SAVING PROVISIONS
 

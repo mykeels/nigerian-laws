@@ -4,63 +4,37 @@ CAP. F35 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-1.
+1. Short title.
 
-Short title.
+2. Interpretation.
 
-2.
+### Part 1 : Registration of Foreign Judgments
 
-Interpretation.
+3. Power to extend Part I of Act to countries giving reciprocal treatment
 
-### Part 1: Registration of Foreign Judgments
+4. Registration and application of judgments for enforcement in foreign countries.
 
-3.
+5. Rules of court.
 
-Power to extend Part I of Act to countries giving reciprocal treatment
+6. Cases in which registered judgments must or may be set aside.
 
-4.
+7. Power of registering court on application to set aside registration.
 
-Registration and application of judgments for enforcement in foreign countries.
+8. Foreign judgments which can be registered not to be enforceable otherwise.
 
-5.
+9. Application of Part I of Act to Her Majesty’s dominions other than Nigeria
 
-Rules of court.
+10. Provisions respecting certain existing judgments.
 
-6.
+### Part II : Miscellaneous
 
-Cases in which registered judgments must or may be set aside.
+11. General effect of certain foreign judgments.
 
-7.
+12. Power to make foreign judgments unenforceable in Nigeria if no reciprocity.
 
-Power of registering court on application to set aside registration.
-
-8.
-
-Foreign judgments which can be registered not to be enforceable otherwise.
-
-9.
-
-Application of Part I of Act to Her Majesty’s dominions other than Nigeria
-
-10.
-
-Provisions respecting certain existing judgments.
-
-### Part II: Miscellaneous
-
-11.
-
-General effect of certain foreign judgments.
-
-12.
-
-Power to make foreign judgments unenforceable in Nigeria if no reciprocity.
-
-13.
-
-Issue of certificates of judgments obtained in Nigeria.
+13. Issue of certificates of judgments obtained in Nigeria.
 
 Foreign Judgments (Reciprocal Enforcement) Act
 
@@ -100,7 +74,7 @@ An Act to make provision for the enforcement of judgments in Nigeria given in fo
 
 (2) For the purposes of this Act, the expression “action in personam” shall not be deemed to include any matrimonial cause or any proceedings in connection with any of the following matters, that is to say, matrimonial matters, administration of the estates of deceased persons, bankruptcy, winding up of companies, lunacy, or guardianship of infants.
 
-### Part I
+## Part I
 
 Registration of foreign judgments
 
@@ -230,7 +204,7 @@ Provided that execution shall not issue on the judgment so long as, under this P
 
 (b) any judgment registered under the Reciprocal Enforcement of Judgments Ordinance at the time of the coming into operation of an order made under section 3 of this Act in respect of the foreign country where judgment was given shall be treated as if registered under this Act and compliance with the rules applicable to the former Act shall satisfy the requirements of rules made under this Act.
 
-### Part II
+## Part II
 
 Miscellaneous
 

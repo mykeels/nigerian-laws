@@ -4,7 +4,7 @@ CAP. Q1 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 Quantity Surveyors Registration Board of Nigeria
 
@@ -76,7 +76,7 @@ An Act to establish the Quantity Surveyors' Registration Board of Nigeria and to
 
 Quantity Surveyors Registration Board of Nigeria
 
-1. Establishment of quantity Surveyors Registration Board of Nigeria, etc.
+## 1. Establishment of quantity Surveyors Registration Board of Nigeria, etc.
 
 There is hereby established a body to be known as the Quantity Surveyors Registration Board of Nigeria (in this Act referred to as "the Board") which shall be a body corporate by
 
@@ -92,7 +92,7 @@ the name aforesaid and be charged with the general duty of--
 
 (e) performing such other functions that may be conferred on the Board by this Act.
 
-2. Compositionof the Board
+## 2. Compositionof the Board
 
 (1) Subject to the provisions of this Act, the Board shall consist of the following members, that is-
 
@@ -108,13 +108,13 @@ the name aforesaid and be charged with the general duty of--
 
 [First Schedule.]
 
-3. Financial provisions
+## 3. Financial provisions
 
 (1) The Board shall prepare and submit to the Minister not later than 30 June of the year in which this Act comes into force (so however that for that year the Minister may if he considers it necessary extend the period) and of each subsequent year estimate of its expenditure and income during the next succeeding financial year.
 
 (2) The Board shall keep proper records in respect of each financial year and proper records in relation to these accounts, and shall cause the accounts to be audited as soon as may be after the end of the financial year to which the accounts relate.
 
-4. Powerto issue directions by the Minister
+## 4. Powerto issue directions by the Minister
 
 (1) The Minister may give to the Board directions of a general character or relating generally to particular matters (but not to any individual person or case) with regard to the exercise by the Board of its functions and it shall be the duty of the Board to comply with the directions.
 
@@ -156,7 +156,7 @@ Preparation and maintenance of the register
 
 (b) upon the expiration of that period sends in like manner to the person in question a second similar letter within three months from the date of posting it, the registrar may remove the particulars relating to the person in question from the relevant part of the register; but the Board may direct the registrar to restore to the appropriate part of the register any particulars removed there from under this subsection.
 
-6. Publication of register and list of corrections
+## 6. Publication of register and list of corrections
 
 (1) The registrar shall-
 
@@ -170,7 +170,7 @@ Preparation and maintenance of the register
 
 Registration
 
-7. Registration as quantity surveyors
+## 7. Registration as quantity surveyors
 
 (1) Subject to section 18 of this Act and to rules made under section 5 (4) of this Act, a person shall be entitled to be fully registered as a quantity surveyor under this Act if--
 
@@ -194,7 +194,7 @@ Registration
 
 (3) Subject as aforesaid, a person shall be entitled to be temporarily registered under this Act in the cases specified in section 14 of this Act.
 
-8. Special registration
+## 8. Special registration
 
 Notwithstanding section 7 (1) of this Act but subject to section 11 and to rules made under section 5 (4) of this Act, a person shall be entitled to be fully registered under this Act if--
 
@@ -206,7 +206,7 @@ Notwithstanding section 7 (1) of this Act but subject to section 11 and to rules
 
 (d) he is of good character; and (e) the Board considers that he is otherwise a fit and proper person to be registered.
 
-9. Approval of courses, qualifications and institutions
+## 9. Approval of courses, qualifications and institutions
 
 (1) Subject to subsection (2) of this section, the Board may approve for the purpose of section 7 of this Act-
 
@@ -252,7 +252,7 @@ Notwithstanding section 7 (1) of this Act but subject to section 11 and to rules
 
 (3) On receiving a report made in pursuance of this section, the Board shall as soon as may be thereafter send a copy of the report to the person appearing to the Board to be in charge of the institution or responsible for the examinations to which the report relates, requesting that person to make observations on the report within such period as may be specified in the request, not being less than thirty days beginning with the date of the request.
 
-11. Certificate of experience
+## 11. Certificate of experience
 
 (1) A person who, after obtaining an approved qualification, satisfies the conditions mentioned in subsection (2) of this section, shall be entitled to receive free of charge a certificate of experience in the prescribed form from the person in charge of the establishment, undertaking or organisation mentioned in that subsection.
 
@@ -276,7 +276,7 @@ Notwithstanding section 7 (1) of this Act but subject to section 11 and to rules
 
 Professional discipline
 
-12. Establishment of Disciplinary Committee and Investigating Panel
+## 12. Establishment of Disciplinary Committee and Investigating Panel
 
 (1) There shall be a Committee to be known as the Registered Quantity Surveyors Disciplinary Committee (in this Act referred to as "the Disciplinary Committee") which shall be charged with the duty of considering and determining any case referred to it by the Panel established by the following provisions of this section and any other case of which the Disciplinary Committee has cognisance under the following provisions of this Act.
 
@@ -294,7 +294,7 @@ Professional discipline
 
 [Second Schedule.]
 
-13. Penalties for unprofessional conduct, etc.
+## 13. Penalties for unprofessional conduct, etc.
 
 (1) Where-
 
@@ -328,7 +328,7 @@ Professional discipline
 
 Miscellaneous and general
 
-14. Temporary registration of persons not citizens of Nigeria
+## 14. Temporary registration of persons not citizens of Nigeria
 
 (1) Where a person satisfies the Board-
 
@@ -380,7 +380,7 @@ I5. Offences
 
 (6) Where an offence under this section which has been committed by a body corporate is proved to have been committed with the consent or connivance of, or, to be attributable to any neglect on the part of, any director, manager, secretary, or other similar officer of the body corporate, or any person purporting to act in any such capacity, he, as well as the body corporate, shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
-16. Miscellaneous supplementary provisions
+## 16. Miscellaneous supplementary provisions
 
 (1) Subject to the following provisions of this section, a person shall not hold an appointment requiring status as a registered quantity surveyor under this Act in the public service of the Federation or a State or in the armed forces of the Federation unless he is a quantity surveyor registered under this Act or is otherwise exempted.
 
@@ -388,11 +388,11 @@ I5. Offences
 
 (3) It shall be the duty of the person in charge of each university or other institutions of higher education (including technical colleges) having attached thereto a faculty or department (howsoever called) of quantity surveying in the Federation at which there is held a course of training intended for persons who are seeking to become registered quantity surveyors under this Act to furnish to the registrar, not later than 31 March in every year, a list of the names and of such other particulars as the Board may by order specify, of all persons who attended any such course at the institution in question at any time during the preceding year.
 
-17. Recovery of fees
+## 17. Recovery of fees
 
 Without prejudice to any rule of law whereby a contract may be avoided for inconsistency with an enactment, a person other than a fully registered quantity surveyor shall not be entitled to recover by process of law, fees or other valuable consideration whatsoever in respect of any act, matter or thing done or omitted to be done by his intended pursuance of any contract while purporting to act as a registered quantity surveyor.
 
-18. Regulations, rules and orders
+## 18. Regulations, rules and orders
 
 The Minister shall have power to make regulations, rules or orders and these shall include power-
 
@@ -400,7 +400,7 @@ The Minister shall have power to make regulations, rules or orders and these sha
 
 (b) to make different provision for different circumstance.
 
-19. Interpretation, etc.
+## 19. Interpretation, etc.
 
 (l) In this Act, unless the context otherwise requires-
 
@@ -438,13 +438,15 @@ The Minister shall have power to make regulations, rules or orders and these sha
 
 [Second Schedule.]
 
-20. Short title
+## 20. Short title
 
 This Act may be cited as the Quantity Surveyors (Registration, etc.) Act.
 
-SCHEDULE
+## Schedule
 
-FIRST SCHEDULE [Section 2 (2).]
+## First Schedule
+
+[Section 2 (2).]
 
 Supplementary provisions relating to the Board
 
@@ -490,7 +492,9 @@ Miscellaneous
 
 (2) Any contract or instrument which, if made or executed by a person not being a bodycorporate, would not be required to be under seal may be made or executed on behalf of theBoard by any person generally or specially authorised la act for that purpose by the Board.
 
-SECOND SCHEDULE [Section 12 (5).]
+## Second Schedule
+
+[Section 12 (5).]
 
 Supplementary provisions relating to the Disciplinary Committee and Investigating Panel
 
@@ -556,11 +560,11 @@ Miscellaneous
 
 12. A person shall not, by reason only of his appointment as a legal assessor to the Disciplinary Committee or as a member of the Panel, be treated as holding an office in the public service of the Federation or of any State thereof.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 List of Subsidiary Legislation 1. Quantity Surveyors (Disciplinary Committee) Rules.
 
-QUANTITY SURVEYORS (DISCIPLINARY COMMITTEE) RULES
+### QUANTITY SURVEYORS (DISCIPLINARY COMMITTEE) RULES
 
 [S.I. 20 of 1992.] under paragraph 2, Second Schedule
 
@@ -682,7 +686,7 @@ In these Rules, unless the context otherwise requires- "Act" means the Quantity 
 
 These Rules may be cited as the Quantity Surveyors (Disciplinary Committee) Rules.
 
-SCHEDULE
+#### Schedule
 
 Notice of hearing by the Committee
 

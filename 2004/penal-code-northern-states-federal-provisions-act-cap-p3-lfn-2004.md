@@ -4,7 +4,7 @@ CAP. P3 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 
@@ -20,7 +20,7 @@ ARRANGEMENT OF SECTIONS
 
 SCHEDULE: ARRANGEMENT OF SECTIONS
 
-CHAPTER XXVI: Offences against the State
+### CHAPTER XXVI : Offences against the State
 
 410. Treason.
 
@@ -34,7 +34,7 @@ CHAPTER XXVI: Offences against the State
 
 415. Assisting or allowing escape of prisoners of war.
 
-CHAPTER XXVII: Sedition
+### CHAPTER XXVII : Sedition
 
 416. Inciting disaffection to the Government.
 
@@ -50,7 +50,7 @@ CHAPTER XXVII: Sedition
 
 422. Unlawful drilling.
 
-CHAPTER XXVIII: Customs offences
+### CHAPTER XXVIII : Customs offences
 
 423. Smuggling or rescuing goods under arms.
 
@@ -58,13 +58,13 @@ CHAPTER XXVIII: Customs offences
 
 425. Assembling for the purpose of smuggling.
 
-CHAPTER XXIX: Offences relating to copyright
+### CHAPTER XXIX : Offences relating to copyright
 
 426. Making or dealing in copies of copyright work.
 
 427. Being in possession of plate for making copies: giving unauthorised performances of copyright work.
 
-CHAPTER XXX: Offences relating to ships and wharves
+### CHAPTER XXX : Offences relating to ships and wharves
 
 428. Definitions.
 
@@ -74,7 +74,7 @@ CHAPTER XXX: Offences relating to ships and wharves
 
 431. Interfering with navigation works.
 
-CHAPTER XXXI: Offences relating to coin and notes
+### CHAPTER XXXI : Offences relating to coin and notes
 
 432. Coin and note defined.
 
@@ -92,7 +92,7 @@ CHAPTER XXXI: Offences relating to coin and notes
 
 439. Possession of coin or note by person who knew it to be counterfeit when he became possessed thereof.
 
-CHAPTER XXXII: Offences relating to revenue stamps
+### CHAPTER XXXII : Offences relating to revenue stamps
 
 440. Revenue stamp defined.
 
@@ -112,7 +112,7 @@ CHAPTER XXXII: Offences relating to revenue stamps
 
 448. Erasure of mark denoting that revenue stamp has been used.
 
-CHAPTER XXXIII: Offences relating to weights and measures
+### CHAPTER XXXIII : Offences relating to weights and measures
 
 449. Fraudulent use of false instrument for weighing.
 
@@ -122,7 +122,7 @@ CHAPTER XXXIII: Offences relating to weights and measures
 
 452. Making or selling false weight or measure.
 
-CHAPTER XXXIV: Offences relating to posts and telecommunications
+### CHAPTER XXXIV : Offences relating to posts and telecommunications
 
 453. Definitions.
 
@@ -156,7 +156,7 @@ CHAPTER XXXIV: Offences relating to posts and telecommunications
 
 468. Negligently injuring telecommunications.
 
-CHAPTER XXXV: Offences relating to railways and aircraft
+### CHAPTER XXXV : Offences relating to railways and aircraft
 
 469. Intentionally endangering safety of persons travelling by railway.
 
@@ -168,13 +168,13 @@ CHAPTER XXXV: Offences relating to railways and aircraft
 
 473. Trespass on aerodrome.
 
-CHAPTER XXXVI: Offences relating to mines and minerals
+### CHAPTER XXXVI : Offences relating to mines and minerals
 
 474. Fraudulently dealing with minerals in mines.
 
 475. Attempt to injure mines.
 
-CHAPTER XXXVII: Deportation and passports
+### CHAPTER XXXVII : Deportation and passports
 
 476. Deportation of non-citizens of Nigeria.
 
@@ -186,29 +186,29 @@ An Act to supplement the Penal Code of the Northern States in respect of matters
 
 [30th September, 1960] [Commencement.]
 
-1. Short title
+## 1. Short title
 
 This Act may be cited as the Penal Code (Northern States) Federal Provisions Act.
 
-2. Interpretation
+## 2. Interpretation
 
 In this Act, unless the context otherwise requires-
 
 "Northern States" means the States of Nigeria formerly known as Northern Region of Nigeria.
 
-3. Application of provisions of Schedule as Law of Northern States
+## 3. Application of provisions of Schedule as Law of Northern States
 
 (1) The provisions contained in the Schedule to this Act shall apply in respect of the Northern States and shall be read as the law of that territory and as such form part of the Penal Code contained in the Schedule to the Penal Code Law, 1959, of the Northern States (hereinafter referred to as the Penal Code of the Northern States).
 
 (2) The provisions of Chapter I to Chapter VI of the Penal Code of the Northern States, shall apply in respect of the provisions of the Schedule to this Act as fully as though the provisions of such Chapters were enacted in this Act.
 
-4. Punishment of offences in Schedule committed in Northern States
+## 4. Punishment of offences in Schedule committed in Northern States
 
 Every person shall be liable to punishment under the provisions of section 3 of this Act and of the Schedule to this Act for every act or omission contrary to the provisions of the Schedule to this Act of which he is guilty within the Northern States:
 
 Provided that a sentence of caning shall not be passed in accordance with section 77 of the Penal Code of the Northern States except in a case where a sentence of whipping could have been passed in accordance with section 18 of the Criminal Code or section 387 of the Criminal Procedure Act.
 
-5. Circumstances in which provisions of Schedule apply
+## 5. Circumstances in which provisions of Schedule apply
 
 (1) Where by the provisions contained in the Schedule to this Act, the doing of any act or the making of an omission is made an offence, those provisions shall apply to every person who is in the territory at the time of his doing the act or making the omission.
 
@@ -222,15 +222,17 @@ Provided that a sentence of caning shall not be passed in accordance with sectio
 
 (4) The provisions of subsection (2) of this section shall not extend to a case in which the only material event that occurs in the Northern States is the death of a person whose death is caused by an act or omission at a place outside, and at a time when that person was outside, the Northern States.
 
-6. Repeal of Cap. C38 in Northern States
+## 6. Repeal of Cap. C38 in Northern States
 
 The Criminal Code Act, in so far as it has effect as if it were a law enacted by the Legislature of the Federation and as it applies in the Northern States, is repealed:
 
 Provided that such repeal shall not, in respect of proceedings taken outside the Northern States, affect the operation of the Criminal Code solely because some element or elements of the offence are alleged to have occurred within the Northern States.
 
-SCHEDULE [Section 3.]
+## Schedule
 
-CHAPTER XXVI: Offences against the State
+[Section 3.]
+
+### CHAPTER XXVI : Offences against the State
 
 *410. Treason
 
@@ -290,7 +292,7 @@ or does any act calculated to induce any person serving as aforesaid to withhold
 
 Whoever intentionally aids an enemy of the State, being a prisoner of war in Nigeria, whether such prisoner is confined in prison or elsewhere, or is suffered to be at large on his parole, to escape from his prison or place of confinement, or if he is at large on his parole, to escape from Nigeria, shall be punished with imprisonment for life or for any less term and shall also be liable to fine, and whoever negligently or unlawfully permits the escape of any such prisoner shall be punished with imprisonment which may extend to two years or with fine or with both.
 
-CHAPTER XXVII: Sedition
+### CHAPTER XXVII : Sedition
 
 416. Inciting disaffection to the Government
 
@@ -338,7 +340,7 @@ Whoever intentionally imports, publishes, sells, distributes or reproduces or ha
 
 Whoever without the permission of the President, instigates, practises, takes part in or is concerned in any exercise, movement, evolution or drill of a military nature shall be punished with imprisonment which may extend to seven years or with fine or with both.
 
-CHAPTER XXXVIII
+### CHAPTER XXXVIII
 
 Customs offences
 
@@ -360,7 +362,7 @@ Whoever assembles with five or more persons who have with them any goods liable 
 
 Whoever assembles with two or more persons for the purpose of shipping, carrying, or concealing any goods subject to customs duty and liable to forfeiture under any law relating to the customs shall be punished with imprisonment which may extend to six months or with fine which may extend to N 200.
 
-CHAPTER XXIX: Offences relating to copyright
+### CHAPTER XXIX : Offences relating to copyright
 
 426. Making or dealing in copies of copyright work
 
@@ -380,7 +382,7 @@ shall be punished with imprisonment for a term which may extend to five years or
 
 Whoever intentionally makes or possesses any plate for the purpose of making copies of any work which infringes a copyright, or intentionally and for profit causes any such work to be performed in public without the consent of the owner of the copyright shall be punished with imprisonment for a term which may extend to five years or with fine which may extend to N 1,000.
 
-CHAPTER XXX
+### CHAPTER XXX
 
 Offences relating toships and wharves
 
@@ -424,7 +426,7 @@ Whoever intentionally and unlawfully-
 
 (b) does any act which obstructs the carrying on or maintenance of the navigation of a navigable river or canal, shall be punished with imprisonment which may extend to seven years or with tine or with both.
 
-CHAPTER XXXI
+### CHAPTER XXXI
 
 Offences relating tocoin and notes
 
@@ -466,7 +468,7 @@ Whoever, having in his possession any counterfeit coin or note or any coin with 
 
 Whoever fraudulently or with intent that fraud may be committed is in possession of any counterfeit coin or note or of any coin with respect to which an offence under section 437 of this Chapter has been committed having known at the time of becoming possessed thereof that such coin or note was counterfeit or that such offence had been committed with respect to such coin, shall be punished with imprisonment for a term which may extend to seven years and shall also be liable to fine.
 
-CHAPTER XXXII
+### CHAPTER XXXII
 
 Offences relating to revenue stamps
 
@@ -508,7 +510,7 @@ Whoever fraudulently or with intent to cause loss to any government uses for any
 
 Whoever fraudulently or with intent to cause loss to any government erases or removes from any revenue stamp any mark put or impressed upon such revenue stamp for the purpose of denoting that the same has been used or knowingly has in his possession or sells or disposes of any such revenue stamp which he knows to have been used, shall be punished with imprisonment for a term which may extend to three years or with fine or with both.
 
-CHAPTER XXXIII
+### CHAPTER XXXIII
 
 Offences relating toweights and measures 449. Fraudulent use of false instrument for weighting
 
@@ -526,7 +528,7 @@ Whoever is in possession of any instrument for weighing or of any weight or of a
 
 Whoever makes, sells or disposes of any instrument for weighing or any weight or any measure of length or capacity which he knows to be false in order that the same may be used as true or knowing that the same is likely to be used as true, shall be punished with imprisonment for a term which may extend to one year or with fine or with both.
 
-CHAPTER XXXIV
+### CHAPTER XXXIV
 
 Offences relating to posts and telecommunications
 
@@ -656,7 +658,7 @@ shall be punished with imprisonment which may extend to three years or with fine
 
 Whoever negligently destroys or damages any telecommunication works shall be punished with a fine which may extend to N4.
 
-CHAPTER XXXV
+### CHAPTER XXXV
 
 Offences relating to railways and aircraft
 
@@ -704,7 +706,7 @@ Whoever, by any unlawful act obstructs, causes an alteration to be made in the c
 
 Whoever commits any nuisance or trespass in or upon any aerodrome or in or upon any building or premises situated on any aerodrome shall be punished with imprisonment which may extend to three months or with fine or with both.
 
-CHAPTER XXXVI
+### CHAPTER XXXVI
 
 Offences relating to mines and minerals
 
@@ -728,7 +730,7 @@ Whoever with intent to injure a mine or to obstruct the working of a mine-
 
 shall be punished with imprisonment which may extend to seven years or with fine or with both.
 
-CHAPTER XXXVII
+### CHAPTER XXXVII
 
 Deportation and passports 476. Deportation of non-citizens of Nigeria
 
@@ -740,7 +742,7 @@ Deportation and passports 476. Deportation of non-citizens of Nigeria
 
 Whoever for the purpose of procuring a passport, whether for himself or any other individual, makes or causes to be made in any written application to a public servant a statement which to the knowledge of such person is false in any material particular shall be punished with imprisonment which may extend to one year.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

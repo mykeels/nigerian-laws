@@ -4,7 +4,7 @@ CAP. C27 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of Co-operative Development Division.
 
@@ -24,7 +24,7 @@ An Act to establish the Co-operative Development Division in the Federal Ministr
 
 COMMENCEMENT [15th February, 1974]
 
-1. Establishment of Co-operative Development Division
+## 1. Establishment of Co-operative Development Division
 
 (1) There shall be established as an integral part of the Federal Ministry of Employment, Labour and Productivity a division to be known as the Co-operative Development Division (in this Act referred to as "the Division").
 
@@ -34,7 +34,7 @@ COMMENCEMENT [15th February, 1974]
 
 (4) All the officers of the Division shall be members of the public service of the Federation (within the meaning of the Constitution of the Federal Republic of Nigeria).
 
-2. Duties of the Division
+## 2. Duties of the Division
 
 The Division shall, subject to this Act, be charged with responsibility for the following matters-
 
@@ -64,7 +64,7 @@ The Division shall, subject to this Act, be charged with responsibility for the 
 
 (m) the National Advisory Council for Co-operative Development.
 
-3. Establishment, Functions and Composition of National Advisory Council for Co-operative Development
+## 3. Establishment, Functions and Composition of National Advisory Council for Co-operative Development
 
 (1) There shall also be established a body to be known as the National Advisory Council for Co-operative Development (in this Act referred to as "the Council") which shall meet, from time to time, for the purpose of deliberating on matters relating to co-operative development and tendering advice thereon to the Minister.
 
@@ -96,7 +96,7 @@ The Division shall, subject to this Act, be charged with responsibility for the 
 
 (7) The quorum for meetings of the Council shall be ten.
 
-4. Interpretation
+## 4. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -106,13 +106,13 @@ In this Act, unless the context otherwise requires-
 
 "Minister" means the Minister of Employment, Labour and Productivity.
 
-5. Short title
+## 5. Short title
 
 This Act may be cited as the Co-operative Development Act.
 
 CO-OPERATIVE DEVELOPMENT ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

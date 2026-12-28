@@ -4,11 +4,11 @@ CAP. N86 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to provide for the repeal of the Oil, Mineral Producing Areas Commission Decree 1998, and among other things, establish a new Commission with a re-organised management and administrative structure for more effectiveness; and for the use of the sums received from the allocation of the Federation Account for tackling ecological problems which arise from the exploration of oil minerals in the Niger-Delta area and for connected purposes.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### Part I - Establishment, Etc of the Niger-Delta Commission and the Governing Board
 
@@ -92,7 +92,7 @@ An Act to provide for the repeal of the Oil, Mineral Producing Areas Commission 
 
 Enacted by the National Assembly of the Federal Republic of Nigeria
 
-### Part I - Establishment, Etc of the Niger-Delta Commission and the Governing Board
+## Part I - Establishment, Etc of the Niger-Delta Commission and the Governing Board
 
 1. (1) There is hereby established a body to be known as Niger-Delta Development Commission (in this Act referred to as "the Commission").
 
@@ -192,7 +192,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 6. There shall be paid to every member of the Board such remunerations, allowances and expenses as the Federal Government may, from time to time, direct.
 
-### Part II - Functions and Powers of the Commission
+## Part II - Functions and Powers of the Commission
 
 7. (1) The Commission shall-
 
@@ -234,7 +234,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (f) do such other things as are necessary and expedient for the efficient performance of the functions of the Commission,
 
-### Part III - Structure of the Commission
+## Part III - Structure of the Commission
 
 9. (1) There shall be established in the head office of the Commission, the following Directorates-
 
@@ -278,7 +278,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (3) The Advisory Committee may make rules regulating its own proceedings.
 
-### Part IV - Staff
+## Part IV - Staff
 
 12. (1) There shall be for the Commission, a Managing Director, and two Executive Directors who shall be indigenes of oil producing areas starting with the member states of the Commission with the highest production quantum of oil and shall rotate amongst member states in the order of production.
 
@@ -316,7 +316,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (4) For the purposes of the application of the provisions of the Pensions Act, any power exercisable thereunder by the Minister or other authority of the Government of the Federation, other than the power to make regulations under section 23 thereof. is hereby vested in and shall be exercisable by the Commission, and not by any other person or authority.
 
-### Part V - Financial Provisions
+## Part V - Financial Provisions
 
 14. (1) The Commission shall establish and maintain a fund from which shall be defrayed all expenditure incurred by the Commission.
 
@@ -368,7 +368,7 @@ Enacted by the National Assembly of the Federal Republic of Nigeria
 
 (2) The President, Commander-in-Chief of the Armed Forces shall, upon receipt of the report referred to in subsection (1) of this section, cause a copy of the report and the audited accounts of the Commission and the auditor's report thereon to be submitted to each House of the National Assembly
 
-### Part VI - Miscellaneous
+## Part VI - Miscellaneous
 
 21. (1) There is hereby established for the Commission a Monitoring Committee which shall consist of such number of persons as the President, Commander-in-Chief of the Armed Forces may deem fit to appoint from the public or civil service of the Federation.
 

@@ -4,79 +4,43 @@ CAP. J1 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
-1
+1. Establishment of the Joint Admissions and Matriculation Board.
 
-Establishment of the Joint Admissions and Matriculation Board.
+2. Membership of the Board.
 
-2
+3. Tenure of office.
 
-Membership of the Board.
+4. Removal from office of member of the Board.
 
-3
+5. Functions of the Board.
 
-Tenure of office.
+6. Power of Minister to give directives.
 
-4
+7. Registrar to the Board.
 
-Removal from office of member of the Board.
+8. Other staff of the Board.
 
-5
+9. Application of Pensions Act.
 
-Functions of the Board.
+10. Fund of the Board.
 
-6
+11. Expenditure of the Board.
 
-Power of Minister to give directives.
+12. Annual estimates, accounts and audit.
 
-7
+13. Annual report.
 
-Registrar to the Board.
+14. Power to obtain information.
 
-8
+15. Regulations.
 
-Other staff of the Board.
+16. Repeal, savings and transfer of liabilities, staff, etc.
 
-9
+17. Interpretation.
 
-Application of Pensions Act.
-
-10
-
-Fund of the Board.
-
-11
-
-Expenditure of the Board.
-
-12
-
-Annual estimates, accounts and audit.
-
-13
-
-Annual report.
-
-14
-
-Power to obtain information.
-
-15
-
-Regulations.
-
-16
-
-Repeal, savings and transfer of liabilities, staff, etc.
-
-17
-
-Interpretation.
-
-18
-
-Short title.
+18. Short title.
 
 Joint Admissions and Matriculation Board Act
 
@@ -240,7 +204,7 @@ This is an Act to establish the Joint Admissions and Matriculation Board to admi
 
 18. This Act may be cited as the Joint Admissions and Matriculation Board Act.
 
-Schedule
+## Schedule
 
 Section 2(2)
 

@@ -4,7 +4,7 @@ CAP. I4 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Authorised communication as to income tax matters, etc.
 
@@ -16,7 +16,7 @@ ARRANGEMENT OF SECTIONS
 
 5. Short title, extent and interpretation.
 
-SCHEDULE
+### Schedule
 
 INCOME TAX (AUTHORISED COMMUNICATIONS) ACT
 
@@ -24,17 +24,17 @@ An Act to make provision for authorised communications on income tax matters.
 
 [23rd April, 1966] [Commencement.]
 
-1. Authorised communication as to income tax matters, etc.
+## 1. Authorised communication as to income tax matters, etc.
 
 For the purposes of any investigation or enquiry authorised in any manner whatsoever by the Federal Government-
 
-2. Power of the Inspector-General of Police or other designated officer
+## 2. Power of the Inspector-General of Police or other designated officer
 
 (1) Where an order is made under section 1 (a) of this Act, the Inspector-General of Police or any person as may be designated in the order may, in writing in Form 2 specified in the Schedule to this Act, direct the chairman of the Board or any public officer of the department responsible for such matters or the custody of the relevant information or document, to produce such relevant information or document as may be required and the chairman of the Board or such officer shall comply with such direction within the period specified in the document or as may be agreed upon by the chairman of the Board or such officer and the Inspector-General of Police or the person designated by the order.
 
 (2) Wherean approval or consent of any person is required to be obtained by virtue of any enactment before any disclosure, transfer, inspection or production of any relevant information or document, such enactment shall not apply in relation to the relevant information or document required to be disclosed, transferred, inspected or produced by virtue of this Act.
 
-3. Applicationof certain enactments and protection of authorised communication
+## 3. Applicationof certain enactments and protection of authorised communication
 
 (1) Subjectto the provisions of this Act, the provisions of the Personal Income Tax Act and the Companies Income Tax Act, shall apply in relation to the information, documents or other records specified in those Acts.
 
@@ -46,17 +46,17 @@ For the purposes of any investigation or enquiry authorised in any manner whatso
 
 shall be guilty of an offence and liable on conviction to imprisonment for a term not exceeding five years.
 
-4. Offences
+## 4. Offences
 
 Any person, who refuses or neglects to comply with any order, direction or requirement contained in any order or in any document authorised by this Act, shall be guilty of an offence and liable on conviction to imprisonment for a term not exceeding two years.
 
-5. Short title, extent and interpretation
+## 5. Short title, extent and interpretation
 
 (1) ThisAct may be cited as the Income Tax (Authorised Communications) Act.
 
 (2) In this Act, "the relevant information or document" means any information, returns, assessment lists or copies thereof as to the personal circumstances of any taxable person or the profit or item of profits of any person, or such other record or document as may be specified in an order to which section 1 of this Act relates.
 
-SCHEDULE
+## Schedule
 
 FORM 1 [Section 1 (a).]
 
@@ -110,7 +110,7 @@ Inspector-General of Police
 
 INCOME TAX (AUTHORISED COMMUNICATIONS) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

@@ -4,7 +4,7 @@ CAP. N27 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the National Crop Varieties and Livestock Breeds Register.
 
@@ -28,7 +28,7 @@ ARRANGEMENT OF SECTIONS
 
 11. Short title.
 
-Schedule
+### Schedule
 
 NATIONAL CROP VARIETIES AND LIVESTOCK BREEDS (REGISTRATION, ETC.) ACT
 
@@ -38,11 +38,11 @@ An Act to introduce a register for the certification, registration and release o
 
 [14th October, 1987] [Commencement.]
 
-1. Establishmentof the National Crop Varieties and Livestock Breeds Register
+## 1. Establishmentof the National Crop Varieties and Livestock Breeds Register
 
 There is hereby established for the purposes of this Act a register to be known as the National Register for Crop Varieties and Livestock Breeds (in this Act referred to as “the National Register”) in which shall be inscribed in a permanent form the names of old and new crop varieties and livestock breeds in Nigeria.
 
-2. Appointmentof Registrar, etc.
+## 2. Appointmentof Registrar, etc.
 
 (1) There shall for the purposes of this Act be appointed a Registrar and such other grades of assistants as the Registrar may consider necessary for the enforcement of the provisions of this Act.
 
@@ -52,19 +52,19 @@ There is hereby established for the purposes of this Act a register to be known 
 
 (4) Any act or thing required by this Act to be done by, to, or before the Registrar may be done by, to, or before any assistant authorised generally or especially in that behalf in writing by the Registrar.
 
-3. Alterationof Register
+## 3. Alterationof Register
 
 (1) No person may insert, delete, alter, cause to be inserted, deleted or altered any particular in the Register relating to any registered crop variety or livestock breed unless he is authorised in writing to do so by the Registrar.
 
 (2) Any person duly authorised by the Registrar to insert, delete or alter any particulars in the National Register shall forthwith make the insertion, deletion or alteration and shall notify the Registrar in writing when such insertion, deletion or alteration has been completed.
 
-4. Custodyof Register
+## 4. Custodyof Register
 
 (1) The Registrar shall secure the safety of the National Register maintained under this Act which shall be in his custody when not in use.
 
 (2) The National Register shall be kept in such a way as the Registrar may from time to time direct.
 
-5. Establishmentof the National Crop Varieties Livestock Breeds Registration and Release Committee
+## 5. Establishmentof the National Crop Varieties Livestock Breeds Registration and Release Committee
 
 (1) There is hereby established a committee to be known as the National Crop Varieties and Livestock Breeds Registration and Release Committee (in this Act referred to as “the Committee”) which shall operate under the Genetic Resources Unit of the Department of Agricultural Science of the Federal Ministry of Science and Technology and shall be charged with the general responsibility for crop varieties and livestock breed validation, registration, naming and release in Nigeria.
 
@@ -106,7 +106,7 @@ There is hereby established for the purposes of this Act a register to be known 
 
 (6) The composition and functions of the technical sub-committee appointed under subsection (5) of this section are provided in the Schedule to this Act.
 
-6. Functions of the Committee
+## 6. Functions of the Committee
 
 The Committee shall—
 
@@ -130,11 +130,11 @@ The Committee shall—
 
 (j) formulate policies on matters concerning the validation, registration, naming and release of new crop varieties and livestock breeds which are either introduced or developed in Nigeria.
 
-7. Evidence
+## 7. Evidence
 
 Any document or certificate signed by the Registrar or any officer authorised in that behalf certifying a copy or extract of any record kept by the Registrar under this Act shall, in all proceedings for an offence under this Act, be prima facie evidence of the facts stated therein, and shall unless the contrary is proved, be presumed to be signed by the Registrar or officer concerned without production of proof of such signature or, as the case may require, such authorisation.
 
-8. Offences and penalties
+## 8. Offences and penalties
 
 (1) Any person who—
 
@@ -148,7 +148,7 @@ Any document or certificate signed by the Registrar or any officer authorised in
 
 (3) Where an offence under this Act is committed by a body corporate and is proved to have been committed with the connivance of or to be attributable to any neglect on the part of a director, manager, secretary or other similar officer of the body corporate, or any person purporting to act in any such capacity, he as well as the body corporate shall be deemed to be guilty of that offence and liable on conviction to a fine of N5,000.
 
-9. Regulations
+## 9. Regulations
 
 The Minister may, with the approval of the President, make regulations generally for the effective operation of this Act and the due administration thereof and without prejudice to the generality of the fore-going, he may by such regulations—
 
@@ -156,7 +156,7 @@ The Minister may, with the approval of the President, make regulations generally
 
 (b) provide for returns of particulars recorded by any authorised officer to the Registrar.
 
-10. Interpretation
+## 10. Interpretation
 
 In this Act, unless the context otherwise requires—
 
@@ -172,11 +172,11 @@ In this Act, unless the context otherwise requires—
 
 “Validation” means the act of confirming after testing that the variety or breed is truly new and distinct.
 
-11. Short title
+## 11. Short title
 
 This Act may be cited as the National Crop Varieties and Livestock Breeds (Registration, etc.) Act.
 
-Schedule
+## Schedule
 
 [Section 5 (6).]
 
@@ -204,7 +204,7 @@ Schedule
 
 NATIONAL CROP VARIETIES AND LIVESTOCK BREEDS (REGISTRATION, ETC.) ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

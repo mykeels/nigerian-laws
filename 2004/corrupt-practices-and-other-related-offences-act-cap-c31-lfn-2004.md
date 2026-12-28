@@ -4,11 +4,11 @@ CAP. C31 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to prohibit and prescribe punishment for corrupt practices and other related offences and to establish Anti-Corruption Commission
 
-ARRANGEMENTOF SECTIONS
+## Arrangement of Sections
 
 1. Short title.
 

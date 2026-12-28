@@ -4,15 +4,15 @@
 
 __________________________________________
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act provides for the development of Nigerian content in the Nigerian oil and gas industry, Nigeria content plan, supervision, coordination, monitoring and implementation of Nigerian content.
 
 __________________________________________
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
-### PARTI - NIGERIAN CONTENT DEVELOPMENT IN OIL AND GAS INDUSTRY
+### PART I - NIGERIAN CONTENT DEVELOPMENT IN OIL AND GAS INDUSTRY
 
 1. Application
 
@@ -150,7 +150,7 @@ ARRANGEMENT OF SECTIONS
 
 68. Offences and penalties
 
-### PARTII - ESTABLISHMENT OF THE NIGERIAN CONTENT MONITORING BOARD
+### PART II - ESTABLISHMENT OF THE NIGERIAN CONTENT MONITORING BOARD
 
 69. Establishment of the Nigerian Content Monitoring Board
 
@@ -194,7 +194,7 @@ ARRANGEMENT OF SECTIONS
 
 89. Service in the Board
 
-### PARTIII- FINANCIAL PROVISIONS
+### PART III - FINANCIAL PROVISIONS
 
 90. Funds of the Board
 
@@ -232,7 +232,7 @@ ARRANGEMENT OF SECTIONS
 
 107. Citation
 
-Schedule
+### Schedule
 
 NIGERIANOIL AND GAS INDUSTRY CONTENT DEVELOPMENT ACT
 
@@ -240,7 +240,7 @@ An Act to provide for the development of Nigerian content in the Nigerian oil an
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
-### PART I - NIGERIAN CONTENT DEVELOPMENT IN OIL AND GAS INDUSTRY
+## PART I - NIGERIAN CONTENT DEVELOPMENT IN OIL AND GAS INDUSTRY
 
 1. Notwithstanding anything to the contrary contained in the Petroleum Act or in any other enactment or law, the provisions of this Act shall apply to all matters pertaining to Nigerian content in respect of all operations or transactions carried out in or connected with the Nigerian oil and gas industry.
 
@@ -642,7 +642,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria-
 
 68. An operator, contractor or subcontractor who carries out any project contrary to the provisions of this Act, commits an offence and is liable upon conviction to a fine of five per cent of the project sum for each project in which the offence is committed or cancellation of the project.
 
-### PART II--ESTABLISHMENT OF THE NIGERIAN CONTENT MONITORING BOARD
+## PART II --ESTABLISHMENT OF THE NIGERIAN CONTENT MONITORING BOARD
 
 69.(1) There is established the Nigerian Content Monitoring Board (in this Act referred to as "the Board") which shall have the functions and powers conferred on it by this Act.
 

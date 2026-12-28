@@ -68,9 +68,9 @@ Provided that the judgment shall have been written.
 
 9. This Act may be cited as the Tribunals (Certain Consequential Amendments, Etc.) Act 1999.
 
-Schedule
+## Schedule
 
-### Part 1: Section
+### Part 1 : Section
 
 Year
 
@@ -88,9 +88,7 @@ Food and Drugs Act
 
 1.
 
-2.
-
-Section 14(3) is amended by substituting for the words "High Court of a State or a magistrate" the words "the Federal High Court".
+2. Section 14(3) is amended by substituting for the words "High Court of a State or a magistrate" the words "the Federal High Court".
 
 Immediately after section 17 insert the following new section. 17A.
 
@@ -102,27 +100,19 @@ The Federal High Court shall have exclusive jurisdiction to try offences under t
 
 Recovery of Public Property (Special Military Tribunal Act 1984
 
-1.
-
-For the title substitute the following new title-
+1. For the title substitute the following new title-
 
 "Recovery of Public Property (Special Provisions) Act 1984".
 
-2.
-
-For the words "Chairman of the Tribunal" substitutes the words the Judge of a Federal High Court".
+2. For the words "Chairman of the Tribunal" substitutes the words the Judge of a Federal High Court".
 
 3
 
 For the word "Tribunal" wherever it appears in the Act, substitute the words "Federal High Court.
 
-4.
+4. Sections 5, 6, 7,12,14,15,16,17, 18,19,20,31 are hereby deleted.
 
-Sections 5, 6, 7,12,14,15,16,17, 18,19,20,31 are hereby deleted.
-
-5.
-
-In section 22, delete the definition
+5. In section 22, delete the definition
 
 6
 
@@ -134,31 +124,21 @@ The Second Schedule is hereby deleted.
 
 Special Tribunal Miscellaneous Offences Act 1984"
 
-1.
-
-For the title substitute the following new title "Miscellaneous Offences Act 1984"
+1. For the title substitute the following new title "Miscellaneous Offences Act 1984"
 
 Sections 1,2,4,5, 6,8,9,11,12 are hereby deleted.
 
-2.
-
-Section 7 is amended by substituting therefore the following-
+2. Section 7 is amended by substituting therefore the following-
 
 7.(l) Any person who commits an offence under this Act shall be arrested without warrant by a police officer or customs office, as the case may be.
 
 (2) Notwithstanding the provisions of any other enactment conferring power to search, if the Judge of the Federal High Court is satisfied that there is a reasonable ground to suspect that there may be found in any building or other place, whatsoever, any money or other property or any books, record, account, statements of information in any other form whatsoever which, in his opinion are or may be material to the subject matter of any trial under this Act, he may issue a warrant under his hand authorising any police officer, if necessary by force, to search the said building or other place or any part thereof, and to search for, seize and remove such things as aforesaid found therein.".
 
-3.
+3. For the word "tribunal" substitute the word "Federal High Court" wherever it appears.
 
-For the word "tribunal" substitute the word "Federal High Court" wherever it appears.
+4. Section 13 is amended by deleting the definition of "tribunal".
 
-4.
-
-Section 13 is amended by deleting the definition of "tribunal".
-
-5.
-
-The Schedule is hereby deleted.
+5. The Schedule is hereby deleted.
 
 1984
 
@@ -174,27 +154,19 @@ Section 7 is amended by –
 
 (b) deleting the words "any member of the armed forces and an officer of the armed forces" wherever they appear in the section.
 
-2.
-
-For section 8 substitute the following new section -
+2. For section 8 substitute the following new section -
 
 8. The Federal High Court shall have exclusive offences jurisdiction to try offences created under this Act."
 
-3.
-
-Section 9 is amended by –
+3. Section 9 is amended by –
 
 (a) substituting for the words "Chairman of a Tribunal", the words "Judge of the Federal High Court";
 
 (b) deleting the words "or any member of the armed forces or any member of the security agencies.".
 
-4.
+4. Section 10,11,14,15,16,17 and 19 are hereby deleted.
 
-Section 10,11,14,15,16,17 and 19 are hereby deleted.
-
-5.
-
-For section 12, substitute the following new section –
+5. For section 12, substitute the following new section –
 
 12.(1) Where any person is convicted of any offence offences. under this Act the Federal High Court may, either at the time of making the conviction or subsequently, make an order that any counterfeit bank note or current coin, or instrument, tool, engine or any machinery, implement, utensil or material whatsoever used or intended to be used for the false making or counterfeiting of a bank note or current coin be forfeited to the Federal Republic of Nigeria
 
@@ -202,17 +174,11 @@ For section 12, substitute the following new section –
 
 (3) The passport of any person convicted under this Act shall be forfeited to the Federal Republic of Nigeria and shall not be released to him until ten years from the date of pronouncement of the sentence imposed on such person by the Federal High Court."
 
-6.
+6. Section 18 is amended by deleting the definition of "tribunal".
 
-Section 18 is amended by deleting the definition of "tribunal".
+7. For the word "tribunal" wherever it appears in this Act substitute the words "Federal High Court".
 
-7.
-
-For the word "tribunal" wherever it appears in this Act substitute the words "Federal High Court".
-
-8.
-
-The Schedule is hereby deleted.
+8. The Schedule is hereby deleted.
 
 1984
 
@@ -220,9 +186,7 @@ The Schedule is hereby deleted.
 
 National Drug Law Enforcement Agency Act 1989
 
-1.
-
-Section 17 is amended by substituting therefore the following new section –
+1. Section 17 is amended by substituting therefore the following new section –
 
 17.(i) The Federal High Court shall have exclusive jurisdiction to try offences under this Act.
 
@@ -230,27 +194,19 @@ Section 17 is amended by substituting therefore the following new section –
 
 (3) In any trial for an offence under this Act, the fact that an accused person is in possession of pecuniary resources or property for which he cannot satisfactorily account and which is disproportionate to his known sources of income, or that he had at or about the time of the alleged offence obtained an accretion to his pecuniary resources or property for which he cannot satisfactorily account, may be proved and may be taken into consideration by the Federal High Court as corroborating the testimony of any witness in such trial."
 
-2.
-
-For section 31(1) substitute the following new subsection-
+2. For section 31(1) substitute the following new subsection-
 
 "(1) Where a person is discharged or acquitted by the Federal High Court of an offence under this Act, the Federal High Court may make an order of revocation or confirmation; as the case may be, of an interim order made pursuant to this Act, whichever order is considered just, appropriate or reasonable within this Act:
 
 Provided that the property may still be attached where a discharge is merely given for a period of 30 days."
 
-3.
-
-Section 32(1) substitute for paragraph (a) the following new paragraph (a) -
+3. Section 32(1) substitute for paragraph (a) the following new paragraph (a) -
 
 "(a) any police officer or customs officer;"
 
-4.
+4. Section 40 is hereby deleted.
 
-Section 40 is hereby deleted.
-
-5.
-
-For the word Tribunal1' wherever it appears in the Act substitute the words "Federal High Court".
+5. For the word Tribunal1' wherever it appears in the Act substitute the words "Federal High Court".
 
 1993
 
@@ -260,9 +216,7 @@ National Agency for Food and Drugs Administration and Control Act 1993
 
 1.
 
-2.
-
-Section 25 insert the following new subsection (5).
+2. Section 25 insert the following new subsection (5).
 
 "(5) The Federal High Court shall have exclusive jurisdiction to try offences under this Act."
 
@@ -274,9 +228,7 @@ For the word "Tribunal" wherever it appears (n the Act substitute the words 'Fed
 
 Drugs and Related Products (Registration, etc.) Act 1993
 
-1.
-
-Section 7B is amended by substituting therefore the following new section 7B-
+1. Section 7B is amended by substituting therefore the following new section 7B-
 
 17B. The Federal High Court shall have exclusive offences jurisdiction to try offences under in this Act."
 
@@ -286,19 +238,13 @@ Section 7B is amended by substituting therefore the following new section 7B-
 
 Failed Banks (Recovery of Debts) and Financial Malpractices in Banks Act 1994
 
-1.
+1. Sections 1,2,4,5,24,27 are hereby deleted
 
-Sections 1,2,4,5,24,27 are hereby deleted
-
-2.
-
-Section 25 is amended by substituting therefor the following new section -
+2. Section 25 is amended by substituting therefor the following new section -
 
 25. A person who commits an offence under this Act may be arrested without warrant by a police officer.
 
-3.
-
-Section 26 is amended by substituting therefor the following new section -
+3. Section 26 is amended by substituting therefor the following new section -
 
 26. (1) The Court shall have power to grant bail to an accused person charged with an offence under this Act or any other law triable by the Court upon such terms and conditions as the Court may deem fit including -
 
@@ -310,9 +256,7 @@ Section 26 is amended by substituting therefor the following new section -
 
 (2) Notwithstanding the provisions of subsection (1) of this section, the police shall, before any person is charged before the Court for an offence under this Act, have power to grant bail to any person who is arrested or detained upon such terms and conditions as are reasonably necessary to ensure compliance with the provisions of subsection (1)(a)-(c) of this section.".
 
-4.
-
-Section 29 is amended -
+4. Section 29 is amended -
 
 (a) by substituting for the definition of the word "director" the following new definition-
 
@@ -320,17 +264,11 @@ Section 29 is amended -
 
 (b) by deleting the definition of the word "Tribunal".
 
-5.
+5. In the Appendix to Schedule 1 substitute for the words "the Failed Banks (Recovery of Debts) and Financial Malpractices in Banks Tribunal" the words" In the Federal High Court"
 
-In the Appendix to Schedule 1 substitute for the words "the Failed Banks (Recovery of Debts) and Financial Malpractices in Banks Tribunal" the words" In the Federal High Court"
+6. Schedule 2 is hereby deleted.
 
-6.
-
-Schedule 2 is hereby deleted.
-
-7.
-
-For the word "Tribunal" wherever it appears in the Act substitute the words "Federal High Court"
+7. For the word "Tribunal" wherever it appears in the Act substitute the words "Federal High Court"
 
 1995
 
@@ -338,9 +276,7 @@ For the word "Tribunal" wherever it appears in the Act substitute the words "Fed
 
 Money Laundering Act 1995
 
-1.
-
-For section 18 substitute the following new section –
+1. For section 18 substitute the following new section –
 
 18.(1) The Federal High Court shall have exclusive of jurisdiction to try offences under his Act.
 
@@ -348,29 +284,21 @@ For section 18 substitute the following new section –
 
 (3) In any trial for an offence under this Act, the fact that an accused' person is in possession of pecuniary resources or property for which he cannot satisfactorily account and which is disproportionate to his known sources of income, or that he had at or about the time of the alleged offence obtained an accretion to his pecuniary resources or property for which he cannot satisfactorily account, may be proved and may be taken into consideration by the Federal High Court as corroborating the testimony of any witness in such trial.".
 
-2.
+2. Sections 21 is hereby deleted.
 
-Sections 21 is hereby deleted.
-
-3.
-
-For the word "Tribunal" wherever it appears in the Act substitute the words "Federal High Court".
+3. For the word "Tribunal" wherever it appears in the Act substitute the words "Federal High Court".
 
 1999
 
 Counterfeit and Fake Drugs (Miscellaneous Provisions) Act 1999
 
-1.
-
-For section 4 substitute the following new section -
+1. For section 4 substitute the following new section -
 
 4.(1) The Federal High Court shall have exclusive jurisdiction to try offenders under this Act.
 
 (2) The Federal High Court shall have power to impose the penalties provided in this Act.".
 
-2.
-
-Section 5 is hereby deleted
+2. Section 5 is hereby deleted
 
 ### Part II
 
@@ -380,9 +308,7 @@ Section 5 is hereby deleted
 
 Robbery and Firearm (Special Provisions) Act 1984
 
-1.
-
-For section 8 substitute the following new section –
+1. For section 8 substitute the following new section –
 
 8. Offences under this Act shall be triable in the High Court of the State concerned."
 
@@ -396,15 +322,11 @@ Section 15 is amended by deleting the definition of "tribunal".
 
 Students Union Activities (Control and Regulations) Act 1989
 
-1.
-
-Section 5 is amended by substituting for subsection (3), the following new subsection-
+1. Section 5 is amended by substituting for subsection (3), the following new subsection-
 
 "(3) Any student or person who commits an offence under this Act shall be tried by the High Court of the State concerned:
 
-2.
-
-Section 6 is amended by deleting the words "(including the Constitution of the Federal Republic of Nigeria.".
+2. Section 6 is amended by deleting the words "(including the Constitution of the Federal Republic of Nigeria.".
 
 1995
 
@@ -412,21 +334,15 @@ Section 6 is amended by deleting the words "(including the Constitution of the F
 
 Advance Fee Fraud and Other Fraud Related Offences Act 1995.
 
-1.
+1. Sections 13,15,19,20 and 22 are hereby deleted.
 
-Sections 13,15,19,20 and 22 are hereby deleted.
-
-2.
-
-For section 12 substituting the following new section –
+2. For section 12 substituting the following new section –
 
 12.(1)The High Court of the State concerned shall have exclusive jurisdiction to try offences under this Act.
 
 (2) The High Court of the State concerned shall have power to impose the penalties provided in this Act.
 
-3.
-
-For section 18 substitute the following new section –
+3. For section 18 substitute the following new section –
 
 18.(1) The High Court of the State concerned shall have power to offences. grant bail to an accused person charged with an offence under this
 
@@ -440,13 +356,9 @@ Act or any other law triable by the High Court of the State concerned upon such 
 
 (2) Notwithstanding the provisions of subsection (1) of this section, the police shall, before any person is charged before the High Court of the State concerned for an offence under this Act, have power to grant bail to any person who is arrested or detained upon such terms and conditions as are reasonably necessary to ensure compliance with the provisions of subsection (i) (a)-(c) of this section.
 
-4.
+4. Section 23 deletes definition of "Tribunal".
 
-Section 23 deletes definition of "Tribunal".
-
-5.
-
-For the word Tribunal~1 wherever it appears in the Act substitute the words "High Court of the State concerned
+5. For the word Tribunal~1 wherever it appears in the Act substitute the words "High Court of the State concerned
 
 Made at Abuja this 26th day of May 1999
 

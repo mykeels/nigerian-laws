@@ -4,11 +4,11 @@ Act No. 24 of 2007
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 An Act to establish the Chartered Institute of Professional Printers of Nigeria (Registration, etc.), to be charged with the duty of regulating, controlling, managing and administration of Printers in Nigeria; and for related purposes
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of Chartered Institute of Professional Printers of Nigeria.
 
@@ -84,11 +84,11 @@ ARRANGEMENT OF SECTIONS
 
 SCHEDULES.
 
-FIRST SCHEDULE
+### First Schedule
 
 Supplementary Provisions relating to the Council
 
-SECOND SCHEDULE
+### Second Schedule
 
 Supplementary Provisions relating to the Disciplinary Tribunal Investigating Panel
 
@@ -102,7 +102,7 @@ An Act to establish the Chartered Institute of Professional Printers of Nigeria 
 
 ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
-1. Establishment of Chartered Institute of Professional Printers of Nigeria.
+## 1. Establishment of Chartered Institute of Professional Printers of Nigeria.
 
 (1) There shall be a body to be known as the Chartered Institute of Professional Printers of Nigeria (in this Act hereafter referred to as the “Printers Institute”) which shall carry out its functions through a Board established under this Act.
 
@@ -110,7 +110,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (3) The Institute may sue or be sued in its corporate name and may acquire, hold or dispose of property, whether movable or immovable.
 
-2. Establishment and Membership of the Governing Council of the Institute.
+## 2. Establishment and Membership of the Governing Council of the Institute.
 
 (1) There is established for the Institute a Governing Council (in this Act referred to as “the Council”) which shall have the functions set out in this Act.
 
@@ -130,7 +130,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 [First Schedule.]
 
-3. Tenure of Office, etc.
+## 3. Tenure of Office, etc.
 
 (1) The President and other members of the Council, other than ex-officio members:
 
@@ -138,7 +138,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (b) may be re-appointed for one further period of 2 years and no more.
 
-4. Cessation of Membership.
+## 4. Cessation of Membership.
 
 (1) Notwithstanding the provisions of section 3 of this Act, a person shall cease to hold office as a member of the Council if:
 
@@ -154,7 +154,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (2) If a member of the Council ceases to hold office for any reason whatever, before the expiration of the term for which he is appointed, another person representing the same interest as that member shall be appointed to the Council for the unexpired term.
 
-5. Powers of the Council
+## 5. Powers of the Council
 
 (1) The Council shall have power to:(a) formulate the general policies and rules relating to the administration of the Institute;
 
@@ -164,7 +164,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (d) do such other things which in the opinion of the Council are necessary to ensure the efficient performance of the functions of the Institute.
 
-6. Election of President and Vice-President of the Council
+## 6. Election of President and Vice-President of the Council
 
 (1) There shall be a President and three Vice-Presidents of the Institute who, shall be elected by members of the Council, subject to section 8 of this Act.
 
@@ -174,7 +174,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (4) If the President or any of the Vice-President ceases to be a member of the Institute, they shall cease to hold any office under this section.
 
-7. Functions of the Institute
+## 7. Functions of the Institute
 
 (1) The Institute shall-
 
@@ -200,7 +200,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 (j) carry out all other activities necessary for the full discharge of any of its functions under or pursuant to this Act.
 
-8. Category of Membership
+## 8. Category of Membership
 
 (1) Subject to the provision of this Act, persons admitted to membership of the Institute shall be-
 
@@ -276,7 +276,7 @@ ENACTED by the National Assembly of the Federal Republic of Nigeria:
 
 shall not be entitled to use any designation of his membership of Institute.
 
-9. Categorisation of Printing Houses
+## 9. Categorisation of Printing Houses
 
 (1) Subject to the provisions of this Act:
 
@@ -286,7 +286,7 @@ shall not be entitled to use any designation of his membership of Institute.
 
 (ii) on the basis of area of specialization as it relates to the type of job that a printer or printing house should handle and the equipment possessed by such individual or corporate body.
 
-10. Establishment and Management of Fund
+## 10. Establishment and Management of Fund
 
 (1) There shall be established for the Institute a fund which shall be managed and controlled by the Council.
 
@@ -298,37 +298,37 @@ shall not be entitled to use any designation of his membership of Institute.
 
 (3) There shall be paid out of the fund all expenditure incurred by the Council in the discharge of its functions under this Act.
 
-11. Expenditure
+## 11. Expenditure
 
 The Institute shall, not later than 30th September in each year, submit to the Minister an estimate of its expenditure and income for the next succeeding year.
 
-12. Accounts
+## 12. Accounts
 
 (1) The Council shall keep proper records of accounts on behalf of the Institute in respect of each financial year and proper records in relation to those accounts and shall cause its accounts to be audited within six months after the end of each year by auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
 (2) The account shall be submitted to the members of the Institute for approval by them ay the next Annual General Meeting.
 
-13. Gifts
+## 13. Gifts
 
 (1) The Institute may accept any gift of land, money or other property on such terms and conditions, if any, as may be specified by the person or organization making the gift.
 
 (2) The Institute shall not accept any gift if the conditions attached by the person or organization making the gift are inconsistent with the functions of the Institute under this Act.
 
-14. Power to Borrow
+## 14. Power to Borrow
 
 The Institute may, from time to time, borrow by way of overdraft or otherwise such sums as it may require for the performance of its functions under this Act.
 
-15. Power to Invest
+## 15. Power to Invest
 
 (1) The Institute may, subject to the provisions of this Act and the conditions of any created in respect of any property, invest all or any of its funds in any security prescribed by the Trustee Investment Act in such other securities as any, from time to time, be approved by the Council.
 
 (2) The Institute shall be exempted from the payment of income tax to any income accruing from investment made by the Council for the Institute or otherwise howsoever.
 
-16. Payment of Judgment sum
+## 16. Payment of Judgment sum
 
 Any sum of money which may be judgment of any court be awarded against the Institute shall, subject to any direction given by the court where notice of appeal against the judgment has been given, be paid from the fund of the Institute.
 
-17. Transfer to the Institute of certain property
+## 17. Transfer to the Institute of certain property
 
 (1) On the appointed day-
 
@@ -340,7 +340,7 @@ Any sum of money which may be judgment of any court be awarded against the Insti
 
 (2) The provisions of Second Schedule to this Act shall have effect with respect to, and matters arising from the transfer by this section to the Institute of the property of the associations and with respect to other matters mentioned in that schedule.
 
-18. Appointment of a Registrar, etc. and preparation of Register
+## 18. Appointment of a Registrar, etc. and preparation of Register
 
 (1) The council shall appoint for the Institute a Registrar who shall be a registered member with not less than ten years experience.
 
@@ -374,7 +374,7 @@ Any sum of money which may be judgment of any court be awarded against the Insti
 
 (6) The Registrar and other staff of the Council shall hold office on such terms and conditions as the Council may determine.
 
-19. Duties of the Registrar
+## 19. Duties of the Registrar
 
 The Registrar shall-
 
@@ -394,7 +394,7 @@ The Registrar shall-
 
 Provided that the Board may for any reason which seems to it to be sufficient direct the Registrar to restore to the appropriate part of the Register any particulars removed therefrom under this subsection.
 
-20. Publication of register and list of corrections
+## 20. Publication of register and list of corrections
 
 (1) The Registrar shall-
 
@@ -406,7 +406,7 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (2) A document purporting to be a print of an edition of a register published under this section by authority of the Registrar in the current year, or documents purporting to be prints of an edition of a Register so published in a previous year and of a list of corrections to that edition so published in the current year shall, (without prejudice to any other mode of proof) be admissible in any proceedings as evidence that any person specified in the document, the documents read together, as being fully or provisionally registered is so registered and that any person not so specified is not registered.
 
-21. Registration of printing professionals
+## 21. Registration of printing professionals
 
 (1) Subject to rules made under section 8 of this Act, a person shall be entitled to be registered as a printing professional if:
 
@@ -430,11 +430,11 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (5) Any entry directed to be made in the register under subsection (4) of this section, shall show that the registration is provisional, and no entry so made shall be converted to full registration without the approval of the Council, in writing.
 
-22. Certificate by the Registrar to be evidence of registration
+## 22. Certificate by the Registrar to be evidence of registration
 
 (1) A certificate under the hand of the Registrar to the effect that any person was or was not registered as Printing Professional under this Act at any time or during any period specified in the certificate, or as to any entry in the Register of Printers or as to any act or proceeding of the Council shall until contrary is proved, be sufficient evidence of the matters therein specified.
 
-23. Regulation of registration of practitioner
+## 23. Regulation of registration of practitioner
 
 (1) In regulating the registration of printing practitioners:
 
@@ -446,7 +446,7 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (2) unless a person is a registered member with the Institute he is not qualified to be appointed or prompted to any senior or executive position in the printing and allied industry.
 
-24. Approval of qualification
+## 24. Approval of qualification
 
 (1) The Council may approve any institution for the purpose of section 7 of this Act, any course of training which is intended for person seeking to become or are already printing professionals which is designed to confer on such person sufficient knowledge on skill for admission into the Institute.
 
@@ -468,7 +468,7 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (b) not later than seven days before its publication, send a copy of the instrument to the Minister
 
-25. Supervision of instrument, etc.
+## 25. Supervision of instrument, etc.
 
 (1) Members of the Council to keep themselves informed of the nature of-
 
@@ -486,7 +486,7 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (3) On receiving a report made in pursuance of this section, the Council may, If it thinks fit, and shall, if so required by the Institute, send a copy of the report to the person appearing to the Council to be in charge of the institution or responsible for the examinations to which the report relates, requesting that person to make representation to the Council within such period as may be specified in the request
 
-26. Establishment of Printing Practitioners Disciplinary Tribunal
+## 26. Establishment of Printing Practitioners Disciplinary Tribunal
 
 (1) There shall be established a tribunal to be known as the Printing Practitioners Disciplinary Tribunal thereafter in this Act referred to as the “disciplinary Tribunal”) which shall be charged with the duty of considering and determining any case referred to it by the investigating panel established under section (3) of this section, and any other case of which the Disciplinary Tribunal has cognizance under this Act.
 
@@ -506,7 +506,7 @@ Provided that the Board may for any reason which seems to it to be sufficient di
 
 (6) The Council may make rules not inconsistent with this Act as to what constitute professional misconduct.
 
-27. Penalties for Unprofessional Conduct
+## 27. Penalties for Unprofessional Conduct
 
 (1) Where-
 
@@ -542,7 +542,7 @@ and shall not take effect except in accordance with the foregoing provisions of 
 
 (8) A direction under this section for the removal of a person’s name from the register may prohibit an application under this section by that person until the expiration of such period from the date of the direction (and where he has dully made such an application, from the date of his last application) as may be specified in the direction.
 
-28. Temporary registration of a person not a citizen of Nigeria
+## 28. Temporary registration of a person not a citizen of Nigeria
 
 (1) Where a person satisfies the Council:
 
@@ -560,13 +560,13 @@ and shall not take effect except in accordance with the foregoing provisions of 
 
 Miscellaneous and General
 
-29. Application of this Act to unregistered persons
+## 29. Application of this Act to unregistered persons
 
 (1) Any person who is not a member of the Association, but for this Act, would have been qualified to apply for and obtain membership of the Institute may, within the period of three months from the commencement of this Act, apply for membership of the Institute in such a manner as may be prescribed by the Council.
 
 (2) where an application under subsection (1) of this section is approved by the Council, the applicants shall be enrolled or registered, as the case may be according to his qualification.
 
-30. When persons are deemed to practice as printing professional
+## 30. When persons are deemed to practice as printing professional
 
 A person shall be deemed to practice as printing professional if, in consideration of remuneration received or to be received, and whether by himself or in partnership with any other person, he-
 
@@ -576,7 +576,7 @@ A person shall be deemed to practice as printing professional if, in considerati
 
 (c) renders professional service which may, by regulation be made by the Council.
 
-31. Rules as to practice, etc.
+## 31. Rules as to practice, etc.
 
 (1) The Council may make rules for-
 
@@ -594,7 +594,7 @@ A person shall be deemed to practice as printing professional if, in considerati
 
 (3) Rules made under this section shall be published in the official Gazette after such rules have been confirmed by the AGM Institute.
 
-32. Provisions of library facilities, etc.
+## 32. Provisions of library facilities, etc.
 
 The Council shall-
 
@@ -602,7 +602,7 @@ provide and maintain a library comprising books and publications for the promoti
 
 encourage research into printing, printing methods and allied subjects to the extent that the Council may, from time to time, consider necessary.
 
-33. Offences and penalties
+## 33. Offences and penalties
 
 (1) Any person, not being a printing professional or Licensed Printer who offences-
 
@@ -626,7 +626,7 @@ encourage research into printing, printing methods and allied subjects to the ex
 
 (5) Where an offence under this section has been committed by a body corporate and is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of any director, manager, secretary, or any person purporting to act in any such capacity, he as well as the body corporate, shall be deemed to have committed that offence and is liable to be proceeded against and punished accordingly.
 
-34. Regulations, rules and orders
+## 34. Regulations, rules and orders
 
 (1) The Minister shall have power to make all such regulations, as may, in his opinion upon prior consultation with the Council, be necessary or expedient for giving full effect to the provision of this Act and for the administration thereof.
 
@@ -640,7 +640,7 @@ encourage research into printing, printing methods and allied subjects to the ex
 
 (4) Regulations made for the purpose of this Act, shall be subject to confirmation by the registered members as its next general meeting or any special meeting of the registered members convened for the purpose, and if annulled shall cease to have effect on the day after the date of annulment, but without prejudice to anything done in pursuance of any regulation.
 
-35. Interpretation
+## 35. Interpretation
 
 (1) In this Act -
 
@@ -666,15 +666,17 @@ encourage research into printing, printing methods and allied subjects to the ex
 
 (3) Any approval, consent, direction, notice, observation, report, representation or request authorised or required to be given or made by or under this Act shall be in writing and may without prejudice to any method of service, but subject to the provisions of rules made under Schedule 2 of this Act, be served by post.
 
-36. Citation
+## 36. Citation
 
 (1) This Act may be cited as the Chartered Institute of Professional Printers of Nigeria Act, 2007 and shall apply throughout the Federation.
 
 (2) This Act comes into force on such date as the President, Commander-in-Chief of the Armed Force may by order published in the Gazette.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE [Section 2(5).]
+## First Schedule
+
+[Section 2(5).]
 
 Supplementary provisions relating to the Council
 
@@ -748,7 +750,7 @@ Miscellaneous
 
 9. Any member of the Council, and person holding office on a committee of the Council, who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Council or a committee thereof shall forthwith disclosed his interest to be considered by the Council or a committee thereof shall forthwith disclose his interest to the Council and shall not vote on any question relating to the contract or arrangement.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Supplementary provisions relating to the disciplinary tribunal and investigating panel
 
@@ -812,7 +814,7 @@ Miscellaneous
 
 CHAPTER INSTITUTE OF PROFESSIONAL PRINTERS OF NIGERIA ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

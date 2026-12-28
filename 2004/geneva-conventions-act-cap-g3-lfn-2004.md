@@ -4,7 +4,7 @@ CAP. G3 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Short title and application.
 
@@ -40,17 +40,17 @@ Miscellaneous
 
 13. Repeal.
 
-SCHEDULES
+### Schedules
 
-FIRST SCHEDULE
+### First Schedule
 
 Articles of the Conventions defining grave breaches of the Conventions and providing for the trial of persons alleged to have committed such breaches
 
-SECOND SCHEDULE
+### Second Schedule
 
 Certain other Articles of the Conventions referred to in the Act
 
-THIRD SCHEDULE
+### Third Schedule
 
 Enactments repealed
 
@@ -62,11 +62,11 @@ An Act to enable effect to be given in the Federal Republic of Nigeria to certai
 
 [30th September, 1960] [Commencement.]
 
-1. Short title and application
+## 1. Short title and application
 
 This Act may be cited as the Geneva Conventions Act, and shall have effect as provided in section 12 of this Act.
 
-2. Interpretation
+## 2. Interpretation
 
 (1) In this Act, the expression "the Conventions" means-
 
@@ -98,7 +98,7 @@ This Act may be cited as the Geneva Conventions Act, and shall have effect as pr
 
 Punishment of offenders against Conventions
 
-3. Grave breaches of Conventions
+## 3. Grave breaches of Conventions
 
 (1) If, whether in or outside the Federal Republic of Nigeria, any person, whatever his nationality, commits, or aids, abets or procures any other person to commit any such grave breach of any of the Conventions as is referred to in the articles of the Conventions set out in the First Schedule of this Act, that is to say-
 
@@ -122,7 +122,7 @@ he shall on conviction thereof-
 
 [Second Schedule.]
 
-4. Power to provide for punishment of other breaches of Conventions
+## 4. Power to provide for punishment of other breaches of Conventions
 
 (1) The President may, by order provide that if any person-
 
@@ -134,7 +134,7 @@ he shall on conviction thereof-
 
 Provisions as to certain legal proceedings
 
-5. Notice of trial of protected persons to be served on protecting power
+## 5. Notice of trial of protected persons to be served on protecting power
 
 (1) The court before which-
 
@@ -162,7 +162,7 @@ Provisions as to certain legal proceedings
 
 (5) Notwithstanding anything in any other enactment, any court which adjourns a trial to enable the requirements of this section to be complied with may remand the accused for the period of the adjournment.
 
-6. Legal representation of certain persons
+## 6. Legal representation of certain persons
 
 (1) The court before which-
 
@@ -180,7 +180,7 @@ Provisions as to certain legal proceedings
 
 (4) A solicitor shall be assigned in pursuance of subsection (3) of this section, in such manner as may be provided by rules of court, which the Chief Judges of the respective States of the Federation and the Federal Capital Territory, Abuja are hereby severally empowered to make, and shall be entitled to be paid out of moneys provided by the National Assembly such sums in respect of fees and disbursements as the President may by regulations prescribe.
 
-7. Appeals by protected persons
+## 7. Appeals by protected persons
 
 (1) Where a protected prisoner of war or a protected internee has been sentenced to death or to imprisonment for a term of two years or more, the time within which he must give notice of appeal to any other court in the Federation shall, notwithstanding anything in any other Act or any Law, be deemed to commence on the day on which he receives a notice given, in the case of a prisoner of war of Commonwealth citizenship by an officer of his country's forces, and in the case of an internee by or on behalf of the superintendent in charge of the prison in which he is confined, that the relevant country has been notified of his conviction and sentence, or of the determination of his appeal, as the case may be.
 
@@ -196,7 +196,7 @@ Provisions as to certain legal proceedings
 
 (c) a reference to a person who has been sentenced to imprisonment for a term of two years or more includes reference to a person who, after the determination of any appeal, is ordered to be imprisoned for a term of two years or more.
 
-8. Deferment of execution of sentence of death on prisoner of war
+## 8. Deferment of execution of sentence of death on prisoner of war
 
 Where a prisoner of war has been sentenced to death by any court in Nigeria, the sentence shall not be carried out until at least six months after the date on which the protecting power receives a detailed communication containing-
 
@@ -204,7 +204,7 @@ Where a prisoner of war has been sentenced to death by any court in Nigeria, the
 
 (b) a summarised report of any preliminary investigation and of the trial emphasising in particular the elements of the prosecution and the defence.
 
-9. Reduction of sentence and custody of protected person
+## 9. Reduction of sentence and custody of protected person
 
 (1) In any case in which a protected prisoner of war or a protected internee is convicted of an offence and sentenced to a term of imprisonment, there shall be deducted from that term the period, if any, during which that person was in custody in connection with that offence, either on remand or after committal for trial (including the period of the trial), before the sentence began to run, or is deemed to have begun to run.
 
@@ -212,7 +212,7 @@ Where a prisoner of war has been sentenced to death by any court in Nigeria, the
 
 Prevention of abuse of Red Cross and other emblems
 
-10. Use of Red Cross and other emblems
+## 10. Use of Red Cross and other emblems
 
 (1) Subject to the provisions of this section, it shall not be lawful for any person, without the authority of the Minister charged with responsibility for matters relating to defence, to use for any purpose whatsoever any of the following emblems or designations, that is to say-
 
@@ -246,23 +246,23 @@ Prevention of abuse of Red Cross and other emblems
 
 Miscellaneous
 
-11. Institution of proceedings and jurisdiction
+## 11. Institution of proceedings and jurisdiction
 
 (1) Proceedings for an offence under this Act or under an order made under this Act shall not be instituted except by or on behalf of the Attorney-General of the Federation.
 
 (2) Notwithstanding anything in any other written law, neither a magistrate's court nor a court-martial convened under any enactment applicable to the members of the armed forces of Nigeria shall have jurisdiction to try any person for an offence under section 3 of this Act or under an order made under section 4 of this Act.
 
-12. State application of certain sections
+## 12. State application of certain sections
 
 This Act shall apply throughout Nigeria, so however that the provisions of sections 5, 6 and 8 of this Act (which relate to notice of trial of certain persons) shall not have effect in a State unless and until the Governor of the State by notice in the State Gazette declares those provisions shall apply.
 
-13. Repeal
+## 13. Repeal
 
 The enactments set out in the Third Schedule to this Act shall, to the extent to which this Act applies to the Federal Republic of Nigeria, cease to have effect in Nigeria.
 
-SCHEDULES
+## Schedules
 
-FIRST SCHEDULE
+## First Schedule
 
 [Section 3 (1 ).]
 
@@ -290,7 +290,7 @@ In all circumstances, the accused persons shall benefit by safeguards of proper 
 
 5. Article 147 of the Fourth Geneva Convention, 1949.-Grave breaches to which the preceding Article relates shall be those involving any of the following acts, if committed against persons or property protected by the present Convention: wilful killing, torture or inhuman treatment, including biological experiments, wilfully causing great suffering or serious injury to body or health, unlawful deportation or transfer or unlawful confinement of a protected person compelling a protected person to serve in the forces of a hostile power, or wilfully depriving a protected person of the rights of fair and regular trial prescribed in the present Convention, taking of hostages and extensive destruction and appropriation of property, not justified by military necessity and carried out unlawfully and wantonly.
 
-SECOND SCHEDULE
+## Second Schedule
 
 [Sections 3 (3) and 5 (4).]
 
@@ -316,7 +316,7 @@ Every representative elected must be approved by the Detaining Power before he h
 
 In all cases the prisoners' representative must have the same nationality, language and customs as the prisoners of war whom he represents. Thus, prisoners of war distributed in different sections of a camp, according to their nationality, language or customs, shall have for each section their own prisoners' representative, in accordance with the foregoing paragraphs.
 
-THIRD SCHEDULE
+## Third Schedule
 
 [Section 13.]
 
@@ -340,7 +340,7 @@ Geneva Conventions Act, 1957 (5 and 6 Eliz. 2, c.52).
 
 GENEVA CONVENTIONS ACT
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

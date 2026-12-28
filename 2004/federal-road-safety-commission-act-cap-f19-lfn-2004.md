@@ -4,13 +4,13 @@ CAP. F19 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-EXPLANATORY MEMORANDUM
+## Explanatory Memorandum
 
 This Act establishes the Federal Road Safety Commission with responsibility for preventing and minimising accidents on the highways and clearing obstructions on any part of the highways and for educating drivers, motorists and other members of the public generally on the proper use of highways, and to provide for other matters connected therewith
 
 ARRRANGEMENT OF SECTIONS
 
-### PART I — ESTABLISHMENT, FUNCTIONS AND POWERS OF THE COMMISSION
+## PART I — ESTABLISHMENT, FUNCTIONS AND POWERS OF THE COMMISSION
 
 1. Establishment and composition of the Federal Road Safety Commission, etc.
 
@@ -32,7 +32,7 @@ ARRRANGEMENT OF SECTIONS
 
 10. Accountsand audit.
 
-### PART II - Establishment, functions and ranks of members of the Road Safety Corps
+## PART II - Establishment, functions and ranks of members of the Road Safety Corps
 
 11. Establishmentand function of the Road Safety Corps.
 
@@ -54,17 +54,17 @@ ARRRANGEMENT OF SECTIONS
 
 20. Specialpower of the member of the corps.
 
-### PART III - Miscellaneous
+## PART III - Miscellaneous
 
 21. Interpretation.
 
 22. Shorttitle and commencement.
 
-SCHEDULES
+## Schedules
 
 First Schedule Proceedings of the Commission
 
-Second Schedule
+## Second Schedule
 
 FEDERAL ROAD SAFETY COMMISSION ACT
 
@@ -400,9 +400,9 @@ In this Act, unless the context otherwise requires—
 
 This Act may be cited as the Federal Road Safety Commission Act and shall be deemed, except in respect of those sections creating offence and awarding punishment, to have come into force on 18 February 1988.
 
-SCHEDULES
+## Schedules
 
-First Schedule
+## First Schedule
 
 [Section 1 (3).]
 
@@ -430,7 +430,7 @@ Miscellaneous
 
 6. The fixing of the seal of the Commission shall be authenticated by the signature of the chairman or of some other member authorised generally or specially by the Commission to act for that purpose.
 
-SECOND SCHEDULE
+## Second Schedule
 
 Section 11 (7)
 
@@ -1054,9 +1054,9 @@ MDV
 
 NOTE: Custody fee on impounded Motor vehicle and Motorcycle/Tricycle is N200.00 per day payable after initial 24 hours of grace
 
-SUBSIDIARY LEGISLATIONS
+## Subsidiary Legislations
 
-List of Subsidiary Legislation
+### List of Subsidiary Legislation
 
 National Road Traffic Regulations.
 
@@ -1354,9 +1354,9 @@ National Road Traffic Regulations.
 
 147. Citation.
 
-SCHEDULES
+### Schedules
 
-NATIONAL ROAD TRAFFIC REGULATIONS
+### NATIONAL ROAD TRAFFIC REGULATIONS
 
 [S.I. 3 of 1997.]
 
@@ -1366,7 +1366,7 @@ NATIONAL ROAD TRAFFIC REGULATIONS
 
 There is hereby established, for the purposes of these Regulations, in each State of the Federation and the Federal Capital Territory, Abuja, a State Directorate of Motor Vehicle Administration.
 
-### PART I
+#### PART I
 
 Registration of vehicles
 
@@ -1540,7 +1540,7 @@ registration book by the Directorate of Motor Vehicle Administration.
 
 Any person who has been refused registration of a vehicle in accordance with these Regulations may appeal to a magistrate’s court which may give such directions as it may deem fit under the circumstances.
 
-### PART II
+#### PART II
 
 Licences for vehicles
 
@@ -1688,7 +1688,7 @@ Provided that in the case of a vehicle fitted with a front glass windscreen exte
 
 (2) Where a higher or lower licence fee becomes payable a refund may be made to the former owner of the vehicle for the unexpired portion of the licence and the vehicle shall be re-licensed upon payment of the fee prescribed in these Regulations.
 
-### PART III
+#### PART III
 
 Identification mark
 
@@ -1768,7 +1768,7 @@ identification number plate of vehicles referred to in -
 
 (18) There shall be a requirement of proof of ownership certificate for all registered vehicles the format of which shall be determined by the Director of the Commission from time to time.
 
-### PART IV
+#### PART IV
 
 Driver’s licence
 
@@ -1932,7 +1932,7 @@ documents specified in this regulation by the holder or owner shall process a ne
 
 If the holder of a driving licence is convicted by a court of any offence under the Act or these Regulations details of such convictions shall be forwarded to the State Central Motor Registry by the Divisional police officer or Sector Commander of the Commission.
 
-### PART V
+#### PART V
 
 Taxis, stage carriages, omnibuses and motorcycles for hire
 
@@ -2230,7 +2230,7 @@ No person shall, while travelling in or upon a stage carriage or omnibus -
 
 (8) Any person who contravenes regulation 54 or 55 of these Regulations is guilty of an offence and liable on conviction to a fine of N2,000 or to imprisonment for a term of 6 months.
 
-### PART VI
+#### PART VI
 
 Useand construction
 
@@ -2558,7 +2558,7 @@ A road traffic officer, route commander or police officer may, at any time and f
 
 Noperson shall cause or permit to be used on any highway or shall on any highway drive or take charge of a motor vehicle or a trailer when it does not comply with the provisions of these Regulations, or which is so used or driven as to contravene the provisions of these Regulations.
 
-### PART VII
+#### PART VII
 
 Driving
 
@@ -2656,7 +2656,7 @@ Anyperson on a motor vehicle who in any way obstructs or molests the driver of s
 
 (3) The driver or person in charge of a vehicle driving negligently or dangerously on approaching a pedestrian or zebra crossing is guilty of an offence and liable on conviction to a fine of N1,000 or to imprisonment for a term not exceeding two years or to both such fine and imprisonment.
 
-### PART VIII
+#### PART VIII
 
 Removalof vehicles
 
@@ -2758,7 +2758,7 @@ the court may order the forfeiture of the vehicle to the Commission, or the Stat
 
 (6) Nothing in this Part of these Regulations shall be construed as affecting the liability of any person to be convicted of or punished for any offence committed under these Regulations.
 
-### PART IX
+#### PART IX
 
 Specialprovisions relating to the driving of commercial vehicles
 
@@ -2784,7 +2784,7 @@ Providedthat the driver shall be allowed intervals of rest and time for refreshm
 
 (4) Any person who acts in contravention of this regulation is guilty of an offence and liable on conviction to a fine of N2,000, but a person shall not be liable to be convicted under this regulation if he proves to the court that the contravention was due to unavoidable delay in the completion of any journey arising out of circumstances which he could not reasonably have foreseen.
 
-### PART X
+#### PART X
 
 Specialprovisions relating to expressway
 
@@ -2862,7 +2862,7 @@ Nomotor vehicle may enter or leave an expressway, cross the central reserve or p
 
 Nomotor vehicle shall be parked on the central reserve of any expressway except in the case of an emergency, a vehicle may be parked on the hard shoulders.
 
-### PART XI
+#### PART XI
 
 Miscellaneousmotor traffic regulations
 
@@ -2936,7 +2936,7 @@ Providedthat where a vehicle is removed by a road marshal the revenue shall form
 
 (d) any person provided with diplomatic privileges and immunities under the Diplomatic Immunities and Privileges Act and such other persons as may be exempted under the provisions of any other written law.
 
-### PART XII
+#### PART XII
 
 Provisionsrelating to pedestrians and to traffic other than motor traffic
 
@@ -2988,7 +2988,7 @@ Noperson shall on any highway -
 
 (2) In this Part, “vehicle” includes carriage, wagons, carts, bicycles, handcarts, sledges and trucks, barrows and all other similar machines for the carriage of goods or persons.
 
-### PART XIII
+#### PART XIII
 
 Internationalconvention provisions
 
@@ -3172,7 +3172,7 @@ Theprincipal licensing officer shall keep a register of all international drivin
 
 (2) If a person holding a valid international driving permit issued in a foreign state or territory is convicted before a court for an offence in connection with the driving of a motor vehicle, the court may, in addition to any other penalty to which the person may be liable, make an order depriving the person of his right to drive in any part of Nigeria and shall cause to be endorsed on his permit the particulars of the order.
 
-### PART XIV
+#### PART XIV
 
 General
 
@@ -3344,9 +3344,9 @@ TheseRegulations may be cited as the National Road Traffic Regulations 1997.
 
 NATIONALROAD TRAFFIC REGULATIONS S.I 20 2004
 
-NATIONALROAD TRAFFIC REGULATIONS, 2001
+### NATIONALROAD TRAFFIC REGULATIONS, 2001
 
-ARRANGEMENTOF SECTION
+#### Arrangement of Section
 
 ### Part1: REGISTRATION OF VEHICLES
 
@@ -3370,7 +3370,7 @@ ARRANGEMENTOF SECTION
 
 10. Appeal
 
-### PARTII - LICENCES FOR VEHICLES
+#### PART II - LICENCES FOR VEHICLES
 
 11. Issuance
 
@@ -3388,17 +3388,17 @@ ARRANGEMENTOF SECTION
 
 18. Licence on change of vehicle classification
 
-### PARTIII – SPECIAL TRADE LICENCE
+##### PART III – SPECIAL TRADE LICENCE
 
 19. Special trade licence
 
 20. Establishment and registration of driving schools
 
-### PARTIV – IDENTIFICATION MARK
+##### PART IV – IDENTIFICATION MARK
 
 21. Number plates, etc
 
-### PARTV – DRIVER’S LICENCE
+##### PART V – DRIVER’S LICENCE
 
 22. Classes of licence
 
@@ -3424,7 +3424,7 @@ ARRANGEMENTOF SECTION
 
 33. report of convictions to Central Motor Registry.
 
-### PARTVI – TAXIS, STAGE CARRIAGES, OMNIBUSES AND MOTOR CYCLE
+##### PART VI – TAXIS, STAGE CARRIAGES, OMNIBUSES AND MOTOR CYCLE
 
 FOR HIRE
 
@@ -3464,7 +3464,7 @@ FOR HIRE
 
 51. Passenger manifest.
 
-### PARTVII – USE AND CONSTRUCTION
+##### PART VII – USE AND CONSTRUCTION
 
 52. General conditions for use of motor vehicle
 
@@ -3520,7 +3520,7 @@ FOR HIRE
 
 78. breach of Regulations.
 
-### PARTVIII – DRIVING
+##### PART VIII – DRIVING
 
 79. Driving speed limit, etc
 
@@ -3536,7 +3536,7 @@ FOR HIRE
 
 85. Punishment for contravention
 
-### PARTIX – REMOVAL OF VEHICLE
+##### PART IX – REMOVAL OF VEHICLE
 
 86. Removal of vehicles from highways
 
@@ -3546,13 +3546,13 @@ FOR HIRE
 
 89. Failure to reclaim vehicle
 
-### PARTX - SPECIAL PROVISIONS RELATING TO THE DRIVING OF
+##### PART X - SPECIAL PROVISIONS RELATING TO THE DRIVING OF
 
 VEHICLES
 
 90. Maximum hours of driving
 
-### PARTXI – SPECIAL PROVISIONS RELATING TO EXPRESSWAY
+##### PART XI – SPECIAL PROVISIONS RELATING TO EXPRESSWAY
 
 91. Prohibition of animal on expressway
 
@@ -3588,7 +3588,7 @@ VEHICLES
 
 106.Provisions relating to exempted bodies
 
-### PARTXIII – PROVISIONS RELATING TO PEDESTRIANS AND TRAFFIC
+#### PART XIII – PROVISIONS RELATING TO PEDESTRIANS AND TRAFFIC
 
 OTHERTHAN MOTOR TRAFFIC
 
@@ -3596,7 +3596,7 @@ OTHERTHAN MOTOR TRAFFIC
 
 108.Bicycles, pedestrians, animals, etc
 
-### PARTXIV – GENERAL
+#### PART XIV – GENERAL
 
 109. Exemption of vehicles and plant used in construction and fire engine, etc
 
@@ -3622,7 +3622,7 @@ OTHERTHAN MOTOR TRAFFIC
 
 120. Citation
 
-SCHEDULES
+#### Schedules
 
 SCHEDULES 1
 
@@ -3748,7 +3748,7 @@ Commencement: 12th January 2004
 
 Inexercise of the powers conferred on it by section 5 of the Federal Road Safety Commission Act, as amended and of all other powers enabling it in that behalf, the Commission hereby makes the following Regulations:
 
-### PART1 – REGISTRATION OF VEHICLE
+##### PART 1 – REGISTRATION OF VEHICLE
 
 1 (1) Any person applying to register a vehicle shall submit to the Authority an application for registration duly completed as in Form MVA 1 specified in Schedule 1 of these Regulations and pay to the Authority the fees as may be prescribed and published by the Joint Tax Board from time to time.
 
@@ -3932,7 +3932,7 @@ Commits an offence and shall be liable on conviction to a fine of N1,000 or impr
 
 10 Any person who has been refused registration of a vehicle in accordance with these Regulations may appear to a Magistrate Court which may after hearing both parties give such directions as it may deem fit under the circumstances.
 
-### PARTII – LICENCES FOR VEHICLE
+##### PART II – LICENCES FOR VEHICLE
 
 11. Subject to the provisions of these Regulations, the Authority may issue a vehicle licence for a period of twelve or six months a in Form MVA.8 specified in schedule 1 of these Regulations upon the payment of the fees as may be prescribed by the Joint Tax Board and subject to the production of a registration book, current certificate of insurance and certificate of road-worthiness.
 
@@ -4086,7 +4086,7 @@ these Regulation
 
 accordance with paragraph (1) of this regulation
 
-### PARTIV – NUMBER PLATES
+#### PART IV – NUMBER PLATES
 
 21 (1) The identification number plates carried by a motor vehicle or articulated vehicle shall be displayed on two plates for a motor vehicle, and three plates for an articulated vehicle and shall conform, as to lettering, numbering and otherwise with the provisions set out in figures 1-11 of Schedule 5 of these Regulations.
 
@@ -4184,7 +4184,7 @@ Joint Tax Board (JTB) from time to time.
 
 (19) There shall be proof of ownership certificate for all registered vehicles the format of which shall be as in Form MVA 9 of Schedule 1 or as may be determined by the Commission from time to time.
 
-### PARTV- DRIVER’S LICENCE
+#### PART V - DRIVER’S LICENCE
 
 22. (1) Licences or learners’ permit to drive motor vehicle shall be in one or more of the following classes -
 
@@ -4352,7 +4352,7 @@ such replacement licence
 
 33. Where a licensed driver is convicted of any offece by a court under the Act or these Regulations the court may, depending on the nature and gravity of the offence, suspend or bar the driver from holding a driver’s licence and such conviction shall be reported to the Central Motor Registry by the appropriate authority.
 
-### PARTVI – TAXIS, STAGE CARRIAGES, OMNIBUSES AND MOTOR CYCLE
+#### PART VI – TAXIS, STAGE CARRIAGES, OMNIBUSES AND MOTOR CYCLE
 
 FOR HIRE
 
@@ -4620,7 +4620,7 @@ omnibus --
 
 (8) Any person who contravenes any regulation under this Part commits an offence and shall be liable on conviction to fine of N2,000 or to imprisonment for six months.
 
-### PARTVII – USE AND CONSTRUCTION
+##### PART VII – USE AND CONSTRUCTION
 
 52. No person shall cause, permit or drive a motor vehicle or trailer on any
 
@@ -4906,7 +4906,7 @@ and --
 
 78. No person shall drive, take charge, cause or permit to be driven a motor vehicle or trailer on any highway as to contravene or breach the provisions of these Regulations.
 
-### PARTVIII – DRIVING
+##### PART VIII – DRIVING
 
 79. A person driving or in control of a motor vehicle on any highway
 
@@ -5000,7 +5000,7 @@ vehicle or trailer drawn thereby to remain at rest on a road in such a position 
 
 (2) The driver of a vehicle shall take precaution when approaching a pedestrian or zebra crossing.
 
-### PARTIX – REMOVAL OF VEHICLES
+##### PART IX – REMOVAL OF VEHICLES
 
 86. (1) Where a vehicle is stationary as to constitute obstruction on a highway the appropriate authority may, subject to paragraph (3) of this regulation, cause the vehicle to be removed where ---
 
@@ -5080,7 +5080,7 @@ regulation91 are kept;
 
 contents therein.
 
-### PARTX – SPECIAL PROVISIONS RELATING TO THE DRIVING VEHICLES
+##### PART X – SPECIAL PROVISIONS RELATING TO THE DRIVING VEHICLES
 
 90. (1) No person shall drive, cause or permit any person employed by him to drive any vehicle
 
@@ -5100,7 +5100,7 @@ contents therein.
 
 (4) Any person who acts in contravention of this regulation commits an offence and is liable on conviction to a fine of N2,000
 
-### PARTXI – SPECIAL PROVISIONS RELATING TO EXPRESSWAY
+##### PART XI – SPECIAL PROVISIONS RELATING TO EXPRESSWAY
 
 91. No person shall on any expressway permit --
 
@@ -5224,7 +5224,7 @@ accident scene and ensure traffic is controlled adequately
 
 (d) Any person provided with diplomatic privileges and immunities under the exempted under the provisions of any other written law.
 
-### PARTXIII – PROVISIONS RELATING TO PEDESTRIANS AND TRAFFIC OGGCER THAN MOTOR TRAFFIC .
+##### PART XIII – PROVISIONS RELATING TO PEDESTRIANS AND TRAFFIC OGGCER THAN MOTOR TRAFFIC .
 
 107. The driver , rider or person having control of any vehicle or\n any highway shall ----
 
@@ -5282,7 +5282,7 @@ animal which may be attached to same; or
 
 (2) In this part “Vehicle “ includes carriages, wagons, carts, bicycles, handcarts, sledges, trucks, barrows and all other machines for the carriage of goods or persons.
 
-### PARTXIV- GENERAL
+##### PART XIV - GENERAL
 
 109 (1) These Regulations in so far as they relate to the licensing of a motor vehicle or trailer shall not apply to motor vehicles exclusively designed for use, or to plants used for the maintenance of roads or bridges, or to fire engines or trailer pumps.
 
@@ -6922,9 +6922,7 @@ SCHOOL………………………………………………………………
 
 ……
 
-(ii)
-
-ADDRESS……………………………………………………………………………...
+(ii) ADDRESS……………………………………………………………………………...
 
 …………………………………………………………………………………………
 
@@ -6944,9 +6942,7 @@ PROPRIETOR:………………………………………………………...
 
 INSTRUCTOR/INSPECTOR…………………………………
 
-(v)
-
-QUALIFICATION(S)………………………………………………………………
+(v) QUALIFICATION(S)………………………………………………………………
 
 …………………………………………………………………………………
 
@@ -8080,7 +8076,7 @@ DATE ISSUED ……………………………………… DATE
 
 EXPIRED………………………………………
 
--
+\-
 
 CASUALTY DETAILS
 
@@ -8468,7 +8464,7 @@ ADDRESS.........................................................................
 
 OFFENDER TO BE DECLARED WANTED?
 
-YOU MAY WISH TO PAY YOUR FINE TO THE SPECIFIED BANK AND PRESENT THE ORIGINAL TELLER TO FRSC OFFICE BE PROSECUTED AFTER 15 DAYS OF ISSUANCE OF THIS NOTICE
+### YOU MAY WISH TO PAY YOUR FINE TO THE SPECIFIED BANK AND PRESENT THE ORIGINAL TELLER TO FRSC OFFICE BE PROSECUTED AFTER 15 DAYS OF ISSUANCE OF THIS NOTICE
 
 OPTION: Yes No
 
@@ -8494,9 +8490,7 @@ PENALTY POINT
 
 FINE (N)
 
-1.
-
-LIGHTS/SIGN VIOLATION
+1. LIGHTS/SIGN VIOLATION
 
 LSV
 
@@ -8504,9 +8498,7 @@ LSV
 
 2000
 
-2.
-
-ROAD OBSTRUCTION VIOLATION
+2. ROAD OBSTRUCTION VIOLATION
 
 OBS
 
@@ -8514,9 +8506,7 @@ OBS
 
 3000
 
-3.
-
-ROUTE VIOLATION
+3. ROUTE VIOLATION
 
 RTV
 
@@ -8524,9 +8514,7 @@ RTV
 
 5000
 
-4.
-
-ROAD TRAFFIC VIOLATION
+4. ROAD TRAFFIC VIOLATION
 
 RDV
 
@@ -8534,9 +8522,7 @@ RDV
 
 1000
 
-5.
-
-SPEED VIOLATION
+5. SPEED VIOLATION
 
 SPV
 
@@ -8544,9 +8530,7 @@ SPV
 
 3000
 
-6.
-
-VEHICLE LICENCE VIOLATION
+6. VEHICLE LICENCE VIOLATION
 
 VLV
 
@@ -8554,9 +8538,7 @@ VLV
 
 1000
 
-7.
-
-DRIVERS LICENCE VIOLATION
+7. DRIVERS LICENCE VIOLATION
 
 NDL
 
@@ -8564,9 +8546,7 @@ NDL
 
 3000
 
-8.
-
-DANGEROUS OVERTAKING VIOLATION
+8. DANGEROUS OVERTAKING VIOLATION
 
 DOV
 
@@ -8574,9 +8554,7 @@ DOV
 
 3000
 
-9.
-
-TRAFFIC LIGHT VIOLATION
+9. TRAFFIC LIGHT VIOLATION
 
 TLV
 
@@ -8584,9 +8562,7 @@ TLV
 
 5000
 
-10.
-
-TRAFFIC SIGN/MARKINGS VIOLATION
+10. TRAFFIC SIGN/MARKINGS VIOLATION
 
 TSMV
 
@@ -8594,9 +8570,7 @@ TSMV
 
 3000
 
-11.
-
-CAUTION SIGN VIOLATION
+11. CAUTION SIGN VIOLATION
 
 CSV
 
@@ -8604,9 +8578,7 @@ CSV
 
 3000
 
-12.
-
-DANGEROUS DRIVING VIOLATION
+12. DANGEROUS DRIVING VIOLATION
 
 DDV
 
@@ -8614,9 +8586,7 @@ DDV
 
 3000
 
-13.
-
-DRIVING UNDER ALCOHOL/DRUG INFLUENCE
+13. DRIVING UNDER ALCOHOL/DRUG INFLUENCE
 
 DAD
 
@@ -8624,9 +8594,7 @@ DAD
 
 5000
 
-14.
-
-FORGED PAPERS AND LICENCES
+14. FORGED PAPERS AND LICENCES
 
 FPL
 
@@ -8634,9 +8602,7 @@ FPL
 
 5000
 
-15.
-
-DO NOT MOVE VIOLATION
+15. DO NOT MOVE VIOLATION
 
 DNM
 
@@ -8644,9 +8610,7 @@ DNM
 
 1000
 
-16.
-
-FAILURE TO MOVE
+16. FAILURE TO MOVE
 
 FMO
 
@@ -8654,9 +8618,7 @@ FMO
 
 1000
 
-17.
-
-FLYING PARTICULARS VIOLATION
+17. FLYING PARTICULARS VIOLATION
 
 FPV
 
@@ -8664,9 +8626,7 @@ FPV
 
 5000
 
-18.
-
-NUMBER PLATE VIOLATION
+18. NUMBER PLATE VIOLATION
 
 NPV
 
@@ -8674,9 +8634,7 @@ NPV
 
 3000
 
-19.
-
-OVERLOADING VIOLATION
+19. OVERLOADING VIOLATION
 
 OLV
 
@@ -8684,17 +8642,13 @@ OLV
 
 2000
 
-20.
-
-INADEQUATE CONSTRUCTION WARNING
+20. INADEQUATE CONSTRUCTION WARNING
 
 ICW
 
 50,000
 
-21.
-
-OBSTRUCTING MARSHALS DUTIES
+21. OBSTRUCTING MARSHALS DUTIES
 
 OMD
 
@@ -8702,9 +8656,7 @@ OMD
 
 2000
 
-22.
-
-WINDSCREEN VIOLATION
+22. WINDSCREEN VIOLATION
 
 WSV
 
@@ -8712,9 +8664,7 @@ WSV
 
 1000
 
-23.
-
-TYRE VIOLATION
+23. TYRE VIOLATION
 
 TYV
 
@@ -8722,9 +8672,7 @@ TYV
 
 2000
 
-24.
-
-PROJECTION LOAD VIOLATION
+24. PROJECTION LOAD VIOLATION
 
 PLV
 
@@ -8732,9 +8680,7 @@ PLV
 
 3000
 
-25.
-
-MECHANICALLY DEFICIENT VEHICLE
+25. MECHANICALLY DEFICIENT VEHICLE
 
 MDV
 
@@ -8742,9 +8688,7 @@ MDV
 
 2000
 
-26.
-
-ASSAULTING MARSHAL ON DUTY
+26. ASSAULTING MARSHAL ON DUTY
 
 AMD
 
@@ -8752,9 +8696,7 @@ AMD
 
 10,000
 
-27.
-
-ATTEMPTING TO CORRUPT MARSHAL
+27. ATTEMPTING TO CORRUPT MARSHAL
 
 ATCM
 
@@ -8762,9 +8704,7 @@ ATCM
 
 10,000
 
-28.
-
-OTHER VIOLATION/OFFENCES
+28. OTHER VIOLATION/OFFENCES
 
 OVD
 
@@ -8772,9 +8712,7 @@ OVD
 
 1,000
 
-29.
-
-REPROBATE OFFENDER ALERT SERIES
+29. REPROBATE OFFENDER ALERT SERIES
 
 ROAS
 
@@ -8782,9 +8720,7 @@ ROAS
 
 5000
 
-30.
-
-FIRE EXTINGUISHER
+30. FIRE EXTINGUISHER
 
 FEV
 
@@ -8792,9 +8728,7 @@ FEV
 
 1000
 
-31.
-
-EXCESSIVE SMOKE EMISSION
+31. EXCESSIVE SMOKE EMISSION
 
 ESE
 
@@ -8802,9 +8736,7 @@ ESE
 
 5000
 
-32.
-
-PASSENGER MANIFEST VIOLATION
+32. PASSENGER MANIFEST VIOLATION
 
 PMV
 
@@ -8812,9 +8744,7 @@ PMV
 
 2000
 
-33.
-
-SEAT BELT VIOLATION
+33. SEAT BELT VIOLATION
 
 SBV
 
@@ -8822,9 +8752,7 @@ SBV
 
 1000
 
-34.
-
-USE OF PHONE WHILE DRIVING
+34. USE OF PHONE WHILE DRIVING
 
 UPWD
 
@@ -8832,9 +8760,7 @@ UPWD
 
 4000
 
-35.
-
-UNDERAGED DRIVING/RIDING VIOLATION
+35. UNDERAGED DRIVING/RIDING VIOLATION
 
 UDRV
 
@@ -8842,9 +8768,7 @@ UDRV
 
 5000
 
-36.
-
-HOSPITAL REJECTION OF ACCIDENT VICTIM
+36. HOSPITAL REJECTION OF ACCIDENT VICTIM
 
 HRAV
 
@@ -9088,7 +9012,7 @@ Allroad charges are to be determined and published from time to time by the Join
 
 Federal Road Safety Corps (Ranks and Badges of Ranks) Regulations, 2004
 
-ARRANGEMENTOF REGULATIONS
+#### Arrangement of Regulations
 
 1. Approved ranks and badges of ranks.
 
@@ -9100,7 +9024,7 @@ ARRANGEMENTOF REGULATIONS
 
 5. Citation.
 
-Schedule
+##### Schedule
 
 Federal Road Safety Corps (Ranks and Badges of Ranks) Regulations, 2004
 
@@ -9108,27 +9032,27 @@ Federal Road Safety Corps (Ranks and Badges of Ranks) Regulations, 2004
 
 [1stJune, 2004] [Commencement.]
 
-1. Approved ranks and badges of ranks
+#### 1. Approved ranks and badges of ranks
 
 Asfrom the commencement of these Regulations, the ranks and badges of ranks set out in the Schedule to these Regulations shall be the approved ranks and badges applic-able to all cadres of staff in the Federal Road Safety Commission.
 
-2. Salary grade levels, etc.
+#### 2. Salary grade levels, etc.
 
 Theranks and badges of ranks shall carry with them the salary grade levels and other incidental benefits attached to them as set out in the Schedule to these Regulations.
 
-3. Harmonised ranks and badges of ranks
+#### 3. Harmonised ranks and badges of ranks
 
 Theranks and badges of ranks mentioned in regulation 1 of these Regulations, shall harmonise the ranks and badges of ranks of Federal Road Safety Commission officers and men to conform with the ranks and badges of ranks of other para-military formations in Nigeria.
 
-4. Repeal of G.N. No. 439 of 1991
+#### 4. Repeal of G.N. No. 439 of 1991
 
 TheFRSC Ranks and Badges of Ranks Notice, 1991 is hereby repealed.
 
-5. Citation
+#### 5. Citation
 
 TheseRegulations may be cited as the Federal Road Safety Corps (Ranks and Badges of Ranks) Regulations, 2004.
 
-Schedule
+#### Schedule
 
 [Regulations1 and 2.]
 

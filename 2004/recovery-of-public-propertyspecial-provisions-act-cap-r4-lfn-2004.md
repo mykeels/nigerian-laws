@@ -38,7 +38,7 @@ An Act to make provisions for the Investigation of the Assets of any Public Offi
 
 [31st December, 1983] [Commencement]
 
-### PART I
+## PART I
 
 Constitutionof Assets Investigation Panels
 
@@ -124,7 +124,7 @@ by the Federal High Court.
 
 Any investigation conducted to completion by any person authorised in that behalf, whether by the President or any other authority, between the date of commencement of this Act and the date of its making, shall be deemed to have been conducted under this Act notwithstanding any deviations from the foregoing provisions of this Act but any such pending investigation shall, as from the date of the making of this Act, be conducted in conformity therewith.
 
-### PART II
+## PART II
 
 Constitutionand powers of Federal High Courts
 
@@ -164,7 +164,7 @@ Notwithstanding the provisions of any other enactment conferring power to search
 
 (ii) forthe purpose of fulfilling an obligation prior to, under, or with respect to which any party to the transaction or disposition had not the means.
 
-### PART III
+## PART III
 
 Penalties
 
@@ -180,7 +180,7 @@ Penalties
 
 (3) Wherea person is charged with an offence under this Act but the evidence established the commission of another offence under this Act the offender shall not be acquitted but he may be convicted of that other offence and punished as provided in subsection (1) of this section.
 
-### PART IV
+## PART IV
 
 Supplementary provisions
 
@@ -202,7 +202,7 @@ of the Fifth Schedule to the Constitution of the Federal Republic of Nigeria 199
 
 This Act may be cited as the Recovery of Public Property (Special Provisions) Act.
 
-SCHEDULE
+## Schedule
 
 Forms
 
@@ -266,37 +266,21 @@ N
 
 K
 
-(a)
+(a) First Bank of Nigeria Ltd
 
-First Bank of Nigeria Ltd
+(b) Union Bank of Nigeria Ltd
 
-(b)
+(c) African Continental Bank Ltd
 
-Union Bank of Nigeria Ltd
+(d) Bank of the North Limited
 
-(c)
+(e) National Bank of Nigeria Ltd
 
-African Continental Bank Ltd
+(f) United Bank for Africa Ltd
 
-(d)
+(g) Other Banks (to be named by the person completing the form)
 
-Bank of the North Limited
-
-(e)
-
-National Bank of Nigeria Ltd
-
-(f)
-
-United Bank for Africa Ltd
-
-(g)
-
-Other Banks (to be named by the person completing the form)
-
-(h)
-
-Banks outside Nigeria (Countries/Banks to be named)
+(h) Banks outside Nigeria (Countries/Banks to be named)
 
 6. Amounts held on behalf of or as trustees for any person other than your wife/husband
 
@@ -306,37 +290,21 @@ N
 
 K
 
-(a)
+(a) First Bank of Nigeria Ltd
 
-First Bank of Nigeria Ltd
+(b) Union Bank of Nigeria Ltd
 
-(b)
+(c) African Continental Bank Ltd
 
-Union Bank of Nigeria Ltd
+(d) Bank of the North Limited
 
-(c)
+(e) National Bank of Nigeria Ltd
 
-African Continental Bank Ltd
+(f) United Bank for Africa Ltd
 
-(d)
+(g) Other Banks (to be named by the person completing the form)
 
-Bank of the North Limited
-
-(e)
-
-National Bank of Nigeria Ltd
-
-(f)
-
-United Bank for Africa Ltd
-
-(g)
-
-Other Banks (to be named by the person completing the form)
-
-(h)
-
-Banks outside Nigeria (Countries/Banks to be named)
+(h) Banks outside Nigeria (Countries/Banks to be named)
 
 7.Loans or advances made………………………………………………………………………………………………………
 
@@ -354,37 +322,21 @@ N
 
 K
 
-(a)
+(a) First Bank of Nigeria Ltd
 
-First Bank of Nigeria Ltd
+(b) Union Bank of Nigeria Ltd
 
-(b)
+(c) African Continental Bank Ltd
 
-Union Bank of Nigeria Ltd
+(d) Bank of the North Limited
 
-(c)
+(e) National Bank of Nigeria Ltd
 
-African Continental Bank Ltd
+(f) United Bank for Africa Ltd
 
-(d)
+(g) Other Banks (to be named by the person completing the form)
 
-Bank of the North Limited
-
-(e)
-
-National Bank of Nigeria Ltd
-
-(f)
-
-United Bank for Africa Ltd
-
-(g)
-
-Other Banks (to be named by the person completing the form)
-
-(h)
-
-Banks outside Nigeria (Countries/Banks to be named)
+(h) Banks outside Nigeria (Countries/Banks to be named)
 
 10. Wife’s/Husband’s/Children’s Accounts held (beneficial or otherwise)
 
@@ -496,7 +448,7 @@ Where a person is married to more than one wife, the information must be disclos
 
 Where no Commissioner for Oaths or Notary Public is easily available the declaration could be made before any senior public officer whose name and designation must be written in full.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

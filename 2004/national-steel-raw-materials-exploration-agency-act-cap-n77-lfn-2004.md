@@ -4,7 +4,7 @@ CAP. N77 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 ### PART I
 
@@ -40,17 +40,17 @@ Staff of the Agency
 
 9. Appointment of other employees of the Agency.
 
-### PARTV
+### PART V
 
 Funds of the Agency and other financial provisions
 
-### PARTVI
+### PART VI
 
 Miscellaneous
 
 SECTION
 
-SCHEDULE
+### Schedule
 
 Supplementary provisions relating to the Board, etc.
 
@@ -62,11 +62,11 @@ An Act to provide for the establishment of the National Steel Raw Materials Expl
 
 [14th September, 1992] [Commencement.]
 
-### PART I
+## PART I
 
 Establishment of the National Steel Raw Materials Exploration Agency and its Governing Board
 
-1. Establishment of the National Steel Raw Materials Exploration Agency
+### 1. Establishment of the National Steel Raw Materials Exploration Agency
 
 (1) There is hereby established a body to be known as the National Steel Raw Materials Exploration Agency (in this Act referred to as "the Agency") which shall have the functions assigned to it under this Act.
 
@@ -76,7 +76,7 @@ Establishment of the National Steel Raw Materials Exploration Agency and its Gov
 
 (b) acquire, hold and dispose of property, both movable and unmovable.
 
-2. Membership of the Board of the Agency
+### 2. Membership of the Board of the Agency
 
 (1) There is hereby established for the Agency a governing board which shall comprise-
 
@@ -106,11 +106,11 @@ Establishment of the National Steel Raw Materials Exploration Agency and its Gov
 
 (2) The supplementary provisions contained the Schedule to this Act shall have effect with respect to the tenure of office of members and proceedings at meetings of the Board and the other matters therein contained.
 
-### PART II
+## PART II
 
 Functions and powers
 
-3. Functions of the Agency
+### 3. Functions of the Agency
 
 The functions of the Agency shall be to—
 
@@ -140,7 +140,7 @@ The functions of the Agency shall be to—
 
 (m) do such other acts and things as the Agency may consider necessary to enable it to discharge its functions under this Act.
 
-4. Power to enter land and payment of compensation
+### 4. Power to enter land and payment of compensation
 
 (1) Subject to subsections (2) and (3) of this section, the Agency shall have power, by its officers, employees, workmen, workmen or agents, from time to time, to enter upon any land for the purposes of the discharge of the Agency's functions under this Act and, in particular, may enter upon the land for the purpose of—
 
@@ -162,7 +162,7 @@ The functions of the Agency shall be to—
 
 (6) Where there is a dispute as to the amount of compensation payable, the procedure for the computation of such compensation shall be as prescribed in section 29 of the Land Use Act or in accordance with any regulations or instrument made in that behalf by the Government of the State in which the land is situated.
 
-5. Power to acquire land
+### 5. Power to acquire land
 
 (1) The Agency may, subject to the Land Use Act, acquire any land for the purpose of discharging its functions under this Act.
 
@@ -190,25 +190,25 @@ The functions of the Agency shall be to—
 
 (8) The Agency shall not, without the approval in writing of the Governor of the State in which the land is situated, alienate, mortgage, charge or demise any immovable property which has vested in the Agency under this section or in respect of which a right of occupancy has been so granted to the Agency.
 
-6. Power of Minister to give directions
+### 6. Power of Minister to give directions
 
 (1) Subject to this Act, the Minister may give to the Agency directions of a general character or relating generally to a particular matter (but not to any individual person or case) with regard to the exercise by the Agency of its functions and powers under this Act.
 
 (2) It shall be the duty of the Agency to comply with a direction given by the Minister under subsection (I) of this section.
 
-### PART III
+## PART III
 
 Establishment of zones
 
-7. Establishment of zonal offices
+### 7. Establishment of zonal offices
 
 (1) For the purpose of effectively discharging its functions under this Act, the Agency shall divide the Federation into such number of operational zones as it may deem necessary.
 
 (2) Each zone shall have a zonal office which shall be headed by an officer of sufficient seniority and competence and shall have such other officers and employees as may be necessary to enable the Agency to discharge its functions in the zone.
 
-### PART IV Staff of the Agency
+## PART IV Staff of the Agency
 
-8. Appointment of the Director and principal officers of the Agency
+### 8. Appointment of the Director and principal officers of the Agency
 
 (1) There shall be for the Agency, a Director, who shall be appointed by the President, on the recommendation of the Minister.
 
@@ -226,7 +226,7 @@ Establishment of zones
 
 (6) The qualification and experience required for eligibility for appointment as an Assistant Director shall be as may be determined by the Board.
 
-9. Appointment of other employees of the Agency
+### 9. Appointment of other employees of the Agency
 
 (1) The Board may appoint such other persons as employees of the Agency as it may consider necessary.
 
@@ -254,7 +254,7 @@ Establishment of zones
 
 Without prejudice to the provisions of section 8 of this Act, the terms and conditions of service including terms and conditions as to remuneration, allowances, retirement and other benefits of the officers and other employees the Agency shall be such as may be determined by the Board with the approval of the Minister.
 
-### PART V
+## PART V
 
 Funds of the Agency and other financial provisions
 
@@ -312,7 +312,7 @@ Funds of the Agency and other financial provisions
 
 (3) For the purposes of the Agency's first report under this section, the last preceding year shall be deemed to include so much of any period before the beginning of that year as begins with the date of the first meeting of the Board.
 
-### PART VI
+## PART VI
 
 Miscellaneous
 
@@ -384,7 +384,9 @@ In this Act, unless the context otherwise requires-
 
 This Act may be cited as the National Steel Raw Materials Exploration Agency Act.
 
-SCHEDULE [Section 2 (2).]
+## Schedule
+
+[Section 2 (2).]
 
 Supplementary provisions relating to the Board, etc.
 
@@ -432,7 +434,7 @@ Miscellaneous
 
 15. Any member of the Board who has a personal interest in any contract or arrangement entered into or proposed to be considered by the Board shall forthwith disclose his interest to the Board and shall not vote on any question relating to the contract or arrangement.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 

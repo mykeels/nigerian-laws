@@ -4,7 +4,7 @@ CAP. L1 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-Arrangement of Sections
+## Arrangement of Sections
 
 ### Part I
 
@@ -12,95 +12,51 @@ General Provisions as to protection of wages, contracts of employment and terms 
 
 Protection of wages
 
-1.
+1. Manner of payment.
 
-Manner of payment.
+2. Agreement as to place and manner of spending wages illegal.
 
-2.
+3. Wages not to be paid on certain premises.
 
-Agreement as to place and manner of spending wages illegal.
+4. Advances.
 
-3.
+5. Deductions (including deductions for over-payment of wages).
 
-Wages not to be paid on certain premises.
+6. Authority of employer to open shop.
 
-4.
+7. Written particulars of terms of employment.
 
-Advances.
+8. Medical examination.
 
-5.
+9. Contracts: general.
 
-Deductions (including deductions for over-payment of wages).
+10. Transfer to other employment.
 
-6.
+11. Termination of contracts by notice.
 
-Authority of employer to open shop.
+12. Common employment not a defence.
 
-7.
+13. Hours of work and overtime.
 
-Written particulars of terms of employment.
+14. Provision of transport.
 
-8.
+15. Periodicity of payment of wages.
 
-Medical examination.
+16. Sick leave.
 
-9.
+17. Duty of employer to provide work.
 
-Contracts: general.
+18. Annual holidays with pay.
 
-10.
-
-Transfer to other employment.
-
-11.
-
-Termination of contracts by notice.
-
-12.
-
-Common employment not a defence.
-
-13.
-
-Hours of work and overtime.
-
-14.
-
-Provision of transport.
-
-15.
-
-Periodicity of payment of wages.
-
-16.
-
-Sick leave.
-
-17.
-
-Duty of employer to provide work.
-
-18.
-
-Annual holidays with pay.
-
-19.
-
-Calculation of leave pay
+19. Calculation of leave pay
 
 and sickness benefits.
 
-20.
+20. Redundancy.
 
-Redundancy.
+21. Offences.
 
-21.
-
-Offences.
-
-22.
-
-Exemptions.
+22. Exemptions.
 
 ### PART II
 
@@ -108,293 +64,155 @@ Recruiting
 
 Recruiters and recruiting generally
 
-23.
+23. Prohibition of recruiting except under permit or licence.
 
-Prohibition of recruiting except under permit or licence.
+24. Employer's permit.
 
-24.
+25. Recruiter's licence.
 
-Employer's permit.
+26. Restrictions on recruiting.
 
-25.
+27. Recruiting: miscellaneous provisions.
 
-Recruiter's licence.
+28. Health.
 
-26.
+29. Transport.
 
-Restrictions on recruiting.
+30. Expenses and maintenance.
 
-27.
+31. Repatriation.
 
-Recruiting: miscellaneous provisions.
+32. Capitation fee.
 
-28.
+33. Procedural requirements.
 
-Health.
+34. Right to be accompanied by family.
 
-29.
+35. Deferment of wages.
 
-Transport.
+36. Power of prohibition.
 
-30.
+37. International agreements.
 
-Expenses and maintenance.
+38. Duration of contract and return passages.
 
-31.
+39. Procedure prior to leaving Nigeria.
 
-Repatriation.
+40. Special terms and conditions of contract.
 
-32.
+41. Surrender of permits.
 
-Capitation fee.
+42. Embarkation check.
 
-33.
+43. Exemption from customs on repatriation.
 
-Procedural requirements.
+44. Right to be accompanied by family at employer's expense.
 
-34.
+45. Inducing recruiting by fraud, etc.
 
-Right to be accompanied by family.
+46. Neglect or ill-treatment.
 
-35.
-
-Deferment of wages.
-
-36.
-
-Power of prohibition.
-
-37.
-
-International agreements.
-
-38.
-
-Duration of contract and return passages.
-
-39.
-
-Procedure prior to leaving Nigeria.
-
-40.
-
-Special terms and conditions of contract.
-
-41.
-
-Surrender of permits.
-
-42.
-
-Embarkation check.
-
-43.
-
-Exemption from customs on repatriation.
-
-44.
-
-Right to be accompanied by family at employer's expense.
-
-45.
-
-Inducing recruiting by fraud, etc.
-
-46.
-
-Neglect or ill-treatment.
-
-47.
-
-Other offences.
+47. Other offences.
 
 Application
 
-48.
-
-Application.
+48. Application.
 
 ### Part III
 
 Special Classes Of Worker And Miscellaneous Special Provisions
 
-49.
+49. Contracts of apprenticeship.
 
-Contracts of apprenticeship.
+50. Attestation.
 
-50.
+51. Retention of apprentice after expiry of contract.
 
-Attestation.
+52. Regulations.
 
-51.
+53. Offences. General.
 
-Retention of apprentice after expiry of contract.
+54. Maternity protection
 
-52.
+55. Night work.
 
-Regulations.
+56. Underground work.
 
-53.
+57. Regulations.
 
-Offences. General.
+58. Offences.
 
-54.
+59. General.
 
-Maternity protection
+60. Night work.
 
-55.
-
-Night work.
-
-56.
-
-Underground work.
-
-57.
-
-Regulations.
-
-58.
-
-Offences.
-
-59.
-
-General.
-
-60.
-
-Night work.
-
-61.
-
-Shipping.
+61. Shipping.
 
 Register of young persons in industrial undertakings.
 
-63.
+63. Regulations.
 
-Regulations.
+64. Offences.
 
-64.
+65. Regulations.
 
-Offences.
+66. Labour health areas.
 
-65.
+67. Regulations.
 
-Regulations.
+68. Registration of employers.
 
-66.
+69. Labour schemes.
 
-Labour health areas.
+70. Employment exchanges.
 
-67.
+71. Fee-charging employment agencies.
 
-Regulations.
+72. Offences.
 
-68.
+73. Prohibition of forced labour.
 
-Registration of employers.
-
-69.
-
-Labour schemes.
-
-70.
-
-Employment exchanges.
-
-71.
-
-Fee-charging employment agencies.
-
-72.
-
-Offences.
-
-73.
-
-Prohibition of forced labour.
-
-74.
-
-Labour required in emergencies and for communal obligations
+74. Labour required in emergencies and for communal obligations
 
 ### Part IV
 
 Supplemental
 
-75.
+75. Records.
 
-Records.
+76. Returns.
 
-76.
+77. Authorized labour offices.
 
-Returns.
+78. Powers of authorized labour officers.
 
-77.
+79. Delegation of functions.
 
-Authorized labour offices.
+80. Jurisdiction.
 
-78.
+81. Labour complaints.
 
-Powers of authorized labour officers.
+82. Powers of the court.
 
-79.
+83. Procedure.
 
-Delegation of functions.
+84. Compensation, and provision of food.
 
-80.
+85. Costs.
 
-Jurisdiction.
+86. Application to public authorities.
 
-81.
+87. Contracts made abroad.
 
-Labour complaints.
+88. Regulations.
 
-82.
+89. Savings and exemptions.
 
-Powers of the court.
+90. Repeal, and transitional and saving provisions.
 
-83.
+91. Interpretation.
 
-Procedure.
-
-84.
-
-Compensation, and provision of food.
-
-85.
-
-Costs.
-
-86.
-
-Application to public authorities.
-
-87.
-
-Contracts made abroad.
-
-88.
-
-Regulations.
-
-89.
-
-Savings and exemptions.
-
-90.
-
-Repeal, and transitional and saving provisions.
-
-91.
-
-Interpretation.
-
-92.
-
-Short title.
+92. Short title.
 
 Schedule: Transitional and saving Provisions
 
@@ -404,7 +222,7 @@ An Act to repeal and replace the Labour Code Act and consolidate the law relatin
 
 [1st August 1971] [COMMENCEMENT]
 
-### Part I
+## Part I
 
 General provisions as to protection of wages, contracts of employment and terms and conditions of employment
 
@@ -618,7 +436,7 @@ Provided that-
 
 (a) wages at overtime rates shall be paid in lieu thereof.
 
-Provision of transport
+### Provision of transport
 
 14. (1) Where a worker is required to travel sixteen kilometres or more from his normal place of work to another worksite he shall be entitled to free transport or an allowance in lieu thereof.
 
@@ -708,7 +526,7 @@ Provided that the holiday-earning period shall not thereby be increased beyond t
 
 (2) Nothing in this Part of this Act shall apply to any body of persons working on any agreement of co-operation.
 
-### Part II
+## Part II
 
 Recruiting
 
@@ -792,7 +610,7 @@ Provided that any person who has been granted a licence to recruit citizens for 
 
 (6) Where a licence is suspended or withdrawn under subsection (5) of this section, notification of the suspension or withdrawal shall be published in the Federal Gazette.
 
-Restrictions on recruiting
+### Restrictions on recruiting
 
 26. (1) No recruiting operations shall be conducted in any area in which recruiting is prohibited by the Minister by order or in a labour health area.
 
@@ -1052,7 +870,7 @@ Provided that the Minister may in writing authorize the recruitment of young per
 
 (b) theperiod for which the permit was issued has expired, the permit shall be surrendered to an authorized labour officer for transmission forthwith to the Minister.
 
-Embarkation check
+### Embarkation check
 
 42. Where a foreign contract is entered into before an authorized labour officer under section 40 (2) of this Act-
 
@@ -1068,7 +886,7 @@ Embarkation check
 
 (iii) oncompletion of the check, report to the authorized labour officer the fact of completion and such other matters in connection with the embarkation as he thinks necessary.
 
-Exemption from customs on repatriation
+### Exemption from customs on repatriation
 
 43. The personal effects and tools belonging to workers (or members of their families) who-
 
@@ -1112,7 +930,7 @@ Provided that, if the contract is for less than one year, provision may be made 
 
 (2) Any employer or employer's agent who fails to offer a return passage in compliance with section 38 (2) of this Act shall be guilty of an offence and on conviction shall be liable to a fine not exceeding N200; and any repatriation expenses incurred by the Federal Government as a result of the failure may be recovered by that Government from the employer or employer's agent by deduction from any deposit or security given under section 24 (7) of this Act or by civil proceedings.
 
-Application
+### Application
 
 48. (1) This Part is additional to and not in derogation of Part 1 of this Act but shall not apply to the recruiting of citizens for service as workers m Nigeria if the recruiting-
 
@@ -1122,7 +940,7 @@ Application
 
 (2) The Minister may make regulations applying this Part of this Act (with such modifications, if any, as he thinks appropriate) to labour contractors that is to say, persons who undertake to provide another party with the services of workers while themselves remaining the employers of the workers in question.
 
-### Part III
+## Part III
 
 Special Classes of Worker and Miscellaneous Special Provisions
 
@@ -1562,7 +1380,7 @@ Special Classes of Worker and Miscellaneous Special Provisions
 
 (7) Nothing in this section shall be taken to authorize the exaction from any person of any work or service for which that person does not offer himself voluntarily where apart from this section the exaction of that work or service would be illegal.
 
-### Part IV
+## Part IV
 
 Supplemental
 
@@ -1894,7 +1712,7 @@ Supplemental
 
 92. This Act may be cited as the Labour Act.
 
-Schedule
+## Schedule
 
 Transitional and Saving Provisions
 

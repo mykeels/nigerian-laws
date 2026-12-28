@@ -4,7 +4,7 @@ CAP. N122 L.F.N. 2004
 
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 
-ARRANGEMENT OF SECTIONS
+## Arrangement of Sections
 
 1. Establishment of the Nigerian National Merit Award
 
@@ -42,7 +42,7 @@ An Act to re-enact the Nigerian National Merit Award Act and to specify among ot
 
 [28th December, 1992] [ Commencement.]
 
-1. Establishment of the Nigerian National Merit Award
+## 1. Establishment of the Nigerian National Merit Award
 
 (1) There is hereby established a Nigerian National Merit Award (in this Act referred to as "the Award") to be given to deserving citizens of Nigeria for intellectual and academic attainments that contribute to national endeavours in science, technology, medicine, the humanities, arts and culture and any other field of human endeavour whatsoever.
 
@@ -70,7 +70,7 @@ Establishment of the Governing Board
 
 (5) The President may terminate the appointment of a member of the Board on grounds of misbehavior or inability to discharge the duties of his office by reason of physical or mental incapacity.
 
-3. Functions of the Board
+## 3. Functions of the Board
 
 The Board shall-
 
@@ -82,7 +82,7 @@ The Board shall-
 
 (d) do such other things which in the opinion of the Board are necessary to ensure the efficient performance of its functions under this Act.
 
-4. Powers of the Board
+## 4. Powers of the Board
 
 (1) The Board may, if it considers it necessary for the due and proper execution of its functions under this Act, appoint a Secretary and such other staff as it thinks fit.
 
@@ -100,7 +100,7 @@ The Board shall-
 
 (6) A decision of a committee of the Board shall be of no effect until it is confirmed by the Board.
 
-5. Proceedingsof the Board
+## 5. Proceedingsof the Board
 
 (1) The Board shall have power to regulate its own proceedings and may make standing orders for that purpose and, subject to any such standing orders and to subsection (2) of this section, may function notwithstanding-
 
@@ -112,7 +112,7 @@ The Board shall-
 
 (2) Notwithstanding its standing orders, the quorum at any meeting of the Board shall be the chairman and two other members; but in the absence of chairman, the members present at any such meeting shall elect one of their number to preside and reference herein to chairman shall be construed accordingly.
 
-6. Procedure for making nominations
+## 6. Procedure for making nominations
 
 (1) The nomination for consideration of a person by the Board for an award may be made by any citizen of Nigeria to the Board and any person may by himself, where not sponsored by another person, apply to the Board for this purpose.
 
@@ -126,7 +126,7 @@ The Board shall-
 
 (c) such other particulars as would, in the opinion of the person making the nomination, assist the Board in arriving at a determination in respect of each nomination.
 
-7. Committee of assessors
+## 7. Committee of assessors
 
 (1) In order to enable the Board arrive at a proper determination in respect of nominations nations made pursuant to section 6 of this Act, the Board shall appoint an ad hoc specialised advisory committee of assessors to assist the Board in the selection of candidates proposed for any award under this Act.
 
@@ -134,11 +134,11 @@ The Board shall-
 
 (3) Every committee of assessors set up under this section shall be made up of such persons (who shall not be members of the Board) appearing to the Board to be suitably qualified by reason of their professional or academic or administrative qualifications or by their attainments in any field of human endeavour.
 
-8. Making of awards
+## 8. Making of awards
 
 Where the Board, after consideration of the report of the committee of assessors mentioned in section 7 of this Act, is of opinion that the circumstances are such as to render it expedient that an award be made to a particular person or that a joint award should be made to two persons in the field concerned, it shall transmit its decision to the secretary to the Government of the Federation not later than 1 September in each year so as to enable the President to make the Award to the recipient or recipients concerned on the first Thursday in the month of December: Provided that where the Board, by reason that none of the persons nominated should be given an award or for any other sufficient reason, is of opinion that no award should be made in a particular year, then there shall be no obligation on the Board to make an Award in the year concerned.
 
-9. Establishment of the Nigerian National Merit Award Endowment Fund
+## 9. Establishment of the Nigerian National Merit Award Endowment Fund
 
 (1) There is hereby established a fund to be known as the Nigerian National Merit Award Endowment Fund (in this Act referred to as "the Fund") for the purpose of the award annually of prizes known as the Nigerian National Merit Awards to citizens of Nigeria.
 
@@ -158,21 +158,21 @@ Where the Board, after consideration of the report of the committee of assessors
 
 (4) For the purpose of the Companies Income Tax Act, any donation made by any company in Nigeria to the Board under this section shall be a deductible donation within the meaning of that Act.
 
-10. Investment of moneys in the fund
+## 10. Investment of moneys in the fund
 
 Moneys in the fund which may at any time be surplus to the current needs of the Fund shall be invested by the Board in securities specified in the provisions of the Trustee Investments Act and such other securities as the Board may, from time to time, approve.
 
-11. Accounts and audit
+## 11. Accounts and audit
 
 (1) The Board shall keep proper accounts of the fund and proper records in relation thereto.
 
 (2) The accounts of the fund shall be audited by an auditor appointed annually by the Board from the list of auditors and in accordance with the guidelines supplied by the Auditor-General for the Federation.
 
-12. Repeal
+## 12. Repeal
 
 The Nigerian National Merit Award Act is hereby consequently repealed.
 
-13. Savings and transfer of liabilities, staff, etc.
+## 13. Savings and transfer of liabilities, staff, etc.
 
 (1) The statutory functions, rights, interests, obligations and liabilities of the fund existing before the commencement of this Act under any contract or instrument, or in law or in equity apart from any contract or instrument shall by virtue of this Act, be deemed to have been assigned to and vested in the Board established by this Act.
 
@@ -186,7 +186,7 @@ The Nigerian National Merit Award Act is hereby consequently repealed.
 
 (6) Any person who immediately before the coming into force of this Act is the holder of any office in the fund shall on the commencement of this Act, continue in office and be deemed to have been appointed to his office by the Board under this Act.
 
-14. Interpretation
+## 14. Interpretation
 
 In this Act, unless the context otherwise requires-
 
@@ -196,11 +196,11 @@ In this Act, unless the context otherwise requires-
 
 "Governing Board" or "the Board" means the Governing Board of the Nigerian National Merit Award Endowment Fund established by section 2 of this Act.
 
-15. Short title
+## 15. Short title
 
 This Act may be cited as the Nigerian National Merit Award Act.
 
-SUBSIDIARY LEGISLATION
+## Subsidiary Legislation
 
 No Subsidiary Legislation
 
