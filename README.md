@@ -680,7 +680,7 @@ Labels used in the index:
 ## 2015
 
 - [Administration of Criminal Justice Act, 2015](./2015/administration-of-criminal-justice-act-2015.md)
-- [Immigration Act, 2015](./2015/immigration-act-2015.md) (incomplete)
+- [Immigration Act, 2015](./2015/immigration-act-2015.md)
 - [Standards Organisation of Nigeria Act, 2015](./2015/standards-organisation-of-nigeria-act-2015.md)
 
 ## 2016
@@ -717,3 +717,7 @@ Labels used in the index:
 ## 2020
 
 - [Companies and Allied Matters Act, 2020](./2020/companies-and-allied-matters-act-2020.md)
+
+## 2022
+
+- [Business Facilitation (Miscellaneous Provisions) Act, 2022](./2022/business-facilitation-miscellaneous-provisions-act-2022.md)

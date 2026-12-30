@@ -2,7 +2,7 @@
 
 Act No. 3 of 2020
 
-> **Gazette copy.** Source: Official Gazette No. 124, Vol. 107, 10 August 2020 (Government Notice No. 119), as published by the Corporate Affairs Commission, <https://web.archive.org/web/20220401073810/https://www.cac.gov.ng/wp-content/uploads/2020/12/CAMA-NOTE-BOOK-FULL-VERSION.pdf>, retrieved 2026-12-28. Later amendments, such as those in the Business Facilitation (Miscellaneous Provisions) Act, 2022, are not included.
+> **Gazette copy.** Source: Official Gazette No. 124, Vol. 107, 10 August 2020 (Government Notice No. 119), as published by the Corporate Affairs Commission, <https://web.archive.org/web/20220401073810/https://www.cac.gov.ng/wp-content/uploads/2020/12/CAMA-NOTE-BOOK-FULL-VERSION.pdf>, retrieved 2026-12-28. Later amendments, such as those in the [Business Facilitation (Miscellaneous Provisions) Act, 2022](../2022/business-facilitation-miscellaneous-provisions-act-2022.md), are not included.
 
 ## Arrangement of Sections
 

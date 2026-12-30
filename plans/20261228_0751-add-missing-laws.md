@@ -245,7 +245,7 @@ Pre-2004 Acts on the NASS list, such as the Environmental Health Officers Act 20
 These come from general knowledge, not from the sources above. Find an official copy before listing them:
 
 - BOFIA 2020; Finance Acts 2020, 2021 and 2023; Climate Change Act 2021
-- National Health Insurance Authority Act 2022; Arbitration and Mediation Act 2023; Business Facilitation Act 2023
+- National Health Insurance Authority Act 2022; Arbitration and Mediation Act 2023; Business Facilitation Act 2022 (done, see below)
 - Nigerian Financial Intelligence Unit Act 2018; Discrimination Against Persons with Disabilities Act 2018
 - National Minimum Wage Acts 2019 and 2024; Student Loans Act 2024; National Anthem Act 2024
 
@@ -298,14 +298,15 @@ Still to do:
 - **Merchant Shipping Act 2007, regulations:** pages 212 to 731 of PLAC's M11 PDF hold the subsidiary legislation, with many tables and some picture pages. Not imported.
 - **Completeness check of the 534 unlabelled laws, 2026-12-28.** Each law's list of sections was compared with its text.
   - Replaced with full text: Companies and Allied Matters Act (C20), Stamp Duties Act (S8), African Charter Act (A9), Tobacco Smoking (Control) Act (T6), University of Abuja (Amendment) Act 2016.
-  - Labelled, still to fix: FCT Abuja Area Courts Act 2010 (sections 31 to 36), Immigration Act 2015 (section 117), Nigerian Civil Aviation Authority Act (N94, wrong text).
+  - Labelled, still to fix: FCT Abuja Area Courts Act 2010 (sections 31 to 36), Nigerian Civil Aviation Authority Act (N94, wrong text).
   - Standards Organisation of Nigeria Act 2015: sections 5 to 37 typed from the Gazette scan at FAO.
   - The check finds missing sections, not missing words inside a section.
 - Read the 24 against their PDFs. The PDFs have scanning errors of their own, such as "feel" for "feet" and "subsection (I)" for "subsection (1)". These were left as they are.
 
 ### Phase 3: major laws in current use
 
-- [x] CAMA 2020: all 870 sections and 15 schedules, from the Gazette copy published by the Corporate Affairs Commission. The copies at ICNL and The Nigerian Lawyer are the 2019 bill, not the Act, so they were not used. The Business Facilitation (Miscellaneous Provisions) Act 2022 amended it and is still to be added.
+- [x] CAMA 2020: all 870 sections and 15 schedules, from the Gazette copy published by the Corporate Affairs Commission. The copies at ICNL and The Nigerian Lawyer are the 2019 bill, not the Act, so they were not used. The Business Facilitation (Miscellaneous Provisions) Act 2022 amended it, and is in its own file; the 2020 text is kept as enacted.
+- [x] Business Facilitation (Miscellaneous Provisions) Act 2022: all 11 sections and the Schedule, from the Gazette copy published by SabiLaw. It amends 21 Acts; those files are not marked as amended yet, apart from CAMA 2020.
 - [ ] Evidence Act 2011
 - [ ] The four 2025 tax Acts, Petroleum Industry Act 2021, Electricity Act 2023
 - [ ] Electoral Act 2026, Data Protection Act 2023, Police Act 2020, FCCPA 2018, Cybercrimes Act and its amendment
