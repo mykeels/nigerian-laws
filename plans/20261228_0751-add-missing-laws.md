@@ -280,7 +280,8 @@ Progress, 2026-12-28. 24 of the 38 files were filled, and 3 were replaced by lin
 
 - **B1:** H1, H3, M22, N1, N40, N67, N107, N135, O8, P14, P19, P29, P39, R9, S18, T1
 - **C:** P8, P13, N65, N129, P38, W5, N137, A13
-- **Still incomplete, and labelled:** H1 (the PDF drops the start of section 2 (3)), P19, P29 and P39 (tables or forms not transcribed)
+- **Still incomplete, and labelled:** H1 (the PDF drops the start of section 2 (3)) and S8 (the PDF drops the start of general exemption (6))
+- **Forms and tables typed from the scans, 2026-12-30:** P19, P29, P39 and the whole duty table in S8. Some pages of PLAC's PDFs sit hidden behind others (P19 page 151, P39 pages 44 and 51, S8 pages 49, 52, 53 and 58); extract every image on a page to see them.
 
 Second batch, 2026-12-28. Ten more files, so only M11 is left. The repo's copy of the Merchant Shipping Act 2007 held about 6% of the Act and had no warning, so it was replaced with the full text from PLAC's M11 PDF:
 

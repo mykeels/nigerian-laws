@@ -2,8 +2,6 @@
 
 CAP. P39 L.F.N. 2004
 
-> **Incomplete.** The court forms on pages 42 to 44 and 48 to 51 of the source PDF have not been transcribed.
->
 > **Unofficial copy.** Source: Policy and Legal Advocacy Centre (PLAC), <https://placng.org/lawsofnigeria/laws/P39.pdf>, retrieved 2026-12-28. Not checked against the Official Gazette, and may contain scanning errors.
 
 ## Arrangement of Sections
@@ -1718,7 +1716,7 @@ Where these Rules contain no provision in respect of any matter relating to or c
 
 Forms for recovery of debt
 
-FORM A
+### FORM A
 
 [Sections 62, and paragraphs 2 and 26 of Schedule.)
 
@@ -1726,15 +1724,251 @@ IN THE FEDERAL HIGH COURT
 
 Application for the recovery of debt
 
-Between A.B. ......................................................................................
+Between
 
-(Commission............... )
+A.B. ........ Applicant
 
-[Page 42 of the source PDF is a table or form that has not been transcribed]
+(*Commission* ........)
 
-[Page 43 of the source PDF is a table or form that has not been transcribed]
+C.D. ........
 
-[Page 44 of the source PDF is a table or form that has not been transcribed]
+(*Receiver/Liquidator of* ........)
+
+and
+
+E.F. ........ Respondent(s)
+
+(*Debtor/Defendant*)
+
+G.H. ........
+
+(*Debtor/Defendant*)
+
+The application of A.B. of ........ or A.B. of ........ and C.D. of ........ (*as the case may be*) whose names are subscribed.
+
+State here contents of your application as set out in section 62 (1) of the Public Enterprises Regulatory Commission Act 1996.
+
+(a) the name of and address [sic] of the debtor/defendant;
+
+(b) if the debtor/defendant is a body corporate, partnership or sole trader—
+
+(i) the address of its principal place of business;
+
+(ii) the names and addresses of its shareholders, directors, proprietors or partners as the case may be;
+
+(c) the amount of debt or claim outstanding;
+
+(d) details of securities pledged, if any; and
+
+(e) such other information as may be useful to the Court.
+
+Address for service ........
+
+Occupier ........
+
+The name of my (*or our*) Solicitor is ........ or I (*or we*) am (*or are*) acting for myself (*or ourselves*).
+
+........ *Signed A.B.*
+
+........ *Signed C.D.*
+
+SIGNED before me this ........ day of ........ 20 ........
+
+........ *Secretary*
+
+### FORM B
+
+[Paragraphs 2 and 26 of Schedule 2.]
+
+IN THE FEDERAL HIGH COURT
+
+Receipts of application for the recovery of debt
+
+Received on the ........ day of ........ 20 ........ at the Registry of the High Court an application for the recovery of debts owed to ........
+
+DATED this ........ day of ........ 20 ........
+
+### FORM C
+
+[Paragraphs 5 and 26 of Schedule 2.]
+
+IN THE FEDERAL HIGH COURT
+
+Notice of presentation of application for the recovery of debt
+
+Between
+
+A.B. ........ Applicant
+
+(*Commission* ........)
+
+C.D. ........
+
+(*Receiver/Liquidator of* ........)
+
+and
+
+E.F. ........ Respondent(s)
+
+(*Debtor/Defendant*)
+
+G.H. ........
+
+(*Debtor/Defendant*)
+
+The application of A.B. of ........ or A.B. of ........ and C.D. of ........ (*as the case may be*) whose names are subscribed.
+
+TAKE NOTICE that an application, a duplicate whereof is attached hereto has this day been presented in the Registry of the Court named above and that you are to enter an appearance to the application in the said Registry within ........ days of the date when this notice was presented thereof, or within ........ days of the date when this notice was left at your address set out below, or as the Court may direct by order under paragraph 6 of Schedule 2 to this Act to the otherwise [sic] proceedings upon the application may be continued and determined in default of your appearance, and any document relating to such proceedings and intended for you may be posted up on the Court notice board, which shall be sufficient notice thereof.
+
+DATED this ........ day of ........ 20 ........
+
+........ *Secretary*
+
+to E.F. of ........
+
+G.H. of ........
+
+### FORM D
+
+[Paragraphs 7 and 26 of Schedule 2.]
+
+Memorandum of appearance
+
+Between
+
+A.B. ........ Applicant
+
+(*Commission* ........)
+
+C.D. ........
+
+(*Receiver/Liquidator of* ........)
+
+and
+
+E.F. ........ Respondent(s)
+
+(*Debtor/Defendant*)
+
+G.H. ........
+
+(*Debtor/Defendant*)
+
+The application of A.B. of ........ or A.B. of ........ and C.D. of ........ (*as the case may be*) whose names are subscribed.
+
+Please enter an appearance for ........ (*give full name of respondent wishing to appear*).
+
+Address for service ........
+
+The name of my (*or our*) Solicitor is ........ or I (*or we*) am (*or are*) acting for myself (*or ourselves*).
+
+DATED the ........ day of ........ 20 ........
+
+........ *Signed E.F.*
+
+........ *Signed G.H.*
+
+### FORM E
+
+[Paragraphs 15 and 26 of Schedule 2.]
+
+Between
+
+A.B. ........ Applicant
+
+(*Commission* ........)
+
+C.D. ........
+
+(*Receiver/Liquidator of* ........)
+
+and
+
+G.H. ........
+
+(*Debtor/Defendant*)
+
+The application of A.B. of ........ or A.B. of ........ and C.D. of ........ (*or as the case may be*) whose names are subscribed.
+
+TAKE NOTICE that the above application will be heard at ........ on the ........ day of ........ 20 ........ and on such other subsequent days as may be useful.
+
+DATED the ........ day of ........ 20 ........
+
+........ *Secretary*
+
+### FORM F
+
+[Section 63 and paragraph 26 of Schedule 2.]
+
+Certificate of clearance
+
+I certify that the debtor/defendant ........ of ........ having paid to the Commission/Liquidator of the outstanding debt/claim ₦ ........ plus interest thereon of ₦ ........ is hereby cleared of the debt/claim the subject matter of the application.
+
+DATED this ........ day of ........ 20 ........
+
+........ *Judge of the Court*
+
+### FORM G
+
+[Section 63 and paragraph 26 of Schedule 2.]
+
+In the order for the release of security
+
+It is ordered that all documents and properties namely (*list documents and properties here*) pledged as security or collateral for the debt the subject matter of the application, be released to the debtor/defendant.
+
+And it is ordered that all parties be at liberty to apply to the Court as they may be advised.
+
+DATED this ........ day of ........ 20 ........
+
+........ *Judge of the Court*
+
+### FORM H
+
+[Section 79 and Paragraph 26 of Schedule 2.]
+
+Notice of motion to withdraw application
+
+Between
+
+A.B. ........ Applicant
+
+(*Commission* ........)
+
+C.D. ........
+
+(*Receiver/Liquidator of* ........)
+
+and
+
+E.F. ........ Respondent(s)
+
+(*Debtor/Defendant*)
+
+G.H. ........
+
+(*Debtor/Defendant*)
+
+The application of A.B. of ........ or A.B. of ........ and C.D. of ........ (*or as the case may be*) whose names are subscribed.
+
+Write out the Notice of Motion named in civil proceeding and conclude as follows—
+
+........
+
+The applicant proposes to apply to withdraw his application on the following grounds—
+
+........
+
+(*here, state the ground*)
+
+........ *Signed E.F.*
+
+or
+
+........ *Solicitor*
+
+SIGNED before me this ........ day of ........ 20 ........
+
+........ *Solicitor*
 
 ## Schedule 4
 
@@ -1850,29 +2084,235 @@ Where these rules contain no provision in respect of any matter relating to or c
 
 In these Rules, "the prosecutor" means the Attorney-General of the Federation or any other person authorised by him pursuant to section 79 (1) of this Act to conduct the prosecution of an offence before the Court or to assist therein.
 
-[Page 48 of the source PDF is a table or form that has not been transcribed]
+## Schedule 5
 
-[Page 49 of the source PDF is a table or form that has not been transcribed]
+[Section 78 and paragraph 15 of Schedule 4.]
 
-[Page 50 of the source PDF is a table or form that has not been transcribed]
+Forms for criminal prosecution
 
-[Page 51 of the source PDF is a table or form that has not been transcribed]
+### FORM 1
 
-FORM 8—continued
+Application to commence trial
 
-DATED ANG? ........
+To: The Judge,
 
-Judge of the High Court
+The Court
 
-(i) — Insert name of witness.
+........
+
+Pursuant to section 79 (1) of the Public Enterprises Regulatory Commission Act 1996, I hereby apply for the commencement of a trial for the offence of ........ under section ........ or of a trial for the of [sic] offence of ........ under section ........ of Public Enterprises Regulatory Commission Act 1996 against the under-mentioned persons—
+
+(i) ........
+
+(ii) ........
+
+If this application is granted, I shall be relying on the facts disclosed in the summary of evidence and any further evidence the Court may consider necessary at the trial. I attach hereto four copies of the charge against the accused. A list of the deponents and their addresses is also attached for the purpose of issuing witness summons on them.
+
+........ *Prosecutor*
+
+### FORM 2
+
+Summons to accused
+
+To: A.B. of ........
+
+Complaint has been made this day by ........ for that on ........ in the ........ aforesaid did\* ........
+
+You are therefore summoned to appear before the Court mentioned above sitting at ........ on ........ to answer the said complaint ........
+
+DATED the ........ day of ........ 20 ........
+
+........ *Judge of the High Court*
+
+\*State concisely the substance of the offence
+
+### FORM 3
+
+Warrant for apprehension of accused
+
+Between
+
+The Federal Republic of Nigeria
+
+and
+
+........ Accused
+
+To: ........ Police Officer.
+
+Complaint has been made on ........ day of ........ by ........ that ........ hereinafter called the accused, on the ........ day of ........ did\* ........
+
+You are hereby commanded to bring the accused before the Court mentioned above sitting at ........ on ........ to answer the said complaint and be dealt with according to law.
+
+DATED the ........ day of ........ 20 ........
+
+........ *Judge of the High Court*
+
+\*State concisely the substance of the offence.
+
+### FORM 4
+
+Summons to witness
+
+Between
+
+The Federal Republic of Nigeria
+
+and
+
+........ Accused
+
+To: (i) ........
+
+(ii) has been charged by
+
+(iii) ........ at ........ in ........ that he did
+
+(iv) ........
+
+and it appearing to me on the application of (iii) ........ that you are likely to give material evidence therein on behalf of the prosecutor (*or solicitor*).
+
+You are therefor [sic] summoned to appear before the Court named above sitting at ........ on the ........ day of ........ 20 ........ at the hour of ........ in the ........ noon, to testify what you know concerning the said matter.
+
+DATED the ........ day of ........ 20 ........
+
+........ *Judge of the High Court*
+
+(i) Insert name of witness.
+
+(ii) Insert name of accused.
+
+(iii) Insert name of prosecutor or, if applicable, the accused.
+
+(iv) State concisely the substance of the offence.
+
+### FORM 5
+
+Warrant for apprehension of witness in the first instance
+
+To ........
+
+A.B. has been charged by ........ for that he on the ........ day of ........ at ........ in the ........ State aforesaid did\* ........
+
+And it appearing to me by the oath of ........ that ........ is likely to give material evidence concerning the said matter, and that it is probable he will not attend to give evidence unless compelled to do so.
+
+You are therefore hereby commanded to bring him before the Court named above sitting at ........ forthwith to testify what he knows concerning the said matter.
+
+DATED the ........ day of ........ 20 ........
+
+........ *Judge of the High Court*
+
+\*State concisely the substance of the offence
+
+### FORM 6
+
+Warrant for apprehension of a witness
+
+Between
+
+The Federal Republic of Nigeria
+
+and
+
+........ Accused
+
+To: ........ Police Constable or to each and all the constables of ........
+
+(i) ........ was duly summoned to appear before the Court named above sitting at ........ on ........ at the hour of ........ in the ........ noon to testify what he knows concerning a certain complaint against ........
+
+And he has neither appeared thereto, nor offered any just excuse for his neglect.
+
+And it has been proved on oath that the summons has been duly served on him (and that a reasonable sum has been paid (or tendered) to him for his costs and expenses in that behalf).
+
+You are therefore hereby commanded to bring him before the Court named above sitting at ........ forthwith to testify what he knows concerning the said matter.
+
+DATED the ........ day of ........ 20 ........
+
+........ *Judge of the High Court*
+
+(i) Insert name of witness.
+
+### FORM 7
+
+Warrant for commitment of witness
+
+Between
+
+The Federal Republic of Nigeria
+
+and
+
+........ Accused
+
+To: ........ and to the Superintendent of ........ Prison
+
+(i) ........ having appeared or been brought before the Court named above sitting at ........ on the ........ day of 20 ........ to testify what he knows concerning a certain matter against
+
+(ii) ........ refused to take an oath (or having taken an oath) refused to answer any (or a certain) questions put to him concerning the matter and did not offer any excuse for his refusal.
+
+You the said Police Officer are hereby commanded to convey the said ........ safely to the prison and deliver him to the Superintendent thereof, together with this Warrant and you, the Superintendent of the said prison, to receive him into your custody and keep him for a period of ........ unless, he in the meantime consents to be examined and to answer concerning the matter.
+
+DATED the ........ day of ........ 20 ........
+
+........ *Judge of the High Court*
+
+(i) Insert name of witness.
+
+(ii) Insert name of accused.
+
+### FORM 8
+
+Commitment on remand
+
+Between
+
+The Federal Republic of Nigeria
+
+and
+
+........ Accused
+
+To: ........ and Officer in Charge of ........ Police Station and to the Superintendent of ........ Prison
+
+(i) ........ hereinafter called the accused being brought before the Court named above, sitting at ........ charged with having.
+
+(ii) ........
+
+The hearing of the case being adjourned—
+
+You the said Police Officer are hereby commanded to convey the accused to police custody at ........ or to the said prison and thereto deliver him to the Officer in Charge\*/Superintendent thereof, together with this Warrant, and you the Officer in Charge\*/Superintendent of the said prison, to receive him into your custody, and keep him until the ........ day of ........ 20 ........ and on that day to convey him before the said Court at the hour of ........ in the ........ noon to be further dealt with according to the law.
+
+DATED the ........ day of ........ 20 ........
+
+........ *Judge of the High Court*
+
+(i) Insert name of witness.
 
 (ii) Insert name of accused.
 
 \*Delete whichever does not apply.
 
-FORM 9
+### FORM 9
 
-Warrant of conviction Between The Federal Republic of Nigeria and Accused having appeared before the Court named DATED the Judge of the High Court
+Warrant of conviction
+
+Between
+
+The Federal Republic of Nigeria
+
+and
+
+........ Accused
+
+(i) ........ having appeared before the Court named above sitting at ........ is this day convicted for that he, on the ........ day of ........ 20 ........ at ........ within the ........ did
+
+(ii) ........ and it is adjudged that the accused, for his said offence, be sentenced to
+
+(iii) ........ and the accused shall be kept in custody at ........
+
+DATED the ........ day of ........ 20 ........
+
+........ *Judge of the High Court*
 
 ## Subsidiary Legislation
 

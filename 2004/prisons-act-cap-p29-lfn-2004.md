@@ -2,8 +2,6 @@
 
 CAP. P29 L.F.N. 2004
 
-> **Incomplete.** The release warrant form on pages 38 and 39 of the source PDF has not been transcribed.
->
 > **Unofficial copy.** Source: Policy and Legal Advocacy Centre (PLAC), <https://placng.org/lawsofnigeria/laws/P29.pdf>, retrieved 2026-12-28. Not checked against the Official Gazette, and may contain scanning errors.
 
 ## Arrangement of Sections
@@ -1412,9 +1410,55 @@ Visiting Committee
 
 [As amended by 35 of 1926.]
 
-[The form "Warrant for release", which starts on page 38 of the source PDF, has not been transcribed]
+### Warrant for release
 
-[Page 39 of the source PDF is a table or form that has not been transcribed]
+In the matter of (a) ........ a prisoner confined at (b) ........ and now undergoing a sentence of (c) ........ for (d) ........ of which sentence (c) ........ is still unexpired under the mark system.
+
+I have made inquiries and am satisfied that in the event of the release of the said (a) ........ on the ground of ill health (e) ........ the friends or relatives of the said (a) ........ are able and willing to proper [sic] support and take charge of the said (a) ........
+
+........ *Signature*
+
+(f) *Description* ........ and
+
+I, (g) ........ hereby certify that the said (a) ........ is now suffering from (h) ........ and that in my opinion—
+
+A. (1) Further imprisonment will endanger his life; or
+
+(2) His illness is likely to terminate fatally within a brief period and before the expiration of his sentence; or
+
+(3) His illness is of such a nature as to endanger the health of other prison inmates;
+
+B. (1) He is capable of being now removed;
+
+(2) \*His release will prolong his life;
+
+C. \*That there is no probability that the said (a) ........ will ever or immediately be physically capable of repeating the crime for which he is now undergoing sentence.
+
+........ *Signature*
+
+*Description* ........
+
+I, ........ Minister, hereby direct that the said (a) ........ be forthwith released and handed over to the care of (e) ........ provided that nothing herein contained shall operate as a commutation of the sentence of imprisonment passed upon the said (a) ........ and that at any time during the continuation thereof the said (a) ........ may, by warrant issued by a Magistrate, be arrested and committed to prison until such time as the original sentence would in due course have expired.
+
+........ *Minister*
+
+(a) Prisoner’s name and number
+
+(b) Place
+
+(c) Time
+
+(d) Offence
+
+(e) Friend’s or relative’s name
+
+(f) Officer-in-charge certifying the facts
+
+(g) Medical officer’s name
+
+(h) Disease
+
+\* Delete if unapplicable.
 
 KIRIKIRI PRISON APPROPRIATION (FEMALE PRISONERS) ORDER
 

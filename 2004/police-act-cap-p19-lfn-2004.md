@@ -2,8 +2,6 @@
 
 CAP. P19 L.F.N. 2004
 
-> **Incomplete.** The table in the Second Schedule to the Police Regulations (powers to award punishments) and the register forms, on pages 142 to 155 of the source PDF, have not been transcribed.
->
 > **Unofficial copy.** Source: Policy and Legal Advocacy Centre (PLAC), <https://placng.org/lawsofnigeria/laws/P19.pdf>, retrieved 2026-12-28. Not checked against the Official Gazette, and may contain scanning errors.
 
 ## Arrangement of Sections
@@ -6394,39 +6392,349 @@ A member of the Force who commits any of the following acts or omissions shall b
 
 (iii) is uncivil to a member of the public.
 
-[Page 142 of the source PDF is a table or form that has not been transcribed]
+## Second Schedule
 
-[Page 143 of the source PDF is a table or form that has not been transcribed]
+[Regulation 385.]
 
-[Page 144 of the source PDF is a table or form that has not been transcribed]
+Punishments
+
+Powers of Officers to award and to whom awarded
+
+PUNISHMENTS THAT MAY BE AWARDED (THE PUNISHMENTS THAT MAY BE AWARDED BY THE OFFICER DELEGATED IN COLUMN (1) OF THE SCHEDULE ARE INDICATED BY ASTERISKS IN COLUMNS (3) TO (12) OF THE SCHEDULE)
+
+| Officers delegated (1) | Rank(s) of Member(s) to whom punishment(s) may be awarded (2) | Dismissal (3) | Reduction in Rank (4) | Withholding or deferment of increment (5) | Severe reprimand (6) | Fine not exceeding? [sic] (7) | Fine not exceeding? (8) | Fine not exceeding? (9) | Reprimand (10) | Confinement to Barracks for period not exceeding 14 days (11) | Fatigues or other duty or punishment drill not to exceed 10 separate hours in all (12) | Appellate Authority for Appeals against finding(s) and or punishment(s) awarded by Officer delegated in Column (1) of the Schedule (13) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| INSPECTOR-GENERAL | Inspectors, Sergeants and Corporals | \* | \* | \* | \* | \* | | | \* | | | NIGERIA POLICE COUNCIL |
+| | Constables and Recruits | \* | | \* | \* | | \* | | \* | \* | \* | |
+| DEPUTY INSPECTOR-GENERAL, ASSISTANT INSPECTOR-GENERAL AND COMMISSIONERS | Inspectors | | \* | \* | \* | \* | | | \* | | | INSPECTOR-GENERAL |
+| | Sergeants and Corporals | \* | \* | \* | \* | \* | | | \* | \* | \* | |
+| | Constables and Recruits | \* | | \* | \* | | \* | | \* | \* | \* | |
+| DEPUTY COMMISSIONERS | Inspectors | | | \* | \* | \* | | | \* | | | DEPUTY INSPECTOR-GENERAL, ASSISTANT INSPECTOR-GENERAL AND COMMISSIONERS |
+| | Sergeants and Corporals | | \* | \* | \* | \* | | | \* | | | |
+| | Constables and Recruits | \* | | \* | \* | | \* | | \* | \* | \* | |
+| ASSISTANT COMMISSIONERS | Inspectors | | | | | | | | \* | | | DEPUTY COMMISSIONERS |
+| | Sergeants and Corporals | | | \* | \* | \* | | | \* | | | |
+| | Constables and Recruits | | | \* | \* | | \* | | \* | \* | \* | |
+| CHIEF SUPERINTENDENT | Inspectors | | | | | | | | \* | | | ASSISTANT COMMISSIONERS |
+| | Sergeants and Corporals | | | | \* | \* | \* | | \* | | | |
+| | Constables and Recruits | | | \* | \* | | \* | | \* | \* | \* | |
+| SUPERINTENDENT | Sergeants and Corporals | | | | | | | \* | \* | | | CHIEF SUPERINTENDENTS |
+| | Constables and Recruits | | | | | | | \* | \* | \* | \* | |
+| DEPUTY SUPERINTENDENT AND ASSISTANT SUPERINTENDENT | Corporals | | | | | | | | \* | | | SUPERINTENDENTS |
+| | Constables and Recruits | | | | | | | \* | \* | \* | \* | |
+| MEMBER OF THE INSPECTORATE AUTHORISED IN WRITING IN THAT BEHALF BY A CHIEF SUPERINTENDENT | Constables and Recruits | | | | | | | | | \* | \* | DEPUTY SUPERINTENDENT AND ASSISTANT SUPERINTENDENTS |
 
 ## Third Schedule
 
-Forms Form
+Forms
 
-1. Register of Arrests (Persons newly apprehended). 2. Station Crime and Incidents Diary.
+Form
 
-### 3. Sudden and Unnatural Deaths Register.
+1. Register of Arrests (Persons newly apprehended).
+2. Station Crime and Incidents Diary.
+3. Sudden and Unnatural Deaths Register.
+4. Charge Register (Felonies and Misdemeanours).
+5. Court Exhibits Register.
+6. Lost, Stolen and Recovered Property Register.
+7. Warrants of Arrest Register.
+8. Court Processes Register.
+9. Missing Persons Register.
 
-4. Charge Register (Felonies and Misdemeanours). 5. Court Exhibits Register. 6. Lost, Stolen and Recovered Property Register. 7. Warrants of Arrest Register. 8. Court Processes Register. 9. Missing Persons Register.
+### FORM 1
 
-[Page 146 of the source PDF is a table or form that has not been transcribed]
+Register of arrests (Persons newly apprehended)
 
-[Page 147 of the source PDF is a table or form that has not been transcribed]
+[Blank register. Its columns, from left to right, are:]
 
-[Page 148 of the source PDF is a table or form that has not been transcribed]
+- S/No.
+- Particulars of arrested person:
+  - Name and address and occupation and religion
+  - Sex
+  - Age
+- Offence with which charged
+- If detained or released on bail
+- Particulars of arrest:
+  - Date
+  - Time
+  - Place
+  - Warrant of arrest S/No
+  - Arrested without warrant
+  - Name of person effecting arrest
+- SDE S/No
+- Remarks
 
-[Page 149 of the source PDF is a table or form that has not been transcribed]
+### FORM 2
 
-[Page 150 of the source PDF is a table or form that has not been transcribed]
+Station crime and incidents diary
 
-[Page 151 of the source PDF is a table or form that has not been transcribed]
+Day ........ Formation ........ Date ........
 
-[Page 153 of the source PDF is a table or form that has not been transcribed]
+| Entry S/No | Time | Cross reference | Details of entry |
+| --- | --- | --- | --- |
+| ........ | ........ | ........ | ........ |
 
-[Page 154 of the source PDF is a table or form that has not been transcribed]
+### FORM 3
 
-[Page 155 of the source PDF is a table or form that has not been transcribed]
+Sudden and unnatural deaths register
+
+[Blank register. Its columns, from left to right, are:]
+
+- Register S/No
+- Particulars of report to Police Station:
+  - Date
+  - Time
+  - SDE S/No.
+- Particulars of deceased:
+  - Name and address, sex, age and occupation
+  - Tribe and religion
+- Circumstances of death:
+  - Date, time and place of death and circumstances of death
+  - Cause of death
+- Nature of offence disclosed (if any)
+- Charge Register S/No
+- Road Accident Register S/No
+- Coroner’s Court:
+  - Name of Coroner’s Court
+  - Coroner’s Court Ref. No
+  - Coroner’s findings or verdict
+- Remarks (to include date of notification to Coroner of institution of criminal proceedings)
+
+### FORM 4
+
+Charge register (felonies and misdemeanour) and register of simple offences
+
+........ POLICE STATION
+
+[Blank register. Its columns, from left to right, are:]
+
+- Register S/No.
+- Particulars of report to police station:
+  - Date
+  - Time
+  - SDE. S/No.
+- Special Report S/No.
+- Statement of offence
+- Date, Time and Place of Occurrence:
+  - Date
+  - Time
+  - Place
+- L.S.R.P. Register S/No.
+- Court Exhibits Register S/No.
+- Particulars of Complainant:
+  - Name and address, sex, age and occupation
+- Particulars of accused:
+  - Name and address, sex, age and occupation, religion, tribe
+  - C.R.O.: C.R.O. Ref. No.
+  - C.R.O.: No. of prevs. Convicts
+- If Accused AT large:
+  - Police Gazette Ref. No.
+  - Warrants of arrest Register S/No.
+- Particulars of arrest:
+  - Date of arrest
+  - Arrests Register S/No.
+  - Lock-Up Register S/No.
+- Particulars of bail:
+  - Date of release on bail
+  - Particulars of bail and name, age, sex, address and occupation of surety
+- Date Police investigations completed
+- Lodgement of complaint:
+  - Court in which lodged
+  - Date lodged
+  - Court Case No.
+- Nature of proceedings
+- Court of trial:
+  - Name of Court
+  - Court Case No.
+  - Date fixed for hearing
+- Result of trial and result of appeal and Appeal Court Case No.
+- Resume of crime Schedule No.
+
+### FORM 5
+
+Court exhibits register
+
+........ POLICE STATION
+
+[Blank register. Its columns, from left to right, are:]
+
+- Register S/No.
+- Description of exhibit(s)
+- Particulars of Receipt in Police Station:
+  - Date
+  - SDE S/No
+  - Full particulars of person handing in exhibit(s)
+  - Full particulars and signature of officer taking over exhibit(s)
+- Lost, stolen recovered property Register S/No.
+- Particulars of Disposal of Exhibit(s):
+  - Authority
+  - Instructions
+  - Signature of recipient, Treasury receipt voucher No. or Certificate of Destruction
+- Remarks
+
+### FORM 6
+
+Lost, stolen and recovered property register
+
+........ POLICE STATION
+
+[Blank register. Its columns, from left to right, are:]
+
+- Register S/No.
+- Particulars of lost, stolen or recovered property:
+  - L
+  - S
+  - R
+  - Full description
+- Estimated value of property:
+  - Lost: N, K
+  - Stolen: N, K
+  - Recovered: N, K
+- Circumstances of loss, theft or recovery of property
+- Name, address, sex, age and occupation of owner of property
+- Report to Police Station:
+  - Date
+  - SDE S/No
+  - Name, address, sex, age and occupation of person surrendering recovered property
+  - Particulars and signature of police officer taking over custody of recovered property
+- Police Gazette Reference No.
+- Charge Register S/No.
+- Court Exhibits Register S/No.
+- Disposal of recovered property:
+  - Authority
+  - Instructions
+  - Signature of Recipient, Treasury Receipt V. No. or Certificate of Destruction
+
+### FORM 7
+
+Warrants of arrest register
+
+........ POLICE STATION
+
+[Blank register. Its columns, from left to right, are:]
+
+- Register S/No.
+- Court of Origin:
+  - Name of Court
+  - No. of warrant
+  - Date of issue
+- Particulars of persons to be apprehended:
+  - Name, address, occupation and religion
+  - Sex
+  - Age
+  - Tribe
+- Statement of Office [sic]
+- Charge Register S/No
+- Arrests Register S/No
+- Particulars of execution:
+  - Executed by
+  - Date executed
+- Date returned to Court of origin
+- Remarks
+
+### FORM 8
+
+Court processes register
+
+........ POLICE STATION
+
+[Blank register. Its columns, from left to right, are:]
+
+- Register S/No.
+- Particulars of Court of Origin:
+  - Name of Court
+  - Court Ref. No.
+  - Date of Issue
+- Nature of process
+- Person on whom process is to be served:
+  - Name and address, sex, age and occupation
+  - Reasons for attendance at Court
+- Particulars of Court proceedings:
+  - Name of accused and statement of offence
+  - Date of hearing
+- Date received in Police Station
+- Particulars of execution:
+  - Executed by
+  - Date executed
+- Date returned to Court of Origin
+- Remarks
+
+### FORM 9
+
+Missing persons register
+
+........ POLICE STATION
+
+Police *Gazette* References
+
+| Publication | Cancellation |
+| --- | --- |
+| ........ | ........ |
+
+DESCRIPTION OF MISSING PERSONS
+
+1. Full name and aliases ........
+2. Sex ........
+3. Age ........
+4. Tribe ........
+5. Religion ........
+6. Last known address ........
+7. Occupation ........
+8. Passport/Travel Certificate Number ........
+9. Dress ........
+10. Height ........
+11. Weight ........
+12. Description of hair ........
+13. Forehead ........
+14. Eyes ........
+15. Eyebrows ........
+16. Face and tribal marks ........
+17. Nose ........
+18. Lips and Mouth ........
+19. Teeth ........
+20. Speech ........
+21. Chin ........
+22. Neck ........
+23. Ears ........
+24. Arms, wrists and hands ........
+25. Build and torso ........
+26. Legs and feet ........
+27. Walk ........
+28. Habits and mannerisms ........
+29. If any Police Record ........
+
+PARTICULARS OF PERSON REPORTING
+
+Name ........
+
+Sex, age, tribe and religion ........
+
+Relationships with missing person ........
+
+Address ........
+
+Occupation ........
+
+POSSIBLE REASONS FOR DISAPPEARANCE ........
+
+IF FOUL PLAY SUSPECTED ........
+
+MOVEMENTS OF MISSING PERSON
+
+Place where and date last seen ........
+
+Places frequented ........
+
+Last Place of Employment ........
+
+RESULT OF SEARCH
+
+Where found ........
+
+Circumstances ........
+
+Disposal of Case ........
+
+Criminal records references ........
 
 TRAFFIC WARDENS (MAXIMUM NUMBER OF PERSONS) NOTICE
 

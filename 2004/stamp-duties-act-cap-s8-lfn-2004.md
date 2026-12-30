@@ -2,7 +2,7 @@
 
 CAP. S8 L.F.N. 2004
 
-> **Incomplete.** The Act itself is complete, but pages 49, 50, 51, 53, 55 and 56 of the source PDF (tables and forms) have not been transcribed.
+> **Incomplete.** The start of general exemption (6) in the Schedule is missing from the source PDF.
 >
 > **Unofficial copy.** Source: Policy and Legal Advocacy Centre (PLAC), <https://placng.org/lawsofnigeria/laws/S8.pdf>, retrieved 2026-12-28. Not checked against the Official Gazette, and may contain scanning errors.
 
@@ -1581,84 +1581,294 @@ Provided that where an instrument has been first executed before the coming into
 
 [L.N 49 of 1961.]
 
-N k ADMISSION as a barrister or solicitor ........................................................................ 50 00
+| | ₦ | k |
+| --- | --- | --- |
+| ADMISSION as a barrister or solicitor | 50 | 00 |
 
-Exemptions:
+*Exemptions:*
 
 Admission as a military advocate under the provisions of the Military Advocates Rules, 1942. (Added by Resolution and Order 2 of 1942).
 
 [Rules of Court 5 of 1952.]
 
-As a notary public ........................................................................................................... 20 00 See Licence and sections 25 and 27
+| | ₦ | k |
+| --- | --- | --- |
+| As a notary public | 20 | 00 |
+| *See* Licence and sections 25 and 27 | | |
+| AFFIDAVIT, AFFIRMATION AND STATUTORY DECLARATION | | |
+| Except where express provision is made as to the manner in which it is to be taken | | 45 |
 
-AFFIDAVIT, AFFIRMATION AND STATUTORY DECLARATION
+*Exemptions:*
 
-Except where express provision is made as to the manner in which it is to be taken 45
-
-Exemptions:
-
-(1) Affidavit or affirmation made for the immediate purpose of being filed,
-
-read, or used in any court in Nigeria, or before any judge or officer of any such court.
+(1) Affidavit or affirmation made for the immediate purpose of being filed, read, or used in any court in Nigeria, or before any judge or officer of any such court.
 
 (2) Affidavit, affirmation or declaration made upon a requisition of a commissioner under this Act, or a commissioner of any public board of revenue in Nigeria or any of the officers acting under them, or required by any law of Nigeria.
 
-(3) Affidavit, affirmation or declaration which may be required by the Central Bank of Nigeria to prove the death of any proprietor of any stock transferable there, or to identify the person of any such proprietor, or to remove any other impediment to the transfer of any such stock. AGREEMENT OR CONTRACT, accompanied with a deposit. See Mortgage and sections 29 and 80. AGREEMENT for a lease or for any letting. See Lease and section 68. AGREEMENT for Sale of Property. See Conveyance on Sale and section 58. AGREEMENT or any MEMORANDUM of an AGREEMENT under hand only and not otherwise specifically charged with any duty, whether the same be only evidence 15 of a contract or obligatory upon the parties from its being a written instrument .......
+(3) Affidavit, affirmation or declaration which may be required by the Central Bank of Nigeria to prove the death of any proprietor of any stock transferable there, or to identify the person of any such proprietor, or to remove any other impediment to the transfer of any such stock.
 
-Exemptions:
+| | ₦ | k |
+| --- | --- | --- |
+| AGREEMENT OR CONTRACT, accompanied with a deposit. *See* Mortgage and sections 29 and 80. | | |
+| AGREEMENT for a lease or for any letting. *See* Lease and section 68. | | |
+| AGREEMENT for Sale of Property. *See* Conveyance on Sale and section 58. | | |
+| AGREEMENT or any MEMORANDUM of an AGREEMENT under hand only and not otherwise specifically charged with any duty, whether the same be only evidence of a contract or obligatory upon the parties from its being a written instrument | | 15 |
 
-(1) Agreement or Memorandum the matter whereof is not of the value of N 10.
+*Exemptions:*
+
+(1) Agreement or Memorandum the matter whereof is not of the value of ₦10.
 
 (2) Agreement or Memorandum for the hire of any labourer, artificer, manufacturer or menial servant.
 
-[Page 49 of the source PDF is a table or form that has not been transcribed]
+(3) Agreement, Letter or Memorandum made for or relating to the sale of any goods, wares, or merchandise.
 
-[Page 50 of the source PDF is a table or form that has not been transcribed]
+*See* sections 28, 29 and 30
 
-[Page 51 of the source PDF is a table or form that has not been transcribed]
+| | ₦ | k |
+| --- | --- | --- |
+| AGREEMENT, HIRE PURCHASE | | |
+| ADMISSION as a barrister or solicitor [sic] | 50 | 00 |
+| If under hand only | | 15 |
+| If under seal | 3 | 00 |
+| *See* section 30 | | |
+| ALLOTMENT. *See* Letter of Allotment | | |
+| ANNUITY, conveyance in consideration of. *See* Conveyance on Sale, and section 54. | | |
+| Purchase of. *See* Conveyance on Sale, and section 60. | | |
+| Creation of, by way of security. *See* Mortgage, and section 81. | | |
+| Instruments relating to, upon any other occasion, *See* Bond, Covenant, or Instrument of any kind whatsoever. | | |
+| APPOINTMENT of a new trustee, and APPOINTMENT in execution of a power of any property, or of any use, share, or interest in any property, by any instrument not being a will | 1 | 50 |
+| *See* section 65 | | |
+| APPOINTMENT of commissioner for taking affidavits and declarations under any Act or Law and of a justice of the peace under the provisions of any Act or Law relating to magistrates’ courts | 9 | 00 |
+| [Substituted by L.N. 47 of 1955.] | | |
+| APPRAISEMENT or VALUATION of any property, or of any interest therein, or of the annual value thereof, or of any dilapidations, or of any repairs wanted, or of the materials and labour used or to be used in any building, or of any artificers’ work whatsoever. | | |
+| Where the amount of the appraisement or valuation – does not exceed ₦200, for every ₦50 or fractional part thereof | | 39 |
+| exceeds ₦200, for every ₦200 or fractional part thereof | 3 | 00 |
 
-Sad k Where the value of the stock or marketable security is #10 and does not exceed PEZ00 oc ........ 16 exceeds #200, for every 200 or part thereof 16 See sections 49, 50, 51 CONTINUATION NOTES. See section 49 (2).
+*Exemptions:*
 
-OpTION Notes. See section 51 (1).
+(1) Appraisement or valuation made for, and for the information of, one party only, and not being in any manner obligatory as between parties either by agreement or operation of any law of Nigeria.
 
-CONTRACT NOTE following a duly stamped Option Note.
+(2) Appraisement or valuation made in pursuance of the order of a court in the exercise of its Admiralty jurisdiction.
 
-See section 51 (2)
+[Amended by L.N. 47 of 1955.]
 
-CONVEYANCE OR TRANSFER ON SALE, of any property. 50 For every $50, and also for every fractional part of &50, of the amount or value of the consideration for the Sale ........ 75 See sections 52-64 CONVEYANCE or Transfer by way of security of any property or of any security. See 39 Mortgage and sections 2 and 76-78.
+(3) Appraisement or valuation of property of a deceased person made for the information of an executor or other person required to deliver an affidavit of the estate of such deceased person.
 
-CONVEYANCE or Transfers operating as voluntary dispositions inter vivos. See section 23 and 63. 50 CONVEYANCE or Transfer of any kind not hereinbefore described See section 65 COUNTERPART. See Duplicate. 39 COVENANT for securing the payment or repayment of money, or the transfer or re-transfer of stock. See Mortgage.
+(4) Appraisement or valuation of any property of a deceased person made for the purpose of ascertaining any duty payable thereon.
 
-COVENANT in relation to any annuity upon the original creation and sale thereof. 75 See Conveyance on Sale, and section 60.
+(5) Appraisement or valuation made by or on behalf of a local authority and in connection with the raising of the revenues of a local authority.
 
-COVENANT in relation to any annuity (except upon the original creation and sale thereof) or to other periodical payments. See Bond, Covenant.
+| | ₦ | k |
+| --- | --- | --- |
+| APPRENTICESHIP, instrument of | | 39 |
+| *See* section 33 | | |
+| ASSIGNMENT | | |
+| By way of security, or of any security. *See* Mortgage. | | |
+| Upon a sale, or otherwise. *See* Conveyance. | | |
+| ASSURANCE. *See* Policy. | | |
+| ATTORNEY, LETTER or POWER of. *See* Letter of Attorney. | | |
+| WARRANT of. *See* Warrant of Attorney. | | |
+| AWARD. | | |
+| (1) Where the amount or value of the matter in dispute does not exceed ₦200, for every ₦50 or fractional part of ₦50 thereof | | 39 |
+| (2) Where the amount or value exceeds ₦200, for every ₦200 or fractional part of ₦200 thereof | 3 | 00 |
+| BILL OF EXCHANGE | | |
+| BILL OF EXCHANGE payable on demand or at sight or on presentation or within three days after date or sight | | 02 |
+| BILL OF EXCHANGE of any other kind whatsoever (except a bank note) and PROMISSORY NOTE of any kind whatsoever (except a bank note) drawn, or expressed to be payable, or actually paid, or endorsed, or in any manner negotiated in Nigeria. | | |
+| Where the amount or value of the money for which the bill or note is drawn or made does not exceed ₦20 | | 02 |
+| exceeds ₦20 but does not exceed ₦50 | | 05 |
+| exceeds ₦50 but does not exceed ₦100 | | 10 |
+| exceeds ₦100 but does not exceed ₦150 | | 15 |
+| exceed ₦50 [sic] but does not exceed ₦200 | | 20 |
+| exceeds ₦200, for every ₦50 and also for any fractional part of ₦50 of such amount or value | | 05 |
+| BILL OF EXCHANGE of any other kind whatsoever (except a bank note) drawn and expressed to be payable out of Nigeria when paid, or endorsed, or in any manner negotiated in Nigeria. Where the amount or value of the money for which the bill or note is drawn or made does not exceed ₦20 | | 02 |
+| exceeds ₦20 but does not exceed ₦50 | | 05 |
+| exceeds ₦50 but does not exceed ₦200 | | 20 |
+| exceeds ₦200, for every ₦50 and also for any fractional part of ₦50 of such amount or value | | 05 |
+| ........ | | 05 |
 
-CovENANT. Any separate deed of covenant (not being an instrument chargeable with ad valorem duty as a conveyance on sale or mortgage) made on the sale or mortgage of any property, and relating solely to the conveyance or enjoyment of, or the title to, the property sold or mortgaged, or to the production of the muniments of title relating thereto, or to all or any of the matters afore-
+*Exemptions:*
 
-| | said— | | 09 |
-| --- | --- | --- | --- |
-| Where the ad valorem duty in respect | | A duty equal to the amount of such ad | |
-| of the consideration or mortgage | | valorem duty. | |
+(1) Letter of credit granted in Nigeria authorising drafts to be drawn in Nigeria for payment out of Nigeria.
 
-money does not exceed $2.
+(2) Bill or note issued by the Central Bank of Nigeria.
 
-In any other case DEBENTURE for securing the payment or repayment of money or the transfer or re-transfer of stock. See Mortgage, and Marketable Security. 03 DECLARATION Of any use of trust of or concerning any property by any writing, not being a will, or an instrument chargeable with ad valorem duty as a settlement
+(3) Letter written by a firm carrying on the business of banking in Nigeria to any other such person directing the payment of any sum of money, the same not being payable to bearer or to order, and such letter not being sent or delivered to the person to whom payment is to be made or to any person on his behalf.
 
-[Page 53 of the source PDF is a table or form that has not been transcribed]
+(4) Coupon or warrant for interest attached to and issued with any security, or with an agreement or memorandum for the renewal or extension of time for payment of a security, or issued in a sheet, either with the security or subsequently.
 
-(3) For the receipt of the dividends or interest of any stock— Where made for the receipt of one payment only In amy OUNEL CASE oo. eee ccc ccc cee ........
+*See* sections 36–38 and 40–43
 
-(4) For the receipt of any sum of money, or any bill of exchange or promissory note for any sum of money, not exceeding $40, or any periodical payments not exceeding the annual sum of #20 (not being hereinbefore charged) ........ 50
+(5) An order for the payment of money weekly, monthly or at any other stated periods to the Nigerian Red Cross Society.
 
-(5) Of any kind whatsoever not hereinbefore described 00 Exemptions:
+[(5) added by 2 of 1945.]
 
-(1) Letter or power of attorney for the receipt of dividends of any definite and certain share of the Government or funds producing a yearly dividend less than $6.
+| | ₦ | k |
+| --- | --- | --- |
+| BILL OF LADING of or for any goods, merchandise, or effect to be exported | | 09 |
+| *See* section 44 | | |
+
+*Exemptions:*
+
+The master’s copy.
+
+| | ₦ | k |
+| --- | --- | --- |
+| BILL OF SALE. | | |
+| Absolute. *See* Conveyance on sale. | | |
+| By way of security. *See* Mortgage. *See* section 45. | | |
+| BONDS. | | |
+| BOND for securing the payment or repayment of money or the transfer or re-transfer of stock. *See* Mortgage, and Marketable Security. | | |
+| BOND in relation to any annuity upon the original creation and sale thereof. *See* Conveyance on Sale and section 60. | | |
+| BOND, COVENANT, OR INSTRUMENT of any kind whatsoever. | | |
+| (1) Being the only or principal or primary security for any annuity (except upon the original creation thereof by way of sale or security, and except a superannuation annuity), or for any sum or sums of money at stated periods, not being interest for any principal sum secured by a duly stamped instrument, nor rent reserved by a lease. | | |
+| For a definite and certain period so that the total amount to be ultimately payable can be ascertained. | The same *ad valorem* duty as a mortgage or a bond for such total amount. | |
+| For the time of life or any other indefinite period— | | |
+| For every ₦10, and also for any fractional part of ₦10, of the annuity or sum periodically payable | | 75 |
+| (2) Being a collateral or auxiliary or additional or substituted security for any of the above-mentioned purposes where the principal or primary instrument is duly stamped. | | |
+| Where the total amount to be ultimately payable can be ascertained. | The same *ad valorem* duty as a mortgage or a bond of the same kind for such total amount. | |
+| In any other case— | | |
+| For every ₦10, and also for any fractional part of ₦10, of the annuity or sum periodically payable | | 15 |
+| (3) Being a grant or contract for payment of a superannuation annuity, that is to say a deferred life annuity granted or secured to any person in consideration of annual premiums payable until he attains a specified age and so as to commence on his attaining that age. | | |
+| For every ₦10 and also for any fractional part of ₦10 of the annuity | | 15 |
+| BOND given pursuant to the directions of any Act or of a commissioner, or of the Accountant-General, or any of their officers, for or in respect of any of the duties or revenue of Nigeria or for preventing frauds or evasions thereof, or for any other matter or thing relating thereto. | | |
+| Where the penalty of the bond does not exceed ₦200 | | 75 |
+| In any other case | 1 | 50 |
+| [Substituted by Resolution and Order 1 of 1951.] | | |
+
+*Exemptions:*
+
+BOND given as aforesaid upon, or in relation to, the receiving or obtaining, or for entitling any person to receive or obtain, any drawback of any duty or revenue, for or in respect of any goods, wares or merchandise exported from Nigeria and bonds given in respect of the removal, transhipment, exportation or shipment as stores of any goods.
+
+| | ₦ | k |
+| --- | --- | --- |
+| BOND on obtaining letters of administration or on the sealing of a probate or letters of administration under the Probates (Re-sealing) Act | | 75 |
+| [Cap. P31.] | | |
+
+*Exemptions:*
+
+BOND given by any person where the estate to be administered does not exceed ₦200 in value.
+
+| | ₦ | k |
+| --- | --- | --- |
+| BOND of any kind whatsoever not specifically charged with any duty. | | |
+| Where the amount limited to be recoverable does not exceed ₦600. | The same *ad valorem* duty as a mortgage or a bond for the amount limited. | |
+| In any other case | 3 | 00 |
+| BOND accompanied with a deposit of title deeds, for making a mortgage or other security on any estate or property therein comprised. *See* Mortgage, and section 80. | | |
+| BOND, DECLARATION, or other DEED or WRITING for making redeemable any disposition apparently absolute, but intended only as a security. *See* Mortgage, and sections 29 and 80. | | |
+| CAPITAL DUTY. | | |
+| On the nominal share capital or any increase thereof— | | |
+| Limited liability companies registered under the Companies and Allied Matters Act, and corporations or companies with limited liability otherwise than under the Companies and Allied Matters Act— | | |
+| For every ₦200, and also for any fractional part of ₦200 of such nominal share capital | 1 | 50 |
+| *See* section 100, 101, 104 and 105 | | |
+| On loan capital— | | |
+| For every ₦200, and also for any fractional part of ₦200 of the amount proposed to be secured | | 39 |
+| *See* sections 102–105 | | |
+| CERTIFICATE from the Minister or other officer to the effect that there is no consular representative of any particular country or nation mentioned in the certificate | 1 | 50 |
+| CERTIFICATE from a commissioner— | | |
+| For denoting under section 15, or that the full and proper duty has been paid upon the original of any document under section 66 | | 39 |
+| That an instrument is not chargeable with duty, or that it is duly stamped or the amount of duty with which it is chargeable in pursuance of sections 16, 104 or 105 | | 75 |
+
+*Exemptions:*
+
+Any certificates relating to any instruments the subject of general exemption (3) or (4).
+
+[Added by No. 28 of 1941.]
+
+*See* section 58
+
+| | ₦ | k |
+| --- | --- | --- |
+| CHARTER-PARTY, or any agreement for or relating to the freight or conveyance of any goods or effects on board a ship. | | 09 |
+| CHEQUE, *See* Bill of Exchange. | | |
+| CONTRACT. *See* Agreement. | | |
+| CONTRACT NOTES. | | |
+| CONTRACT NOTE for or relating to the sale or purchase of any stock or marketable security— | | |
+| Where the value of the stock or marketable security is less than ₦10 | | 03 |
+| Where the value of the stock or marketable security is ₦10 and does not exceed ₦200 | | 16 |
+| exceeds ₦200, for every ₦200 or part thereof | | 16 |
+| *See* sections 49, 50, 51 | | |
+| CONTINUATION NOTES. *See* section 49 (2). | | |
+| OPTION NOTES. *See* section 51 (1). | | |
+| CONTRACT NOTE following a duly stamped Option Note. | | |
+| *See* section 51 (2) | | |
+| CONVEYANCE OR TRANSFER ON SALE, of any property. | | |
+| For every ₦50, and also for every fractional part of ₦50, of the amount or value of the consideration for the sale | | 75 |
+| *See* sections 52–64 | | |
+| CONVEYANCE or Transfer by way of security of any property or of any security. *See* Mortgage and sections 2 and 76–78. | | |
+| CONVEYANCE or Transfers operating as voluntary dispositions *inter vivos*. *See* section 23 and 63. | | |
+| CONVEYANCE or Transfer of any kind not hereinbefore described | 3 | 00 |
+| *See* section 65 | | |
+| COUNTERPART. *See* Duplicate. | | |
+| COVENANT for securing the payment or repayment of money, or the transfer or re-transfer of stock. *See* Mortgage. | | |
+| COVENANT in relation to any annuity upon the original creation and sale thereof. *See* Conveyance on Sale, and section 60. | | |
+| COVENANT in relation to any annuity (except upon the original creation and sale thereof) or to other periodical payments. *See* Bond, Covenant. | | |
+| COVENANT. Any separate deed of covenant (not being an instrument chargeable with *ad valorem* duty as a conveyance on sale or mortgage) made on the sale or mortgage of any property, and relating solely to the conveyance or enjoyment of, or the title to, the property sold or mortgaged, or to the production of the muniments of title relating thereto, or to all or any of the matters aforesaid— | | |
+| Where the *ad valorem* duty in respect of the consideration or mortgage money does not exceed ₦2. | A duty equal to the amount of such *ad valorem* duty. | |
+| In any other case | 3 | 00 |
+| DEBENTURE for securing the payment or repayment of money or the transfer or re-transfer of stock. *See* Mortgage, and Marketable Security. | | |
+| DECLARATION of any use of trust of or concerning any property by any writing, not being a will, or an instrument chargeable with *ad valorem* duty as a settlement | 3 | 00 |
+| DECLARATION (Statutory). *See* Affidavit. | | |
+| DEED of any kind whatsoever, not described in this Schedule | 3 | 00 |
+| DEFEASANCE. Instrument of defeasance of any conveyance, transfer apparently absolute but intended only as a security for money or stock. *See* Mortgage and section 80. | | |
+| In respect of Marketable Securities under hand only, *see* Agreement and section 29. | | |
+| DEMISE. *See* Lease. | | |
+| DEPOSIT of title deeds. *See* Mortgage and section 80. | | |
+| DRAFT for money. *See* Bill of Exchange. | | |
+| DUPLICATE OR COUNTERPART of any instrument chargeable with any duty— | | |
+| Where such duty does not amount to 75k. | The same duty as the original instrument. | |
+| In any other case | 3 | 00 |
+| [Amended by 28 of 1941.] | | |
+| FIDELITY BOND. Where the amount limited to be recoverable does not exceed ₦600. | The same *ad valorem* duty as a bond for the amount limited. | |
+| In any other case | 3 | 00 |
+| FURTHER CHARGE OF FURTHER SECURITY, *See* Mortgage and section 80. | | |
+| GUARANTEE. Other than a Fidelity Bond, *see* Agreement and Bond. | | |
+| HIRE PURCHASE AGREEMENT. *See* Agreement, Hire Purchase and section 30. | | |
+| INSURANCE. *See* Policy. | | |
+| LEASE. | | |
+| (1) For any definite term less than a year— | | |
+| (a) where the rent does not exceed the rate of ₦50 a year | | 09 |
+| (b) where the rent exceeds the rate of ₦50 a year | | 39 |
+| (2) For any other definite term or for any indefinite terms— | | |
+| (a) for every ₦50 and also for every fractional part of ₦50 of the rent for the year. | | |
+| (i) If the term is definite and does not exceed seven years | | 39 |
+| exceeds seven years and does not exceed twenty-one years | 1 | 50 |
+| exceeds twenty-one years | 3 | 00 |
+| (ii) if the term is indefinite | 3 | 00 |
+| (iii) where the consideration, or any part of the consideration, moving either to the lessor or to any other person, consists of any money, stock or security: | | |
+| in respect of such consideration | The same duty as a conveyance on a sale for the same consideration | |
+| (3) Of any other kind whatsoever not hereinbefore described | 3 | 00 |
+| (4) A lease by the Government of State lands shall be assessed as if there was no revision clause and the initial rent was the rent payable throughout the term. | | |
+| *See* also sections 68–71 | | |
+| LETTER OF ALLOTMENT and LETTER OF RENUNCIATION, or any other document having the effect of a letter of allotment— | | |
+| (1) Of any share or any fractional part thereof of any company or proposed company. | | |
+| (2) In respect of any loan raised or proposed to be raised, by any company or proposed company, or by any municipal body or corporation. | | |
+| (3) Issued or delivered in Nigeria, of any share or any fractional part thereof of any imperial, foreign or colonial company or proposed company. | | |
+| If the amount allotted or to which the letter of renunciation relates— | | |
+| is less than ₦10 | | 03 |
+| is ₦10 or over | | 16 |
+| AND SCRIP CERTIFICATE, SCRIP, or other document— | | |
+| (1) entitling any person to become the proprietor of any share or any fractional part thereof of any company or proposed company | | 03 |
+| (2) issued or delivered in Nigeria, and entitling any person to become the proprietor of any share or any fractional part thereof of any foreign or Commonwealth company or proposed company | | 03 |
+| (3) denoting, or intended to denote, the right of any person as a subscriber in respect of any loan raised or proposed to be raised by any company or proposed company, or by any municipal body or corporation | | 03 |
+| *See* sections 72 and 73 | | |
+| LETTER OF CREDIT, *see* Bill of Exchange. | | |
+| LETTER or POWER OF ATTORNEY, and COMMISSION, FACTORY, MANDATE, or other instrument in the nature thereof— | | |
+| (1) For the sole purpose of appointing or authorising a proxy to vote at any one meeting at which votes may be given by proxy, whether the number of persons named in such instrument be one or more | | 03 |
+| (2) by any petty officer, seaman, marine, or soldier, serving as a marine, or his representatives, for receiving prize money or wages | | 30 |
+| (3) For the receipt of the dividends or interest of any stock— | | |
+| Where made for the receipt of one payment only | | |
+| In any other case | 1 | 50 |
+| (4) For the receipt of any sum of money, or any bill of exchange or promissory note for any sum of money, not exceeding ₦40, or any periodical payments not exceeding the annual sum of ₦20 (not being hereinbefore charged) | 1 | 50 |
+| (5) Of any kind whatsoever not hereinbefore described | 3 | 00 |
+
+*Exemptions:*
+
+(1) Letter or power of attorney for the receipt of dividends of any definite and certain share of the Government or funds producing a yearly dividend less than ₦6.
 
 (2) Letter or power of attorney or proxy filed in a High Court in connection with Probate Jurisdiction of the Court.
 
 [Amended by L.N. 47 of 1955.]
 
-(3) Order, request, or direction under hand only from the proprietor of any stock to any company or to any officer of any company or to any banker to pay the dividends or interest arising from the stock to any person therein named,
+(3) Order, request, or direction under hand only from the proprietor of any stock to any company or to any officer of any company or to any banker to pay the dividends or interest arising from the stock to any person therein named.
 
 (4) Letter or power of attorney for the sale, transfer or acceptance of any of the Government stocks or funds.
 
@@ -1666,29 +1876,81 @@ In any other case DEBENTURE for securing the payment or repayment of money or th
 
 (6) Power of attorney or authority given to any person to receive from the Treasury any monies payable to any person in the service of the Government.
 
-See sections 74 and 75
+*See* sections 74 and 75
 
-[Inserted by Resolution and Order 4 of 1939.]
+| | ₦ | k |
+| --- | --- | --- |
+| (a) Letter of Hypothecation | | 39 |
+| (b) Letter of Trust | | 39 |
+| [Inserted by Resolution and Order 4 of 1939.] | | |
+| LICENCE to act temporarily as a Solicitor, and on every renewal of such licence | 10 | 50 |
+| LICENCE coupled with a grant. *See* section 64. | | |
+| LICENCE under the Piers Act | | 75 |
+| MARKETABLE SECURITY— | | |
+| (1) Marketable Security being a security not transferable by delivery— | | |
+| For or in respect of the money thereby secured. | The same *ad valorem* duty to the nature of the security as upon a mortgage. | |
+| (2) Marketable Security being a security transferable by delivery— | | |
+| For every ₦20, and also for any fractional part of ₦20 of the money thereby secured | | 45 |
+| (3) Marketable Security being such security as last aforesaid given in substitution for a like security duly stamped in conformity with the law in force when it became subject to duty— | | |
+| For every ₦40, and also for any fractional part of ₦40 of the money thereby secured | | 09 |
+| (4) Transfer, Assignment or Disposition of a marketable security of any description— | | |
+| Upon a sale thereof. *See* Conveyance or Transfer on Sale. | | |
+| Upon a mortgage thereof. *See* Mortgage of Stock or Marketable Security. | | |
+| In other case than a sale or Mortgage | 1 | 50 |
+| *See* sections 2 and 76–78 | | |
+| [Amended by 28 of 1941 and 17 of 1942.] | | |
+| MORTGAGE, BOND, DEBENTURE, COVENANT (except a marketable security, otherwise specially charged with duty), and WARRANT OF ATTORNEY to confess and enter up judgment. | | |
+| (1) Being the only or principal or primary security (other than an equitable mortgage) for the payment or repayment of money, for every ₦200, and also for every fractional part of ₦200, of the amount secured | | 75 |
+| (2) Being a collateral, or auxiliary, or additional or substituted security, or by way of further assurance for the above-mentioned purpose, where the principal or primary security is duly stamped: for every ₦200, and also for every fractional part of ₦200, of the amount secured | | 15 |
+| (3) Being an equitable mortgage, for every ₦200, and also for every fractional part of ₦200 of the amount secured | | 30 |
+| (4) TRANSFER, ASSIGNMENT or DISPOSITION of any mortgage, bond, debenture, or covenant (except a marketable security) or of any money or stock secured by any such instrument, or by any warrant of attorney to enter up judgment, or by any judgment— | | |
+| For every ₦200, and also for any fractional part of ₦200 of the amount transferred, assigned, or disposed, exclusive of interest which is not in arrear | | 15 |
+| And also where any further money is added to the money already secured. | The same duty as a Principal security for such further money. | |
+| (5) RECONVEYANCE, RELEASE, DISCHARGE, SURRENDER, RESURRENDER, WARRANT TO VACATE, or RENUNCIATION of any such security as aforesaid, or of the benefit thereof, or of the money thereby secured— | | |
+| For every ₦200, and also for any fractional part of ₦200, of the total amount or value of the money at any time secured | | 15 |
+| *See* sections 80–82 | | |
+| MORTGAGE OF STOCK or Marketable Security— | | |
+| Under hand only. *See* Agreement and section 29. | | |
+| By deed. *See* Mortgage, and section 80. | | |
+| MUTUAL DISPOSITION. *See* Exchange. | | |
+| NOTARIAL ACT of any kind whatsoever (except a protest of a bill of exchange or promissory note) | | 15 |
+| *See* Protest and section 83 | | |
+| NOTARY PUBLIC, on being sworn | 5 | 00 |
+| ORDER for the payment of money. *See* Bill of Exchange. | | |
+| PARTITION or DIVISION, Instruments effecting— | | |
+| In the case specified in section 67. *See* that section | | |
+| In any other case | 3 | 00 |
+| POLICY OF INSURANCE— | | |
+| Policy of Life Insurance— | | |
+| Where the sum insured does not exceed ₦1000; for every ₦100, and also for any fractional part of ₦100, of the amount insured | | 09 |
+| Exceeds ₦1,000 but does not exceed ₦2,000; for every ₦200 and also for any fractional part of ₦200, of the amount insured | | 15 |
+| Exceeds ₦2,000, for every ₦2,000 and also for any fractional part of ₦2,000, of the amount insured | 1 | 50 |
+| *See* sections 84, 87 and 88 | | |
+| Policy of Marine Insurance. *See* sections 84–87 | | 05 |
+| Policy of Insurance against Accident and Policy of Insurance for any payment agreed to be made during the sickness of any person, or his incapacity or damage of or to any property | | 09 |
+| *See* section 84–87 | | |
+| [1961 No. 55.] | | |
+| Policy of Insurance of any kind not hereinbefore specifically mentioned: | | |
+| Provided that cover notes, slips, or other instruments made in the anticipation of the issue of a formal policy of marine insurance shall not be taken for the purposes of this subhead to be policies of insurance. | | |
+| The same *ad valorem* duty as is payable under the heading “Policy of Life Insurance” in this Schedule. | | |
 
-LICENCE to act temporarily as a Solicitor, and on every renewal of such licence LICENCE coupled with a grant. See section 64.
+*Exemption:*
 
-LICENCE under the Piers Act 75
+Policies of Insurance on baggage or personal or household effects only, if made or executed out of Nigeria.
 
-MARKETABLE SECURITY—
+| | ₦ | k |
+| --- | --- | --- |
+| POWER OF ATTORNEY. *See* Letter of Attorney. | | |
+| PROCURATION, deed or other instrument of | 1 | 50 |
+| PROTEST of any bill of exchange or promissory notes:— | | |
+| Where the duty on the bill or note does not exceed 10K. | The same duty as the bill or note | |
+| In any other case | | 15 |
+| *See* section 83 | | |
+| PROMISSORY NOTE. *See* Bill of Exchange. | | |
+| [Amended by 28 of 1941.] | | |
+| RECEIPT given for or upon the payment of money amounting to ₦4 or upwards | | 02 |
 
-(1) Marketable Security being a security not transferable by delivery— For or in respect of the money thereby The same ad valorem duty to the secured. nature of the security as upon a mortgage.
-
-(2) Marketable Security being a security transferable by delivery— For every $20, and also for any fractional part of #20 of the money thereby 45
-
-[Page 55 of the source PDF is a table or form that has not been transcribed]
-
-[Page 56 of the source PDF is a table or form that has not been transcribed]
-
-Nt k In any other case 15 See section 83 PROMISSORY NOTE. See Bill of Exchange.
-
-[Amended by 28 of 1941.]
-
-RECEIPT given for or upon the payment of money amounting to 84 or upwards 02 Exemptions:
+*Exemptions:*
 
 (1) Receipt given by any person or his representative for or on account of any salary, pay or wages or for or on account of any other like payment made to or for the account or benefit of any person being the holder of any office or an employee, in respect of his office or employment, or for or on account of money paid in respect of any pension, superannuation allowance, compassionate allowance or other like allowance.
 
@@ -1718,43 +1980,65 @@ RECEIPT given for or upon the payment of money amounting to 84 or upwards 02 Exe
 
 (13) Receipt given by a prisoner on discharge, for money placed on deposit in the Treasury, or otherwise retained, during the term of his imprisonment.
 
-N k
+(14) Receipt given by an accused person for money or other property taken from him on his arrest.
 
-(ii) Issued by any company or body of persons formed or established out of Nigeria, for every #20 or fraction thereof of the nominal value of the share or stock to which the warrant or certificate relates ........ 16 See sections 77, 96, 97 and 98
+(15) Receipt given for money given or subscribed to the Nigerian Red Cross Society.
 
-[Substituted by 28 of 1941.]
+[(15) added by 2 of 1945.]
 
-SUPERANNUATION ANNUITY. See Bond, Covenant.
+*See* sections 89–92
 
-SURRENDER—
+| | ₦ | k |
+| --- | --- | --- |
+| RECONVEYANCE, RELEASE or RENUNCIATION of any security. | | |
+| *See* Mortgage. | | |
+| RELEASE OR RENUNICATION [sic] of any property, or of any right or interest in any property:— | | |
+| Upon a sale. *See* Conveyance on Sale. | | |
+| By way of security. *See* Mortgage. | | |
+| In any other case | 3 | 00 |
+| RENUNICATION. *See* Reconveyance and Release. | | |
+| RENUNICATION, LETTER OF. *See* Letter of Allotment. | | |
+| REVOCATION of any use or trust of any property by any writing, not being a will | 1 | 50 |
+| SCRIP CERTIFICATE or SCRIP. *See* Letter of Allotment. | | |
+| SETTLEMENT. Any instrument. whether voluntary or upon any good or valuable consideration other than a *bona fide* pecuniary consideration whereby any definite and certain principal sum of money (whether charged or chargeable on land or other hereditaments or not, or to be laid out in the purchase of lands or other hereditaments or not) or any definite and certain amount of stock, or any security is settled or agreed to be settled in any manner whatsoever— | | |
+| For every ₦200, and also for any fractional part of ₦200 of the amount or value of the property settled or agreed to be settled | | 75 |
 
-Of any kind whatsoever not chargeable with duty as a conveyance on sale or a mortgage and not being a surrender of a certificate of occupancy under the Land Use Act, or of a mining lease or water right under the Minerals and Mining Act 50
+*Exemption:*
 
-[Cap. LS. Cap. M12.]
+Instrument of appointment relating to any property in favour of persons specially named or described as the object of a power of appointment, where duty has been duly paid in respect of the same property upon the settlement creating the power or the grant of representation of any will or testamentary instrument creating the power. *See* sections 93–95.
 
-[Amended by 17 of 1942.]
+| | ₦ | k |
+| --- | --- | --- |
+| SHARE WARRANT OR STOCK CERTIFICATE BEARER— | | |
+| (i) Issued under the provisions of the Companies and Allied Matters Act or any instrument to bearer issued by or on behalf of any company or body of persons formed or established in Nigeria and having a like effect as a share warrant and stock certificate to bearer. | A duty of an amount equal to three times the amount of the *ad valorem* duty which would be charageable [sic] on deed transferring the share or shares specified in warrant or certificate if the consideration for the transfer were the nominal value of such share or shares or stock. | |
+| (ii) Issued by any company or body of persons formed or established out of Nigeria, for every ₦20 or fraction thereof of the nominal value of the share or stock to which the warrant or certificate relates | | 16 |
+| *See* sections 77, 96, 97 and 98 | | |
+| [Substituted by 28 of 1941.] | | |
+| SUPERANNUATION ANNUITY. *See* Bond, Covenant. | | |
+| SURRENDER— | | |
+| Of any kind whatsoever not chargeable with duty as a conveyance on sale or a mortgage and not being a surrender of a certificate of occupancy under the Land Use Act, or of a mining lease or water right under the Minerals and Mining Act | 1 | 50 |
+| [Cap. L5. Cap. M12.] | | |
+| [Amended by 17 of 1942.] | | |
+| TRANSFER. *See* conveyance or Transfer. | | |
+| VOTING PAPER. Any instrument for the purpose of voting by any person entitled to vote at any meeting of any body exercising a public trust, or of the shareholders, or members, or contributors to the funds of any company, society or institution | | 03 |
+| *See* section 74 | | |
+| WARRANT OF ATTORNEY to confess and enter up a judgment given as a security for the payment or repayment of money, or for the transfer or re-transfer of stock. *See* Mortgage. | | |
+| WARRANT OF ATTORNEY of any other kind | 3 | 00 |
+| WARRANT FOR GOODS | | 09 |
 
-TRANSFER. See conveyance or Transfer.
-
-VOTING Paper. Any instrument for the purpose of voting by any person entitled to vote al any meeting of any body exercising a public trust, or of the shareholders, or members, or contributors to the funds of any company, society or institution ... 03 See section 74 WARRANT OF ATTORNEY to confess and enter up a judgment given as a security for the payment or repayment of money, or for the transfer or re-transfer of stock. See Mortgage. WARRANT OF ATTORNEY Of amy Other Kind ........
-
-WARRANT FOR GOODS 00... ........ 09
-
-Exemptions:
+*Exemptions:*
 
 (1) Any document or writing given by an inland carrier acknowledging the receipt of goods conveyed by such carrier.
 
 (2) A weight note issued together with a duly stamped warrant, and relating solely to the same goods, wares, or merchandise.
 
-See section 99
+*See* section 99
 
-GENERAL EXEMPTIONS FROM ALL STAMP DUTIES—
+### GENERAL EXEMPTIONS FROM ALL STAMP DUTIES
 
 (1) Transfer of shares in the Government or legislative stocks or funds of Nigeria.
 
-(2) Instruments for the sale, transfer or other disposition, either absolutely,
-
-or by way of mortgage, or otherwise, of any ship or vessel or any part, interest, share or property of or in any ship or vessel.
+(2) Instruments for the sale, transfer or other disposition, either absolutely, or by way of mortgage, or otherwise, of any ship or vessel or any part, interest, share or property of or in any ship or vessel.
 
 (3) All instruments on which the duty would be payable by Government.
 
@@ -1764,7 +2048,7 @@ or by way of mortgage, or otherwise, of any ship or vessel or any part, interest
 
 (5) Agreements made with the Nigerian Railway Corporation relating to the receipt and carriage of passengers, goods or animals.
 
-by consignees (when the railway receipt is not produced) in respect of the delivery of consignments of fresh fish, fruit and vegetables, and other perishable articles.
+(6) [Text missing from the source PDF] by consignees (when the railway receipt is not produced) in respect of the delivery of consignments of fresh fish, fruit and vegetables, and other perishable articles.
 
 (7) An instrument of apprenticeship to which the Government is a party.
 
