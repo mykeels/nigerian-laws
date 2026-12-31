@@ -2,7 +2,9 @@
 
 CAP. M11 L.F.N. 2004
 
-> **Wrong text.** What follows is the Merchant Shipping Act, 2007. The correct text has not been added yet.
+> **Repealed** by the Merchant Shipping Act, 2007 (section 440).
+>
+> **Wrong text.** What follows is parts of the Merchant Shipping Act, 2007, and of the Merchant Shipping (Crew Accommodation) Regulations. The full 2007 Act is in [its own file](../2007/merchant-shipping-act-no-27-2007.md). No copy of the earlier Act's text has been found yet.
 >
 > **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
 

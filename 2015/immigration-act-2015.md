@@ -1,6 +1,6 @@
 # Immigration Act, 2015
 
-> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette.
+> **Unofficial copy.** Source: lawnigeria.com (see Reference). Not checked against the Official Gazette, except section 117, which comes from the Gazette scan published by UNODC, <https://sherloc.unodc.org/cld/uploads/res/document/nga/2015/immigration_act_2015_html/IMMIGRATION_ACT_2015.pdf>, retrieved 2026-12-30.
 
 ## Explanatory Memorandum
 
@@ -1098,9 +1098,9 @@ Power to detain in lieu of deportation
 
 (c) renewal of his residence permit 30 days after its expiration commits an offence and is liable to imprisonment for a term of three years or a fine of five hundred thousand Naira or both.
 
-Offences by immigrant employers and workers
+### Offences by immigrant employers and workers
 
-58 It is an offence under this Act for any employer of persons liable to repatriation to discharge any such persons without giving notice to the Comptroller-General of Immigration, or for any such employed person to be re-designated, or change his employment, without the approval of the Comptroller-General of Immigration, and upon conviction, the employer if not a citizen of Nigeria and the employed person, as the case may be and his dependants shall, if the Minister thinks fit, be deported and the business of the employer be wound as described by this Act.
+58. It is an offence under this Act for any employer of persons liable to repatriation to discharge any such persons without giving notice to the Comptroller-General of Immigration, or for any such employed person to be re-designated, or change his employment, without the approval of the Comptroller-General of Immigration, and upon conviction, the employer if not a citizen of Nigeria and the employed person, as the case may be and his dependants shall, if the Minister thinks fit, be deported and the business of the employer be wound as described by this Act.
 
 ### Offence of alteration of travel documents
 
@@ -1256,7 +1256,7 @@ Provided further that where the offence was committed against a citizen of the E
 
 Offences against procurement of fraudulent traveling document or identity document
 
-(68).– (1) Any person who, in order to obtain directly or indirectly a financial or material benefit, intentionally or knowingly produces, procures, provides or possesses a fraudulent travel or identity document for the purpose of enabling the smuggling of migrants provided for in Section 65, or the enabling of illegal residence provided for under Section 67 commits an offence and is liable on conviction to imprisonment for a term of not less than seven years or a fine of not less than One Million Naira or both, and is in addition liable to refund to the smuggled person all monies fraudulently obtained from him.
+68.– (1) Any person who, in order to obtain directly or indirectly a financial or material benefit, intentionally or knowingly produces, procures, provides or possesses a fraudulent travel or identity document for the purpose of enabling the smuggling of migrants provided for in Section 65, or the enabling of illegal residence provided for under Section 67 commits an offence and is liable on conviction to imprisonment for a term of not less than seven years or a fine of not less than One Million Naira or both, and is in addition liable to refund to the smuggled person all monies fraudulently obtained from him.
 
 (2) Where the offence in subsection (1) of this Section is committed in circumstances which endanger the life or safety of the smuggled migrant concerned or any such other person, or entails inhuman or degrading treatment or exploitation of such migrant or such other person, or is committed by a member of a criminal group, the offender is liable on conviction to imprisonment for a term of twelve years and a fine of not less than two Million Naira or both, and in addition liable to pay compensation to the smuggled migrant as may be determined by the Court.
 
@@ -1881,6 +1881,8 @@ and the group need not have formally defined roles for its members, continuity o
 “work permit” means a document that allows a non-Nigerian expert to reside and work in Nigeria for a specified period of time;
 
 “zone” means an administrative unit comprising of some State Commands headed by an Assistant Comptroller-General of Immigration Service.
+
+117. This Act may be cited as the Immigration Act, 2015.
 
 ## Schedule
 

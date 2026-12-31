@@ -113,7 +113,7 @@ The other 3 broken links are not missing laws: the 1973 MARPOL file and the Free
 | 67 | 2007 | Federal Road Safety Commission (Establishment) Act, 2007 - NO. 22 2007 | [NASS 5898](https://nass.gov.ng/documents/download/5898) |
 | 68 | 2008 | Certain Political, Public and Judicial Office Holders (Salaries and Allowances, etc) (Amendment) Act, No. 1, 2008 | [NASS 5855](https://nass.gov.ng/documents/download/5855) |
 | 69 | 2008 | Electric Power Sector Reform Act, 2008 | [NASS 5862](https://nass.gov.ng/documents/download/5862) |
-| 70 | 2010 | Constitution of The Federal Republic of Nigeria (Third Alteration) Act, 2010 | [NASS 5857](https://nass.gov.ng/documents/download/5857) |
+| 70 | 2010 | Constitution of The Federal Republic of Nigeria (Third Alteration) Act, 2010 | Out of scope, see decision 4 |
 | 71 | 2011 | Electoral (Amendment) Act (No.2), 2011 | [NASS 5904](https://nass.gov.ng/documents/download/5904) |
 | 72 | 2011 | Evidence Act No. 18, 2011 | [NASS 5945](https://nass.gov.ng/documents/download/5945) |
 | 73 | 2016 | The High Court Of The Federal Capital Territory, Abuja (Number Of Judges) (Amendment) Act, 2016 | [NASS 9411](https://nass.gov.ng/documents/download/9411) |
@@ -125,7 +125,7 @@ These hold only a heading and a source link, or one stray line. They look presen
 
 ### B1. 2004 (18)
 
-- Constitution of the Federal Republic of Nigeria (Promulgation) Act, C23
+- Constitution of the Federal Republic of Nigeria (Promulgation) Act, C23 (out of scope, see decision 4)
 - Harmful Waste (Special Criminal Provisions, etc.) Act, H1
 - Hides and Skin Act, H3
 - Motor Vehicles (Third Party Insurance) Act, M22
@@ -147,7 +147,7 @@ These hold only a heading and a source link, or one stray line. They look presen
 ### B2. Later years (7)
 
 - 2007: Chartered Institute of Bankers of Nigeria Act, No. 5
-- 2010: Asset Management Corporation of Nigeria Act; Constitution First Alteration Act; Constitution Second Alteration Act
+- 2010: Asset Management Corporation of Nigeria Act; Constitution First and Second Alteration Acts (out of scope, see decision 4)
 - 2011: Terrorism (Prevention) Act
 - 2016: Advertising Practitioners (Registration) Amendment Act; Pan-African Parliament Treaty Amendment Act
 
@@ -219,7 +219,7 @@ Sources: PLAC's Acts page (P), the NASS list (N, with its download ID), or as li
 | 2018-2019 | Federal Competition and Consumer Protection Act 2018 (P); Nigerian Correctional Service Act 2019 (P); Finance Act 2019 (P) |
 | 2020-2021 | [Companies and Allied Matters Act 2020](https://en.wikipedia.org/wiki/Companies_and_Allied_Matters_Act,_2020); Nigeria Police Act 2020 (P); Petroleum Industry Act 2021 (P) |
 | 2022 | Electoral Act; Money Laundering (Prevention and Prohibition) Act; Terrorism (Prevention and Prohibition) Act; Proceeds of Crime (Recovery and Management) Act; Copyright Act; Nigeria Startup Act; Civil Aviation Act; Nigerian Meteorological Agency Act; Advertising Regulatory Council of Nigeria Act; Pharmacy Council of Nigeria Act; Nigerian Law Reform Commission Act; Nigerian Council for Management Development Act; Raw Materials Research and Development Council Act; Chartered Institute of Social Work Practitioners Act (all P) |
-| 2023 | Constitution Fifth Alteration Acts (P has Nos. 1-6, 8-10, 12, 15-17, 23, 32, 34, 37); Electricity Act; Nigeria Data Protection Act; Students Loans (Access to Higher Education) Act; National Social Investment Programme Agency Act (all P) |
+| 2023 | Electricity Act; Nigeria Data Protection Act; Students Loans (Access to Higher Education) Act; National Social Investment Programme Agency Act (all P) |
 | 2024-2025 | Nigeria Tax Act 2025 (N 11249); Nigeria Tax Administration Act 2025 (N 11250); Nigeria Revenue Service Act 2025 (N 11251); Joint Revenue Board Act 2025 (N 11247); [Investments and Securities Act 2025](https://sec.gov.ng/documents/1319/Investments_and_Securities_Act_2025_x9rSXtI.pdf); North-Central, North-West, South-East, South-South and South-West Development Commission Acts (P); Nigeria Police Force Training Institutions Act 2025 (N 11298); African Union Convention on Internally Displaced Persons Act 2025 (N 11297) |
 | 2026 | Electoral Act 2026 (P, N 11248) |
 
@@ -245,7 +245,7 @@ Pre-2004 Acts on the NASS list, such as the Environmental Health Officers Act 20
 These come from general knowledge, not from the sources above. Find an official copy before listing them:
 
 - BOFIA 2020; Finance Acts 2020, 2021 and 2023; Climate Change Act 2021
-- National Health Insurance Authority Act 2022; Arbitration and Mediation Act 2023; Business Facilitation Act 2023
+- National Health Insurance Authority Act 2022; Arbitration and Mediation Act 2023; Business Facilitation Act 2022 (done, see below)
 - Nigerian Financial Intelligence Unit Act 2018; Discrimination Against Persons with Disabilities Act 2018
 - National Minimum Wage Acts 2019 and 2024; Student Loans Act 2024; National Anthem Act 2024
 
@@ -267,18 +267,48 @@ Of the 546 files, 302 say "No Subsidiary Legislation", 73 mention some, and 171 
 ### Phase 1: tooling
 
 - [x] `scripts/audit.py`: report broken README links, unlisted files, almost empty files, duplicate bodies, and sections listed but absent from the body.
-- [ ] `scripts/import_law.py`: turn a PLAC page or PDF into the standard template, recording source URL and retrieval date.
-- [ ] Install a PDF text extractor (`pdftotext` and `pandoc` are missing here; `tesseract` is available for scans). Check each PDF for a text layer before using OCR.
+- [x] `scripts/import_law.py`: turn a PLAC PDF into the standard template, recording source URL and retrieval date. It checks that no letters or digits are lost, and that sections match the arrangement.
+- [x] Install a PDF text extractor: PyMuPDF, in `scripts/.venv`. Some PDFs mix text pages with picture pages. Tesseract reads the clean prose pages; tables and forms are transcribed by hand or marked as not transcribed.
 - [ ] Add a `status` field: in force, repealed (by what), or unknown.
 
 ### Phase 2: repair what looks present but isn't (B and C, 38 files)
 
-- [ ] Start with the Constitution, Police Act, NAFDAC Act, Personal Income Tax Act and Petroleum Profits Tax Act.
+- [ ] Start with the Police Act, NAFDAC Act, Personal Income Tax Act and Petroleum Profits Tax Act.
 - [ ] Then the rest of B and C.
+
+Progress, 2026-12-28. 24 of the 38 files were filled, and 3 were replaced by links to the constitution repository. The 24 came from PLAC PDFs:
+
+- **B1:** H1, H3, M22, N1, N40, N67, N107, N135, O8, P14, P19, P29, P39, R9, S18, T1
+- **C:** P8, P13, N65, N129, P38, W5, N137, A13
+- **Still incomplete, and labelled:** H1 (the PDF drops the start of section 2 (3)) and S8 (the PDF drops the start of general exemption (6))
+- **Forms and tables typed from the scans, 2026-12-30:** P19, P29, P39 and the whole duty table in S8. Some pages of PLAC's PDFs sit hidden behind others (P19 page 151, P39 pages 44 and 51, S8 pages 49, 52, 53 and 58); extract every image on a page to see them.
+
+Second batch, 2026-12-28. Ten more files, so only M11 is left. The repo's copy of the Merchant Shipping Act 2007 held about 6% of the Act and had no warning, so it was replaced with the full text from PLAC's M11 PDF:
+
+- **T10, D3, N109, U3:** from PLAC's web pages (`view2.php?sn=`), found through its index. The D3 file held the 1999 amendment decree, which now has its own file in `1999/`.
+- **Asset Management Corporation 2010:** from AMCON's copy of the Official Gazette. The 2015, 2019 and 2021 amendments are not in the repo.
+- **Terrorism (Prevention) 2011:** from ICNL, compared with the signed copy on the National Assembly site. Labelled as repealed by the 2022 Act.
+- **Advertising Practitioners, Bees and Pan-African Parliament amendments 2016:** typed from the National Assembly's signed scans.
+- **Chartered Institute of Bankers 2007:** the empty "No. 5" file was a duplicate of the C8 file, which holds the full 2007 Act, so it was removed.
+
+The National Assembly's full list of Acts is at <https://nass.gov.ng/documents/magazine>. Its files download from `/documents/download/N`.
+
+Still to do:
+
+- **M11** (the earlier Merchant Shipping Act, repealed in 2007): no text found. PLAC's M11 PDF and FAO's `nig92406.pdf` both hold the 2007 Act. The 1962 Act is in Gazette supplement No. 89 of 12 November 1962, but the gazettes.africa copy refuses access (401).
+- **Merchant Shipping Act 2007, regulations:** pages 212 to 731 of PLAC's M11 PDF hold the subsidiary legislation, with many tables and some picture pages. Not imported.
+- **Completeness check of the 534 unlabelled laws, 2026-12-28.** Each law's list of sections was compared with its text.
+  - Replaced with full text: Companies and Allied Matters Act (C20), Stamp Duties Act (S8), African Charter Act (A9), Tobacco Smoking (Control) Act (T6), University of Abuja (Amendment) Act 2016.
+  - Labelled, still to fix: FCT Abuja Area Courts Act 2010 (sections 31 to 36), Nigerian Civil Aviation Authority Act (N94, wrong text).
+  - Standards Organisation of Nigeria Act 2015: sections 5 to 37 typed from the Gazette scan at FAO.
+  - The check finds missing sections, not missing words inside a section.
+- Read the 24 against their PDFs. The PDFs have scanning errors of their own, such as "feel" for "feet" and "subsection (I)" for "subsection (1)". These were left as they are.
 
 ### Phase 3: major laws in current use
 
-- [ ] Constitution alterations, CAMA 2020, Evidence Act 2011
+- [x] CAMA 2020: all 870 sections and 15 schedules, from the Gazette copy published by the Corporate Affairs Commission. The copies at ICNL and The Nigerian Lawyer are the 2019 bill, not the Act, so they were not used. The Business Facilitation (Miscellaneous Provisions) Act 2022 amended it, and is in its own file; the 2020 text is kept as enacted.
+- [x] Business Facilitation (Miscellaneous Provisions) Act 2022: all 11 sections and the Schedule, from the Gazette copy published by SabiLaw. It amends 21 Acts; those files are not marked as amended yet, apart from CAMA 2020.
+- [ ] Evidence Act 2011
 - [ ] The four 2025 tax Acts, Petroleum Industry Act 2021, Electricity Act 2023
 - [ ] Electoral Act 2026, Data Protection Act 2023, Police Act 2020, FCCPA 2018, Cybercrimes Act and its amendment
 
@@ -304,12 +334,13 @@ Of the 546 files, 302 say "No Subsidiary Legislation", 73 mention some, and 171 
 1. **Repealed laws:** keep them, labelled as repealed, with the repealing law named where known. Update the README, which currently says they are left out.
 2. **Unofficial copies:** PLAC and National Assembly copies are acceptable when no Gazette copy is found, but must be clearly labelled as unofficial (see "Every imported law").
 3. **Appropriation Acts:** leave them out, including supplementary, amendment, FCT and NDDC budgets. Add a README note saying so, with a link to where they are published. Finance Acts stay in scope because they change tax law.
+4. **Constitution:** leave out the Constitution and all its alterations. They are kept in [nigerian-constitution](https://github.com/mykeels/nigerian-constitution), and the README links there.
 
 ## Decisions needed
 
 1. **Year folders:** file by year of enactment, with LFN 2004 Acts staying in `2004/` (recommended)?
 
-Before bulk copying, check PLAC's terms of use.
+**Terms of use, checked 2026-12-28:** PLAC posts a copyright line but no terms against reuse. Section 3 (b) of the Copyright Act 2022 says official legislative texts are not eligible for copyright, "except their compilations". So copy individual laws to fill gaps, but don't mirror PLAC's whole collection.
 
 ## Done when
 
